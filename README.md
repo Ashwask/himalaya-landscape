@@ -6,7 +6,7 @@ A district-level map of the Indian Himalayan Region (IHR), from Ladakh to Mizora
 
 It answers four questions, district by district:
 
-1. **Who works here?** 572 researched actors: NGOs, CSOs and community bodies, social enterprises and producer groups, research bodies, government and multilateral programmes, company CSR (e.g. Royal Enfield Social Mission, HDFC Parivartan, hydro PSUs), philanthropies, international NGOs and UN agencies. Each has a confidence level, source links and a 2026 status.
+1. **Who works here?** 654 researched actors: NGOs, CSOs and community bodies, social enterprises and producer groups, research bodies, government and multilateral programmes, company CSR (e.g. Royal Enfield Social Mission, HDFC Parivartan, hydro PSUs), philanthropies, international NGOs and UN agencies. Each has a confidence level, source links and a 2026 status.
 2. **Where are Rainmatter partners?** Partners listed on rainmatter.org/partners, with their own words from The Grove.
 3. **Where does money land?** MCA CSR spend for 122 districts, FY2014-15 to FY2024-25, by year and sector; public schemes, multilateral loans and funders.
 4. **Where is need high and presence thin?** NITI aspirational districts, ISRO landslide exposure rank, NDMA high-risk glacial lakes, NITI MPI, NFHS-5 stunting, forest cover.
