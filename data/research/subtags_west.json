@@ -1,0 +1,617 @@
+{
+ "records": [
+  {
+   "name": "Snow Leopard Conservancy India Trust (SLC-IT)",
+   "file": "actors_jk_ladakh.json",
+   "subtags": [
+    "hwc"
+   ],
+   "evidence": "Built or improved 150+ snow leopard-proof corrals across Ladakh since 2001 (Hemis NP, Sham, Zanskar, Nubra, Changthang) plus community livestock insurance in four villages; page undated",
+   "source": "https://www.snowleopardindia.org/conflict-mitigation.php",
+   "as_of": "2023-12",
+   "districts": [
+    "Leh Ladakh",
+    "Kargil"
+   ]
+  },
+  {
+   "name": "Snow Leopard Conservancy India Trust (SLC-IT)",
+   "file": "actors_jk_ladakh.json",
+   "subtags": [
+    "hwc"
+   ],
+   "evidence": "With Australian Himalayan Foundation, corrals in five Zanskar villages (e.g. Kumic); snow leopard livestock attacks fell from 74 in 2020 to 2 in 2023",
+   "source": "https://www.australianhimalayanfoundation.org.au/what-we-do/stories/snow-leopard-conservation-changing-perspectives-through-livestock-corrals-in-ladakh",
+   "as_of": "2023-12",
+   "districts": [
+    "Kargil"
+   ]
+  },
+  {
+   "name": "Australian Himalayan Foundation",
+   "file": "actors_funders.json",
+   "subtags": [
+    "hwc"
+   ],
+   "evidence": "Funds SLC-IT predator-proof livestock corrals in five Zanskar villages; attacks fell from 74 (2020) to 2 (2023); story year not shown",
+   "source": "https://www.australianhimalayanfoundation.org.au/what-we-do/stories/snow-leopard-conservation-changing-perspectives-through-livestock-corrals-in-ladakh",
+   "as_of": "2023-12",
+   "districts": [
+    "Kargil"
+   ]
+  },
+  {
+   "name": "Department of Wildlife Protection and Wetland Authority, UT Ladakh",
+   "file": "actors_jk_ladakh.json",
+   "subtags": [
+    "species"
+   ],
+   "evidence": "Department of Wildlife Protection, Leh co-authored (with WII) two-year camera-trap population assessment estimating about 477 snow leopards in trans-Himalayan Ladakh (PLOS One, May 2025)",
+   "source": "https://india.mongabay.com/2025/07/snow-leopard-survey-finds-the-elusive-cat-thriving/",
+   "as_of": "2025-07"
+  },
+  {
+   "name": "WWF-India (Ladakh high altitude wetlands)",
+   "file": "actors_jk_ladakh.json",
+   "subtags": [
+    "hwc",
+    "species"
+   ],
+   "evidence": "WWF Western Himalayas page (opened in pass 2; 403 on recheck) lists Changthang and Hanle Valley wildlife monitoring and coexistence with Himalayan brown bear in Kargil; wolf coexistence with herders",
+   "source": "https://www.wwfindia.org/our_work/our_landscapes/western_himalayas/",
+   "as_of": "2025-10",
+   "districts": [
+    "Leh Ladakh",
+    "Kargil"
+   ]
+  },
+  {
+   "name": "WWF-India",
+   "file": "actors_global.json",
+   "subtags": [
+    "hwc",
+    "species"
+   ],
+   "evidence": "Same Western Himalayas landscape page: Changthang and Hanle wildlife monitoring (Leh) and brown bear coexistence in Kargil; page not re-openable (403), record as_of from pass 2",
+   "source": "https://www.wwfindia.org/our_work/our_landscapes/western_himalayas/",
+   "as_of": "2025-10",
+   "districts": [
+    "Leh Ladakh",
+    "Kargil"
+   ]
+  },
+  {
+   "name": "Wildlife SOS",
+   "file": "actors_jk_ladakh.json",
+   "subtags": [
+    "hwc"
+   ],
+   "evidence": "Down To Earth (Jun 2026) quotes Wildlife SOS Kashmir programme manager on rapid response, habitat management and outreach reducing human-bear conflict casualties and rising distress calls",
+   "source": "https://www.downtoearth.org.in/wildlife-biodiversity/conflict-in-the-backyard-in-kashmir-bear-attacks-rise-as-orchards-expand-and-habitats-shrink",
+   "as_of": "2026-06"
+  },
+  {
+   "name": "Wildlife SOS",
+   "file": "actors_jk_ladakh.json",
+   "subtags": [
+    "hwc"
+   ],
+   "evidence": "Bear programme lists Dachigam and Pahalgam rescue centres in J&K caring for Asiatic black and Himalayan brown bears (page undated)",
+   "source": "https://wildlifesos.org/our-work/bear/",
+   "as_of": "2026-06",
+   "districts": [
+    "Srinagar",
+    "Anantnag"
+   ]
+  },
+  {
+   "name": "Wildlife Trust of India",
+   "file": "actors_jk_ladakh.json",
+   "subtags": [
+    "species"
+   ],
+   "evidence": "Annual Report 2024-25: Hangul & Markhor watchers monitor species; hangul signs recorded in Tral-Shikargah (72) and Wangath-Naranag (24); markhor survey 94 trails, 844 km across Kazinag and Pir Panjal, 192 records",
+   "source": "https://www.wti.org.in/wp-content/uploads/2025/11/Annual-Report-24-25.pdf",
+   "as_of": "2025-11",
+   "districts": [
+    "Pulwama",
+    "Ganderbal"
+   ]
+  },
+  {
+   "name": "Wildlife Trust of India (WTI)",
+   "file": "actors_global.json",
+   "subtags": [
+    "species"
+   ],
+   "evidence": "Annual Report 2024-25: 26 Hangul Watchers trained; trail monitoring in Tral-Shikargah and Wangath-Naranag; Kashmir markhor surveys in Kazinag NP and Pir Panjal",
+   "source": "https://www.wti.org.in/wp-content/uploads/2025/11/Annual-Report-24-25.pdf",
+   "as_of": "2025-11",
+   "districts": [
+    "Pulwama",
+    "Ganderbal"
+   ]
+  },
+  {
+   "name": "Wildlife Trust of India (WTI)",
+   "file": "actors_global.json",
+   "subtags": [
+    "hwc"
+   ],
+   "evidence": "Annual Report 2024-25: elephant corridor project for conflict-free elephant movement; 11 elephant corridors in Uttarakhand covered through 6 Green Corridor Champions (districts not named)",
+   "source": "https://www.wti.org.in/wp-content/uploads/2025/11/Annual-Report-24-25.pdf",
+   "as_of": "2025-11"
+  },
+  {
+   "name": "Nature Conservation Foundation (High Altitudes programme)",
+   "file": "actors_hp.json",
+   "subtags": [
+    "hwc",
+    "species"
+   ],
+   "evidence": "Grove update: women-led camera trapping begun in Kibber spreading across Spiti, community-run livestock insurance, predator-proofing of corrals and crop guarding",
+   "source": "https://grove.rainmatter.org/t/nature-conservation-foundation-ncf-updates/4549/4",
+   "as_of": "2026-09",
+   "districts": [
+    "Lahul And Spiti"
+   ]
+  },
+  {
+   "name": "Nature Conservation Foundation (High Altitudes programme)",
+   "file": "actors_hp.json",
+   "subtags": [
+    "species"
+   ],
+   "evidence": "With HP Forest Department Wildlife Wing ran 2025 SPAI camera-trap snow leopard survey (estimate 83; highest densities Spiti, Pin, Upper Kinnaur, Tabo)",
+   "source": "https://eastmojo.com/premium/2025/10/18/himachals-united-effort-tracks-elusive-snow-leopards-in-record-time/",
+   "as_of": "2025-10",
+   "districts": [
+    "Lahul And Spiti",
+    "Kinnaur"
+   ]
+  },
+  {
+   "name": "Himachal Pradesh Forest Department",
+   "file": "actors_hp.json",
+   "subtags": [
+    "species"
+   ],
+   "evidence": "Wildlife Wing co-conducted 2025 statewide SPAI camera-trap snow leopard survey with NCF (estimate 83 from 44 adults)",
+   "source": "https://eastmojo.com/premium/2025/10/18/himachals-united-effort-tracks-elusive-snow-leopards-in-record-time/",
+   "as_of": "2025-10",
+   "districts": [
+    "Lahul And Spiti",
+    "Kinnaur"
+   ]
+  },
+  {
+   "name": "Himachal Pradesh Forest Department",
+   "file": "actors_hp.json",
+   "subtags": [
+    "hwc"
+   ],
+   "evidence": "Wildlife wing sterilised 1.87 lakh monkeys over about 10 years to curb human-monkey conflict; sterilisation to continue (Tribune, May 2023; no 2025-26 evidence found)",
+   "source": "https://www.tribuneindia.com/news/himachal/dropped-from-wild-animals-list-yet-sterilisation-of-simians-to-continue-506394",
+   "as_of": "2023-05"
+  },
+  {
+   "name": "SECURE Himalaya (HP Forest Department)",
+   "file": "actors_hp.json",
+   "subtags": [
+    "species"
+   ],
+   "evidence": "HPFD project page (opened in pass 1; certificate error on recheck) lists snow leopard monitoring in Lahaul-Pangi and Kinnaur landscapes",
+   "source": "https://hpforest.gov.in/secure-himalaya",
+   "as_of": "NF",
+   "districts": [
+    "Lahul And Spiti",
+    "Kinnaur"
+   ]
+  },
+  {
+   "name": "Snow Leopard Trust (India programme with Nature Conservation Foundation)",
+   "file": "actors_global.json",
+   "subtags": [
+    "hwc",
+    "species"
+   ],
+   "evidence": "India page lists livestock insurance, grazing set-asides and corral improvements plus research camera studies in Ladakh and Upper Spiti; supported 2025 HP snow leopard survey",
+   "source": "https://eastmojo.com/premium/2025/10/18/himachals-united-effort-tracks-elusive-snow-leopards-in-record-time/",
+   "as_of": "2025-10",
+   "districts": [
+    "Lahul And Spiti"
+   ]
+  },
+  {
+   "name": "Wild Shaale @ Centre for Wildlife Studies",
+   "file": "actors_hp.json",
+   "subtags": [
+    "hwc"
+   ],
+   "evidence": "CWS published 'Charting risk pathways of leopard attacks on people' (Human Dimensions of Wildlife, 7 Jan 2025) on human-leopard conflict in Himachal Pradesh",
+   "source": "https://grove.rainmatter.org/t/into-the-wild-with-cws/3334/5",
+   "as_of": "2025-01"
+  },
+  {
+   "name": "Royal Enfield (Eicher Motors Ltd) / Eicher Group Foundation: Royal Enfield Social Mission",
+   "file": "actors_csr.json",
+   "subtags": [
+    "species"
+   ],
+   "evidence": "Royal Enfield Social Mission supported the 2025 NCF-HPFD SPAI snow leopard survey in Himachal Pradesh",
+   "source": "https://eastmojo.com/premium/2025/10/18/himachals-united-effort-tracks-elusive-snow-leopards-in-record-time/",
+   "as_of": "2025-10",
+   "districts": [
+    "Lahul And Spiti",
+    "Kinnaur"
+   ]
+  },
+  {
+   "name": "Royal Enfield (Eicher Motors Ltd) / Eicher Group Foundation: Royal Enfield Social Mission",
+   "file": "actors_csr.json",
+   "subtags": [
+    "hwc"
+   ],
+   "evidence": "Sustainability Journal 2024-25 reports winter (predator-proof) corrals at Khera Pullu, Kargyam Sato and Sumdo in Ladakh under snow leopard conservation",
+   "source": "https://www.eicher.in/content/dam/eicher-motors/investor/financial-and-reports/annual-reports/royal-enfield-sustainability-journal-2024-25.pdf",
+   "as_of": "2025-07"
+  },
+  {
+   "name": "Wildlife Conservation Society - India (WCS-India)",
+   "file": "actors_uk.json",
+   "subtags": [
+    "hwc"
+   ],
+   "evidence": "With Uttarakhand Forest Department: Dehradun media workshop and Pauri stakeholder meeting (June 2025, Hindi leopard myths booklet), and leopard and bear multi-stakeholder meetings at Maletha (Devprayag) and Rudraprayag, Feb 2026",
+   "source": "https://grove.rainmatter.org/t/collaborations-for-conservation/3923/14",
+   "as_of": "2026-03",
+   "districts": [
+    "Pauri Garhwal",
+    "Tehri Garhwal",
+    "Rudra Prayag"
+   ]
+  },
+  {
+   "name": "Titli Trust",
+   "file": "actors_uk.json",
+   "subtags": [
+    "hwc"
+   ],
+   "evidence": "Co-organised Feb 2026 human-leopard and bear meetings with Uttarakhand Forest Department and WCS-India; site lists 'Living with Leopards' supporting UKFD with WCS-India",
+   "source": "https://grove.rainmatter.org/t/collaborations-for-conservation/3923/14",
+   "as_of": "2026-03",
+   "districts": [
+    "Tehri Garhwal",
+    "Rudra Prayag"
+   ]
+  },
+  {
+   "name": "Titli Trust",
+   "file": "actors_uk.json",
+   "subtags": [
+    "species"
+   ],
+   "evidence": "Site lists current Grey-crowned Prinia status assessment in Uttarakhand, ongoing biodiversity assessments and citizen science, landscapes Rathuadhab, Gangotri, Jharipani; 2026 Gangotri Nature Festival and butterfly tour",
+   "source": "https://titlitrust.org/",
+   "as_of": "2026-08"
+  },
+  {
+   "name": "Uttarakhand Forest Department",
+   "file": "actors_uk.json",
+   "subtags": [
+    "hwc"
+   ],
+   "evidence": "Narendranagar and Rudraprayag Forest Divisions led Feb 2026 multi-stakeholder meetings on leopard and bear conflict; outreach and faster livestock compensation described",
+   "source": "https://grove.rainmatter.org/t/collaborations-for-conservation/3923/14",
+   "as_of": "2026-03",
+   "districts": [
+    "Tehri Garhwal",
+    "Rudra Prayag"
+   ]
+  },
+  {
+   "name": "Uttarakhand Forest Department",
+   "file": "actors_uk.json",
+   "subtags": [
+    "hwc"
+   ],
+   "evidence": "Dec 2025: CM announced Forest Department sterilisation centres in every district (langur, monkey, pig, bear), rescue centres, solar fencing, sensor alerts and Rs 5 crore extra for nets, cages, tranquiliser guns",
+   "source": "https://swarajyamag.com/amp/story/states/uttarakhand-plans-wildlife-sterilisation-centres-and-greater-authority-for-forest-officers-to-tackle-rising-animal-attacks",
+   "as_of": "2025-12"
+  },
+  {
+   "name": "Uttarakhand Forest Department",
+   "file": "actors_uk.json",
+   "subtags": [
+    "species"
+   ],
+   "evidence": "State completed a leopard population assessment with the Wildlife Institute of India (Devdiscourse, 16 Dec 2025)",
+   "source": "https://www.devdiscourse.com/article/science-environment/3731993-uttarakhands-special-cell-tackles-rising-human-wildlife-conflict",
+   "as_of": "2025-12"
+  },
+  {
+   "name": "Wildlife Institute of India (WII)",
+   "file": "actors_uk.json",
+   "subtags": [
+    "species"
+   ],
+   "evidence": "WII (Y.V. Jhala) co-authored with Ladakh Department of Wildlife Protection the two-year camera-trap snow leopard assessment (about 477 in Ladakh), published 2025",
+   "source": "https://india.mongabay.com/2025/07/snow-leopard-survey-finds-the-elusive-cat-thriving/",
+   "as_of": "2025-07"
+  },
+  {
+   "name": "Wildlife Institute of India (WII)",
+   "file": "actors_uk.json",
+   "subtags": [
+    "species"
+   ],
+   "evidence": "Uttarakhand leopard population assessment completed with WII (Dec 2025); WII ongoing projects page lists SPAI and leopard conflict mapping work",
+   "source": "https://www.devdiscourse.com/article/science-environment/3731993-uttarakhands-special-cell-tackles-rising-human-wildlife-conflict",
+   "as_of": "2025-12"
+  },
+  {
+   "name": "The Corbett Foundation",
+   "file": "actors_uk.json",
+   "subtags": [
+    "hwc"
+   ],
+   "evidence": "About page: 'fosters human-wildlife coexistence across critical landscapes in Uttarakhand', founded on outskirts of Corbett Tiger Reserve with Ramnagar office; homepage reports 20K+ livestock depredation cases compensated since 1998 (all sites)",
+   "source": "https://www.corbettfoundation.org/about-us",
+   "as_of": "2024-12",
+   "districts": [
+    "Nainital"
+   ]
+  }
+ ],
+ "new_actors": [
+  {
+   "name": "Department of Wildlife Protection, Jammu and Kashmir",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Budgam",
+    "Pulwama"
+   ],
+   "themes": [
+    "Biodiversity & Wildlife"
+   ],
+   "hq": "Srinagar",
+   "website": "NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://kashmirlife.net/24x7-control-room-curbs-human-wildlife-conflict-in-budgam-zero-fatalities-reported-425169/",
+    "https://kashmirlife.net/govt-establishes-42-wildlife-control-rooms-across-jammu-kashmir-to-tackle-human-wildlife-conflict-poaching-385618/",
+    "https://www.downtoearth.org.in/wildlife-biodiversity/conflict-in-the-backyard-in-kashmir-bear-attacks-rise-as-orchards-expand-and-habitats-shrink",
+    "https://risingkashmir.com/wildlife-dept-sets-up-control-room-in-pulwama-to-address-man-animal-conflict"
+   ],
+   "what": "UT wildlife department running human-wildlife conflict control rooms, compensation and bear monitoring in Dachigam.",
+   "as_of": "2026-06",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "human-wildlife conflict response, control rooms, compensation, protected areas",
+   "programmes": [
+    {
+     "name": "24x7 Human-Wildlife Conflict Control Room, Wetlands Division (Budgam; 289 cases in FY, zero fatalities)",
+     "districts": [
+      "Budgam"
+     ],
+     "themes": [
+      "Biodiversity & Wildlife"
+     ],
+     "partners": [],
+     "years": "2025-2026",
+     "amount": "NF",
+     "source": "https://kashmirlife.net/24x7-control-room-curbs-human-wildlife-conflict-in-budgam-zero-fatalities-reported-425169/"
+    },
+    {
+     "name": "About 42 wildlife control rooms across J&K with tranquiliser guns, nets and cages (govt statement, Mar 2025)",
+     "districts": [],
+     "themes": [
+      "Biodiversity & Wildlife"
+     ],
+     "partners": [],
+     "years": "2025",
+     "amount": "NF",
+     "source": "https://kashmirlife.net/govt-establishes-42-wildlife-control-rooms-across-jammu-kashmir-to-tackle-human-wildlife-conflict-poaching-385618/"
+    },
+    {
+     "name": "Pulwama wildlife control room (Feb 2025, per search result)",
+     "districts": [
+      "Pulwama"
+     ],
+     "themes": [
+      "Biodiversity & Wildlife"
+     ],
+     "partners": [],
+     "years": "2025",
+     "amount": "NF",
+     "source": "https://risingkashmir.com/wildlife-dept-sets-up-control-room-in-pulwama-to-address-man-animal-conflict"
+    },
+    {
+     "name": "Compensation for wildlife attacks (Rs 5 lakh death, Rs 2 lakh grievous injury; Rs 97 lakh injuries paid 2025-26)",
+     "districts": [],
+     "themes": [
+      "Biodiversity & Wildlife"
+     ],
+     "partners": [],
+     "years": "2024-2026",
+     "amount": "Rs 20 lakh deaths + Rs 72 lakh injuries (2024-25); Rs 97 lakh injuries (2025-26)",
+     "source": "https://www.downtoearth.org.in/wildlife-biodiversity/conflict-in-the-backyard-in-kashmir-bear-attacks-rise-as-orchards-expand-and-habitats-shrink"
+    }
+   ],
+   "grantees": [],
+   "subtags": [
+    "hwc"
+   ]
+  },
+  {
+   "name": "Zoological Survey of India: High Altitude Regional Centre (HARC), Solan",
+   "kind": "research",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh",
+    "Jammu & Kashmir",
+    "Ladakh"
+   ],
+   "districts": [
+    "Solan"
+   ],
+   "themes": [
+    "Biodiversity & Wildlife"
+   ],
+   "hq": "Solan",
+   "website": "https://zsi.gov.in/regional-centres?rc=51",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1968",
+   "confidence": "high",
+   "sources": [
+    "https://zsi.gov.in/regional-centres?rc=51",
+    "https://zsi.gov.in/rc-with-map"
+   ],
+   "what": "ZSI centre documenting fauna of HP, J&K and Ladakh: about 400 extensive and 650 intensive surveys; 44,047 identified specimens.",
+   "as_of": "2026-12",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "faunal surveys, taxonomy, national zoological collection, Himalayan Fauna Repository",
+   "programmes": [],
+   "grantees": [],
+   "subtags": [
+    "species"
+   ]
+  },
+  {
+   "name": "Zoological Survey of India: Northern Regional Centre (NRC), Dehradun",
+   "kind": "research",
+   "group": "broader",
+   "states": [
+    "Uttarakhand",
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Dehradun"
+   ],
+   "themes": [
+    "Biodiversity & Wildlife"
+   ],
+   "hq": "Dehradun",
+   "website": "https://zsi.gov.in/regional-centres?rc=55",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1960",
+   "confidence": "high",
+   "sources": [
+    "https://zsi.gov.in/regional-centres?rc=55",
+    "https://zsi.gov.in/rc-with-map"
+   ],
+   "what": "ZSI centre with 4,13,114 zoological specimens, 268+ faunal projects and 76 new species described; region includes Corbett and Nanda Devi.",
+   "as_of": "2026-12",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "faunal surveys, taxonomy, new species descriptions",
+   "programmes": [],
+   "grantees": [],
+   "subtags": [
+    "species"
+   ]
+  },
+  {
+   "name": "Botanical Survey of India: Northern Regional Centre, Dehradun",
+   "kind": "research",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir",
+    "Himachal Pradesh",
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Dehradun"
+   ],
+   "themes": [
+    "Biodiversity & Wildlife"
+   ],
+   "hq": "Dehradun",
+   "website": "https://bsi.gov.in/regional-centres/en?rcu=131",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1956",
+   "confidence": "high",
+   "sources": [
+    "https://bsi.gov.in/regional-centres/en?rcu=131",
+    "https://bsi.gov.in/"
+   ],
+   "what": "BSI centre (est. 1956) with herbarium, survey and expedition sections covering J&K, HP and Uttarakhand; gardens at Pauri (Nag Dev) and Khirsu.",
+   "as_of": "2026-12",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "floristic survey, herbarium, plant taxonomy",
+   "programmes": [],
+   "grantees": [],
+   "subtags": [
+    "species"
+   ]
+  },
+  {
+   "name": "Botanical Survey of India: High Altitude Western Himalayan Regional Centre, Solan",
+   "kind": "research",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh",
+    "Jammu & Kashmir",
+    "Ladakh"
+   ],
+   "districts": [
+    "Solan"
+   ],
+   "themes": [
+    "Biodiversity & Wildlife"
+   ],
+   "hq": "Solan (Nauni campus, Dr YS Parmar UHF)",
+   "website": "https://bsi.gov.in/regional-centres/en?rcu=229",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2019",
+   "confidence": "high",
+   "sources": [
+    "https://bsi.gov.in/regional-centres/en?rcu=229"
+   ],
+   "what": "BSI centre set up Dec 2019 at Nauni for flora of HP, J&K and Ladakh cold deserts; herbarium and survey sections.",
+   "as_of": "2026-12",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "floristic survey, herbarium, cold desert flora",
+   "programmes": [],
+   "grantees": [],
+   "subtags": [
+    "species"
+   ]
+  }
+ ],
+ "notes": "Pass 4 west (J&K, Ladakh, HP, Uttarakhand). ~159 candidates screened by theme/keyword; tagged only where a fetched page or Grove post names hwc or species work. Districts given only where the source names a place; Zanskar mapped to Kargil, Hemis/Sham/Nubra/Changthang to Leh Ladakh, Tral to Pulwama, Naranag to Ganderbal, Spiti/Pin/Tabo to Lahul And Spiti, Upper Kinnaur to Kinnaur, Maletha (Devprayag) to Tehri Garhwal. Caveats: WWF-India Western Himalayas page and hpforest.gov.in returned 403/certificate errors on recheck, so those tags rest on pass 1-2 readings (SECURE Himalaya HP as_of NF). SLC-IT and AHF pages undated; as_of 2023-12 reflects newest data (attacks 2020-2023). HP Forest Department hwc evidence (monkey sterilisation) is 2023; no 2025-26 source found. Corbett Foundation Uttarakhand work stated only generally (annual report PDF is image-only); district Nainital from Ramnagar office. ZSI/BSI regional centre tags rest on mandate pages (surveys, collections, herbarium), not dated 2025-26 survey reports; ZSI E-News PDFs 404. Gaps (not tagged, no evidence found): NCF Ladakh record (Grove 4549/9 covers climate work only), Wildlife Conservation Trust (J&K), Wildlife Protection Society of India (site empty), Himalayan Nature Society (directory says 'animal rescue' = ABC/vaccination, likely domestic), Dharamsala Animal Rescue Trust (street dogs, not wildlife), Khwaahish NGO, Pragya, CEDAR, Uttarakhand and HP biodiversity boards (no PBR counts on fetched pages), GBPNIHE, FRI/ICFRE, IHBT, IUCN, Green Hub. Not found / not added: Nature Science Initiative (domain returned an unrelated US charity), Himalayan Langur Project, Wildlife SOS Uttarakhand, BNHS Himalayan surveys, HP monkey sterilisation centre list (only 2017-2019 press counts of 8 centres), dated 2025-26 citizen-science bird/butterfly counts beyond Titli Trust. WebSearch used: 5 of 5."
+}

@@ -81,7 +81,7 @@ def main():
     for f in sorted(glob.glob(os.path.join(R, 'subtags_*.json'))):  # pass-4 sub-area tags
         x = json.load(open(f))
         for r in x.get('records', []):
-            e = subtag.setdefault(r['name'].strip(), {'subtags': set(), 'ev': []})
+            e = subtag.setdefault(norm(RF_ALIAS.get(r['name'].strip(), r['name'].strip())), {'subtags': set(), 'ev': []})
             e['subtags'] |= set(r.get('subtags') or [])
             e['ev'].append({k: r.get(k) for k in ('subtags', 'evidence', 'source', 'as_of', 'districts')})
         streams.append(('subtags', os.path.basename(f), x.get('new_actors', [])))
@@ -133,7 +133,7 @@ def main():
                 actors[k] = a
 
     for a in actors.values():
-        t = subtag.get(a['name'].strip())
+        t = subtag.get(norm(a['name']))
         if t:
             a['subtags'] = sorted(set(a.get('subtags') or []) | t['subtags'])
             a['subtag_ev'] = t['ev']
