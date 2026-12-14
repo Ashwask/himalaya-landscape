@@ -1,0 +1,3158 @@
+{
+ "actors": [
+  {
+   "name": "Seven Sisters Development Assistance (SeSTA)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Meghalaya",
+    "Tripura",
+    "Assam"
+   ],
+   "districts": [
+    "North Garo Hills",
+    "South West Garo Hills",
+    "Ri Bhoi",
+    "West Tripura",
+    "Sepahijala",
+    "Karbi Anglong"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Women & Gender",
+    "Agriculture & Horticulture",
+    "Governance & Rights"
+   ],
+   "hq": "Bongaigaon / Guwahati, Assam",
+   "website": "https://www.sesta.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "CSR00000087",
+   "fcra": "020780163",
+   "founded": "2011",
+   "confidence": "med",
+   "sources": [
+    "https://www.sesta.org",
+    "https://www.sesta.org/statutory-reports",
+    "https://give.do/discover/17FR/seven-sisters-development-assistance/",
+    "https://www.give.do/discover/17FR/sesta/",
+    "https://www.csrbox.org/India_organization_Assam-Seven-Sisters-Development-Assistance-(SeSTA)_24298",
+    "https://www.policyedge.in/p/unlocking-local-power-sestas-path",
+    "https://eastmojo.com/assam/2023/05/19/assam-sesta-axis-bank-foundation-launch-rural-livelihood-project/"
+   ],
+   "what": "Society (reg. 2011) mobilising women's SHGs, livelihoods, NRM and scheme access in 26 districts of Assam, Meghalaya and Tripura (200,000+ families, 2,540 villages)",
+   "as_of": "2026-02",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "women's SHG federations, family-based livelihoods, MGNREGS/NRLM convergence, GIS village planning",
+   "programmes": [
+    {
+     "name": "Village livelihood work, Resubelpara block (North Garo Hills)",
+     "districts": [
+      "North Garo Hills"
+     ],
+     "themes": [
+      "Livelihoods & Rural Dev"
+     ],
+     "partners": [],
+     "years": "NF",
+     "amount": "NF",
+     "source": "https://www.sesta.org"
+    },
+    {
+     "name": "Village livelihood work, Jirania RD block (West Tripura)",
+     "districts": [
+      "West Tripura"
+     ],
+     "themes": [
+      "Livelihoods & Rural Dev"
+     ],
+     "partners": [],
+     "years": "NF",
+     "amount": "NF",
+     "source": "https://www.sesta.org"
+    },
+    {
+     "name": "PRIDE livelihood initiative (Jorhat, Tinsukia, Majuli, Dhemaji; non-IHR plains)",
+     "districts": [],
+     "themes": [
+      "Livelihoods & Rural Dev"
+     ],
+     "partners": [
+      "Axis Bank Foundation"
+     ],
+     "years": "2023-",
+     "amount": "NF",
+     "source": "https://eastmojo.com/assam/2023/05/19/assam-sesta-axis-bank-foundation-launch-rural-livelihood-project/"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Nyishi Elite Society (NES)",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh"
+   ],
+   "districts": [
+    "Kamle",
+    "Kra Daadi",
+    "Kurung Kumey"
+   ],
+   "themes": [
+    "Biodiversity & Wildlife",
+    "Governance & Rights",
+    "Tourism & Culture"
+   ],
+   "hq": "Itanagar",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.indiatodayne.in/assam/story/nes-conducts-outreach-in-arunachals-dollungmukh-highlights-conservation-and-connectivity-concerns-1393302-2026-05-17",
+    "https://northeastlivetv.com/topnews/arunachals-nes-leads-unique-wildlife-conservation-effort-in-kra-daadi",
+    "https://arunachaltimes.in/?p=230864"
+   ],
+   "what": "Largest Nyishi community-based organisation; anti-hunting, weapon-deposit and eco-tourism outreach across Nyishi districts",
+   "as_of": "2026-05",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "tribal apex CBO, wildlife conservation, eco-tourism advocacy",
+   "programmes": [
+    {
+     "name": "Weapon-deposit hunting moratorium, Kra Daadi (about 1,000 firearms from seven circles)",
+     "districts": [
+      "Kra Daadi"
+     ],
+     "themes": [
+      "Biodiversity & Wildlife"
+     ],
+     "partners": [
+      "Kra Daadi district administration"
+     ],
+     "years": "NF",
+     "amount": "NF",
+     "source": "https://northeastlivetv.com/topnews/arunachals-nes-leads-unique-wildlife-conservation-effort-in-kra-daadi"
+    },
+    {
+     "name": "Social outreach, Dollungmukh (conservation, anti-dumping, eco-tourism)",
+     "districts": [
+      "Kamle"
+     ],
+     "themes": [
+      "Biodiversity & Wildlife",
+      "Tourism & Culture"
+     ],
+     "partners": [],
+     "years": "2026",
+     "amount": "NF",
+     "source": "https://www.indiatodayne.in/assam/story/nes-conducts-outreach-in-arunachals-dollungmukh-highlights-conservation-and-connectivity-concerns-1393302-2026-05-17"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Wancho Farmers Association",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh"
+   ],
+   "districts": [
+    "Longding"
+   ],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Longding",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://arunachal24.in/?p=69933"
+   ],
+   "what": "Agriculture NGO encouraging Wancho farmers to move from jhum to scientific commercial farming; farmer exposure visits to ICAR Umiam",
+   "as_of": "2022-09",
+   "status": "unclear",
+   "last_evidence_year": 2022,
+   "sector": "farmer collective, jhum transition",
+   "programmes": [
+    {
+     "name": "Farmer awareness session, Kanubari (27+ villages)",
+     "districts": [
+      "Longding"
+     ],
+     "themes": [
+      "Agriculture & Horticulture"
+     ],
+     "partners": [
+      "Assam Rifles (Longding Bn)",
+      "ICAR Umiam",
+      "LAYA"
+     ],
+     "years": "2022",
+     "amount": "NF",
+     "source": "https://arunachal24.in/?p=69933"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Amik Matai Society",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh"
+   ],
+   "districts": [
+    "Lohit",
+    "Lower Dibang Valley",
+    "Dibang Valley",
+    "Anjaw"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Education",
+    "Health & Nutrition",
+    "Forests & Commons"
+   ],
+   "hq": "Tezu, Lohit",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "Y (FCRA status as listed, number NF)",
+   "founded": "2005",
+   "confidence": "med",
+   "sources": [
+    "https://thecsruniverse.com/organisation/amik-matai-society"
+   ],
+   "what": "Tezu-based society (est. 2005) working on rural development, SHG microfinance, education, health and environment in the Mishmi districts",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "multi-sector rural development NGO",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Taje Memorial Multipurpose Society",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh"
+   ],
+   "districts": [
+    "Papum Pare"
+   ],
+   "themes": [
+    "Education"
+   ],
+   "hq": "Gohpur Tinali, Itanagar",
+   "website": "http://www.tajememorials.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "Y (number NF)",
+   "founded": "2002",
+   "confidence": "med",
+   "sources": [
+    "https://thecsruniverse.com/organisation/taje-memorial-multipurpose-society"
+   ],
+   "what": "Itanagar-based society (est. 2002) working on education and literacy",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "education",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Vivekananda Kendra Vidyalaya Arunachal Pradesh Trust",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh"
+   ],
+   "districts": [
+    "Anjaw"
+   ],
+   "themes": [
+    "Education",
+    "Tourism & Culture"
+   ],
+   "hq": "Nirjuli, Papum Pare",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/project-district/Anjaw/"
+   ],
+   "what": "Nirjuli-based trust running schools for tribal youth; listed as working in Anjaw",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "school education, cultural heritage",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Social Enlightenment and Welfare Association",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Manipur"
+   ],
+   "districts": [
+    "Imphal East",
+    "Chandel"
+   ],
+   "themes": [
+    "Women & Gender",
+    "Governance & Rights",
+    "Agriculture & Horticulture"
+   ],
+   "hq": "Khurai, Imphal East",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "N",
+   "founded": "1998",
+   "confidence": "med",
+   "sources": [
+    "https://thecsruniverse.com/organisation/social-enlightenment-and-welfare-association"
+   ],
+   "what": "Imphal society (est. 1998) on human rights, legal aid, food security advocacy; work with 237 women victims in Chandel",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "rights, legal aid, livelihood forum",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "The Dedicated Peoples Union (DPU)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Manipur"
+   ],
+   "districts": [
+    "Imphal West",
+    "Bishnupur",
+    "Chandel",
+    "Ukhrul"
+   ],
+   "themes": [
+    "Health & Nutrition",
+    "Skills & Enterprise"
+   ],
+   "hq": "Kakwa, Imphal West",
+   "website": "http://dpumanipur.com",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "Y (number NF)",
+   "founded": "1993",
+   "confidence": "med",
+   "sources": [
+    "https://thecsruniverse.com/organisation/the-dedicated-peoples-union"
+   ],
+   "what": "Imphal society (since 1993) working on HIV/AIDS, health, youth and vocational training",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "HIV/AIDS, health, vocational training",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Manipur Women Gun Survivors Network",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Manipur"
+   ],
+   "districts": [],
+   "themes": [
+    "Women & Gender",
+    "Governance & Rights"
+   ],
+   "hq": "Imphal (NF on page)",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2007",
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Binalakshmi_Nepram",
+    "https://thebetterindia.com/6424/tbi-heroes-binalakshmi-nepram-helping-gun-widows-in-manipur-remake-their-lives/",
+    "https://www.peacewomen.org/sites/default/files/manipurgunsurvivorsnetwork_extrajudicial_executions_report_0.pdf"
+   ],
+   "what": "Network founded 2007 by Binalakshmi Nepram supporting women survivors of gun violence with livelihoods and advocacy",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "women survivors of armed violence, peace",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Pirbi (Karbi community business initiative)",
+   "kind": "se",
+   "group": "broader",
+   "states": [
+    "Assam"
+   ],
+   "districts": [
+    "Karbi Anglong"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Biodiversity & Wildlife",
+    "Women & Gender"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2019",
+   "confidence": "med",
+   "sources": [
+    "https://www.newsdrum.in/national/karbis-of-assam-script-success-with-community-led-enterprise-9674969"
+   ],
+   "what": "Community enterprise (reg. 2019) selling Karbi ginger, turmeric, honey and textiles; 20% profit to growers and 20% to conservation; Pirbi Karbi Ethnic Hat outlet (2023)",
+   "as_of": "2025-08",
+   "status": "active",
+   "last_evidence_year": 2025,
+   "sector": "community enterprise, Kaziranga-Karbi Anglong landscape",
+   "programmes": [
+    {
+     "name": "Community resource management, 15 villages, Karbi Anglong hills",
+     "districts": [
+      "Karbi Anglong"
+     ],
+     "themes": [
+      "Biodiversity & Wildlife",
+      "Livelihoods & Rural Dev"
+     ],
+     "partners": [
+      "Aaranyak"
+     ],
+     "years": "2018-2025",
+     "amount": "NF",
+     "source": "https://www.newsdrum.in/national/karbis-of-assam-script-success-with-community-led-enterprise-9674969"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Hills Agro Development Corporation Ltd (KAAC joint venture)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Assam"
+   ],
+   "districts": [
+    "Karbi Anglong",
+    "West Karbi Anglong"
+   ],
+   "themes": [
+    "Agriculture & Horticulture"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.sentinelassam.com/north-east-india-news/assam-news/karbi-anglong-autonomous-council-kaac-partners-with-private-firm-to-boost-organic-spice-farming"
+   ],
+   "what": "Joint venture of Karbi Anglong Autonomous Council and a private firm for FPC contract farming of organic ginger, turmeric and black pepper",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "organic spice value chain, FPC aggregation",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Tizu Valley Biodiversity Conservation and Livelihood Network (TVBCLN)",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Nagaland"
+   ],
+   "districts": [
+    "Zunheboto"
+   ],
+   "themes": [
+    "Biodiversity & Wildlife",
+    "Forests & Commons",
+    "Tourism & Culture"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "high",
+   "sources": [
+    "https://nagalandtribune.in/?p=8765",
+    "https://morungexpress.com/treading-conservation-path-community-reserves-zunheboto-nagaland"
+   ],
+   "what": "Village network of Sukhai, Kivikhu and Ghukhuyi managing about 1,363 ha of community conserved areas; Chengu festival and ecotourism",
+   "as_of": "2022-11",
+   "status": "unclear",
+   "last_evidence_year": 2022,
+   "sector": "community conserved areas, ecotourism",
+   "programmes": [
+    {
+     "name": "Satoyama community reserves project, Sukhai/Kivikhu/Ghukhuyi",
+     "districts": [
+      "Zunheboto"
+     ],
+     "themes": [
+      "Biodiversity & Wildlife"
+     ],
+     "partners": [
+      "TERI",
+      "Titli Trust",
+      "Nagaland Forest Department",
+      "Conservation International-Japan"
+     ],
+     "years": "to 2019",
+     "amount": "NF",
+     "source": "https://morungexpress.com/treading-conservation-path-community-reserves-zunheboto-nagaland"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Chakhesang Mothers' Association (CMA)",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Nagaland"
+   ],
+   "districts": [
+    "Phek"
+   ],
+   "themes": [
+    "Women & Gender",
+    "Governance & Rights",
+    "Health & Nutrition"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1984",
+   "confidence": "high",
+   "sources": [
+    "https://morungexpress.com/cma-13th-general-conference-urges-women-to-balance-modernity-with-culture-and-tradition"
+   ],
+   "what": "Women's body (formed 1984) campaigning on domestic violence, trafficking, drugs, women's reservation and clean elections in Phek",
+   "as_of": "2026-04",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "tribal women's apex body",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Naga Mothers' Association (NMA)",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Nagaland"
+   ],
+   "districts": [
+    "Kohima"
+   ],
+   "themes": [
+    "Women & Gender",
+    "Governance & Rights",
+    "Health & Nutrition"
+   ],
+   "hq": "Kohima",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1984",
+   "confidence": "med",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Naga_Mothers%27_Association"
+   ],
+   "what": "Kohima women's body (est. 1984); Shed No More Blood peace campaign, detox and counselling centre with Kripa Foundation, women's reservation litigation",
+   "as_of": "2023-08",
+   "status": "unclear",
+   "last_evidence_year": 2023,
+   "sector": "women's peace and rights body",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Khonoma Village Council (Khonoma Nature Conservation and Tragopan Sanctuary)",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Nagaland"
+   ],
+   "districts": [
+    "Kohima"
+   ],
+   "themes": [
+    "Biodiversity & Wildlife",
+    "Tourism & Culture"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1998",
+   "confidence": "med",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Khonoma",
+    "https://www.theguardian.com/environment/2020/may/28/khonoma-indias-first-green-village-adapts-to-coronavirus-life-without-tourists-aoe"
+   ],
+   "what": "Village council that set up the 20 sq km KNCTS hunting-ban sanctuary in 1998; known as India's first green village",
+   "as_of": "2020-09",
+   "status": "unclear",
+   "last_evidence_year": 2020,
+   "sector": "community conserved area, ecotourism",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Mizo Hmeichhe Insuihkhawm Pawl (MHIP)",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Mizoram"
+   ],
+   "districts": [
+    "Aizawl",
+    "Lawngtlai",
+    "Saiha",
+    "Mamit"
+   ],
+   "themes": [
+    "Women & Gender",
+    "Health & Nutrition",
+    "Governance & Rights"
+   ],
+   "hq": "Treasury Square, Aizawl",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1974",
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mizo_Hmeichhe_Insuihkhawm_Pawl",
+    "https://www.indiatodayne.in/mizoram/story/mizoram-launches-district-wide-drug-and-tobacco-awareness-campaign-in-aizawl-1298183-2025-11-01",
+    "https://www.oneindia.com/ngos-in-lawngtlai-415.html",
+    "https://www.oneindia.com/ngos-in-saiha-418.html",
+    "https://www.oneindia.com/ngos-in-mamit-417.html"
+   ],
+   "what": "Mizo women's federation (founded 1974, 700+ village branches) on women's legal rights, family law reform, anti-drug drives",
+   "as_of": "2025-11",
+   "status": "active",
+   "last_evidence_year": 2025,
+   "sector": "women's federation, village branches",
+   "programmes": [
+    {
+     "name": "Drugs and Gutkha Prevention Awareness Campaign, Aizawl district branches",
+     "districts": [
+      "Aizawl"
+     ],
+     "themes": [
+      "Health & Nutrition"
+     ],
+     "partners": [
+      "Directorate of Social Welfare, Mizoram"
+     ],
+     "years": "2025",
+     "amount": "NF",
+     "source": "https://www.indiatodayne.in/mizoram/story/mizoram-launches-district-wide-drug-and-tobacco-awareness-campaign-in-aizawl-1298183-2025-11-01"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Young Mizo Association (YMA)",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Mizoram"
+   ],
+   "districts": [
+    "Serchhip",
+    "Aizawl"
+   ],
+   "themes": [
+    "Governance & Rights",
+    "Tourism & Culture",
+    "Health & Nutrition"
+   ],
+   "hq": "Aizawl (Central YMA)",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1935",
+   "confidence": "med",
+   "sources": [
+    "https://www.indiatodayne.in/mizoram/story/yma-vital-for-preserving-mizo-identity-says-cm-lalduhoma-1286082-2025-10-04",
+    "https://www.indiatodayne.in/mizoram/story/mizoram-governor-calls-for-collective-action-against-drug-abuse-on-yma-raising-day-1408616-2026-06-15"
+   ],
+   "what": "Mizo socio-cultural body (founded 1935) with 805 branches; community service, anti-drug campaigns, culture",
+   "as_of": "2026-06",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "youth and community volunteer federation",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Dalmia Bharat Foundation",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "Meghalaya"
+   ],
+   "districts": [
+    "East Jaintia Hills"
+   ],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Women & Gender",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.syllad.com/dalmia-bharat-foundation-promotes-kitchen-garden-initiative-to-empower-rural-households-in-east-jaintia-hills"
+   ],
+   "what": "CSR arm of Dalmia Cement (Bharat); kitchen-garden seeds to 124 households in nine East Jaintia Hills villages with MSRLS",
+   "as_of": "2024-10",
+   "status": "unclear",
+   "last_evidence_year": 2024,
+   "sector": "cement-company CSR around Lumshnong plant area",
+   "programmes": [
+    {
+     "name": "Kitchen garden initiative, nine villages incl. Sonapyrdi",
+     "districts": [
+      "East Jaintia Hills"
+     ],
+     "themes": [
+      "Agriculture & Horticulture"
+     ],
+     "partners": [
+      "Meghalaya State Rural Livelihoods Society"
+     ],
+     "years": "2024",
+     "amount": "NF",
+     "source": "https://www.syllad.com/dalmia-bharat-foundation-promotes-kitchen-garden-initiative-to-empower-rural-households-in-east-jaintia-hills"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Growing Seed",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Tripura"
+   ],
+   "districts": [
+    "North Tripura",
+    "Unakoti"
+   ],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Dharmanagar, North Tripura",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2011",
+   "confidence": "med",
+   "sources": [
+    "https://idronline.org/article/agriculture/tripuras-farmer-producer-organisations-cant-evolve-in-silos/",
+    "https://www.findglocal.com/IN/Dharmaragar/370128122997894/Growing-Seed"
+   ],
+   "what": "Dharmanagar-area nonprofit (formed 2011) supporting farmer producer organisations; NABARD-supported project in Unakoti and North Tripura",
+   "as_of": "2026-04",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "FPO promotion",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Bagma Agri Producer Company Limited (BAPCL)",
+   "kind": "fpo",
+   "group": "broader",
+   "states": [
+    "Tripura"
+   ],
+   "districts": [
+    "Gomati",
+    "Dhalai",
+    "West Tripura"
+   ],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2019",
+   "confidence": "med",
+   "sources": [
+    "https://idronline.org/article/agriculture/tripuras-farmer-producer-organisations-cant-evolve-in-silos/"
+   ],
+   "what": "Farmer producer company (reg. 2019) now a federation of FPOs; financial literacy centres with RBI",
+   "as_of": "2026-04",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "FPO federation",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Kumarghat FPO",
+   "kind": "fpo",
+   "group": "broader",
+   "states": [
+    "Tripura"
+   ],
+   "districts": [
+    "Unakoti"
+   ],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Women & Gender"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2023",
+   "confidence": "med",
+   "sources": [
+    "https://idronline.org/article/agriculture/tripuras-farmer-producer-organisations-cant-evolve-in-silos/"
+   ],
+   "what": "Women-led farmer producer organisation at Fatikroy village, started 2023, selling to local markets",
+   "as_of": "2026-04",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "women-led FPO",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Tripura Forest Development and Plantation Corporation (TFDPC)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Tripura"
+   ],
+   "districts": [
+    "North Tripura",
+    "Dhalai",
+    "Unakoti",
+    "West Tripura",
+    "Khowai",
+    "Gomati",
+    "South Tripura",
+    "Sepahijala"
+   ],
+   "themes": [
+    "Forests & Commons",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://fsc.org/en/newscentre/stories/a-sustainable-community-keeping-forests-and-tribal-culture-alive"
+   ],
+   "what": "State corporation running 38 FSC-certified rubber plantation centres across eight districts with Tripuri tribal families",
+   "as_of": "2017-06",
+   "status": "unclear",
+   "last_evidence_year": 2017,
+   "sector": "tribal rubber plantations, FSC certification",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Seva Bharati Meghalaya",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Meghalaya"
+   ],
+   "districts": [],
+   "themes": [
+    "Education",
+    "Tourism & Culture",
+    "Water & Springs"
+   ],
+   "hq": "G S Road, Shillong",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1995",
+   "confidence": "low",
+   "sources": [
+    "https://discover.give.do/5B4/seva-bharati-meghalaya"
+   ],
+   "what": "Shillong non-profit (est. 1995) on education, culture, water and youth among tribes",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "education, tribal youth",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "North East India Committee on Relief and Development (NEICORD)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Meghalaya"
+   ],
+   "districts": [],
+   "themes": [
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Laitumkhrah, Shillong",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "low",
+   "sources": [
+    "https://give.do/discover/city/Shillong/"
+   ],
+   "what": "Shillong-registered society (Laitumkhrah) listed under rural development and poverty alleviation",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "relief and rural development",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Dikrong Valley Environment and Rural Development Society",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh"
+   ],
+   "districts": [
+    "Anjaw"
+   ],
+   "themes": [
+    "Forests & Commons",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Lakhimpur, Assam",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/project-district/Anjaw/"
+   ],
+   "what": "Lakhimpur (Assam) based society on ecology and well-being; listed as working in Anjaw",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "environment, rural development",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Khane Multipurpose Cooperative Society Ltd",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh"
+   ],
+   "districts": [
+    "Anjaw"
+   ],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Khupa, Anjaw",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-anjaw-17.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Khupa, Anjaw",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "multipurpose cooperative",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Shungkuh Wancho Women Welfare Society",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh"
+   ],
+   "districts": [
+    "Longding"
+   ],
+   "themes": [
+    "Women & Gender",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Pongchau, Longding",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-longding-24.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Pongchau, Longding",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "Wancho women's welfare",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Zohai Tingsho Hutham",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh"
+   ],
+   "districts": [
+    "Longding"
+   ],
+   "themes": [
+    "Education",
+    "Water & Springs"
+   ],
+   "hq": "Atpumao, Longding",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-longding-24.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Atpumao, Longding",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "children, drinking water, education",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Don Bosco Longding",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh"
+   ],
+   "districts": [
+    "Longding"
+   ],
+   "themes": [
+    "Education"
+   ],
+   "hq": "Don Bosco School, Longding village",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-longding-24.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Don Bosco School, Longding village",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "school education",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Manghi Welfare Society",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh"
+   ],
+   "districts": [
+    "Kurung Kumey"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Women & Gender"
+   ],
+   "hq": "Sangram, Kurung Kumey",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-kurung-kumey-22.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Sangram, Kurung Kumey",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "multi-sector rural welfare",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Sangrh Langrh Multipurpose Cooperative Society Ltd",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh"
+   ],
+   "districts": [
+    "Kurung Kumey"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Agriculture & Horticulture"
+   ],
+   "hq": "Koloriang, Kurung Kumey",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-kurung-kumey-22.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Koloriang, Kurung Kumey",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "multipurpose cooperative",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Mangio Village Forest Management Committee",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh"
+   ],
+   "districts": [
+    "Kurung Kumey"
+   ],
+   "themes": [
+    "Forests & Commons"
+   ],
+   "hq": "Mangio village, Parsi Parlo circle, Koloriang",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-kurung-kumey-22.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Mangio village, Parsi Parlo circle, Koloriang",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "village forest management",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Integrated Development Action and Rural Technology",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh"
+   ],
+   "districts": [
+    "Kurung Kumey"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Water & Springs",
+    "Clean Energy"
+   ],
+   "hq": "Hiyap village, Nyapin, Kurung Kumey",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-kurung-kumey-22.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Hiyap village, Nyapin, Kurung Kumey",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "rural technology, livelihoods",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Gyamar Art and Culture Society",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh"
+   ],
+   "districts": [
+    "Kurung Kumey"
+   ],
+   "themes": [
+    "Tourism & Culture"
+   ],
+   "hq": "Nyapin, Kurung Kumey",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-kurung-kumey-22.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Nyapin, Kurung Kumey",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "art and culture",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Koloriang Artisans MPCS Ltd",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh"
+   ],
+   "districts": [
+    "Kurung Kumey"
+   ],
+   "themes": [
+    "Skills & Enterprise"
+   ],
+   "hq": "Koloriang, Kurung Kumey",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-kurung-kumey-22.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Koloriang, Kurung Kumey",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "artisan cooperative",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Mahila Vikash Samiti, Sarli",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh"
+   ],
+   "districts": [
+    "Kurung Kumey"
+   ],
+   "themes": [
+    "Women & Gender",
+    "Education",
+    "Health & Nutrition"
+   ],
+   "hq": "Sarli, Kurung Kumey",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-kurung-kumey-22.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Sarli, Kurung Kumey",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "women's welfare",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Biruk Hapa Multipurpose Cooperative Society Ltd",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh"
+   ],
+   "districts": [
+    "Kra Daadi"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Palin, Kra Daadi",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-kurung-kumey-22.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Palin, Kra Daadi",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "multipurpose cooperative",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Bomdung Bompe Multipurpose Cooperative Society Ltd",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh"
+   ],
+   "districts": [
+    "Kra Daadi"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Tali, Kra Daadi",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-kurung-kumey-22.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Tali, Kra Daadi",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "multipurpose cooperative",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Patkai Hills Welfare Society",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh"
+   ],
+   "districts": [
+    "Tirap"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Health & Nutrition"
+   ],
+   "hq": "Deomali, Tirap",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-tirap-32.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Deomali, Tirap",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "multi-sector welfare",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Agency for Culture, Human Resources and Environment Development",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh"
+   ],
+   "districts": [
+    "Tirap"
+   ],
+   "themes": [
+    "Tourism & Culture",
+    "Forests & Commons",
+    "Water & Springs"
+   ],
+   "hq": "Khonsa, Tirap",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-tirap-32.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Khonsa, Tirap",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "culture, environment, rural development",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Disha (Khonsa)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh"
+   ],
+   "districts": [
+    "Tirap"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Health & Nutrition"
+   ],
+   "hq": "Engineering Colony, Khonsa",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-tirap-32.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Engineering Colony, Khonsa",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "SHGs, health, drinking water",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Dera Village Forest Management Committee",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh"
+   ],
+   "districts": [
+    "Upper Subansiri"
+   ],
+   "themes": [
+    "Forests & Commons"
+   ],
+   "hq": "Dera village, Upper Subansiri",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-upper-subansiri-34.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Dera village, Upper Subansiri",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "village forest management",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Tagin Cultural Society",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh"
+   ],
+   "districts": [
+    "Upper Subansiri"
+   ],
+   "themes": [
+    "Tourism & Culture"
+   ],
+   "hq": "Daporijo, Upper Subansiri",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-upper-subansiri-34.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Daporijo, Upper Subansiri",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "Tagin tribal cultural body",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Topu Bui Multipurpose Welfare Society",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh"
+   ],
+   "districts": [
+    "Upper Subansiri"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Women & Gender"
+   ],
+   "hq": "Bui village, Dumporijo, Upper Subansiri",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-upper-subansiri-34.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Bui village, Dumporijo, Upper Subansiri",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "rural welfare",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Socio Economic Development Society (Khliehriat)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Meghalaya"
+   ],
+   "districts": [
+    "East Jaintia Hills"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Women & Gender"
+   ],
+   "hq": "Khliehriat West, East Jaintia Hills",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-east-jaintia-hills-402.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Khliehriat West, East Jaintia Hills",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "multi-sector rural development",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Sabakhthani Trust",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Meghalaya"
+   ],
+   "districts": [
+    "East Jaintia Hills"
+   ],
+   "themes": [
+    "Education",
+    "Health & Nutrition"
+   ],
+   "hq": "Musniangrim village, East Jaintia Hills",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-east-jaintia-hills-402.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Musniangrim village, East Jaintia Hills",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "education, health",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Pynroilang Mahila Mandal, Tluh",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Meghalaya"
+   ],
+   "districts": [
+    "East Jaintia Hills"
+   ],
+   "themes": [
+    "Women & Gender"
+   ],
+   "hq": "Tluh village (East Jaintia Hills listing)",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-east-jaintia-hills-402.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Tluh village (East Jaintia Hills listing)",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "women's mandal",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Ferrando Educational and Welfare Society",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Meghalaya"
+   ],
+   "districts": [
+    "East Jaintia Hills"
+   ],
+   "themes": [
+    "Education"
+   ],
+   "hq": "Ferrando Convent, Myndihati",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-east-jaintia-hills-402.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Ferrando Convent, Myndihati",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "education",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Tenak Society",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Nagaland"
+   ],
+   "districts": [
+    "Mon"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Health & Nutrition"
+   ],
+   "hq": "Mon Town",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-mon-425.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Mon Town",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "multi-sector",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Joint Action Committee Against Opium Addiction",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Nagaland"
+   ],
+   "districts": [
+    "Mon"
+   ],
+   "themes": [
+    "Health & Nutrition"
+   ],
+   "hq": "Monyakshu, Mon",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-mon-425.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Monyakshu, Mon",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "de-addiction, rural development",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Wangnao Women Development Society",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Nagaland"
+   ],
+   "districts": [
+    "Mon"
+   ],
+   "themes": [
+    "Women & Gender"
+   ],
+   "hq": "Walo Ward, Mon Town",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-mon-425.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Walo Ward, Mon Town",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "women's development",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Hongphoi Teyo Multipurpose Cooperative Society Ltd",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Nagaland"
+   ],
+   "districts": [
+    "Mon"
+   ],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Forests & Commons"
+   ],
+   "hq": "Hongphoi village, Mon",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-mon-425.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Hongphoi village, Mon",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "multipurpose cooperative",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Chingom Lee Organisation",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Nagaland"
+   ],
+   "districts": [
+    "Mon"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Women & Gender"
+   ],
+   "hq": "Zaklom Ward, Mon",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-mon-425.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Zaklom Ward, Mon",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "SHGs, agriculture, children",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Lokums Multipurpose Society",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Nagaland"
+   ],
+   "districts": [
+    "Kiphire"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Women & Gender"
+   ],
+   "hq": "Pungro village, Kiphire",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-kiphire-421.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Pungro village, Kiphire",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "multi-sector",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Achomang Multipurpose Cooperative Society Ltd",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Nagaland"
+   ],
+   "districts": [
+    "Kiphire"
+   ],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Mission Compound Ward, Kiphire",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-kiphire-421.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Mission Compound Ward, Kiphire",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "multipurpose cooperative",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Citizens Welfare Society, Kiphire",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Nagaland"
+   ],
+   "districts": [
+    "Kiphire"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Disaster Risk & Glaciers"
+   ],
+   "hq": "DC Ward, Kiphire",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-kiphire-421.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at DC Ward, Kiphire",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "rural development, disaster management",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Phom Baptist Christian Association",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Nagaland"
+   ],
+   "districts": [
+    "Longleng"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Health & Nutrition",
+    "Education"
+   ],
+   "hq": "Nyengching mission centre, Longleng",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-longleng-423.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Nyengching mission centre, Longleng",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "church body, community welfare",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Ayolta Human Resource Society",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Nagaland"
+   ],
+   "districts": [
+    "Longleng"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Agriculture & Horticulture"
+   ],
+   "hq": "Orangkong village, Longleng",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-longleng-423.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Orangkong village, Longleng",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "multi-sector",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Hongmeila SHG Society",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Nagaland"
+   ],
+   "districts": [
+    "Longleng"
+   ],
+   "themes": [
+    "Women & Gender",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Medical Ward, Longleng",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-longleng-423.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Medical Ward, Longleng",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "SHG society",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "People Endeavour for Social Change (PESCH)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Manipur"
+   ],
+   "districts": [
+    "Tamenglong"
+   ],
+   "themes": [
+    "Education",
+    "Forests & Commons",
+    "Women & Gender"
+   ],
+   "hq": "Spring Valley, Tamenglong HQ",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-tamenglong-398.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Spring Valley, Tamenglong HQ",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "education, environment, women",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Indigenous Women and Children Foundation",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Manipur"
+   ],
+   "districts": [
+    "Tamenglong"
+   ],
+   "themes": [
+    "Women & Gender",
+    "Governance & Rights"
+   ],
+   "hq": "Pansy Vale, Tamenglong",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-tamenglong-398.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Pansy Vale, Tamenglong",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "indigenous women and children",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Taosang Village Rural Forestry Development Association",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Manipur"
+   ],
+   "districts": [
+    "Tamenglong"
+   ],
+   "themes": [
+    "Forests & Commons"
+   ],
+   "hq": "Taosang village, Khoupum, Tamenglong",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-tamenglong-398.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Taosang village, Khoupum, Tamenglong",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "village forestry",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Rural Area Development Association",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Manipur"
+   ],
+   "districts": [
+    "Tamenglong"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Lukhambi/Khumji, Tamenglong",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-tamenglong-398.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Lukhambi/Khumji, Tamenglong",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "rural development",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "The None Women Society",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Manipur"
+   ],
+   "districts": [
+    "Noney"
+   ],
+   "themes": [
+    "Women & Gender",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Noney Partii, Nungba sub-division",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-tamenglong-398.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Noney Partii, Nungba sub-division",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "women's society",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "The United Rural Tribal Development Agency",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Manipur"
+   ],
+   "districts": [
+    "Noney"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Longmai (Noney) Bazar, Noney",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-tamenglong-398.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Longmai (Noney) Bazar, Noney",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "tribal rural development",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Volunteers for Village Development",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Manipur"
+   ],
+   "districts": [
+    "Ukhrul"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Water & Springs",
+    "Forests & Commons"
+   ],
+   "hq": "Hungpung, Ukhrul",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-ukhrul-400.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Hungpung, Ukhrul",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "village development, SHGs",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Ukhrul District Handloom and Handicraft Cooperative Federation Ltd",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Manipur"
+   ],
+   "districts": [
+    "Ukhrul"
+   ],
+   "themes": [
+    "Skills & Enterprise"
+   ],
+   "hq": "Phungreitang West, Ukhrul",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-ukhrul-400.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Phungreitang West, Ukhrul",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "handloom cooperative federation",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Action of Women in Development",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Manipur"
+   ],
+   "districts": [
+    "Ukhrul"
+   ],
+   "themes": [
+    "Women & Gender"
+   ],
+   "hq": "Wino Bazar, Ukhrul",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-ukhrul-400.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Wino Bazar, Ukhrul",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "women in development",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "The Environment and Rural Development Society",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Manipur"
+   ],
+   "districts": [
+    "Kamjong"
+   ],
+   "themes": [
+    "Forests & Commons",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Bungpa Khullen, Kamjong",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-ukhrul-400.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Bungpa Khullen, Kamjong",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "environment, rural development",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Young Chakma Association",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Mizoram"
+   ],
+   "districts": [
+    "Lawngtlai"
+   ],
+   "themes": [
+    "Governance & Rights",
+    "Education"
+   ],
+   "hq": "Kamalanagar, Lawngtlai",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-lawngtlai-415.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Kamalanagar, Lawngtlai",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "Chakma youth body",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Tarum (Dense Forest): An Environmental Association",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Mizoram"
+   ],
+   "districts": [
+    "Lawngtlai"
+   ],
+   "themes": [
+    "Forests & Commons"
+   ],
+   "hq": "Kamalanagar, Lawngtlai",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-lawngtlai-415.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Kamalanagar, Lawngtlai",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "environment",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Lairam Women Development Society",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Mizoram"
+   ],
+   "districts": [
+    "Lawngtlai"
+   ],
+   "themes": [
+    "Women & Gender"
+   ],
+   "hq": "Bazar Veng, Lawngtlai",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-lawngtlai-415.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Bazar Veng, Lawngtlai",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "women's development",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Chhimtuipui Socio-economic Development Organisation",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Mizoram"
+   ],
+   "districts": [
+    "Saiha"
+   ],
+   "themes": [
+    "Education",
+    "Forests & Commons",
+    "Women & Gender"
+   ],
+   "hq": "Siahatla-II, Siaha",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-saiha-418.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Siahatla-II, Siaha",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "socio-economic development",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Evangelical Church of Maraland",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Mizoram"
+   ],
+   "districts": [
+    "Saiha"
+   ],
+   "themes": [
+    "Education"
+   ],
+   "hq": "Siaha",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-saiha-418.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Siaha",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "church body, children",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Reiek Block Turmeric (Aieng) Grower Society",
+   "kind": "fpo",
+   "group": "broader",
+   "states": [
+    "Mizoram"
+   ],
+   "districts": [
+    "Mamit"
+   ],
+   "themes": [
+    "Agriculture & Horticulture"
+   ],
+   "hq": "Reiek, Mamit",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-mamit-417.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Reiek, Mamit",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "turmeric growers' society",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Jirsong Asong",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Assam"
+   ],
+   "districts": [
+    "Karbi Anglong"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Dhenu Basti, Rongkhelan, Diphu",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-karbi-anglong-54.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Dhenu Basti, Rongkhelan, Diphu",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "rural development",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Karbi Anglong Baptist Convention",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Assam"
+   ],
+   "districts": [
+    "Karbi Anglong"
+   ],
+   "themes": [
+    "Education",
+    "Health & Nutrition",
+    "Women & Gender"
+   ],
+   "hq": "Rongtheang, Diphu",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-karbi-anglong-54.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Rongtheang, Diphu",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "church convention, community welfare",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Rengharpa Welfare Society",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Assam"
+   ],
+   "districts": [
+    "Karbi Anglong"
+   ],
+   "themes": [
+    "Women & Gender",
+    "Agriculture & Horticulture"
+   ],
+   "hq": "Rongklirdap village, Diphu",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-karbi-anglong-54.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Rongklirdap village, Diphu",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "multi-sector",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Cheksolangso Women Development Society",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Assam"
+   ],
+   "districts": [
+    "Karbi Anglong"
+   ],
+   "themes": [
+    "Women & Gender"
+   ],
+   "hq": "Matipung, Diphu",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-karbi-anglong-54.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Matipung, Diphu",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "women's development",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Matipung Bowa Kata Samabai Samiti Ltd",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Assam"
+   ],
+   "districts": [
+    "Karbi Anglong"
+   ],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Skills & Enterprise"
+   ],
+   "hq": "Matipung, Diphu",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-karbi-anglong-54.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Matipung, Diphu",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "cooperative",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Gen-X Development Society (Generation Next)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Assam"
+   ],
+   "districts": [
+    "West Karbi Anglong"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Education"
+   ],
+   "hq": "Baithalangso, West Karbi Anglong",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-karbi-anglong-54.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Baithalangso, West Karbi Anglong",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "multi-sector",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Amri Helping Hands Society",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Assam"
+   ],
+   "districts": [
+    "West Karbi Anglong"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Water & Springs"
+   ],
+   "hq": "Amkachi village, Baithalangso",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-karbi-anglong-54.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Amkachi village, Baithalangso",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "multi-sector",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Kapili Development Welfare Society",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Assam"
+   ],
+   "districts": [
+    "West Karbi Anglong"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Kheroni Charali, West Karbi Anglong",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.oneindia.com/ngos-in-karbi-anglong-54.html"
+   ],
+   "what": "Listed in NGO directory (NGO Darpan-derived) at Kheroni Charali, West Karbi Anglong",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "rural welfare",
+   "programmes": [],
+   "grantees": []
+  }
+ ],
+ "notes": "Pass 2 for Sikkim/Darjeeling/Kalimpong and NE hills; no duplicates of actors_east.json or actors_ne_hills.json. Zero-actor districts now covered: Anjaw, Kurung Kumey, Longding, East Jaintia Hills (Shi Yomi still NF: no source found). Records whose 'what' starts 'Listed in NGO directory' come from oneindia.com district NGO directories, which republish NGO Darpan / NGO-partnership-system registrations: they prove a registered local body at that address but give no activity date (as_of NF, status unclear, last_evidence_year null) and no Darpan ID; treat as landscape presence, not verified programmes. SeSTA: own site names Resubelpara (North Garo Hills) and Jirania (West Tripura); South West Garo Hills, Ri Bhoi, Sepahijala and Karbi Anglong come from third-party profiles via search summaries (med); Darpan ID and CIN NF; FCRA 020780163, CSR-1 CSR00000087, society reg. KAM(M)/240/A-28/431 per give.do; funders named on CSRBOX: Tata Trusts, APPI, IndiGo, NABARD, UN (no district attribution), Axis Bank Foundation PRIDE is in Assam plains districts (outside IHR). NES Kurung Kumey and Kra Daadi rely on news headlines/snippets (northeastlivetv returned 403). Manipur Women Gun Survivors Network: no 2025-26 activity found, no district attribution. Darpan IDs were not obtainable: ngodarpan.gov.in pages render via JavaScript and return no data to fetch. Not covered for lack of budget: Sikkim and Darjeeling/Kalimpong updates (Save The Hills site unreachable), Dima Hasao new actors, Seva Kendra Shillong (no source found under that name), Naga Mothers' Association 2025-26 activity.",
+ "sources": [
+  "https://arunachal24.in/?p=69933",
+  "https://arunachaltimes.in/?p=230864",
+  "https://discover.give.do/5B4/seva-bharati-meghalaya",
+  "https://eastmojo.com/assam/2023/05/19/assam-sesta-axis-bank-foundation-launch-rural-livelihood-project/",
+  "https://en.wikipedia.org/wiki/Binalakshmi_Nepram",
+  "https://en.wikipedia.org/wiki/Khonoma",
+  "https://en.wikipedia.org/wiki/Mizo_Hmeichhe_Insuihkhawm_Pawl",
+  "https://en.wikipedia.org/wiki/Naga_Mothers%27_Association",
+  "https://fsc.org/en/newscentre/stories/a-sustainable-community-keeping-forests-and-tribal-culture-alive",
+  "https://give.do/discover/17FR/seven-sisters-development-assistance/",
+  "https://give.do/discover/city/Shillong/",
+  "https://give.do/discover/project-district/Anjaw/",
+  "https://idronline.org/article/agriculture/tripuras-farmer-producer-organisations-cant-evolve-in-silos/",
+  "https://morungexpress.com/cma-13th-general-conference-urges-women-to-balance-modernity-with-culture-and-tradition",
+  "https://morungexpress.com/treading-conservation-path-community-reserves-zunheboto-nagaland",
+  "https://nagalandtribune.in/?p=8765",
+  "https://northeastlivetv.com/topnews/arunachals-nes-leads-unique-wildlife-conservation-effort-in-kra-daadi",
+  "https://thebetterindia.com/6424/tbi-heroes-binalakshmi-nepram-helping-gun-widows-in-manipur-remake-their-lives/",
+  "https://thecsruniverse.com/organisation/amik-matai-society",
+  "https://thecsruniverse.com/organisation/social-enlightenment-and-welfare-association",
+  "https://thecsruniverse.com/organisation/taje-memorial-multipurpose-society",
+  "https://thecsruniverse.com/organisation/the-dedicated-peoples-union",
+  "https://www.csrbox.org/India_organization_Assam-Seven-Sisters-Development-Assistance-(SeSTA)_24298",
+  "https://www.findglocal.com/IN/Dharmaragar/370128122997894/Growing-Seed",
+  "https://www.give.do/discover/17FR/sesta/",
+  "https://www.indiatodayne.in/assam/story/nes-conducts-outreach-in-arunachals-dollungmukh-highlights-conservation-and-connectivity-concerns-1393302-2026-05-17",
+  "https://www.indiatodayne.in/mizoram/story/mizoram-governor-calls-for-collective-action-against-drug-abuse-on-yma-raising-day-1408616-2026-06-15",
+  "https://www.indiatodayne.in/mizoram/story/mizoram-launches-district-wide-drug-and-tobacco-awareness-campaign-in-aizawl-1298183-2025-11-01",
+  "https://www.indiatodayne.in/mizoram/story/yma-vital-for-preserving-mizo-identity-says-cm-lalduhoma-1286082-2025-10-04",
+  "https://www.newsdrum.in/national/karbis-of-assam-script-success-with-community-led-enterprise-9674969",
+  "https://www.oneindia.com/ngos-in-anjaw-17.html",
+  "https://www.oneindia.com/ngos-in-east-jaintia-hills-402.html",
+  "https://www.oneindia.com/ngos-in-karbi-anglong-54.html",
+  "https://www.oneindia.com/ngos-in-kiphire-421.html",
+  "https://www.oneindia.com/ngos-in-kurung-kumey-22.html",
+  "https://www.oneindia.com/ngos-in-lawngtlai-415.html",
+  "https://www.oneindia.com/ngos-in-longding-24.html",
+  "https://www.oneindia.com/ngos-in-longleng-423.html",
+  "https://www.oneindia.com/ngos-in-mamit-417.html",
+  "https://www.oneindia.com/ngos-in-mon-425.html",
+  "https://www.oneindia.com/ngos-in-saiha-418.html",
+  "https://www.oneindia.com/ngos-in-tamenglong-398.html",
+  "https://www.oneindia.com/ngos-in-tirap-32.html",
+  "https://www.oneindia.com/ngos-in-ukhrul-400.html",
+  "https://www.oneindia.com/ngos-in-upper-subansiri-34.html",
+  "https://www.peacewomen.org/sites/default/files/manipurgunsurvivorsnetwork_extrajudicial_executions_report_0.pdf",
+  "https://www.policyedge.in/p/unlocking-local-power-sestas-path",
+  "https://www.sentinelassam.com/north-east-india-news/assam-news/karbi-anglong-autonomous-council-kaac-partners-with-private-firm-to-boost-organic-spice-farming",
+  "https://www.sesta.org",
+  "https://www.sesta.org/statutory-reports",
+  "https://www.syllad.com/dalmia-bharat-foundation-promotes-kitchen-garden-initiative-to-empower-rural-households-in-east-jaintia-hills",
+  "https://www.theguardian.com/environment/2020/may/28/khonoma-indias-first-green-village-adapts-to-coronavirus-life-without-tourists-aoe"
+ ]
+}

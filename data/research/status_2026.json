@@ -1,0 +1,1772 @@
+{
+ "records": [
+  {
+   "name": "Rural Management and Development Department, Sikkim: Dhara Vikas",
+   "file": "actors_east.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://www.undp.org/india/publications/dhara-vikas-handbook",
+   "note": "not re-verified this pass; no dated 2025-26 evidence in file"
+  },
+  {
+   "name": "Sikkim Organic Mission / Sikkim Organic Farming Development Agency (SOFDA)",
+   "file": "actors_east.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://agri.sikkim.gov.in/Department/AgriMenuDetails?ContID=62",
+   "note": "not re-verified this pass; no dated 2025-26 evidence in file"
+  },
+  {
+   "name": "Sikkim State Rural Livelihoods Mission (SSRLM)",
+   "file": "actors_east.json",
+   "status": "active",
+   "as_of": "2025-03",
+   "last_evidence_year": 2025,
+   "closing_date": "",
+   "source": "https://indiatodayne.in/sikkim/story/sikkims-bankers-committee-hold-outreach-camp-on-shg-credit-linkage-at-chongrang-1190910-2025-03-29"
+  },
+  {
+   "name": "Sikkim State Co-operative Supply and Marketing Federation (SIMFED)",
+   "file": "actors_east.json",
+   "status": "active",
+   "as_of": "2026-07",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://selcofoundation.org/wp-content/uploads/2026/07/Sikkim-Final-Report-IDEANE.pdf",
+   "note": "named as CBBO in report published 2026-07"
+  },
+  {
+   "name": "Arunachal State Rural Livelihoods Mission (ArSRLM)",
+   "file": "actors_east.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://newsonair.gov.in/15-day-micro-enterprise-development-programme-for-women-shgs-concludes-in-arunachal-pradeshs-tawang/",
+   "note": "sources in file undated; not re-verified this pass; no dated 2025-26 evidence in file"
+  },
+  {
+   "name": "Himachal Pradesh Forest Department",
+   "file": "actors_hp.json",
+   "status": "active",
+   "as_of": "2026-12",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://theprint.in/india/hp-govt-signs-rs-246-crore-loan-agreement-with-german-bank-for-climate-proofing-project/3121197/",
+   "note": "KfW climate proofing Phase-II loan signed 8 Dec 2026"
+  },
+  {
+   "name": "JICA-assisted Project for Improvement of HP Forest Ecosystems Management and Livelihoods",
+   "file": "actors_hp.json",
+   "status": "active",
+   "as_of": "2026-04",
+   "last_evidence_year": 2026,
+   "closing_date": "2028",
+   "source": "https://www.jica.go.jp/english/overseas/india/activities/__icsFiles/afieldfile/2026/04/09/JICA_Brochure_FY2025-FY2026.pdf",
+   "note": "listed as ongoing JICA loan (signed 2018-03) in JICA India brochure FY2025-26; Tribune mid-term review report says it runs till 2028: https://www.tribuneindia.com/news/himachal/jica-team-arrives-for-mid-term-review-of-forestry-project/"
+  },
+  {
+   "name": "KfW HP Forest Ecosystems Climate Proofing Project",
+   "file": "actors_hp.json",
+   "status": "active",
+   "as_of": "2026-12",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://theprint.in/india/hp-govt-signs-rs-246-crore-loan-agreement-with-german-bank-for-climate-proofing-project/3121197/",
+   "note": "Phase-II (HPFECPP) loan Rs 246 cr signed 8 Dec 2026; Phase-I (2015 loan) status NF"
+  },
+  {
+   "name": "SECURE Himalaya (HP Forest Department)",
+   "file": "actors_hp.json",
+   "status": "closed",
+   "as_of": "2024-11",
+   "last_evidence_year": 2024,
+   "closing_date": "2024-03-30",
+   "source": "https://erc.undp.org/evaluation/evaluations/detail/15387?tab=info",
+   "note": "UNDP project end date 30 Mar 2024; terminal evaluation completed 30 Nov 2024"
+  },
+  {
+   "name": "World Bank Integrated Project for Source Sustainability and Climate Resilient Rain-fed Agriculture (HP IDP)",
+   "file": "actors_hp.json",
+   "status": "unclear",
+   "as_of": "2025-02",
+   "last_evidence_year": 2025,
+   "closing_date": "2026-03-31",
+   "source": "https://projects.worldbank.org/en/projects-operations/project-detail/P165129",
+   "note": "WB portal lists closing 31 Mar 2026 (search API still shows 31 Mar 2025, Active); closing date passed, no closure document seen; newest WB document 2025-02"
+  },
+  {
+   "name": "World Bank HP Horticulture Development Project",
+   "file": "actors_hp.json",
+   "status": "closed",
+   "as_of": "2025-01",
+   "last_evidence_year": 2025,
+   "closing_date": "2024-10-31",
+   "source": "https://search.worldbank.org/api/v2/projects?format=json&id=P151744"
+  },
+  {
+   "name": "HP Sub-Tropical Horticulture, Irrigation and Value Addition Project (HPSHIVA)",
+   "file": "actors_hp.json",
+   "status": "active",
+   "as_of": "2026-03",
+   "last_evidence_year": 2026,
+   "closing_date": "2028",
+   "source": "https://hpshiva.hp.gov.in/CMS/en/Home",
+   "note": "farmer training event 23-25 Mar 2026 on project site; ADB FY2023-2028"
+  },
+  {
+   "name": "Shimla Water Supply and Sewerage Services Improvement Program (World Bank PforR)",
+   "file": "actors_hp.json",
+   "status": "active",
+   "as_of": "2025-01",
+   "last_evidence_year": 2025,
+   "closing_date": "2026-12-31",
+   "source": "https://search.worldbank.org/api/v2/projects?format=json&id=P174732",
+   "note": "closes 31 Dec 2026 per WB API; newest WB document 2025-01"
+  },
+  {
+   "name": "Himachal Pradesh Council for Science, Technology and Environment (HIMCOSTE)",
+   "file": "actors_hp.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://himcoste.hp.gov.in/",
+   "note": "standing state body; not re-verified this pass; no dated 2025-26 evidence in file"
+  },
+  {
+   "name": "Himachal Pradesh State Biodiversity Board",
+   "file": "actors_hp.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://hpbiodiversity.gov.in/",
+   "note": "standing statutory body; not re-verified this pass; no dated 2025-26 evidence in file"
+  },
+  {
+   "name": "Himachal Pradesh State Disaster Management Authority",
+   "file": "actors_hp.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://hpsdma.hp.gov.in/",
+   "note": "standing statutory body; not re-verified this pass; no dated 2025-26 evidence in file"
+  },
+  {
+   "name": "Ladakh Autonomous Hill Development Council, Leh (LAHDC Leh)",
+   "file": "actors_jk_ladakh.json",
+   "status": "unclear",
+   "as_of": "2024",
+   "last_evidence_year": 2024,
+   "closing_date": "",
+   "source": "https://nmhs.org.in/MG_08_2024_25.php",
+   "note": "standing council; newest evidence in file NMHS 2024-25 grant"
+  },
+  {
+   "name": "Department of Wildlife Protection and Wetland Authority, UT Ladakh",
+   "file": "actors_jk_ladakh.json",
+   "status": "unclear",
+   "as_of": "2023",
+   "last_evidence_year": 2023,
+   "closing_date": "",
+   "source": "https://ladakh.gov.in/?p=22444",
+   "note": "standing UT department; newest evidence in file 2023"
+  },
+  {
+   "name": "GoI-UNDP-GEF SECURE Himalaya Project (Changthang)",
+   "file": "actors_jk_ladakh.json",
+   "status": "closed",
+   "as_of": "2024-11",
+   "last_evidence_year": 2024,
+   "closing_date": "2024-03-30",
+   "source": "https://erc.undp.org/evaluation/evaluations/detail/15387?tab=info",
+   "note": "UNDP project end date 30 Mar 2024; terminal evaluation completed 30 Nov 2024"
+  },
+  {
+   "name": "Srinagar Development Authority",
+   "file": "actors_jk_ladakh.json",
+   "status": "active",
+   "as_of": "2025",
+   "last_evidence_year": 2025,
+   "closing_date": "",
+   "source": "https://grove.rainmatter.org/t/wri-india-thriving-eco-city-regions/1218/57",
+   "note": "MoU with WRI India 2025 (month NF)"
+  },
+  {
+   "name": "Srinagar Metropolitan Region Development Authority (SMRDA)",
+   "file": "actors_jk_ladakh.json",
+   "status": "unclear",
+   "as_of": "2024-07",
+   "last_evidence_year": 2024,
+   "closing_date": "",
+   "source": "https://grove.rainmatter.org/t/wri-india-thriving-eco-city-regions/1218/47",
+   "note": "newest evidence Grove post dated 2024-07-10"
+  },
+  {
+   "name": "Jammu Metropolitan Region Development Authority (JMRDA)",
+   "file": "actors_jk_ladakh.json",
+   "status": "unclear",
+   "as_of": "2024-07",
+   "last_evidence_year": 2024,
+   "closing_date": "",
+   "source": "https://grove.rainmatter.org/t/wri-india-thriving-eco-city-regions/1218/47",
+   "note": "newest evidence Grove post dated 2024-07-10"
+  },
+  {
+   "name": "PRIME Meghalaya",
+   "file": "actors_ne_hills.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://www.primemeghalaya.com/",
+   "note": "not re-verified this pass; no dated 2025-26 evidence in file"
+  },
+  {
+   "name": "MBMA",
+   "file": "actors_ne_hills.json",
+   "status": "active",
+   "as_of": "2026-05",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://www.ifad.org/en/w/news/ifad-and-india-deepen-collaboration-to-scale-investment-in-sustainable-rural-development",
+   "note": "IFAD May 2026 release (seen in search result; page blocks fetch) reports field visit to Megha-LAMP in Ri-Bhoi; WB CLLMP (P157836) closed 30 Jun 2024"
+  },
+  {
+   "name": "Assam SRLM (ASRLM)",
+   "file": "actors_ne_hills.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://asrlms.assam.gov.in/",
+   "note": "DAY-NRLM state mission; not re-verified this pass; no dated 2025-26 evidence in file"
+  },
+  {
+   "name": "Meghalaya SRLS (MSRLS)",
+   "file": "actors_ne_hills.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://megcnrd.gov.in/agency_msrls.htm",
+   "note": "DAY-NRLM state mission; not re-verified this pass; no dated 2025-26 evidence in file"
+  },
+  {
+   "name": "Mizoram SRLM (MzSRLM)",
+   "file": "actors_ne_hills.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://srlm.mizoram.gov.in/",
+   "note": "DAY-NRLM state mission; not re-verified this pass; no dated 2025-26 evidence in file"
+  },
+  {
+   "name": "Nagaland SRLM (NSRLM)",
+   "file": "actors_ne_hills.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://nsrlm.nagaland.gov.in/about-us/",
+   "note": "DAY-NRLM state mission; not re-verified this pass; no dated 2025-26 evidence in file"
+  },
+  {
+   "name": "Imphal Smart City Ltd",
+   "file": "actors_ne_hills.json",
+   "status": "unclear",
+   "as_of": "2025-06",
+   "last_evidence_year": 2025,
+   "closing_date": "2025-03-31",
+   "source": "https://visionias.in/current-affairs/news-today/2025-06-11/schemes-in-news/mohua-issues-advisory-for-repurposing-of-smart-city-special-purpose-vehicles",
+   "note": "Smart Cities Mission ended 31 Mar 2025; MoHUA advised SPVs to continue/repurpose (Jun 2025); SPV-specific status NF"
+  },
+  {
+   "name": "Agartala Smart City Ltd",
+   "file": "actors_ne_hills.json",
+   "status": "unclear",
+   "as_of": "2025-06",
+   "last_evidence_year": 2025,
+   "closing_date": "2025-03-31",
+   "source": "https://visionias.in/current-affairs/news-today/2025-06-11/schemes-in-news/mohua-issues-advisory-for-repurposing-of-smart-city-special-purpose-vehicles",
+   "note": "Smart Cities Mission ended 31 Mar 2025; MoHUA advised SPVs to continue/repurpose (Jun 2025); SPV-specific status NF"
+  },
+  {
+   "name": "Shillong Smart City Ltd",
+   "file": "actors_ne_hills.json",
+   "status": "unclear",
+   "as_of": "2025-06",
+   "last_evidence_year": 2025,
+   "closing_date": "2025-03-31",
+   "source": "https://visionias.in/current-affairs/news-today/2025-06-11/schemes-in-news/mohua-issues-advisory-for-repurposing-of-smart-city-special-purpose-vehicles",
+   "note": "Smart Cities Mission ended 31 Mar 2025; MoHUA advised SPVs to continue/repurpose (Jun 2025); SPV-specific status NF"
+  },
+  {
+   "name": "NERCORMP (North Eastern Region Community Resource Management Project, IFAD/NEC)",
+   "file": "actors_ne_hills.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://landportal.info/node/90989",
+   "note": "IFAD-funded phases; current phase status NF (not re-verified this pass; no dated 2025-26 evidence in file)"
+  },
+  {
+   "name": "Tripura Rural Livelihood Mission (TRLM)",
+   "file": "actors_ne_hills.json",
+   "status": "unclear",
+   "as_of": "2023-08",
+   "last_evidence_year": 2023,
+   "closing_date": "",
+   "source": "https://trlm.tripura.gov.in",
+   "note": "newest evidence in file 2023 coffee table book"
+  },
+  {
+   "name": "Manipur State Rural Livelihoods Mission (MSRLM)",
+   "file": "actors_ne_hills.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://cmdashboard.mn.gov.in/mt/departments/rural-development-department/national-rural-livelihood-mission-nrlm-aajeevika",
+   "note": "not re-verified this pass; no dated 2025-26 evidence in file"
+  },
+  {
+   "name": "Project for Sustainable Catchment Forest Management in Tripura (SCATFORM, JICA)",
+   "file": "actors_ne_hills.json",
+   "status": "active",
+   "as_of": "2026-04",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://www.jica.go.jp/english/overseas/india/activities/__icsFiles/afieldfile/2026/04/09/JICA_Brochure_FY2025-FY2026.pdf",
+   "note": "listed as ongoing JICA loan (signed 2018-10) in JICA India brochure FY2025-26 (portfolio as of Apr 2025)"
+  },
+  {
+   "name": "Nagaland Forest Management Project (NFMP, JICA)",
+   "file": "actors_ne_hills.json",
+   "status": "active",
+   "as_of": "2026-04",
+   "last_evidence_year": 2026,
+   "closing_date": "2027",
+   "source": "https://www.jica.go.jp/english/overseas/india/activities/__icsFiles/afieldfile/2026/04/09/JICA_Brochure_FY2025-FY2026.pdf",
+   "note": "listed as ongoing JICA loan (signed 2017-03) in JICA India brochure FY2025-26; 2017-2027 per file"
+  },
+  {
+   "name": "NEPED (Nagaland Empowerment of People through Economic Development)",
+   "file": "actors_ne_hills.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://www.morungexpress.com/nagalands-neped-goes-digital-after-30-years-of-community-based-work",
+   "note": "source undated; not re-verified this pass; no dated 2025-26 evidence in file"
+  },
+  {
+   "name": "Mizoram Biodiversity Conservation and Forest Enrichment Project (JICA)",
+   "file": "actors_ne_hills.json",
+   "status": "unclear",
+   "as_of": "2026-04",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://www.jica.go.jp/english/our_work/social_environmental/id/asia/south/india/tn44q1000000zz8f.html",
+   "note": "JICA env page gives no signing date or monitoring entries; not listed among ongoing JICA loans in FY2025-26 brochure, so signing/implementation unconfirmed"
+  },
+  {
+   "name": "Meghalaya Basin Development Authority (MBDA)",
+   "file": "actors_ne_hills.json",
+   "status": "active",
+   "as_of": "2026-04",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://www.jica.go.jp/english/overseas/india/activities/__icsFiles/afieldfile/2026/04/09/JICA_Brochure_FY2025-FY2026.pdf",
+   "note": "JICA Community-Based Forest Management and Livelihoods Improvement in Meghalaya (2020-03) listed ongoing in FY2025-26 brochure; MBDA as implementer per money.json"
+  },
+  {
+   "name": "Loktak Development Authority",
+   "file": "actors_ne_hills.json",
+   "status": "active",
+   "as_of": "2026-03",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://assembly.mn.gov.in/user/pages/files/administrative-reports/AA%20Report%20LDA%202025-26.pdf",
+   "note": "administrative report for FY2025-26"
+  },
+  {
+   "name": "Uttarakhand Space Application Centre (USAC)",
+   "file": "actors_uk.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://usac.uk.gov.in/",
+   "note": "standing state body; not re-verified this pass; no dated 2025-26 evidence in file"
+  },
+  {
+   "name": "Uttarakhand State Council for Science and Technology (UCOST)",
+   "file": "actors_uk.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://ucost.uk.gov.in/",
+   "note": "standing state body; not re-verified this pass; no dated 2025-26 evidence in file"
+  },
+  {
+   "name": "Watershed Management Directorate, Uttarakhand (WMD)",
+   "file": "actors_uk.json",
+   "status": "active",
+   "as_of": "2025-02",
+   "last_evidence_year": 2025,
+   "closing_date": "",
+   "source": "https://projects.worldbank.org/en/projects-operations/project-detail/P179357",
+   "note": "implements UCRRFP (active, closes 31 Mar 2030)"
+  },
+  {
+   "name": "Uttarakhand Climate Responsive Rainfed Farming Project (UCRRFP, World Bank P179357)",
+   "file": "actors_uk.json",
+   "status": "active",
+   "as_of": "2025-02",
+   "last_evidence_year": 2025,
+   "closing_date": "2030-03-31",
+   "source": "https://projects.worldbank.org/en/projects-operations/project-detail/P179357",
+   "note": "WB search index frozen ~Feb 2025; no newer WB documents retrievable"
+  },
+  {
+   "name": "Uttarakhand Decentralized Watershed Development II (Gramya II, World Bank P131235)",
+   "file": "actors_uk.json",
+   "status": "closed",
+   "as_of": "2023-06",
+   "last_evidence_year": 2023,
+   "closing_date": "2022-01-31",
+   "source": "https://search.worldbank.org/api/v2/projects?format=json&id=P131235",
+   "note": "ICR review 2023-06"
+  },
+  {
+   "name": "Spring and River Rejuvenation Authority (SARRA)",
+   "file": "actors_uk.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://sarra.uk.gov.in/",
+   "note": "state authority est. Nov 2023; not re-verified this pass; no dated 2025-26 evidence in file"
+  },
+  {
+   "name": "Uttarakhand State Rural Livelihood Mission (USRLM)",
+   "file": "actors_uk.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://uksrlm.uk.gov.in/",
+   "note": "DAY-NRLM state mission; not re-verified this pass; no dated 2025-26 evidence in file"
+  },
+  {
+   "name": "Uttarakhand Forest Department",
+   "file": "actors_uk.json",
+   "status": "active",
+   "as_of": "2026-04",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://www.jica.go.jp/english/overseas/india/activities/__icsFiles/afieldfile/2026/04/09/JICA_Brochure_FY2025-FY2026.pdf",
+   "note": "JICA Uttarakhand Forest Resource Management Project (2014-04) listed ongoing in FY2025-26 brochure"
+  },
+  {
+   "name": "Uttarakhand Biodiversity Board",
+   "file": "actors_uk.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://sbb.uk.gov.in/",
+   "note": "standing statutory body; not re-verified this pass; no dated 2025-26 evidence in file"
+  },
+  {
+   "name": "Uttarakhand State Disaster Management Authority (USDMA)",
+   "file": "actors_uk.json",
+   "status": "active",
+   "as_of": "2025-02",
+   "last_evidence_year": 2025,
+   "closing_date": "",
+   "source": "https://projects.worldbank.org/en/projects-operations/project-detail/P179749",
+   "note": "implements U-PREPARE (active, closes 30 Jun 2029)"
+  },
+  {
+   "name": "Uttarakhand Disaster Preparedness and Resilience Project (U-PREPARE, World Bank P179749)",
+   "file": "actors_uk.json",
+   "status": "active",
+   "as_of": "2025-02",
+   "last_evidence_year": 2025,
+   "closing_date": "2029-06-30",
+   "source": "https://projects.worldbank.org/en/projects-operations/project-detail/P179749",
+   "note": "newest WB ISR 2025-01, procurement plan 2025-02"
+  },
+  {
+   "name": "National Mission on Himalayan Studies (NMHS)",
+   "file": "actors_uk.json",
+   "status": "active",
+   "as_of": "2025-05",
+   "last_evidence_year": 2025,
+   "closing_date": "",
+   "source": "https://www.gbpihed.gov.in/PDF/spotlight/notice_1746523713_First_call_Project_Proposals_NMHS_2025_26.pdf",
+   "note": "first call for proposals 2025-26"
+  },
+  {
+   "name": "Uttarakhand Organic Commodity Board (UOCB)",
+   "file": "actors_uk.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://www.uocb.org/",
+   "note": "standing state board; not re-verified this pass; no dated 2025-26 evidence in file"
+  },
+  {
+   "name": "Tata Trusts (via Himmotthan Society)",
+   "file": "money.json#funders",
+   "status": "active",
+   "as_of": "2025-09",
+   "last_evidence_year": 2025,
+   "closing_date": "",
+   "source": "https://www.tatatrusts.org/ebook/tata-trusts-annual-report-2024-25/assest/Tata%20Trusts_inside_26.09.2025_compressed.pdf",
+   "note": "Annual Report 2024-25 (Sep 2025)"
+  },
+  {
+   "name": "Azim Premji Foundation",
+   "file": "money.json#funders",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://azimpremjifoundation.org/node/377",
+   "note": "source undated; not re-verified this pass; no dated 2025-26 evidence in file"
+  },
+  {
+   "name": "HDFC Bank Parivartan (Holistic Rural Development Programme)",
+   "file": "money.json#funders",
+   "status": "active",
+   "as_of": "2025",
+   "last_evidence_year": 2025,
+   "closing_date": "",
+   "source": "https://v.hdfc.bank.in/content/dam/hdfc-aem-microsites/csr/pdfs/state-report/2025-26/CSR_Booklet_2025-26_Uttarakhand.pdf",
+   "note": "2025-26 Uttarakhand CSR booklet"
+  },
+  {
+   "name": "SBI Foundation / SBI General Insurance CSR",
+   "file": "money.json#funders",
+   "status": "active",
+   "as_of": "2025-09",
+   "last_evidence_year": 2025,
+   "closing_date": "",
+   "source": "https://www.devdiscourse.com/article/education/3632053-sbi-donates-school-bus-to-nisr-leh-strengthening-csr-outreach-in-ladakh",
+   "note": "school bus to NISR Leh Sep 2025"
+  },
+  {
+   "name": "The Hans Foundation",
+   "file": "money.json#funders",
+   "status": "active",
+   "as_of": "2026-03",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://thehansfoundation.org/wp-content/uploads/2026/03/THF_Annual-Report-2024-2025-Digital.pdf",
+   "note": "Annual Report 2024-25 published 2026-03"
+  },
+  {
+   "name": "Rainmatter Foundation",
+   "file": "money.json#funders",
+   "status": "active",
+   "as_of": "2026-11",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://rainmatter.org/partners",
+   "note": "partner Grove posts in rf_grove.json dated up to 2026-11"
+  },
+  {
+   "name": "Titan Company CSR",
+   "file": "money.json#funders",
+   "status": "active",
+   "as_of": "2026-04",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://www.titancompany.in/sites/default/files/2026-04/IVDP_Uttarakhand.pdf",
+   "note": "IVDP Uttarakhand impact assessment uploaded 2026-04"
+  },
+  {
+   "name": "SJVN Limited CSR",
+   "file": "money.json#funders",
+   "status": "unclear",
+   "as_of": "2024-07",
+   "last_evidence_year": 2024,
+   "closing_date": "",
+   "source": "https://rsdebate.nic.in/bitstream/123456789/749901/1/PQ_265_29072024_S72_p100_p106.pdf",
+   "note": "newest HP figure FY2023-24 (RS reply Jul 2024)"
+  },
+  {
+   "name": "Hydel CPSUs in Himachal Pradesh (combined)",
+   "file": "money.json#funders",
+   "status": "unclear",
+   "as_of": "2024-07",
+   "last_evidence_year": 2024,
+   "closing_date": "",
+   "source": "https://rsdebate.nic.in/bitstream/123456789/749901/1/PQ_265_29072024_S72_p100_p106.pdf",
+   "note": "covers 2021-22 to 2023-24"
+  },
+  {
+   "name": "NHPC Limited CSR",
+   "file": "money.json#funders",
+   "status": "unclear",
+   "as_of": "2025-05",
+   "last_evidence_year": 2025,
+   "closing_date": "",
+   "source": "https://www.nhpcindia.com/assests/pzi_public/gallery/1747637897.pdf",
+   "note": "newest figures FY2023-24; IHR state split NF"
+  },
+  {
+   "name": "THDC India Limited CSR",
+   "file": "money.json#funders",
+   "status": "active",
+   "as_of": "2025",
+   "last_evidence_year": 2025,
+   "closing_date": "",
+   "source": "https://thdc.co.in/sites/default/files/csr/Approved_Project_FY_2024_25.pdf",
+   "note": "approved CSR projects FY2024-25"
+  },
+  {
+   "name": "Power Grid Corporation of India CSR",
+   "file": "money.json#funders",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://ladakh.gov.in/?p=36894",
+   "note": "date NF in file"
+  },
+  {
+   "name": "GAIL (India) Limited CSR",
+   "file": "money.json#funders",
+   "status": "unclear",
+   "as_of": "2022",
+   "last_evidence_year": 2022,
+   "closing_date": "",
+   "source": "https://www.gailonline.com/pdf/CSR/Project%202_GAIL%20Utkarsh%20Super%20100%20-%20Support%20for%20specialised%20residential%20coaching%20for%20Engineering%20entrance%20at%20(i)Haldwani,%20Uttarakhand%20(50%20nos.)%20(ii)Srinagar,%20Uttarakhand%20(50%20nos.)(FY%2021-22).pdf",
+   "note": "company CSR active FY2025-26 but newest Uttarakhand-specific project evidence FY2021-22"
+  },
+  {
+   "name": "ONGC CSR",
+   "file": "money.json#funders",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://thecsrjournal.in/top-csr-projects-tripura-corporate-social-responsibility/",
+   "note": "Tripura figure year NF"
+  },
+  {
+   "name": "World Bank",
+   "file": "money.json#funders",
+   "status": "active",
+   "as_of": "2026-02",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://www.worldbank.org/en/news/press-release/2026/02/11/india-world-bank-approves-support-to-help-himachal-pradesh-manage-extreme-weather-events-benefiting-2-3-million-people",
+   "note": "READY-HP (P513815) US$245m approved Feb 2026; Meghalaya Integrated Transport (P168097) closed 31 Oct 2026; CLLMP closed Jun 2024"
+  },
+  {
+   "name": "Asian Development Bank (ADB)",
+   "file": "money.json#funders",
+   "status": "active",
+   "as_of": "2026-12",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://www.adb.org/news/adb-approves-290-million-loans-improve-road-connectivity-bihar-and-sikkim-india",
+   "note": "Sikkim roads and Tripura RE approvals 7 Dec 2026; Nagaland urban and Sikkim roads signed 11 Dec 2026"
+  },
+  {
+   "name": "JICA (Japan International Cooperation Agency)",
+   "file": "money.json#funders",
+   "status": "active",
+   "as_of": "2026-04",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://www.jica.go.jp/english/overseas/india/activities/__icsFiles/afieldfile/2026/04/09/JICA_Brochure_FY2025-FY2026.pdf",
+   "note": "7 IHR-state forest/horticulture/water loans listed ongoing; Sikkim Biodiversity and Forest Mgmt (2010) not listed as ongoing"
+  },
+  {
+   "name": "KfW Development Bank",
+   "file": "money.json#funders",
+   "status": "active",
+   "as_of": "2026-12",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://theprint.in/india/hp-govt-signs-rs-246-crore-loan-agreement-with-german-bank-for-climate-proofing-project/3121197/",
+   "note": "HPFECPP Phase-II signed 8 Dec 2026"
+  },
+  {
+   "name": "GIZ (BMZ-commissioned)",
+   "file": "money.json#funders",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://www.giz.de/en/projects/climate-adaptation-and-financing-rural-india",
+   "note": "CAFRI II dates NF; not re-verified this pass; no dated 2025-26 evidence in file"
+  },
+  {
+   "name": "German International Climate Initiative (IKI, BMUV)",
+   "file": "money.json#funders",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://www.z-u-g.org/en/news/federal-environment-minister-steffi-lemke-strengthens-german-indian-cooperation-on-forest-conservation/",
+   "note": "not re-verified this pass; no dated 2025-26 evidence in file"
+  },
+  {
+   "name": "Swiss Agency for Development and Cooperation (SDC)",
+   "file": "money.json#funders",
+   "status": "closed",
+   "as_of": "",
+   "last_evidence_year": 2024,
+   "closing_date": "2023-12 or 2024 (sources differ)",
+   "source": "https://www.newsd.admin.ch/newsd/message/attachments/63652.pdf",
+   "note": "SCA-Himalayas Phase 2 Feb 2020 to Dec 2023/2024; IHCAP earlier; no newer IHR programme found"
+  },
+  {
+   "name": "IFAD",
+   "file": "money.json#funders",
+   "status": "active",
+   "as_of": "2026-04",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://www.ifad.org/en/w/news/india-and-ifad-sign-us-46-million-agreement-to-boost-climate-resilient-farming-in-mizoram",
+   "note": "FOCUS 2.0 Mizoram financing signed 9 Apr 2026; Megha-LAMP field visit May 2026; Uttarakhand ILSP closed (PCR); REAP status NF"
+  },
+  {
+   "name": "GEF / UNDP (SECURE Himalaya)",
+   "file": "money.json#funders",
+   "status": "closed",
+   "as_of": "2024-11",
+   "last_evidence_year": 2024,
+   "closing_date": "2024-03-30",
+   "source": "https://erc.undp.org/evaluation/evaluations/detail/15387?tab=info",
+   "note": "SECURE Himalaya ended 30 Mar 2024; terminal evaluation Nov 2024"
+  },
+  {
+   "name": "New Development Bank (NDB)",
+   "file": "money.json#funders",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://www.ndb.int/?p=20788",
+   "note": "not re-verified this pass; no dated 2025-26 evidence in file"
+  },
+  {
+   "name": "Vibrant Villages Programme (VVP-I)",
+   "file": "money.json#schemes",
+   "status": "active",
+   "as_of": "2026-09",
+   "last_evidence_year": 2026,
+   "closing_date": "2026-03-31 (approved scheme period FY2022-23 to 2025-26)",
+   "source": "https://pib.gov.in/PressReleasePage.aspx?PRID=2307094",
+   "note": "PIB backgrounder Sep 2026: MHA had sanctioned 1,248 projects as of Jul 2026; works continuing past scheme period, formal extension NF"
+  },
+  {
+   "name": "Vibrant Villages Programme-II (VVP-II)",
+   "file": "money.json#schemes",
+   "status": "active",
+   "as_of": "2026-08",
+   "last_evidence_year": 2026,
+   "closing_date": "2029-03-31",
+   "source": "https://www.lokmattimes.com/national/centre-approved-vibrant-villages-programme-ii-with-total-outlay-of-rs-6839-crores-till-fy-2028-29-nityanand-rai",
+   "note": "RS reply Aug 2026; runs to FY2028-29; northern-border VVP-I blocks excluded"
+  },
+  {
+   "name": "PM-DevINE (Prime Minister's Development Initiative for North East Region)",
+   "file": "money.json#schemes",
+   "status": "active",
+   "as_of": "2026-12",
+   "last_evidence_year": 2026,
+   "closing_date": "2031-03-31",
+   "source": "https://newsonair.gov.in/cabinet-approves-continuation-of-central-sector-schemes-of-ministry-of-doner-during-16th-finance-commission-cycle/",
+   "note": "Cabinet (9 Dec 2026) continued MDoNER schemes FY2026-27 to 2030-31; PM-DevINE, NESIDS (Roads) and NESIDS-OTRI merged into PM-DevINE 2.0; initial outlay Rs 20,000 cr"
+  },
+  {
+   "name": "National Mission for Sustaining the Himalayan Ecosystem (NMSHE)",
+   "file": "money.json#schemes",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://kashmirlife.net/rs-111-crore-allocated-for-himalayan-climate-studies-since-2018-401872/",
+   "note": "not re-verified this pass; no dated 2025-26 evidence in file"
+  },
+  {
+   "name": "National Mission on Himalayan Studies (NMHS)",
+   "file": "money.json#schemes",
+   "status": "active",
+   "as_of": "2025-05",
+   "last_evidence_year": 2025,
+   "closing_date": "",
+   "source": "https://www.gbpihed.gov.in/PDF/spotlight/notice_1746523713_First_call_Project_Proposals_NMHS_2025_26.pdf",
+   "note": "2025-26 call for proposals"
+  },
+  {
+   "name": "SECURE Himalaya (GEF-UNDP-MoEFCC)",
+   "file": "money.json#schemes",
+   "status": "closed",
+   "as_of": "2024-11",
+   "last_evidence_year": 2024,
+   "closing_date": "2024-03-30",
+   "source": "https://erc.undp.org/evaluation/evaluations/detail/15387?tab=info",
+   "note": "project end 30 Mar 2024 (not 2023 as in money.json); terminal evaluation completed Nov 2024"
+  },
+  {
+   "name": "Char Dham Pariyojana (all-weather road)",
+   "file": "money.json#schemes",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://eparlib.nic.in/bitstream/123456789/771126/1/AU3376.pdf",
+   "note": "not re-verified this pass; no dated 2025-26 evidence in file"
+  },
+  {
+   "name": "CAMPA funds transferred to states (Aug 2019)",
+   "file": "money.json#schemes",
+   "status": "closed",
+   "as_of": "2019-08",
+   "last_evidence_year": 2019,
+   "closing_date": "2019-08",
+   "source": "https://static.pib.gov.in/WriteReadData/userfiles/CAMPA%20FUND.pdf",
+   "note": "one-time transfer event Aug 2019; State CAMPAs continue"
+  },
+  {
+   "name": "Jal Jeevan Mission (Uttarakhand state budget line)",
+   "file": "money.json#schemes",
+   "status": "active",
+   "as_of": "2026-03",
+   "last_evidence_year": 2026,
+   "closing_date": "2027-03-31",
+   "source": "https://prsindia.org/budgets/states/uttarakhand-budget-analysis-2026-27",
+   "note": "2026-27 BE line"
+  },
+  {
+   "name": "Uttarakhand state budget 2025-26",
+   "file": "money.json#schemes",
+   "status": "closed",
+   "as_of": "2026-03",
+   "last_evidence_year": 2026,
+   "closing_date": "2026-03-31",
+   "source": "https://www.tribuneindia.com/news/business/with-infra-focus-uttarakhand-government-presents-budget-of-rs-101175-crore-for-fy26",
+   "note": "fiscal year ended 31 Mar 2026"
+  },
+  {
+   "name": "Uttarakhand state budget 2026-27",
+   "file": "money.json#schemes",
+   "status": "active",
+   "as_of": "2026-03",
+   "last_evidence_year": 2026,
+   "closing_date": "2027-03-31",
+   "source": "https://prsindia.org/budgets/states/uttarakhand-budget-analysis-2026-27",
+   "note": "current fiscal year; as_of = budget presentation month"
+  },
+  {
+   "name": "Himachal Pradesh state budget 2025-26",
+   "file": "money.json#schemes",
+   "status": "closed",
+   "as_of": "2026-03",
+   "last_evidence_year": 2026,
+   "closing_date": "2026-03-31",
+   "source": "https://newsonair.gov.in/himachal-pradesh-cm-sukhvinder-singh-sukhu-presents-budget-of-₹58514-crore",
+   "note": "fiscal year ended 31 Mar 2026"
+  },
+  {
+   "name": "Himachal Pradesh state budget 2026-27",
+   "file": "money.json#schemes",
+   "status": "active",
+   "as_of": "2026-03",
+   "last_evidence_year": 2026,
+   "closing_date": "2027-03-31",
+   "source": "https://www.newsonair.gov.in/himachal-pradesh-government-presents-%E2%82%B954928-crore-budget-for-2026-27-sparks-political-debate/",
+   "note": "current fiscal year; as_of = budget presentation month"
+  },
+  {
+   "name": "Jammu and Kashmir UT budget 2025-26",
+   "file": "money.json#schemes",
+   "status": "closed",
+   "as_of": "2026-03",
+   "last_evidence_year": 2026,
+   "closing_date": "2026-03-31",
+   "source": "https://www.outlookindia.com/national/jk-cm-omar-abdullah-presents-first-budget-in-7-years-1-12-lakh-crore-allocated-for-growth",
+   "note": "fiscal year ended 31 Mar 2026"
+  },
+  {
+   "name": "Jammu and Kashmir UT budget 2026-27",
+   "file": "money.json#schemes",
+   "status": "active",
+   "as_of": "2026-02",
+   "last_evidence_year": 2026,
+   "closing_date": "2027-03-31",
+   "source": "https://www.deccanherald.com/india/jammu-and-kashmir/omar-abdullah-tables-rs-113-lakh-crore-budget-in-jammu-and-kashmir-assembly-3888747",
+   "note": "current fiscal year; as_of = budget presentation month"
+  },
+  {
+   "name": "Ladakh UT allocation in Union Budget 2025-26",
+   "file": "money.json#schemes",
+   "status": "closed",
+   "as_of": "2026-03",
+   "last_evidence_year": 2026,
+   "closing_date": "2026-03-31",
+   "source": "https://kashmirlife.net/ladakh-receives-rs-4692-15-crore-for-2025-26-381510/",
+   "note": "fiscal year ended 31 Mar 2026"
+  },
+  {
+   "name": "Ladakh UT allocation in Union Budget 2026-27",
+   "file": "money.json#schemes",
+   "status": "active",
+   "as_of": "2026-02",
+   "last_evidence_year": 2026,
+   "closing_date": "2027-03-31",
+   "source": "https://kashmirlife.net/union-budget-centre-allocates-rs-4869-31-crore-for-ladakh-423238/",
+   "note": "current fiscal year; as_of = budget presentation month"
+  },
+  {
+   "name": "Sikkim state budget 2025-26",
+   "file": "money.json#schemes",
+   "status": "closed",
+   "as_of": "2026-03",
+   "last_evidence_year": 2026,
+   "closing_date": "2026-03-31",
+   "source": "https://eastmojo.com/free-digest/2025/03/26/sikkim-cm-presents-rs-16196-cr-budget-for-fy-2025-26/",
+   "note": "fiscal year ended 31 Mar 2026"
+  },
+  {
+   "name": "Sikkim state budget 2026-27",
+   "file": "money.json#schemes",
+   "status": "active",
+   "as_of": "2026-07",
+   "last_evidence_year": 2026,
+   "closing_date": "2027-03-31",
+   "source": "https://eastmojo.com/sikkim/2026/07/20/sikkim-assembly-tables-rs-19215-crore-budget/",
+   "note": "current fiscal year; as_of = budget presentation month"
+  },
+  {
+   "name": "Arunachal Pradesh state budget 2025-26",
+   "file": "money.json#schemes",
+   "status": "closed",
+   "as_of": "2026-03",
+   "last_evidence_year": 2026,
+   "closing_date": "2026-03-31",
+   "source": "https://assamtribune.com/north-east/education-health-economy-get-major-boost-in-rs-39842-cr-arunachal-budget-1570803",
+   "note": "fiscal year ended 31 Mar 2026"
+  },
+  {
+   "name": "Arunachal Pradesh state budget 2026-27",
+   "file": "money.json#schemes",
+   "status": "active",
+   "as_of": "2026-03",
+   "last_evidence_year": 2026,
+   "closing_date": "2027-03-31",
+   "source": "https://assamtribune.com/north-east/arunachal-govt-tables-rs-36607-cr-budget-with-rs-701-cr-deficit-for-202627-1609280",
+   "note": "current fiscal year; as_of = budget presentation month"
+  },
+  {
+   "name": "Revenue Deficit Grant withdrawal (16th Finance Commission period), Himachal Pradesh",
+   "file": "money.json#schemes",
+   "status": "active",
+   "as_of": "2026-03",
+   "last_evidence_year": 2026,
+   "closing_date": "2027-03-31",
+   "source": "https://www.dailyexcelsior.com/?p=2179488",
+   "note": "current fiscal year; as_of = budget presentation month"
+  }
+ ],
+ "new_projects": [
+  {
+   "name": "Resilient Action for Development and Disaster Recovery Himachal Pradesh (READY-HP, World Bank P513815)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [],
+   "themes": [
+    "Disaster Risk & Glaciers",
+    "Climate Action"
+   ],
+   "hq": "",
+   "website": "https://projects.worldbank.org/en/projects-operations/project-detail/P513815",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2026",
+   "confidence": "low",
+   "sources": [
+    "https://www.worldbank.org/en/news/press-release/2026/02/11/india-world-bank-approves-support-to-help-himachal-pradesh-manage-extreme-weather-events-benefiting-2-3-million-people"
+   ],
+   "what": "World Bank IBRD US$245m loan approved Feb 2026 for post-disaster recovery, resilient roads and bridges, early warning (with AFD)",
+   "as_of": "2026-02",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "World Bank IBRD US$245m loan approved Feb 2026 for post-disaster recovery, resil",
+   "programmes": [
+    {
+     "name": "Resilient Action for Development and Disaster Recovery Himachal Pradesh (READY-HP, World Bank P513815)",
+     "districts": [],
+     "themes": [
+      "Disaster Risk & Glaciers",
+      "Climate Action"
+     ],
+     "partners": [],
+     "years": "2026-",
+     "amount": "US$245m IBRD",
+     "source": "https://www.worldbank.org/en/news/press-release/2026/02/11/india-world-bank-approves-support-to-help-himachal-pradesh-manage-extreme-weather-events-benefiting-2-3-million-people"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Meghalaya Multisectoral Project for Adolescent Wellbeing, Empowerment and Resilience (MPOWER, World Bank)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Meghalaya"
+   ],
+   "districts": [],
+   "themes": [
+    "Education",
+    "Health & Nutrition",
+    "Skills & Enterprise"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2025",
+   "confidence": "low",
+   "sources": [
+    "https://nenews.in/meghalaya/world-bank-approves-35-million-project-to-empower-500000-meghalaya-adolescents/18183/"
+   ],
+   "what": "World Bank US$35m of US$45m project for adolescent education, skills and wellbeing; reported Jan 2025",
+   "as_of": "2025-01",
+   "status": "active",
+   "last_evidence_year": 2025,
+   "sector": "World Bank US$35m of US$45m project for adolescent education, skills and wellbei",
+   "programmes": [
+    {
+     "name": "Meghalaya Multisectoral Project for Adolescent Wellbeing, Empowerment and Resilience (MPOWER, World Bank)",
+     "districts": [],
+     "themes": [
+      "Education",
+      "Health & Nutrition",
+      "Skills & Enterprise"
+     ],
+     "partners": [],
+     "years": "2025-",
+     "amount": "US$35m of US$45m",
+     "source": "https://nenews.in/meghalaya/world-bank-approves-35-million-project-to-empower-500000-meghalaya-adolescents/18183/"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Enhancing Landscape and Ecosystem Management (ELEMENT, World Bank P179935)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Tripura",
+    "Nagaland"
+   ],
+   "districts": [],
+   "themes": [
+    "Forests & Commons",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "",
+   "website": "https://projects.worldbank.org/en/projects-operations/project-detail/P179935",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2025",
+   "confidence": "low",
+   "sources": [
+    "https://search.worldbank.org/api/v2/projects?format=json&id=P179935"
+   ],
+   "what": "World Bank US$225.52m forest landscape and livelihoods project in Tripura and Nagaland; approved Nov 2024, closes Jun 2030",
+   "as_of": "2025-02",
+   "status": "active",
+   "last_evidence_year": 2025,
+   "sector": "World Bank US$225.52m forest landscape and livelihoods project in Tripura and Na",
+   "programmes": [
+    {
+     "name": "Enhancing Landscape and Ecosystem Management (ELEMENT, World Bank P179935)",
+     "districts": [],
+     "themes": [
+      "Forests & Commons",
+      "Livelihoods & Rural Dev"
+     ],
+     "partners": [],
+     "years": "2024-2030",
+     "amount": "US$225.52m",
+     "source": "https://search.worldbank.org/api/v2/projects?format=json&id=P179935"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Sikkim: Integrated Service Provision and Innovation for Reviving Economies Operation (World Bank P180634)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Sikkim"
+   ],
+   "districts": [],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Skills & Enterprise",
+    "Governance & Rights"
+   ],
+   "hq": "",
+   "website": "https://projects.worldbank.org/en/projects-operations/project-detail/P180634",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2025",
+   "confidence": "low",
+   "sources": [
+    "https://search.worldbank.org/api/v2/projects?format=json&id=P180634"
+   ],
+   "what": "World Bank US$100m operation approved Dec 2023, closes Apr 2029",
+   "as_of": "2025-01",
+   "status": "active",
+   "last_evidence_year": 2025,
+   "sector": "World Bank US$100m operation approved Dec 2023, closes Apr 2029",
+   "programmes": [
+    {
+     "name": "Sikkim: Integrated Service Provision and Innovation for Reviving Economies Operation (World Bank P180634)",
+     "districts": [],
+     "themes": [
+      "Livelihoods & Rural Dev",
+      "Skills & Enterprise",
+      "Governance & Rights"
+     ],
+     "partners": [],
+     "years": "2023-2029",
+     "amount": "US$100m",
+     "source": "https://search.worldbank.org/api/v2/projects?format=json&id=P180634"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Tripura Rural Economic Growth and Service Delivery Project (World Bank P178418)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Tripura"
+   ],
+   "districts": [],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Governance & Rights"
+   ],
+   "hq": "",
+   "website": "https://projects.worldbank.org/en/projects-operations/project-detail/P178418",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2025",
+   "confidence": "low",
+   "sources": [
+    "https://search.worldbank.org/api/v2/projects?format=json&id=P178418"
+   ],
+   "what": "World Bank US$140m project approved Jun 2023, closes Jun 2029",
+   "as_of": "2025-02",
+   "status": "active",
+   "last_evidence_year": 2025,
+   "sector": "World Bank US$140m project approved Jun 2023, closes Jun 2029",
+   "programmes": [
+    {
+     "name": "Tripura Rural Economic Growth and Service Delivery Project (World Bank P178418)",
+     "districts": [],
+     "themes": [
+      "Livelihoods & Rural Dev",
+      "Governance & Rights"
+     ],
+     "partners": [],
+     "years": "2023-2029",
+     "amount": "US$140m",
+     "source": "https://search.worldbank.org/api/v2/projects?format=json&id=P178418"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Sikkim Integrated Urban Development Project (ADB)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Sikkim"
+   ],
+   "districts": [
+    "Gangtok",
+    "Gyalshing",
+    "Mangan",
+    "Pakyong",
+    "Soreng"
+   ],
+   "themes": [
+    "Water & Springs",
+    "Waste & Circularity",
+    "Disaster Risk & Glaciers"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2025",
+   "confidence": "med",
+   "sources": [
+    "https://www.adb.org/news/adb-approves-179-million-loan-sikkim-urban-transformation"
+   ],
+   "what": "ADB US$179m loan approved 18 Sep 2025 for urban services in Gangtok, Gyalshing, Mangan, Pakyong, Rangpo, Singtam and Soreng towns",
+   "as_of": "2025-09",
+   "status": "active",
+   "last_evidence_year": 2025,
+   "sector": "ADB US$179m loan approved 18 Sep 2025 for urban services in Gangtok, Gyalshing, ",
+   "programmes": [
+    {
+     "name": "Sikkim Integrated Urban Development Project (towns: Gangtok, Gyalshing, Mangan, Pakyong, Rangpo, Singtam, Soreng)",
+     "districts": [
+      "Gangtok",
+      "Gyalshing",
+      "Mangan",
+      "Pakyong",
+      "Soreng"
+     ],
+     "themes": [
+      "Water & Springs",
+      "Waste & Circularity",
+      "Disaster Risk & Glaciers"
+     ],
+     "partners": [],
+     "years": "2025-",
+     "amount": "US$179m",
+     "source": "https://www.adb.org/news/adb-approves-179-million-loan-sikkim-urban-transformation"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Sikkim Major District Roads Upgradation Project (ADB)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Sikkim"
+   ],
+   "districts": [],
+   "themes": [
+    "Disaster Risk & Glaciers"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2026",
+   "confidence": "low",
+   "sources": [
+    "https://www.adb.org/news/adb-approves-290-million-loans-improve-road-connectivity-bihar-and-sikkim-india",
+    "https://indianopinion.org/india-adb-sign-366-1-million-in-loans-for-three-states"
+   ],
+   "what": "ADB US$90.47m loan approved 7 Dec 2026, signed 11 Dec 2026: 76 km climate-resilient major district roads, three two-lane bridges (first phase replaces Rammam bridge)",
+   "as_of": "2026-12",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "ADB US$90.47m loan approved 7 Dec 2026, signed 11 Dec 2026: 76 km climate-resili",
+   "programmes": [
+    {
+     "name": "Sikkim Major District Roads Upgradation Project (ADB)",
+     "districts": [],
+     "themes": [
+      "Disaster Risk & Glaciers"
+     ],
+     "partners": [],
+     "years": "2026-",
+     "amount": "US$90.47m",
+     "source": "https://www.adb.org/news/adb-approves-290-million-loans-improve-road-connectivity-bihar-and-sikkim-india"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Nagaland Urban Infrastructure Development Project (ADB)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Nagaland"
+   ],
+   "districts": [],
+   "themes": [
+    "Water & Springs",
+    "Disaster Risk & Glaciers"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2026",
+   "confidence": "low",
+   "sources": [
+    "https://eastmojo.com/premium/2026/12/12/adb-commits-182-6-million-for-projects-in-nagaland-sikkim-heres-what-it-means/",
+    "https://newsonair.gov.in/adb-sanctions-loan-over-366-million-dollar-for-education-and-urban-development/"
+   ],
+   "what": "ADB US$92.1m loan signed 11 Dec 2026: water supply, urban roads, drains, landslide stabilisation in eight district headquarters towns (not named)",
+   "as_of": "2026-12",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "ADB US$92.1m loan signed 11 Dec 2026: water supply, urban roads, drains, landsli",
+   "programmes": [
+    {
+     "name": "Nagaland Urban Infrastructure Development Project (ADB)",
+     "districts": [],
+     "themes": [
+      "Water & Springs",
+      "Disaster Risk & Glaciers"
+     ],
+     "partners": [],
+     "years": "2026-",
+     "amount": "US$92.1m",
+     "source": "https://eastmojo.com/premium/2026/12/12/adb-commits-182-6-million-for-projects-in-nagaland-sikkim-heres-what-it-means/"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Transforming Renewable Energy Acceleration in Tripura Program (ADB)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Tripura"
+   ],
+   "districts": [],
+   "themes": [
+    "Clean Energy"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2026",
+   "confidence": "low",
+   "sources": [
+    "https://www.adb.org/news/adb-approves-175-5-million-loan-advance-renewable-energy-adoption-tripura-india"
+   ],
+   "what": "ADB US$175.5m results-based loan approved 7 Dec 2026 for rooftop solar, storage and grid upgrades (TSECL) for 100,000 low-income households",
+   "as_of": "2026-12",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "ADB US$175.5m results-based loan approved 7 Dec 2026 for rooftop solar, storage ",
+   "programmes": [
+    {
+     "name": "Transforming Renewable Energy Acceleration in Tripura Program (ADB)",
+     "districts": [],
+     "themes": [
+      "Clean Energy"
+     ],
+     "partners": [],
+     "years": "2026-",
+     "amount": "US$175.5m",
+     "source": "https://www.adb.org/news/adb-approves-175-5-million-loan-advance-renewable-energy-adoption-tripura-india"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Tripura Industrial Infrastructure Development Project (ADB)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Tripura"
+   ],
+   "districts": [],
+   "themes": [
+    "Skills & Enterprise"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2025",
+   "confidence": "low",
+   "sources": [
+    "https://www.adb.org/news/adb-approves-85-4-million-loan-boost-industrial-growth-tripura"
+   ],
+   "what": "ADB US$85.4m loan approved 8 Apr 2025 to upgrade nine industrial estates (not named)",
+   "as_of": "2025-04",
+   "status": "active",
+   "last_evidence_year": 2025,
+   "sector": "ADB US$85.4m loan approved 8 Apr 2025 to upgrade nine industrial estates (not na",
+   "programmes": [
+    {
+     "name": "Tripura Industrial Infrastructure Development Project (ADB)",
+     "districts": [],
+     "themes": [
+      "Skills & Enterprise"
+     ],
+     "partners": [],
+     "years": "2025-",
+     "amount": "US$85.4m",
+     "source": "https://www.adb.org/news/adb-approves-85-4-million-loan-boost-industrial-growth-tripura"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "ADB Northeast bamboo Small Expenditure Financing Facility",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Assam",
+    "Manipur",
+    "Meghalaya",
+    "Mizoram",
+    "Nagaland",
+    "Tripura"
+   ],
+   "districts": [],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Skills & Enterprise",
+    "Forests & Commons"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2026",
+   "confidence": "low",
+   "sources": [
+    "https://www.newkerala.com/news/a/adb-approves-usd-422-million-loan-develop-bamboo-161.htm"
+   ],
+   "what": "ADB US$42.2m facility approved Jun 2026 for bamboo value chains aligned with National Bamboo Mission",
+   "as_of": "2026-06",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "ADB US$42.2m facility approved Jun 2026 for bamboo value chains aligned with Nat",
+   "programmes": [
+    {
+     "name": "ADB Northeast bamboo Small Expenditure Financing Facility",
+     "districts": [],
+     "themes": [
+      "Livelihoods & Rural Dev",
+      "Skills & Enterprise",
+      "Forests & Commons"
+     ],
+     "partners": [],
+     "years": "2026-",
+     "amount": "US$42.2m",
+     "source": "https://www.newkerala.com/news/a/adb-approves-usd-422-million-loan-develop-bamboo-161.htm"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "ADB Uttarakhand livability loan (urban services, Haldwani and four cities)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [],
+   "themes": [
+    "Water & Springs"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2024",
+   "confidence": "low",
+   "sources": [
+    "https://www.newsonair.gov.in/adb-approves-200-million-loan-to-enhance-livability-in-uttarakhand"
+   ],
+   "what": "ADB US$200m loan approved Nov 2024 for urban water supply and services in Haldwani and four other cities",
+   "as_of": "2024-11",
+   "status": "active",
+   "last_evidence_year": 2024,
+   "sector": "ADB US$200m loan approved Nov 2024 for urban water supply and services in Haldwa",
+   "programmes": [
+    {
+     "name": "ADB Uttarakhand livability (Haldwani + four unnamed cities)",
+     "districts": [],
+     "themes": [
+      "Water & Springs"
+     ],
+     "partners": [],
+     "years": "2024-",
+     "amount": "US$200m",
+     "source": "https://www.newsonair.gov.in/adb-approves-200-million-loan-to-enhance-livability-in-uttarakhand"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Project for the Improvement of Urban Water Supply in Uttarakhand (JICA)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [],
+   "themes": [
+    "Water & Springs"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2026",
+   "confidence": "low",
+   "sources": [
+    "https://www.jica.go.jp/english/overseas/india/activities/__icsFiles/afieldfile/2026/04/09/JICA_Brochure_FY2025-FY2026.pdf"
+   ],
+   "what": "JICA ODA loan signed 2024-02, listed ongoing in JICA India brochure FY2025-26",
+   "as_of": "2026-04",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "JICA ODA loan signed 2024-02, listed ongoing in JICA India brochure FY2025-26",
+   "programmes": [
+    {
+     "name": "Project for the Improvement of Urban Water Supply in Uttarakhand (JICA)",
+     "districts": [],
+     "themes": [
+      "Water & Springs"
+     ],
+     "partners": [],
+     "years": "2024-",
+     "amount": "NF",
+     "source": "https://www.jica.go.jp/english/overseas/india/activities/__icsFiles/afieldfile/2026/04/09/JICA_Brochure_FY2025-FY2026.pdf"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Himachal Pradesh Crop Diversification Promotion Project Phase II (JICA)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [],
+   "themes": [
+    "Agriculture & Horticulture"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2026",
+   "confidence": "low",
+   "sources": [
+    "https://www.jica.go.jp/english/overseas/india/activities/__icsFiles/afieldfile/2026/04/09/JICA_Brochure_FY2025-FY2026.pdf"
+   ],
+   "what": "JICA ODA loan signed 2021-03, listed ongoing in JICA India brochure FY2025-26",
+   "as_of": "2026-04",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "JICA ODA loan signed 2021-03, listed ongoing in JICA India brochure FY2025-26",
+   "programmes": [
+    {
+     "name": "Himachal Pradesh Crop Diversification Promotion Project Phase II (JICA)",
+     "districts": [],
+     "themes": [
+      "Agriculture & Horticulture"
+     ],
+     "partners": [],
+     "years": "2021-",
+     "amount": "NF",
+     "source": "https://www.jica.go.jp/english/overseas/india/activities/__icsFiles/afieldfile/2026/04/09/JICA_Brochure_FY2025-FY2026.pdf"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Project for Capacity Enhancement for Effective Forest Management (JICA, national)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [],
+   "districts": [],
+   "themes": [
+    "Forests & Commons"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2025",
+   "confidence": "low",
+   "sources": [
+    "https://indianmasterminds.com/news/india-japan-forest-management-project-236783/",
+    "https://www.jica.go.jp/english/overseas/india/activities/__icsFiles/afieldfile/2026/04/09/JICA_Brochure_FY2025-FY2026.pdf"
+   ],
+   "what": "JICA ODA loan signed Mar 2025 (Rs 537.10 cr total, JICA Rs 440.42 cr), all states, 2025-26 to 2031-32; IHR state participation NF",
+   "as_of": "2025-03",
+   "status": "active",
+   "last_evidence_year": 2025,
+   "sector": "JICA ODA loan signed Mar 2025 (Rs 537.10 cr total, JICA Rs 440.42 cr), all state",
+   "programmes": [
+    {
+     "name": "Project for Capacity Enhancement for Effective Forest Management (JICA, national)",
+     "districts": [],
+     "themes": [
+      "Forests & Commons"
+     ],
+     "partners": [],
+     "years": "2025-2032",
+     "amount": "Rs 537.10 cr (JICA Rs 440.42 cr)",
+     "source": "https://indianmasterminds.com/news/india-japan-forest-management-project-236783/"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Fostering Climate-Resilient Upland Farming Systems in the Northeast (FOCUS 2.0, IFAD) Mizoram",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Mizoram"
+   ],
+   "districts": [
+    "Saitual",
+    "Kolasib",
+    "Aizawl",
+    "Lawngtlai",
+    "Mamit",
+    "Lunglei",
+    "Hnahthial",
+    "Serchhip",
+    "Khawzawl",
+    "Champhai",
+    "Saiha"
+   ],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Livelihoods & Rural Dev",
+    "Climate Action"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2026",
+   "confidence": "med",
+   "sources": [
+    "https://www.ifad.org/en/w/news/india-and-ifad-sign-us-46-million-agreement-to-boost-climate-resilient-farming-in-mizoram",
+    "https://www.ifad.org/en/w/projects/2000004677",
+    "https://nenow.in/north-east-news/mizoram/india-ifad-ink-46-million-dollars-deal-to-scale-up-climate-resilient-farming-in-mizoram.html"
+   ],
+   "what": "IFAD US$45.78m of ~US$87.45m; approved 20 Nov 2025, financing signed 9 Apr 2026; all 11 Mizoram districts, 2026-2032",
+   "as_of": "2026-04",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "IFAD US$45.78m of ~US$87.45m",
+   "programmes": [
+    {
+     "name": "Fostering Climate-Resilient Upland Farming Systems in the Northeast (FOCUS 2.0, IFAD) Mizoram",
+     "districts": [
+      "Saitual",
+      "Kolasib",
+      "Aizawl",
+      "Lawngtlai",
+      "Mamit",
+      "Lunglei",
+      "Hnahthial",
+      "Serchhip",
+      "Khawzawl",
+      "Champhai",
+      "Saiha"
+     ],
+     "themes": [
+      "Agriculture & Horticulture",
+      "Livelihoods & Rural Dev",
+      "Climate Action"
+     ],
+     "partners": [],
+     "years": "2026-2032",
+     "amount": "US$45.78m IFAD",
+     "source": "https://www.ifad.org/en/w/news/india-and-ifad-sign-us-46-million-agreement-to-boost-climate-resilient-farming-in-mizoram"
+    }
+   ],
+   "grantees": []
+  }
+ ],
+ "notes": "Pass 2026-12-14. World Bank search/documents API index appears frozen around Feb 2025 (no projects approved after Dec 2024, newest documents Feb 2025), so WB closing dates come from the API and 2025-26 WB approvals from press releases/news. IFAD pages return 403 to fetch; IFAD facts taken from search-result snippets of ifad.org pages. ADB news pages fetched directly. JICA status from JICA India brochure FY2025-26 (ongoing portfolio as of Apr 2025, published 2026-04). Standing state departments, boards and SRLMs marked 'unclear' where no dated 2025-26 evidence was re-verified this pass (a batch probe of their websites was not run); this does not mean they are inactive. as_of uses YYYY where month NF. Corrections for existing data: SECURE Himalaya ended 30 Mar 2024 (money.json says 2017 to 2023); P165129 HP source sustainability closing shown as 31 Mar 2026 on WB portal vs 31 Mar 2025 in API; Meghalaya Integrated Transport (P168097, not in actors) closed 31 Oct 2026; KfW HP climate proofing Phase-II signed 8 Dec 2026; PM-DevINE continued as PM-DevINE 2.0 (FY2026-27 to 2030-31). Other WB items in IHR states active but not in actors (non-core themes): HP Power Sector Development Program P176032 (closes 2028), HP State Roads Transformation P163328 (closes Jun 2026), Meghalaya Health Systems P173589 (2027), Mizoram Health Systems P173958 (Mar 2026), Nagaland classroom P172213 (Jun 2026), Manipur Infotech P176733 (2028). Unconfirmed: Meghalaya Logistics and Connectivity Improvement Project (WB, ~US$240m) reportedly slated for board Feb 2026, approval not verified; Meghalaya follow-on health project (~US$100m) in preparation (Jun 2026). Sikkim Biodiversity and Forest Mgmt (JICA 2010) absent from JICA ongoing list, likely completed but closure document NF. No new 2025-26 WB/ADB/JICA loans found for Arunachal Pradesh, J&K or Ladakh within search budget."
+}

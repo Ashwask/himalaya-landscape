@@ -1,0 +1,2762 @@
+{
+ "actors": [
+  {
+   "name": "Jammu and Kashmir Rural Livelihoods Mission (JKRLM, UMEED)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Ganderbal",
+    "Bandipora",
+    "Kupwara",
+    "Baramulla",
+    "Poonch",
+    "Kulgam",
+    "Shopian",
+    "Budgam",
+    "Srinagar",
+    "Pulwama",
+    "Anantnag",
+    "Udhampur",
+    "Ramban",
+    "Reasi",
+    "Jammu",
+    "Samba",
+    "Rajouri",
+    "Kathua",
+    "Doda",
+    "Kishtwar"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Women & Gender"
+   ],
+   "hq": "Srinagar / Jammu",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://kashmirlife.net/over-96000-shgs-formed-under-umeed-8-10-lakh-rural-households-covered-in-jammu-kashmir-439760/",
+    "https://kashmirlife.net/umeed-mobilises-over-8-10-lakh-women-into-96000-shgs-across-jammu-kashmir-436110/",
+    "https://www.tribuneindia.com/news/j-k/umeed-scheme-helps-women-become-self-reliant-in-ramban",
+    "https://www.tribuneindia.com/news/j-k/self-help-groups-help-udhampur-women-set-up-successful-ventures-585545",
+    "https://kashmirlife.net/jk-sets-target-of-3-64-lakh-lakhpati-didis-by-2029-rdd-pushes-mission-mode-convergence-443289/"
+   ],
+   "what": "DAY-NRLM state mission; 96,595 SHGs mobilising over 8.10 lakh rural households (June 2026).",
+   "as_of": "2026-06",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "SHG federations, rural women's livelihoods, Lakhpati Didi",
+   "programmes": [
+    {
+     "name": "UMEED SHG mobilisation (all 20 districts)",
+     "districts": [
+      "Ganderbal",
+      "Bandipora",
+      "Kupwara",
+      "Baramulla",
+      "Poonch",
+      "Kulgam",
+      "Shopian",
+      "Budgam",
+      "Srinagar",
+      "Pulwama",
+      "Anantnag",
+      "Udhampur",
+      "Ramban",
+      "Reasi",
+      "Jammu",
+      "Samba",
+      "Rajouri",
+      "Kathua",
+      "Doda",
+      "Kishtwar"
+     ],
+     "themes": [
+      "Livelihoods & Rural Dev",
+      "Women & Gender"
+     ],
+     "partners": [],
+     "years": "2013-2026",
+     "amount": "NF",
+     "source": "https://kashmirlife.net/over-96000-shgs-formed-under-umeed-8-10-lakh-rural-households-covered-in-jammu-kashmir-439760/"
+    },
+    {
+     "name": "Lakhpati Didi target 3.64 lakh by 2029",
+     "districts": [],
+     "themes": [
+      "Livelihoods & Rural Dev",
+      "Women & Gender"
+     ],
+     "partners": [],
+     "years": "2025-2029",
+     "amount": "NF",
+     "source": "https://kashmirlife.net/jk-sets-target-of-3-64-lakh-lakhpati-didis-by-2029-rdd-pushes-mission-mode-convergence-443289/"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Ladakh Rural Livelihood Mission (LRLM, DAY-NRLM Ladakh)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Ladakh"
+   ],
+   "districts": [
+    "Kargil",
+    "Leh Ladakh"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Women & Gender",
+    "Agriculture & Horticulture"
+   ],
+   "hq": "Leh / Kargil",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "high",
+   "sources": [
+    "https://ladakh.gov.in/?p=45329",
+    "https://ladakh.gov.in/?p=46731",
+    "https://ladakh.gov.in/?p=42065",
+    "https://ladakh.gov.in/?p=47216"
+   ],
+   "what": "NRLM mission for Ladakh; SHG product launches, MKSP women farmer training and tailoring ToT in Zanskar (2025).",
+   "as_of": "2025-07",
+   "status": "active",
+   "last_evidence_year": 2025,
+   "sector": "SHGs, women-led farm livelihoods (MKSP-IFC)",
+   "programmes": [
+    {
+     "name": "SHG product launch, Kargil (Tabassum SHG Kanoor, Hussainya SHG Tambis)",
+     "districts": [
+      "Kargil"
+     ],
+     "themes": [
+      "Livelihoods & Rural Dev",
+      "Women & Gender"
+     ],
+     "partners": [
+      "Tabassum SHG",
+      "Hussainya SHG",
+      "LAHDC Kargil"
+     ],
+     "years": "2025",
+     "amount": "NF",
+     "source": "https://ladakh.gov.in/?p=45329"
+    },
+    {
+     "name": "MKSP-IFC orientation for women farmers (Leh and Kargil functionaries)",
+     "districts": [
+      "Kargil",
+      "Leh Ladakh"
+     ],
+     "themes": [
+      "Agriculture & Horticulture",
+      "Women & Gender"
+     ],
+     "partners": [
+      "NMMU, DAY-NRLM"
+     ],
+     "years": "2025",
+     "amount": "NF",
+     "source": "https://ladakh.gov.in/?p=46731"
+    },
+    {
+     "name": "Tailoring training of trainers, Karsha and Zanskar blocks",
+     "districts": [
+      "Kargil"
+     ],
+     "themes": [
+      "Skills & Enterprise",
+      "Women & Gender"
+     ],
+     "partners": [
+      "LAHDC Kargil"
+     ],
+     "years": "2025",
+     "amount": "NF",
+     "source": "https://ladakh.gov.in/?p=42065"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Ladakh Autonomous Hill Development Council, Kargil (LAHDC Kargil)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Ladakh"
+   ],
+   "districts": [
+    "Kargil"
+   ],
+   "themes": [
+    "Governance & Rights",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Kargil",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "high",
+   "sources": [
+    "https://ladakh.gov.in/?p=47216",
+    "https://ladakh.gov.in/?p=42065",
+    "https://ladakh.gov.in/?p=45329"
+   ],
+   "what": "Elected hill council for Kargil district; inaugurated SHG Akanksha Haat and Zanskar SHG trainings in 2025.",
+   "as_of": "2025-07",
+   "status": "active",
+   "last_evidence_year": 2025,
+   "sector": "district self-government, rural development",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Jammu and Kashmir Entrepreneurship Development Institute (JKEDI)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Pulwama",
+    "Jammu",
+    "Rajouri",
+    "Ganderbal",
+    "Poonch"
+   ],
+   "themes": [
+    "Skills & Enterprise"
+   ],
+   "hq": "Pampore, Pulwama",
+   "website": "https://www.jkedi.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://risingkashmir.com/jkedi-training-programs-empowering-young-female-entrepreneurs-sponsored-under-the-tejaswani-scheme",
+    "https://m.greaterkashmir.com/article/entrepreneurship-programme-under-tejaswini-scheme-concludes-at-jkedi-jammu/399286",
+    "https://m.greaterkashmir.com/article/jkedi-conducts-startup-idea-boot-camps-in-rajouri-ganderbal-poonch/428732",
+    "https://m.greaterkashmir.com/article/jkedi-trains-224-youth-through-21-capacity-building-programmes-under-mission-yuva/467729",
+    "https://m.greaterkashmir.com/article/jkedi-starts-2-day-mentorship-program-under-jk-startup-idea-challenge/449506"
+   ],
+   "what": "UT entrepreneurship institute (main campus Pampore); runs Tejaswini EDPs, Startup Idea Challenge boot camps, Mission YUVA trainings.",
+   "as_of": "2026-01",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "entrepreneurship training, start-up incubation",
+   "programmes": [
+    {
+     "name": "Mission YUVA capacity building (224 youth, 21 programmes, Dec 2025)",
+     "districts": [],
+     "themes": [
+      "Skills & Enterprise"
+     ],
+     "partners": [],
+     "years": "2025-2026",
+     "amount": "NF",
+     "source": "https://m.greaterkashmir.com/article/jkedi-trains-224-youth-through-21-capacity-building-programmes-under-mission-yuva/467729"
+    },
+    {
+     "name": "Tejaswini EDPs for young women (Pampore, Jammu)",
+     "districts": [
+      "Pulwama",
+      "Jammu"
+     ],
+     "themes": [
+      "Skills & Enterprise",
+      "Women & Gender"
+     ],
+     "partners": [
+      "Mission Youth J&K"
+     ],
+     "years": "2025",
+     "amount": "NF",
+     "source": "https://risingkashmir.com/jkedi-training-programs-empowering-young-female-entrepreneurs-sponsored-under-the-tejaswani-scheme"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Mission Youth, Jammu and Kashmir",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [],
+   "themes": [
+    "Skills & Enterprise",
+    "Women & Gender"
+   ],
+   "hq": "",
+   "website": "https://missionyouth.jk.gov.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "low",
+   "sources": [
+    "https://www.greaterkashmir.com/business/mission-youth-remodels-jk-youth-into-ambassadors-of-socio-economic-growth/",
+    "https://risingkashmir.com/empowering-youth-for-socio-economic-transformation-mission-youth-in-jammu-and-kashmir",
+    "https://risingkashmir.com/jkedi-training-programs-empowering-young-female-entrepreneurs-sponsored-under-the-tejaswani-scheme"
+   ],
+   "what": "UT youth mission (ages 15-25) running Mumkin, Tejaswini (women entrepreneurs, J&K Bank loans) and Youth Clubs.",
+   "as_of": "2025-05",
+   "status": "active",
+   "last_evidence_year": 2025,
+   "sector": "youth livelihoods, transport and women's enterprise schemes",
+   "programmes": [
+    {
+     "name": "Tejaswini (women's enterprise, via JKEDI EDPs)",
+     "districts": [
+      "Pulwama",
+      "Jammu"
+     ],
+     "themes": [
+      "Skills & Enterprise",
+      "Women & Gender"
+     ],
+     "partners": [
+      "JKEDI",
+      "J&K Bank"
+     ],
+     "years": "2021-2025",
+     "amount": "Rs 50,000 or 10% of project cost per beneficiary (as reported)",
+     "source": "https://www.greaterkashmir.com/business/mission-youth-remodels-jk-youth-into-ambassadors-of-socio-economic-growth/"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "CSIR-Indian Institute of Integrative Medicine (CSIR-IIIM), Jammu: Aroma Mission",
+   "kind": "research",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Doda",
+    "Jammu",
+    "Pulwama"
+   ],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Livelihoods & Rural Dev",
+    "Climate Action"
+   ],
+   "hq": "Jammu",
+   "website": "https://iiim.res.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.tribuneindia.com/news/j-k/csir-iiim-assures-support-to-doda-admn-for-promotion-of-lavender-cultivation",
+    "https://iiim.res.in/LF2026/",
+    "https://www.downtoearth.org.in/climate-change/lavender-helps-jammu-and-kashmir-farmers-adapt-to-a-warmer-drier-climate",
+    "https://www.tribuneindia.com/news/j-k/bumper-lavender-harvest-boosts-jammu-and-kashmirs-purple-revolution/",
+    "https://risingkashmir.com/with-nrlm-pulwama-women-touch-new-heights-set-up-fpos-to-fight-exploitive-trade-practices"
+   ],
+   "what": "Runs CSIR-Aroma Mission lavender programme centred on Bhaderwah (Doda); Lavender Festivals 2023-2026; supplied saplings to Pulwama SHGs.",
+   "as_of": "2026-06",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "aromatic crops (lavender) value chain, distillation units",
+   "programmes": [
+    {
+     "name": "Aroma Mission lavender, Bhaderwah",
+     "districts": [
+      "Doda"
+     ],
+     "themes": [
+      "Agriculture & Horticulture",
+      "Livelihoods & Rural Dev"
+     ],
+     "partners": [
+      "Doda district administration"
+     ],
+     "years": "2017-2026",
+     "amount": "NF",
+     "source": "https://www.tribuneindia.com/news/j-k/csir-iiim-assures-support-to-doda-admn-for-promotion-of-lavender-cultivation"
+    },
+    {
+     "name": "6,600 lavender saplings to Chandigam SHG group (Boneera field station)",
+     "districts": [
+      "Pulwama"
+     ],
+     "themes": [
+      "Agriculture & Horticulture",
+      "Women & Gender"
+     ],
+     "partners": [
+      "NRLM Pulwama SHGs"
+     ],
+     "years": "2022",
+     "amount": "NF",
+     "source": "https://risingkashmir.com/with-nrlm-pulwama-women-touch-new-heights-set-up-fpos-to-fight-exploitive-trade-practices"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Jammu and Kashmir Bank (J&K Bank) CSR",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir",
+    "Ladakh"
+   ],
+   "districts": [
+    "Kishtwar",
+    "Udhampur",
+    "Kathua",
+    "Bandipora",
+    "Srinagar",
+    "Jammu",
+    "Anantnag",
+    "Reasi",
+    "Baramulla",
+    "Poonch",
+    "Kargil",
+    "Leh Ladakh"
+   ],
+   "themes": [
+    "Health & Nutrition",
+    "Education",
+    "Forests & Commons",
+    "Skills & Enterprise"
+   ],
+   "hq": "Srinagar",
+   "website": "https://jkb.bank.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "high",
+   "sources": [
+    "https://jkb.bank.in/csr/index.html",
+    "https://jkbank.com/sites/default/files/2025-08/BRSR_final.pdf",
+    "https://www.jkb.bank.in/sites/default/files/2025-10/Annual%20Report%202024-25%20Delux.pdf",
+    "https://5dariyanews.com/news/432039-Menstrual-Hygiene-Awareness-at-Udhampur-under-CSR-initiative-of-J-K-Bank-by-LFO-BHF-NGO"
+   ],
+   "what": "Bank CSR across all 20 J&K districts and Ladakh: health equipment, Army Goodwill schools, walnut saplings, plantations, RSETIs.",
+   "as_of": "2026-03",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "banking CSR: health, education, environment, livelihoods",
+   "programmes": [
+    {
+     "name": "Project Vasundhara: 4,500+ walnut saplings for 300 families (Kishtwar, Udhampur, Kathua)",
+     "districts": [
+      "Kishtwar",
+      "Udhampur",
+      "Kathua"
+     ],
+     "themes": [
+      "Agriculture & Horticulture",
+      "Livelihoods & Rural Dev"
+     ],
+     "partners": [],
+     "years": "2024-25",
+     "amount": "NF",
+     "source": "https://jkb.bank.in/csr/index.html"
+    },
+    {
+     "name": "Project VIKAS: need-based interventions in all 20 districts",
+     "districts": [
+      "Ganderbal",
+      "Bandipora",
+      "Kupwara",
+      "Baramulla",
+      "Poonch",
+      "Kulgam",
+      "Shopian",
+      "Budgam",
+      "Srinagar",
+      "Pulwama",
+      "Anantnag",
+      "Udhampur",
+      "Ramban",
+      "Reasi",
+      "Jammu",
+      "Samba",
+      "Rajouri",
+      "Kathua",
+      "Doda",
+      "Kishtwar"
+     ],
+     "themes": [
+      "Health & Nutrition",
+      "Education"
+     ],
+     "partners": [],
+     "years": "2025-26",
+     "amount": "NF",
+     "source": "https://jkb.bank.in/csr/index.html"
+    },
+    {
+     "name": "Project Sabzaar: 5,000+ fruit trees, South Kashmir",
+     "districts": [],
+     "themes": [
+      "Forests & Commons"
+     ],
+     "partners": [
+      "Indian Army 342 ASC Battalion"
+     ],
+     "years": "2025-26",
+     "amount": "NF",
+     "source": "https://jkb.bank.in/csr/index.html"
+    },
+    {
+     "name": "Re-Leaf Jammu: 10,000+ trees",
+     "districts": [
+      "Jammu"
+     ],
+     "themes": [
+      "Forests & Commons"
+     ],
+     "partners": [
+      "Indian Army Chenab Brigade"
+     ],
+     "years": "2025-26",
+     "amount": "NF",
+     "source": "https://jkb.bank.in/csr/index.html"
+    },
+    {
+     "name": "STP support, 150-bed District Hospital Bandipora",
+     "districts": [
+      "Bandipora"
+     ],
+     "themes": [
+      "Health & Nutrition",
+      "Waste & Circularity"
+     ],
+     "partners": [],
+     "years": "NF",
+     "amount": "NF",
+     "source": "https://jkb.bank.in/csr/index.html"
+    },
+    {
+     "name": "Mission R-SAP menstrual hygiene (Udhampur and 19 other districts)",
+     "districts": [
+      "Udhampur"
+     ],
+     "themes": [
+      "Health & Nutrition",
+      "Women & Gender"
+     ],
+     "partners": [
+      "Live for Others - Being Helpful Foundation (LFO-BHF)"
+     ],
+     "years": "2023-2024",
+     "amount": "NF",
+     "source": "https://5dariyanews.com/news/432039-Menstrual-Hygiene-Awareness-at-Udhampur-under-CSR-initiative-of-J-K-Bank-by-LFO-BHF-NGO"
+    },
+    {
+     "name": "Support to District Hospitals and TB offices Kargil and Leh",
+     "districts": [
+      "Kargil",
+      "Leh Ladakh"
+     ],
+     "themes": [
+      "Health & Nutrition"
+     ],
+     "partners": [],
+     "years": "2024-26",
+     "amount": "NF",
+     "source": "https://jkb.bank.in/csr/index.html"
+    }
+   ],
+   "grantees": [
+    "Live for Others - Being Helpful Foundation (LFO-BHF)",
+    "SOS Children's Villages (Jammu, Srinagar)",
+    "BALGRAN (Jammu)",
+    "J&K Yateem Trust (Gulshan Mehal)",
+    "Bhartiya Shiksha Samiti (Kathua, Leh, Jammu)",
+    "Ramakrishna Mission (Jammu)",
+    "Sewa Bharti (Apna Bhojnalaya, GMC Jammu)",
+    "JKBRSETI Society",
+    "ALIMCO"
+   ]
+  },
+  {
+   "name": "IFAD: Jammu and Kashmir Competitiveness Improvement Project (JKCIP)",
+   "kind": "un",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Ganderbal",
+    "Bandipora",
+    "Kupwara",
+    "Baramulla",
+    "Poonch",
+    "Kulgam",
+    "Shopian",
+    "Budgam",
+    "Srinagar",
+    "Pulwama",
+    "Anantnag",
+    "Udhampur",
+    "Ramban",
+    "Reasi",
+    "Jammu",
+    "Samba",
+    "Rajouri",
+    "Kathua",
+    "Doda",
+    "Kishtwar"
+   ],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Livelihoods & Rural Dev",
+    "Climate Action"
+   ],
+   "hq": "Jammu / Srinagar (PMU, Agriculture Production Department)",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "high",
+   "sources": [
+    "https://www.ifad.org/documents/48415603/51629344/IND_2000003933_SUPERVISION_REPORT_AUG_2026_0010-647122228-4564.pdf/3564bdec-bcc6-dcee-94bc-ad065c30abf1?t=1788165106968"
+   ],
+   "what": "USD 217.2m IFAD-loan project (2024-2031) for climate-resilient high-value agriculture in 90 blocks of all 20 districts; 100 FPOs mobilised.",
+   "as_of": "2026-08",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "agri value chains, FPOs, horticulture, climate resilience",
+   "programmes": [
+    {
+     "name": "JKCIP (IFAD loan USD 100m; total USD 217.2m); supervision field sites in Shopian, Kulgam, Anantnag, Baramulla, Kupwara, Srinagar, Jammu, Samba, Kathua, Udhampur",
+     "districts": [
+      "Ganderbal",
+      "Bandipora",
+      "Kupwara",
+      "Baramulla",
+      "Poonch",
+      "Kulgam",
+      "Shopian",
+      "Budgam",
+      "Srinagar",
+      "Pulwama",
+      "Anantnag",
+      "Udhampur",
+      "Ramban",
+      "Reasi",
+      "Jammu",
+      "Samba",
+      "Rajouri",
+      "Kathua",
+      "Doda",
+      "Kishtwar"
+     ],
+     "themes": [
+      "Agriculture & Horticulture",
+      "Livelihoods & Rural Dev"
+     ],
+     "partners": [
+      "J&K Agriculture Production Department",
+      "SKUAST-K",
+      "SKUAST-J",
+      "IIT Jammu",
+      "IIM Jammu",
+      "J&K Rural Livelihoods Mission"
+     ],
+     "years": "2024-2031",
+     "amount": "USD 217.2 million total (IFAD loan USD 100 million)",
+     "source": "https://www.ifad.org/documents/48415603/51629344/IND_2000003933_SUPERVISION_REPORT_AUG_2026_0010-647122228-4564.pdf/3564bdec-bcc6-dcee-94bc-ad065c30abf1?t=1788165106968"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "SOS Children's Villages of India (Jammu and Srinagar villages)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Jammu",
+    "Srinagar"
+   ],
+   "themes": [
+    "Education",
+    "Health & Nutrition"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://jkb.bank.in/csr/index.html"
+   ],
+   "what": "Child care villages in Jammu and Srinagar supported under J&K Bank CSR (FY2024-26).",
+   "as_of": "2026-03",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "alternative child care",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "BALGRAN (Jammu)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Jammu"
+   ],
+   "themes": [
+    "Education"
+   ],
+   "hq": "Jammu",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://jkb.bank.in/csr/index.html"
+   ],
+   "what": "Children's home in Jammu listed as J&K Bank CSR beneficiary (FY2024-26).",
+   "as_of": "2026-03",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "child care institution",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Bhartiya Shiksha Samiti, J&K",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir",
+    "Ladakh"
+   ],
+   "districts": [
+    "Kathua",
+    "Jammu",
+    "Leh Ladakh"
+   ],
+   "themes": [
+    "Education"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://jkb.bank.in/csr/index.html"
+   ],
+   "what": "School network supported by J&K Bank CSR in Kathua, Leh and Jammu (FY2024-26).",
+   "as_of": "2026-03",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "school education",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Live for Others - Being Helpful Foundation (LFO-BHF)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Udhampur"
+   ],
+   "themes": [
+    "Health & Nutrition",
+    "Women & Gender"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://5dariyanews.com/news/432039-Menstrual-Hygiene-Awareness-at-Udhampur-under-CSR-initiative-of-J-K-Bank-by-LFO-BHF-NGO"
+   ],
+   "what": "Ran J&K Bank-funded Mission R-SAP menstrual hygiene drive in 20 districts; Udhampur: 33,500 napkins, 9 lectures, about 3,700 reached.",
+   "as_of": "2024-03",
+   "status": "unclear",
+   "last_evidence_year": 2024,
+   "sector": "menstrual hygiene awareness",
+   "programmes": [
+    {
+     "name": "Mission R-SAP (Remove Shyness Apply Pads), Udhampur incl. Cheeri and Tikri",
+     "districts": [
+      "Udhampur"
+     ],
+     "themes": [
+      "Health & Nutrition",
+      "Women & Gender"
+     ],
+     "partners": [
+      "J&K Bank CSR"
+     ],
+     "years": "2023-2024",
+     "amount": "NF",
+     "source": "https://5dariyanews.com/news/432039-Menstrual-Hygiene-Awareness-at-Udhampur-under-CSR-initiative-of-J-K-Bank-by-LFO-BHF-NGO"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "All J&K Thakur Sabha",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Udhampur",
+    "Reasi",
+    "Kathua"
+   ],
+   "themes": [
+    "Health & Nutrition"
+   ],
+   "hq": "Ward 10, Udhampur (Ramnagar)",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2018",
+   "confidence": "med",
+   "sources": [
+    "https://thecsruniverse.com/organisation/all-jk-thakur-sabha"
+   ],
+   "what": "Ramnagar/Udhampur community society; listed medical and fire-relief aid to families in Udhampur, Reasi and Kathua.",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "community welfare, patient support",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Care Educational Trust",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Jammu",
+    "Poonch",
+    "Rajouri",
+    "Pulwama",
+    "Udhampur"
+   ],
+   "themes": [
+    "Skills & Enterprise",
+    "Education",
+    "Women & Gender"
+   ],
+   "hq": "Dogra Hall, Jammu",
+   "website": "http://www.careedu.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2009",
+   "confidence": "med",
+   "sources": [
+    "https://thecsruniverse.com/organisation/care-educational-trust"
+   ],
+   "what": "Jammu trust running tailoring, computer and mobile-repair training (listed operational in Udhampur, Poonch, Rajouri, Pulwama).",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "vocational training",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Seva Foundation (Jammu)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Poonch",
+    "Rajouri",
+    "Kathua",
+    "Ramban",
+    "Udhampur",
+    "Reasi",
+    "Jammu",
+    "Samba"
+   ],
+   "themes": [
+    "Water & Springs",
+    "Health & Nutrition"
+   ],
+   "hq": "Barnai, Jammu",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2021",
+   "confidence": "low",
+   "sources": [
+    "https://thecsruniverse.com/organisation/seva-foundation"
+   ],
+   "what": "Jammu trust; listed COVID mask distribution and cleaning of ponds in Jammu.",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "community welfare, pond cleaning",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "VOICE (Jammu)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir",
+    "Ladakh"
+   ],
+   "districts": [
+    "Ganderbal",
+    "Bandipora",
+    "Kupwara",
+    "Baramulla",
+    "Poonch",
+    "Kulgam",
+    "Shopian",
+    "Budgam",
+    "Srinagar",
+    "Pulwama",
+    "Anantnag",
+    "Udhampur",
+    "Ramban",
+    "Reasi",
+    "Jammu",
+    "Samba",
+    "Rajouri",
+    "Kathua",
+    "Doda",
+    "Kishtwar",
+    "Kargil",
+    "Leh Ladakh"
+   ],
+   "themes": [
+    "Women & Gender",
+    "Skills & Enterprise",
+    "Health & Nutrition"
+   ],
+   "hq": "Jammu",
+   "website": "http://www.voicengo.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "Y (as listed on CSR Universe)",
+   "founded": "1999",
+   "confidence": "low",
+   "sources": [
+    "https://thecsruniverse.com/organisation/voice"
+   ],
+   "what": "Jammu society running awareness camps, SHG formation, legal literacy and skill training for youth, women, children.",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "awareness, SHGs, skills",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Nari Shakti Jagriti Manch",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Kathua"
+   ],
+   "themes": [
+    "Women & Gender",
+    "Skills & Enterprise"
+   ],
+   "hq": "Gurudwara Market, Kathua",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2017",
+   "confidence": "med",
+   "sources": [
+    "https://thecsruniverse.com/organisation/nari-shakti-jagriti-manch"
+   ],
+   "what": "Kathua trust on women's skill upgradation and sanitation; supplied about 1 lakh masks to Kathua administration (COVID).",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": 2020,
+   "sector": "women's empowerment, skills",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Unique Educational Trust",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Jammu",
+    "Kathua"
+   ],
+   "themes": [
+    "Education"
+   ],
+   "hq": "Parwah, Jammu",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2010",
+   "confidence": "med",
+   "sources": [
+    "https://thecsruniverse.com/organisation/unique-educational-trust"
+   ],
+   "what": "Trust running a school up to secondary level, village Parwah, Jammu.",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "school education",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Samiksha (Jammu)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Jammu"
+   ],
+   "themes": [
+    "Forests & Commons",
+    "Women & Gender",
+    "Skills & Enterprise"
+   ],
+   "hq": "Rehari, Jammu",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2018",
+   "confidence": "low",
+   "sources": [
+    "https://thecsruniverse.com/organisation/samiksha"
+   ],
+   "what": "Jammu society listing environment, agriculture, women and skill development focus.",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "environment, women, skills",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Tribal Research and Cultural Foundation (TRCF)",
+   "kind": "research",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Poonch",
+    "Rajouri",
+    "Jammu",
+    "Kupwara",
+    "Baramulla"
+   ],
+   "themes": [
+    "Governance & Rights",
+    "Tourism & Culture"
+   ],
+   "hq": "Poonch (constitution); 58/5A Trikuta Nagar, Jammu",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2000",
+   "confidence": "med",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tribal_Research_and_Cultural_Foundation",
+    "https://thecsruniverse.com/organisation/tribal-research-and-cultural-foundation",
+    "https://www.dailyexcelsior.com/?p=413169"
+   ],
+   "what": "Gujjar-Bakerwal research and advocacy body (HQ Poonch per constitution, office Jammu); surveyed nomad households in Poonch, Rajouri, Baramulla, Kupwara.",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "Gujjar-Bakerwal tribal research, Gojri language, advocacy",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Sharon Mission (Udhampur)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Udhampur"
+   ],
+   "themes": [
+    "Education",
+    "Skills & Enterprise"
+   ],
+   "hq": "Ambedkar Colony, Udhampur",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "low",
+   "sources": [
+    "https://ngodarpan.gov.in/index.php/home/statewise_ngo/2021/1/193"
+   ],
+   "what": "Udhampur NGO listed on NGO Darpan for children, education and vocational training.",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "children, education",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Bhartiya Vocational Trainings Trust",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Udhampur"
+   ],
+   "themes": [
+    "Skills & Enterprise"
+   ],
+   "hq": "Ramnagar, Udhampur",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "low",
+   "sources": [
+    "https://ngodarpan.gov.in/index.php/home/statewise_ngo/2021/1/193"
+   ],
+   "what": "Vocational training trust at Village Blota Upperla, Tehsil Ramnagar, Udhampur (NGO Darpan listing).",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "vocational training",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Jai Vaishnu Mata Educational Trust",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Udhampur"
+   ],
+   "themes": [
+    "Education",
+    "Skills & Enterprise"
+   ],
+   "hq": "Shiv Nagar, Udhampur",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "low",
+   "sources": [
+    "https://ngodarpan.gov.in/index.php/home/statewise_ngo/2021/1/193"
+   ],
+   "what": "Udhampur trust listed on NGO Darpan for education, health, labour and MSME.",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "education",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "National Students Welfare Association (NSWA)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Doda",
+    "Jammu"
+   ],
+   "themes": [
+    "Education",
+    "Health & Nutrition"
+   ],
+   "hq": "Bhalessa, Doda; office Channi Himmat, Jammu",
+   "website": "https://jammukashmirnswa.wordpress.com",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2003",
+   "confidence": "med",
+   "sources": [
+    "https://thecsruniverse.com/organisation/national-students-welfare-association-nswa"
+   ],
+   "what": "Society (regd office Soti, Bhalessa, Doda) running education, health and sports awareness in Bhalessa.",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "youth education and awareness",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Youth Action Committee, Bhaderwah",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Doda"
+   ],
+   "themes": [
+    "Health & Nutrition",
+    "Tourism & Culture"
+   ],
+   "hq": "Bhaderwah, Doda",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2017",
+   "confidence": "med",
+   "sources": [
+    "https://thecsruniverse.com/organisation/youth-action-committee"
+   ],
+   "what": "Bhaderwah youth body; listed conversion of old hospital to mother-child centre (2015), toilets with ULB, health and blood camps.",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "youth civic action, health camps",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Global Peace Foundation (Kishtwar)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Kishtwar",
+    "Ganderbal",
+    "Bandipora",
+    "Kupwara",
+    "Baramulla",
+    "Poonch",
+    "Kulgam",
+    "Shopian",
+    "Budgam",
+    "Srinagar",
+    "Pulwama",
+    "Anantnag",
+    "Udhampur",
+    "Ramban",
+    "Reasi",
+    "Jammu",
+    "Samba",
+    "Rajouri",
+    "Kathua",
+    "Doda"
+   ],
+   "themes": [
+    "Disaster Risk & Glaciers",
+    "Forests & Commons"
+   ],
+   "hq": "Kishtwar",
+   "website": "https://globalpeacefoundationn.com/",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2018",
+   "confidence": "low",
+   "sources": [
+    "https://thecsruniverse.com/organisation/global-peace-foundation"
+   ],
+   "what": "Kishtwar society; listed relief for 2018 Kishtwar accident victims and stranded highway passengers, 500 tree plantation.",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "relief, plantation",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Family Planning Association of India (FPA India)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Doda"
+   ],
+   "themes": [
+    "Health & Nutrition"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "low",
+   "sources": [
+    "https://give.do/discover/project-district/Doda/"
+   ],
+   "what": "Listed by give.do as having project work in Doda.",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "sexual and reproductive health",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Learning Links Foundation",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Rajouri"
+   ],
+   "themes": [
+    "Education"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "low",
+   "sources": [
+    "https://give.do/discover/project-district/Rajouri/"
+   ],
+   "what": "Listed by give.do as having project work in Rajouri.",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "education, teacher development",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Leher",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Rajouri"
+   ],
+   "themes": [
+    "Governance & Rights"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "low",
+   "sources": [
+    "https://give.do/discover/project-district/Rajouri/"
+   ],
+   "what": "Child-protection NGO listed by give.do as having project work in Rajouri.",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "child protection",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Devi Sansthan (Dignity Education Vision International)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Rajouri",
+    "Reasi"
+   ],
+   "themes": [
+    "Education"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "low",
+   "sources": [
+    "https://give.do/discover/project-district/Rajouri/",
+    "https://give.do/discover/project-district/Reasi/"
+   ],
+   "what": "Listed by give.do as having project work in Rajouri and Reasi.",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "education",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Avaam Progressive Mission",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Rajouri",
+    "Reasi",
+    "Kathua"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "low",
+   "sources": [
+    "https://give.do/discover/project-district/Rajouri/",
+    "https://give.do/discover/project-district/Reasi/",
+    "https://give.do/discover/project-district/Kathua/"
+   ],
+   "what": "Listed by give.do as having project work in Rajouri, Reasi and Kathua.",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "NF",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Sopori Academy of Music and Performing Arts (SaMaPa)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir",
+    "Ladakh"
+   ],
+   "districts": [
+    "Ganderbal",
+    "Bandipora",
+    "Kupwara",
+    "Baramulla",
+    "Poonch",
+    "Kulgam",
+    "Shopian",
+    "Budgam",
+    "Srinagar",
+    "Pulwama",
+    "Anantnag",
+    "Udhampur",
+    "Ramban",
+    "Reasi",
+    "Jammu",
+    "Samba",
+    "Rajouri",
+    "Kathua",
+    "Doda",
+    "Kishtwar",
+    "Kargil",
+    "Leh Ladakh"
+   ],
+   "themes": [
+    "Tourism & Culture"
+   ],
+   "hq": "New Delhi",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "Y (as listed on CSR Universe)",
+   "founded": "2005",
+   "confidence": "low",
+   "sources": [
+    "https://thecsruniverse.com/organisation/sopori-academy-of-music-and-performing-arts"
+   ],
+   "what": "Delhi trust founded 2005 with J&K focus; music and cultural programmes across J&K and Ladakh (self-reported).",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "music, cultural heritage",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Smile Welfare Society",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir",
+    "Ladakh"
+   ],
+   "districts": [
+    "Srinagar"
+   ],
+   "themes": [
+    "Women & Gender",
+    "Governance & Rights"
+   ],
+   "hq": "Bemina, Srinagar",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2012",
+   "confidence": "low",
+   "sources": [
+    "https://thecsruniverse.com/organisation/smile-welfare-society"
+   ],
+   "what": "Srinagar society on women's development and child labour; lists operations across J&K and Ladakh.",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "women, child labour",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Integrated Social Development Society (Bandipora)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Bandipora"
+   ],
+   "themes": [
+    "Skills & Enterprise",
+    "Health & Nutrition",
+    "Forests & Commons"
+   ],
+   "hq": "Pepchan, Bandipora",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2009",
+   "confidence": "med",
+   "sources": [
+    "https://thecsruniverse.com/organisation/integrated-social-development-society"
+   ],
+   "what": "Pepchan, Bandipora society listing handicrafts, health and environment work.",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "handicrafts, health, environment",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Saath (Ganderbal)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Ganderbal"
+   ],
+   "themes": [
+    "Tourism & Culture"
+   ],
+   "hq": "Repora, Ganderbal",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2019",
+   "confidence": "low",
+   "sources": [
+    "https://thecsruniverse.com/organisation/saath"
+   ],
+   "what": "Repora, Ganderbal society registered 2019 with art and culture focus.",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "art and culture",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Ensemble Kashmir Theatre Akademi (EKTA)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Srinagar"
+   ],
+   "themes": [
+    "Tourism & Culture",
+    "Education"
+   ],
+   "hq": "Baghaat-Barzulla, Srinagar",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2010",
+   "confidence": "med",
+   "sources": [
+    "https://thecsruniverse.com/organisation/ensemble-kashmir-theatre-akademi-ekta"
+   ],
+   "what": "Srinagar theatre society; Urdu, Hindi and Kashmiri productions and theatre training.",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "theatre, performing arts",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Cultural Educational & Environmental Organisation (CEEO) India",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Srinagar"
+   ],
+   "themes": [
+    "Education",
+    "Forests & Commons"
+   ],
+   "hq": "Srinagar",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "Registered (CSR-1 badge on give.do; number NF)",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "low",
+   "sources": [
+    "https://give.do/discover/project-district/Udhampur/",
+    "https://give.do/discover/project-district/Poonch/"
+   ],
+   "what": "Srinagar NGO on give.do (CSR-1 badge shown, FY19-20 data).",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "grassroots education, environment",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Kashmir Box Online Pvt Ltd",
+   "kind": "se",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Budgam",
+    "Srinagar"
+   ],
+   "themes": [
+    "Skills & Enterprise",
+    "Tourism & Culture"
+   ],
+   "hq": "Sanat Nagar, Budgam / Srinagar",
+   "website": "https://www.kashmirbox.com",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "U51900JK2012PTC003665",
+   "cin_src": "https://www.kashmirbox.com/pages/about-us",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2012",
+   "confidence": "high",
+   "sources": [
+    "https://www.kashmirbox.com/pages/about-us"
+   ],
+   "what": "Online marketplace for Kashmiri crafts working with over 5,000 artisans; founded by Moheet Mehraj and Ishfaq Mir.",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "craft e-commerce, artisan livelihoods",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Pampore Saffron Farmers Producer Company Ltd",
+   "kind": "fpo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Pulwama"
+   ],
+   "themes": [
+    "Agriculture & Horticulture"
+   ],
+   "hq": "Lethpora, Pulwama",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2021",
+   "confidence": "med",
+   "sources": [
+    "https://thekashmirimages.com/2021/12/10/farooq-khan-inaugurates-pampore-saffron-farmers-producer-company-ltd-at-lethpora"
+   ],
+   "what": "Saffron FPO at Lethpora, Pulwama, inaugurated Dec 2021 under NABARD-implemented FPO scheme.",
+   "as_of": "2021-12",
+   "status": "unclear",
+   "last_evidence_year": 2021,
+   "sector": "saffron producer company",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Shopian Apple Farmers Cooperative Ltd (SAFCL)",
+   "kind": "fpo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Shopian"
+   ],
+   "themes": [
+    "Agriculture & Horticulture"
+   ],
+   "hq": "Kellar, Shopian",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://risingkashmir.com/skuast-k-kvk-shopian-team-interact-with-kellar-apple-growers"
+   ],
+   "what": "Apple FPO of Kellar block growers promoted by KVK Shopian (SKUAST-K).",
+   "as_of": "2022-11",
+   "status": "unclear",
+   "last_evidence_year": 2022,
+   "sector": "apple producer cooperative",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Good Fruit Farmer Producer Company",
+   "kind": "fpo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Shopian"
+   ],
+   "themes": [
+    "Agriculture & Horticulture"
+   ],
+   "hq": "Shopian",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2021",
+   "confidence": "low",
+   "sources": [
+    "https://www.nafed-india.com/sites/default/files/docs/GOOD%20FRUIT%20FARMER%20PRODUCER%20COMPANY.docx"
+   ],
+   "what": "Shopian FPC registered Sept 2021 with 200 members (3 women), per NAFED profile.",
+   "as_of": "2021-09",
+   "status": "unclear",
+   "last_evidence_year": 2021,
+   "sector": "fruit producer company",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "All Women Dairy FPO, Wahibugh Newa",
+   "kind": "fpo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Pulwama"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Women & Gender"
+   ],
+   "hq": "Wahibugh Newa, Pulwama",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://risingkashmir.com/with-nrlm-pulwama-women-touch-new-heights-set-up-fpos-to-fight-exploitive-trade-practices"
+   ],
+   "what": "About 300-member women's dairy FPO formed by NRLM SHG members in Pulwama.",
+   "as_of": "2022-10",
+   "status": "unclear",
+   "last_evidence_year": 2022,
+   "sector": "women's dairy collective",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "All Women Agriculture and Horticulture FPO, Gangoo-Mitrigam",
+   "kind": "fpo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Pulwama"
+   ],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Women & Gender"
+   ],
+   "hq": "Gangoo-Mitrigam, Pulwama",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://risingkashmir.com/with-nrlm-pulwama-women-touch-new-heights-set-up-fpos-to-fight-exploitive-trade-practices"
+   ],
+   "what": "125-member women's agri-horti FPO formed by NRLM SHG members in Pulwama.",
+   "as_of": "2022-10",
+   "status": "unclear",
+   "last_evidence_year": 2022,
+   "sector": "women's agri-horti collective",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Athwaas",
+   "kind": "network",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [],
+   "themes": [
+    "Women & Gender",
+    "Governance & Rights"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2001",
+   "confidence": "low",
+   "sources": [
+    "https://www.peacewomen.org/node/72218",
+    "https://wiscomp.org/peaceprints/PPJ-Vol9-2023/PPJ-Vol9-Article9-2023-Ashima-Kaul.pdf",
+    "https://www.peacedirect.org/?p=1549"
+   ],
+   "what": "Kashmiri women's peacebuilding initiative begun 2001 by WISCOMP; set up local samanbal dialogue spaces.",
+   "as_of": "2023",
+   "status": "unclear",
+   "last_evidence_year": 2023,
+   "sector": "women's peacebuilding",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Imam Khomeini Memorial Trust, Kargil (IKMT)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Ladakh"
+   ],
+   "districts": [
+    "Kargil"
+   ],
+   "themes": [
+    "Education",
+    "Women & Gender"
+   ],
+   "hq": "Kargil",
+   "website": "https://www.ikmtkargil.org.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1989",
+   "confidence": "med",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Imam_Khomeini_Memorial_Trust,_Kargil",
+    "https://www.ikmtkargil.org.in/?p=513",
+    "https://www.dailyexcelsior.com/?p=2156585"
+   ],
+   "what": "Kargil socio-religious trust founded 1989; runs women's wing (Zainabia) and youth volunteer wing (Baseej-e-Imam).",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "socio-religious welfare, education, youth volunteering",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Zainabia Women Welfare Society, Kargil",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Ladakh"
+   ],
+   "districts": [
+    "Kargil"
+   ],
+   "themes": [
+    "Women & Gender"
+   ],
+   "hq": "Kargil",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.ikmtkargil.org.in/?p=517",
+    "https://voiceofladakh.in/tag/government-higher-secondary-school-barsoo/"
+   ],
+   "what": "Women's wing of IKMT Kargil; youth-girls wing Baseej-e-Zainabia (2012) runs adolescent and awareness programmes.",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "women's welfare",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Humas Upliftment Organization",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Ladakh"
+   ],
+   "districts": [
+    "Kargil"
+   ],
+   "themes": [
+    "Education",
+    "Skills & Enterprise"
+   ],
+   "hq": "Thasgam, Drass, Kargil",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2016",
+   "confidence": "high",
+   "sources": [
+    "https://information.ladakh.gov.in/uploads/magazines/Kargil%20Samzod%20November%20December%202024.pdf"
+   ],
+   "what": "Drass NGO (est. 2016): quiz competitions, scholarships, school libraries, mushroom training in five Kargil villages.",
+   "as_of": "2024-12",
+   "status": "unclear",
+   "last_evidence_year": 2024,
+   "sector": "education support, career guidance",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Mutahhary Educational Society Kargil",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Ladakh"
+   ],
+   "districts": [
+    "Kargil"
+   ],
+   "themes": [
+    "Education"
+   ],
+   "hq": "Main Bazaar, Kargil",
+   "website": "https://www.meskargil.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "Y (as listed on CSR Universe)",
+   "founded": "1997",
+   "confidence": "med",
+   "sources": [
+    "https://thecsruniverse.com/organisation/mutahhary-educational-society-kargil"
+   ],
+   "what": "Runs 14 school branches from Drass to Chiktan, about 3,000 students (2018); first local public school 1984.",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": 2018,
+   "sector": "school education",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Ladakh Yateem Trust",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Ladakh"
+   ],
+   "districts": [
+    "Kargil"
+   ],
+   "themes": [
+    "Education"
+   ],
+   "hq": "Thang Lankerchay, Sankoo, Kargil",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2013",
+   "confidence": "high",
+   "sources": [
+    "https://thecsruniverse.com/organisation/ladakh-yateem-trust",
+    "https://information.ladakh.gov.in/uploads/magazines/Kargil%20Samzod%20November%20December%202024.pdf"
+   ],
+   "what": "Runs a boys' child care institution at Lankarchay, Sankoo, Kargil.",
+   "as_of": "2024-12",
+   "status": "unclear",
+   "last_evidence_year": 2024,
+   "sector": "orphan care, education",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Az Zehra orphanage home, Kargil",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Ladakh"
+   ],
+   "districts": [
+    "Kargil"
+   ],
+   "themes": [
+    "Education",
+    "Women & Gender"
+   ],
+   "hq": "Kargil",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://information.ladakh.gov.in/uploads/magazines/Kargil%20Samzod%20November%20December%202024.pdf"
+   ],
+   "what": "Private NGO-run home, the only shelter for girl children in Kargil (DCPU Kargil, 2024).",
+   "as_of": "2024-12",
+   "status": "unclear",
+   "last_evidence_year": 2024,
+   "sector": "child care institution (girls)",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Jawadiya Project Care, Kargil",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Ladakh"
+   ],
+   "districts": [
+    "Kargil"
+   ],
+   "themes": [
+    "Education"
+   ],
+   "hq": "Kargil",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://information.ladakh.gov.in/uploads/magazines/Kargil%20Samzod%20November%20December%202024.pdf"
+   ],
+   "what": "Child care institution for boys in Kargil (DCPU Kargil, 2024).",
+   "as_of": "2024-12",
+   "status": "unclear",
+   "last_evidence_year": 2024,
+   "sector": "child care institution",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "SECPAD, Zanskar",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Ladakh"
+   ],
+   "districts": [
+    "Kargil"
+   ],
+   "themes": [
+    "Education"
+   ],
+   "hq": "Zanskar, Kargil",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://information.ladakh.gov.in/uploads/magazines/Kargil%20Samzod%20November%20December%202024.pdf"
+   ],
+   "what": "Child care institution for boys in Zanskar (DCPU Kargil, 2024).",
+   "as_of": "2024-12",
+   "status": "unclear",
+   "last_evidence_year": 2024,
+   "sector": "child care institution",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Ladakh Tribal Foundation",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Ladakh"
+   ],
+   "districts": [
+    "Kargil",
+    "Leh Ladakh"
+   ],
+   "themes": [
+    "Education",
+    "Health & Nutrition",
+    "Women & Gender"
+   ],
+   "hq": "Kurbathang, Kargil",
+   "website": "http://www.ladakhtribalfoundation.com/",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2016",
+   "confidence": "low",
+   "sources": [
+    "https://thecsruniverse.com/organisation/ladakh-tribal-foundation",
+    "https://www.oneindia.com/ngos-in-kargil-301.html"
+   ],
+   "what": "Kargil society (est. 2016) listing education, health, women's and tribal affairs work.",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "tribal welfare",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Sir Iqbal Educational Society Kargil",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Ladakh"
+   ],
+   "districts": [
+    "Kargil"
+   ],
+   "themes": [
+    "Education",
+    "Governance & Rights"
+   ],
+   "hq": "Baroo, Kargil",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2013",
+   "confidence": "low",
+   "sources": [
+    "https://thecsruniverse.com/organisation/sir-iqbal-educational-society-kargil"
+   ],
+   "what": "Society near Baroo, Kargil (est. 2013) listing education, human rights and rural development.",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "education",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Culture Preservation Society Kukshow",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Ladakh"
+   ],
+   "districts": [
+    "Kargil"
+   ],
+   "themes": [
+    "Tourism & Culture"
+   ],
+   "hq": "Kukshow, Kargil",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1990",
+   "confidence": "low",
+   "sources": [
+    "https://thecsruniverse.com/organisation/culture-preservation-society-kukshow-kargil"
+   ],
+   "what": "Village culture society at Kukshow, Kargil, registered 1990.",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "cultural heritage",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Chamba Choskore Padmaling Association",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Ladakh"
+   ],
+   "districts": [
+    "Kargil"
+   ],
+   "themes": [
+    "Tourism & Culture",
+    "Education"
+   ],
+   "hq": "Chamba, Mulbek, Kargil",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2005",
+   "confidence": "low",
+   "sources": [
+    "https://thecsruniverse.com/organisation/chamba-choskore-padmaling-association"
+   ],
+   "what": "Mulbek (Kargil) society running Buddhist teaching seminars and social reform awareness.",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "community, culture",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Digital Computer Centre Kargil",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Ladakh"
+   ],
+   "districts": [
+    "Kargil"
+   ],
+   "themes": [
+    "Education",
+    "Skills & Enterprise"
+   ],
+   "hq": "Main Bazar, Kargil",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2006",
+   "confidence": "low",
+   "sources": [
+    "https://thecsruniverse.com/organisation/digital-computer-centre-karegil"
+   ],
+   "what": "Kargil society (est. 2006) providing computer education and internet access.",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "ICT education",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "People's Action Group for Inclusion and Rights (PAGIR)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Ladakh"
+   ],
+   "districts": [
+    "Leh Ladakh",
+    "Kargil"
+   ],
+   "themes": [
+    "Governance & Rights",
+    "Waste & Circularity",
+    "Skills & Enterprise"
+   ],
+   "hq": "Leh",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2007",
+   "confidence": "high",
+   "sources": [
+    "https://www.etvbharat.com/en/!offbeat/leh-ladakhs-tsewang-dorjey-walks-the-talk-fights-for-an-inclusive-society-despite-locomotor-disability-enn25042300941",
+    "https://reachladakh.com/news/social-news/ability-mela-2025-in-leh-highlights-inclusive-empowerment-and-support-for-persons-with-disabilities",
+    "https://reachladakh.com/news/social-news/disability-rights-protest-ends-as-administration-promises-action",
+    "https://information.ladakh.gov.in/uploads/magazines/Kargil%20Samzod%20November%20December%202024.pdf"
+   ],
+   "what": "Leh disability-rights group (2007), 3,000+ members in Leh and Kargil; recycled-waste products, cafe, Ability Mela 2025, advocacy.",
+   "as_of": "2025-12",
+   "status": "active",
+   "last_evidence_year": 2025,
+   "sector": "disability rights, inclusive livelihoods, paper recycling",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Looms of Ladakh (women's SHG cooperative)",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Ladakh"
+   ],
+   "districts": [
+    "Leh Ladakh",
+    "Kargil"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Women & Gender",
+    "Skills & Enterprise"
+   ],
+   "hq": "Leh",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2017",
+   "confidence": "high",
+   "sources": [
+    "https://www.downtoearth.org.in/governance/women-s-day-2024-ladakh-s-looms-of-life-94837"
+   ],
+   "what": "Pashmina weaving cooperative of 427 women from SHGs in 16 villages of Leh and Kargil (from Changthang, 2017); Rs 42 lakh sales in 10 months FY24.",
+   "as_of": "2024-03",
+   "status": "unclear",
+   "last_evidence_year": 2024,
+   "sector": "pashmina handloom cooperative",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Ladakhi Women's Travel Company (LWTC)",
+   "kind": "se",
+   "group": "broader",
+   "states": [
+    "Ladakh"
+   ],
+   "districts": [
+    "Leh Ladakh"
+   ],
+   "themes": [
+    "Tourism & Culture",
+    "Women & Gender"
+   ],
+   "hq": "Zangsti, Leh",
+   "website": "https://ladakhiwomenstravel.com",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "high",
+   "sources": [
+    "https://ladakhiwomenstravel.com/"
+   ],
+   "what": "First female owned and operated travel company in Ladakh; women guides and village homestays.",
+   "as_of": "2025-03",
+   "status": "active",
+   "last_evidence_year": 2025,
+   "sector": "women-led community tourism",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Ladakh Nuns Association (LNA)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Ladakh"
+   ],
+   "districts": [],
+   "themes": [
+    "Education",
+    "Women & Gender"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1996",
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ladakh_Nuns_Association"
+   ],
+   "what": "Association of Buddhist nuns founded 1996 by Dr Tsering Palmo; education for nuns; registered 1997.",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "nuns' education and welfare",
+   "programmes": [],
+   "grantees": []
+  }
+ ],
+ "notes": "Pass 2 for J&K and Ladakh, adding records not in actors_jk_ladakh.json. Darpan unique IDs: ngodarpan.gov.in is JS-rendered and could not be read, and give.do profile pages did not render, so nearly all darpan_id values are NF. CSR Universe profiles (thecsruniverse.com/organisation/*) mirror NGO Darpan self-reported data (type, year, operational cities); their operational-city lists are often templated across all districts, so where an org lists all 20 districts I kept only its HQ district unless another source names more (VOICE, Sopori Academy and Global Peace Foundation keep the self-reported list; treat as low confidence). give.do district pages flag many national NGOs in every J&K district; only orgs on small district lists (Rajouri 6, Doda) were kept, at low confidence. Status 'unclear' with as_of NF means no dated evidence of activity was found; these are registered local CSOs, not confirmed active. Gaps: no district-wise JKRLM SHG figures found; Mission Youth site down (500); JKEDI site 403; Kishtwar, Ramban and Reasi still have few local-HQ actors; Udhampur now has 9 records (mostly low/med confidence) plus J&K Bank and JKCIP programmes. Not repeated (already in file 1): SECMOL, HIAL, LEDeG, LEHO, LAMO, Women's Alliance of Ladakh, SLC-IT, Help Foundation, Chinar, J&K Yateem Trust. Athwaas evidence is 2023 at latest. Religious bodies (temple/gonpa sabhas) were skipped.",
+ "sources": [
+  "https://5dariyanews.com/news/432039-Menstrual-Hygiene-Awareness-at-Udhampur-under-CSR-initiative-of-J-K-Bank-by-LFO-BHF-NGO",
+  "https://en.wikipedia.org/wiki/Imam_Khomeini_Memorial_Trust,_Kargil",
+  "https://en.wikipedia.org/wiki/Ladakh_Nuns_Association",
+  "https://en.wikipedia.org/wiki/Tribal_Research_and_Cultural_Foundation",
+  "https://give.do/discover/project-district/Doda/",
+  "https://give.do/discover/project-district/Kathua/",
+  "https://give.do/discover/project-district/Poonch/",
+  "https://give.do/discover/project-district/Rajouri/",
+  "https://give.do/discover/project-district/Reasi/",
+  "https://give.do/discover/project-district/Udhampur/",
+  "https://iiim.res.in/LF2026/",
+  "https://information.ladakh.gov.in/uploads/magazines/Kargil%20Samzod%20November%20December%202024.pdf",
+  "https://jkb.bank.in/csr/index.html",
+  "https://jkbank.com/sites/default/files/2025-08/BRSR_final.pdf",
+  "https://kashmirlife.net/jk-sets-target-of-3-64-lakh-lakhpati-didis-by-2029-rdd-pushes-mission-mode-convergence-443289/",
+  "https://kashmirlife.net/over-96000-shgs-formed-under-umeed-8-10-lakh-rural-households-covered-in-jammu-kashmir-439760/",
+  "https://kashmirlife.net/umeed-mobilises-over-8-10-lakh-women-into-96000-shgs-across-jammu-kashmir-436110/",
+  "https://ladakh.gov.in/?p=42065",
+  "https://ladakh.gov.in/?p=45329",
+  "https://ladakh.gov.in/?p=46731",
+  "https://ladakh.gov.in/?p=47216",
+  "https://ladakhiwomenstravel.com/",
+  "https://m.greaterkashmir.com/article/entrepreneurship-programme-under-tejaswini-scheme-concludes-at-jkedi-jammu/399286",
+  "https://m.greaterkashmir.com/article/jkedi-conducts-startup-idea-boot-camps-in-rajouri-ganderbal-poonch/428732",
+  "https://m.greaterkashmir.com/article/jkedi-starts-2-day-mentorship-program-under-jk-startup-idea-challenge/449506",
+  "https://m.greaterkashmir.com/article/jkedi-trains-224-youth-through-21-capacity-building-programmes-under-mission-yuva/467729",
+  "https://ngodarpan.gov.in/index.php/home/statewise_ngo/2021/1/193",
+  "https://reachladakh.com/news/social-news/ability-mela-2025-in-leh-highlights-inclusive-empowerment-and-support-for-persons-with-disabilities",
+  "https://reachladakh.com/news/social-news/disability-rights-protest-ends-as-administration-promises-action",
+  "https://risingkashmir.com/empowering-youth-for-socio-economic-transformation-mission-youth-in-jammu-and-kashmir",
+  "https://risingkashmir.com/jkedi-training-programs-empowering-young-female-entrepreneurs-sponsored-under-the-tejaswani-scheme",
+  "https://risingkashmir.com/skuast-k-kvk-shopian-team-interact-with-kellar-apple-growers",
+  "https://risingkashmir.com/with-nrlm-pulwama-women-touch-new-heights-set-up-fpos-to-fight-exploitive-trade-practices",
+  "https://thecsruniverse.com/organisation/all-jk-thakur-sabha",
+  "https://thecsruniverse.com/organisation/care-educational-trust",
+  "https://thecsruniverse.com/organisation/chamba-choskore-padmaling-association",
+  "https://thecsruniverse.com/organisation/culture-preservation-society-kukshow-kargil",
+  "https://thecsruniverse.com/organisation/digital-computer-centre-karegil",
+  "https://thecsruniverse.com/organisation/ensemble-kashmir-theatre-akademi-ekta",
+  "https://thecsruniverse.com/organisation/global-peace-foundation",
+  "https://thecsruniverse.com/organisation/integrated-social-development-society",
+  "https://thecsruniverse.com/organisation/ladakh-tribal-foundation",
+  "https://thecsruniverse.com/organisation/ladakh-yateem-trust",
+  "https://thecsruniverse.com/organisation/mutahhary-educational-society-kargil",
+  "https://thecsruniverse.com/organisation/nari-shakti-jagriti-manch",
+  "https://thecsruniverse.com/organisation/national-students-welfare-association-nswa",
+  "https://thecsruniverse.com/organisation/saath",
+  "https://thecsruniverse.com/organisation/samiksha",
+  "https://thecsruniverse.com/organisation/seva-foundation",
+  "https://thecsruniverse.com/organisation/sir-iqbal-educational-society-kargil",
+  "https://thecsruniverse.com/organisation/smile-welfare-society",
+  "https://thecsruniverse.com/organisation/sopori-academy-of-music-and-performing-arts",
+  "https://thecsruniverse.com/organisation/tribal-research-and-cultural-foundation",
+  "https://thecsruniverse.com/organisation/unique-educational-trust",
+  "https://thecsruniverse.com/organisation/voice",
+  "https://thecsruniverse.com/organisation/youth-action-committee",
+  "https://thekashmirimages.com/2021/12/10/farooq-khan-inaugurates-pampore-saffron-farmers-producer-company-ltd-at-lethpora",
+  "https://voiceofladakh.in/tag/government-higher-secondary-school-barsoo/",
+  "https://wiscomp.org/peaceprints/PPJ-Vol9-2023/PPJ-Vol9-Article9-2023-Ashima-Kaul.pdf",
+  "https://www.dailyexcelsior.com/?p=2156585",
+  "https://www.dailyexcelsior.com/?p=413169",
+  "https://www.downtoearth.org.in/climate-change/lavender-helps-jammu-and-kashmir-farmers-adapt-to-a-warmer-drier-climate",
+  "https://www.downtoearth.org.in/governance/women-s-day-2024-ladakh-s-looms-of-life-94837",
+  "https://www.etvbharat.com/en/!offbeat/leh-ladakhs-tsewang-dorjey-walks-the-talk-fights-for-an-inclusive-society-despite-locomotor-disability-enn25042300941",
+  "https://www.greaterkashmir.com/business/mission-youth-remodels-jk-youth-into-ambassadors-of-socio-economic-growth/",
+  "https://www.ifad.org/documents/48415603/51629344/IND_2000003933_SUPERVISION_REPORT_AUG_2026_0010-647122228-4564.pdf/3564bdec-bcc6-dcee-94bc-ad065c30abf1?t=1788165106968",
+  "https://www.ikmtkargil.org.in/?p=513",
+  "https://www.ikmtkargil.org.in/?p=517",
+  "https://www.jkb.bank.in/sites/default/files/2025-10/Annual%20Report%202024-25%20Delux.pdf",
+  "https://www.kashmirbox.com/pages/about-us",
+  "https://www.nafed-india.com/sites/default/files/docs/GOOD%20FRUIT%20FARMER%20PRODUCER%20COMPANY.docx",
+  "https://www.oneindia.com/ngos-in-kargil-301.html",
+  "https://www.peacedirect.org/?p=1549",
+  "https://www.peacewomen.org/node/72218",
+  "https://www.tribuneindia.com/news/j-k/bumper-lavender-harvest-boosts-jammu-and-kashmirs-purple-revolution/",
+  "https://www.tribuneindia.com/news/j-k/csir-iiim-assures-support-to-doda-admn-for-promotion-of-lavender-cultivation",
+  "https://www.tribuneindia.com/news/j-k/self-help-groups-help-udhampur-women-set-up-successful-ventures-585545",
+  "https://www.tribuneindia.com/news/j-k/umeed-scheme-helps-women-become-self-reliant-in-ramban"
+ ]
+}
