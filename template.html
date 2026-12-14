@@ -108,7 +108,8 @@ select,input[type=search]{font:inherit;font-size:12px;padding:5px 8px;border:1px
 .cols .c i{display:block;width:100%;background:var(--accent);border-radius:4px 4px 0 0;min-height:2px}
 .cols .c:hover i{background:var(--accent2)}
 table{border-collapse:collapse;width:100%;font-size:12px}
-th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:break-word}
+.ctab{table-layout:fixed}.ctab td:first-child{width:46%;color:var(--ink2)}
 th{position:sticky;top:0;background:var(--card);color:var(--ink2);cursor:pointer;white-space:nowrap;z-index:1}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .capped{max-height:560px;overflow:auto;border:1px solid var(--line);border-radius:8px}
@@ -121,7 +122,7 @@ details[open]>summary::before{content:"▾ "}
 .note{font-size:12px;color:var(--muted)}
 .arc{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
 .pill{font-size:11px;background:var(--soft);border-radius:999px;padding:1px 7px;margin:0 3px 3px 0;display:inline-block;color:var(--ink2)}
-footer{color:var(--muted);font-size:12px;padding-top:10px}
+footer{color:var(--muted);font-size:12px;padding-top:10px;overflow-wrap:anywhere}
 @media (max-width:600px){.bars .row{grid-template-columns:100px 1fr 54px}h1{font-size:20px}}
 </style>
 </head>
@@ -455,14 +456,17 @@ function renderDtab(){const cols=[['name','District'],['state','State'],['actors
  $('#hkh').innerHTML=Object.entries(H).filter(([k,x])=>x&&x.figures).map(([k,x])=>'<div class="dsec"><h4>'+esc(HT[k]||k.replace(/_/g,' '))+'</h4><ul style="margin:0;padding-left:18px;color:var(--ink2)">'+
   x.figures.map(f=>'<li>'+esc(f)+'</li>').join('')+'</ul><p class="note">'+esc(x.source)+' '+lk(x.source_url)+'</p></div>').join('');
  const C=T.countries||{};const code={Nepal:'NPL',Bhutan:'BTN',Pakistan:'PAK',China:'CHN',India:'IND'};
- const lab={hkh_area_included:'Part of the HKH',hkh_population_million:'People in the HKH (million)',hkh_pop_year:'HKH population year',national_population_2025:'National population (2025)',terrestrial_protected_pct_2025:'Land protected, % (2025)',forest_area_pct_2024:'Forest area, % (2024)'};
- const rows=Object.entries(C).filter(([k,v])=>typeof v==='object');
+ const lab={hkh_area_included:'Part of the HKH',hkh_population_million:'People in the HKH (million)',hkh_pop_year:'HKH population year',hkh_population_2017_million:'People in the HKH, 2017 (million)',gilgit_baltistan_population:'Gilgit-Baltistan population',kp_population:'Khyber Pakhtunkhwa population',tibet_xizang_population:'Tibet (Xizang) population',national_population_2025:'National population (2025)',terrestrial_protected_pct_2025:'Land protected, % (2025)',forest_area_pct_2024:'Forest area, % (2024)'};
+ const rows=Object.entries(C).filter(([k,v])=>code[k]&&typeof v==='object');
+ const tot=C.hkh_total_population_million||{};
+ const srcs=Object.values(C.sources||{}).map(x=>{const m=String(x).match(/^(.*?):\s*(https?:\S+)$/);return m?esc(m[1])+' '+lk(m[2]):esc(x);});
  const mx=Math.max(...rows.map(([k,v])=>v.hkh_population_million||0),1);
  const ta=T.transboundary_actors||[];
- $('#arcCards').innerHTML='<div class="card" style="grid-column:1/-1"><h2>People living in the HKH, by country</h2><p class="hint">Million, ICIMOD HKH Assessment (2019) Table 1.1; year differs by country.</p><div class="bars" id="hkhPop"></div></div>'+
-  rows.map(([k,v])=>'<div class="card" id="arc-'+(code[k]||k)+'"><h2>'+esc(k)+'</h2><table>'+Object.entries(v).filter(([f,x])=>x!=null&&!/source|note/.test(f)).map(([f,x])=>'<tr><td>'+esc(lab[f]||f.replace(/_/g,' ').replace(/^./,c=>c.toUpperCase()))+'</td><td>'+esc(typeof x==='number'&&!/year/.test(f)?fmt(x,2):x)+'</td></tr>').join('')+'</table>'+
+ $('#arcCards').innerHTML='<div class="card" style="grid-column:1/-1"><h2>People living in the HKH, by country</h2><p class="hint">Million, ICIMOD HKH Assessment (2019) Table 1.1; year differs by country.'+(tot['2017']?' Whole HKH: '+fmt(tot.data_years,1)+'M (census years), '+fmt(tot['2017'],1)+'M (2017), '+fmt(tot['2030_projection'],1)+'M projected for 2030.':'')+'</p><div class="bars" id="hkhPop"></div></div>'+
+  rows.map(([k,v])=>'<div class="card" id="arc-'+(code[k]||k)+'"><h2>'+esc(k)+'</h2><table class="ctab">'+Object.entries(v).filter(([f,x])=>x!=null&&!/source|note/.test(f)).map(([f,x])=>'<tr><td>'+esc(lab[f]||f.replace(/_/g,' ').replace(/^./,c=>c.toUpperCase()))+'</td><td>'+esc(typeof x==='number'&&!/year/.test(f)?fmt(x,2):x)+'</td></tr>').join('')+'</table>'+
   (()=>{const l=ta.filter(a=>(a.country||'').includes(k));return l.length?'<div class="dsec"><h4>Actors</h4>'+l.map(a=>'<div class="org"><div class="n">'+esc(a.name)+'</div><div class="m">'+esc(a.role||'')+'</div><div class="m">'+(a.sources||[]).slice(0,2).map((u,i)=>'<a href="'+esc(u)+'" target="_blank" rel="noopener">source '+(i+1)+'</a>').join(' · ')+'</div></div>').join('')+'</div>':'';})()+'</div>').join('')+
-  (ta.filter(a=>!rows.some(([k])=>(a.country||'').includes(k))).map(a=>'<div class="card"><h2>'+esc(a.name)+'</h2><p class="m">'+esc(a.country||'')+' · '+esc(a.role||'')+'</p></div>').join(''));
+  (ta.filter(a=>!rows.some(([k])=>(a.country||'').includes(k))).map(a=>'<div class="card"><h2>'+esc(a.name)+'</h2><p class="m">'+esc(a.country||'')+' · '+esc(a.role||'')+'</p></div>').join(''))+
+  (srcs.length?'<div class="card" style="grid-column:1/-1"><h2>Sources for the country cards</h2><ul class="note" style="margin:0;padding-left:18px">'+srcs.map(x=>'<li>'+x+'</li>').join('')+'</ul></div>':'');
  bars($('#hkhPop'),rows.filter(([k,v])=>v.hkh_population_million).map(([k,v])=>({l:k,v:[v.hkh_population_million],t:v.hkh_area_included})).sort((a,b)=>b.v[0]-a.v[0]),{fmt:r=>fmt(r.v[0],1)+'M'});
  })();
 /* ---------- sources & method ---------- */
