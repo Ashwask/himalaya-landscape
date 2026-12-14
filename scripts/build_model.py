@@ -235,7 +235,7 @@ def main():
             'disaster_events_2013_26', 'uk_ghost_villages', 'tourist_arrivals_latest',
             'mgnrega_exp_cr', 'mgnrega_persondays_lakh', 'jjm_tap_pct', 'pmgsy_km', 'dmf_collection_cr', 'vvp_villages',
             'van_panchayats', 'van_panchayat_area_km2', 'fra_cfr_titles', 'fra_community_titles', 'bmc_count',
-            'village_councils', 'cca_count']
+            'village_councils', 'cca_count', 'sixth_schedule_adc']
     DIVERGING = {'forest_change_km2_2021_23'}
     ind_meta = {}
     for k, v in (ind.get('indicators') or {}).items():
@@ -243,7 +243,7 @@ def main():
             continue
         mm = {kk: vv for kk, vv in v.items() if kk not in ('values', 'nf_districts', 'unmatched_source_units', 'st_population')}
         mm['short'] = SHORT.get(k, v.get('short') or v.get('label'))
-        mm['lens'] = k in LENS
+        mm['lens'] = k in LENS and bool(v.get('values'))
         mm['div'] = k in DIVERGING
         mm['order'] = LENS.index(k) if k in LENS else 99
         mm['n'] = len(v.get('values') or {})
