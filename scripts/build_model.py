@@ -55,6 +55,11 @@ def load(name, default=None):
     return json.load(open(p)) if os.path.exists(p) else default
 
 
+def load_root(name):
+    p = os.path.join(ROOT, 'data', name)
+    return json.load(open(p)) if os.path.exists(p) else None
+
+
 def main():
     ihr = json.load(open(os.path.join(ROOT, 'data', 'ihr_districts.json')))
     geo = json.load(open(os.path.join(ROOT, 'data', 'geo.json')))
@@ -182,6 +187,17 @@ def main():
 
     # ---------- indicators / csr / money ----------
     ind = load('indicators.json', {}) or {}
+    ind.setdefault('indicators', {})
+    extra = {'events': [], 'points': [], 'institutions': [], 'series': []}
+    for f in sorted(glob.glob(os.path.join(R, 'indicators_*.json'))):  # pass-3 topic files
+        x = json.load(open(f)); topic = os.path.basename(f)[11:-5]
+        for k, v in (x.get('indicators') or {}).items():
+            v['topic'] = topic
+            ind['indicators'][k] = v
+        for part in extra:
+            for it in x.get(part) or []:
+                it['topic'] = topic
+                extra[part].append(it)
     csr = load('csr_district.json', {}) or {}
     money = load('money.json', {}) or {}
     for k, spec in (ind.get('indicators') or {}).items():
@@ -219,13 +235,14 @@ def main():
         if not v.get('values') and not v.get('state_values'):
             continue
         mm = {kk: vv for kk, vv in v.items() if kk not in ('values', 'nf_districts', 'unmatched_source_units', 'st_population')}
-        mm['short'] = SHORT.get(k, v.get('label'))
+        mm['short'] = SHORT.get(k, v.get('short') or v.get('label'))
         mm['lens'] = k in LENS
         mm['n'] = len(v.get('values') or {})
         ind_meta[k] = mm
     model = {'themes': THEMES, 'states': list(dict.fromkeys(dist_state[d] for d in geo['districts'])),
              'actors': alist, 'rfwork': rfwork, 'districts': districts, 'indMeta': ind_meta,
-             'transnational': ind.get('transnational', {}), 'funders': money.get('funders', []),
+             'transnational': ind.get('transnational', {}), 'extra': extra,
+             'landscape': load_root('landscape.json'), 'funders': money.get('funders', []),
              'schemes': money.get('schemes', []), 'namedOnly': named, 'csrState': money.get('csr_state', {}),
              'csrMeta': {k: v for k, v in csr.items() if k != 'districts'},
              'notes': {k: (load(os.path.basename(k)) or {}).get('notes', '') for k in sorted(glob.glob(os.path.join(R, '*.json')))
