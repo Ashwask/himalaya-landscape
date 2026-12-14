@@ -200,6 +200,7 @@ footer{color:var(--muted);font-size:12px;padding-top:10px;overflow-wrap:anywhere
       <select id="fTheme"><option value="">Any theme</option></select>
       <select id="fKind"><option value="">Any kind</option></select>
       <select id="fGroup"><option value="">RF + broader</option><option value="rf">Rainmatter partners</option><option value="broader">Broader ecosystem</option></select>
+      <select id="fSub"><option value="">Any sub-area</option><option value="hwc">Human-wildlife conflict</option><option value="species">Species monitoring</option></select>
       <select id="fStatus"><option value="">Any status</option><option value="active">Active 2025-26</option><option value="unclear">No 2025-26 evidence</option><option value="closed">Closed</option><option value="undated">Not date-checked</option><option value="listed">Registry listing only</option></select>
       <select id="fId"><option value="">Any ID status</option><option value="darpan">Has Darpan ID</option><option value="cin">Has CIN</option><option value="none">No ID found</option></select>
     </div>
@@ -287,12 +288,13 @@ const RISKS=[
  {k:'glof',label:'High-risk glacial lake',theme:'Disaster Risk & Glaciers',v:d=>{const g=(ind(d,'glof_highrisk_lakes')||0)+(ind(d,'glof_catA_lakes_sikkim')||0)+(ind(d,'glof_catA_lakes_uttarakhand')||0);return g?g+' lake'+(g>1?'s':''):null;}},
  {k:'disaster',label:'Deadly disasters 2013-26 (10+ deaths)',theme:'Disaster Risk & Glaciers',v:d=>{const x=ind(d,'disaster_deaths_2013_26');if(x!=null&&x>=10)return fmt(x)+' deaths (district figures)';
    const e=(M.extra.events||[]).filter(e=>/^pressures/.test(e.topic||'')&&(e.deaths||0)>=10&&((e.districts||[]).includes(d)||e.district===d));return e.length?e.length+' event'+(e.length>1?'s':'')+' with 10+ deaths':null;}},
+ {k:'hwc',label:'Wildlife attacks killed people',theme:'Human-wildlife conflict',v:d=>{const x=ind(d,'hwc_human_deaths');return x!=null&&x>=3?fmt(x)+' deaths':null;}},
  {k:'stunting',label:'Child stunting 35%+',theme:'Health & Nutrition',v:d=>{const x=ind(d,'stunting_pct');return x!=null&&x>=35?fmt(x,1)+'%':null;}},
  {k:'mpi',label:'Multidimensional poverty 20%+',theme:'Livelihoods & Rural Dev',v:d=>{const x=ind(d,'mpi_headcount_pct');return x!=null&&x>=20?fmt(x,1)+'%':null;}},
  {k:'migration',label:'Depopulated villages 50+',theme:'Livelihoods & Rural Dev',v:d=>{const x=ind(d,'uk_ghost_villages');return x!=null&&x>=50?fmt(x)+' villages':null;}},
  {k:'forest',label:'Forest cover loss over 5 km² (ISFR 2021 to 2023)',theme:'Forests & Commons',v:d=>{const x=ind(d,'forest_change_km2_2021_23');return x!=null&&x<=-5?fmt(x,1)+' km²':null;}}];
 function riskList(d){return RISKS.map(r=>({r,val:r.v(d)})).filter(x=>x.val);}
-function matchActors(d,t){return D[d].actors.map(i=>A[i]).filter(a=>a.status!=='listed'&&(!activeOnly||a.status==='active')&&a.themes.includes(t));}
+function matchActors(d,t){return D[d].actors.map(i=>A[i]).filter(a=>a.status!=='listed'&&(!activeOnly||a.status==='active')&&(t==='Human-wildlife conflict'?(a.subtags||[]).includes('hwc'):a.themes.includes(t)));}
 function rgapCat(d){const rl=riskList(d);if(!rl.length)return['No flagged risk','--zero'];
  const n=rl.map(x=>matchActors(d,x.r.theme).length);if(n.some(c=>c===0))return['A risk with no matching actor','--warn'];
  if(n.some(c=>c<=2))return['A risk with only 1-2 matching actors','--v4'];return['Every risk has 3+ matching actors','--s5'];}
@@ -304,9 +306,11 @@ const lenses={
  rf:{label:'Rainmatter partners',note:'Rainmatter partners (rainmatter.org/partners) working here, from researched records plus their own Grove posts.',
    val:d=>rfIn(d).length,ramp:SEQ,unit:'RF partners',green:true},
  breadth:{label:'Theme breadth',note:'How many of the 15 themes at least one actor covers here.',val:d=>new Set(actorsIn(d).flatMap(a=>a.themes)).size,ramp:SEQ,unit:'themes'},
+ hwcA:{label:'Human-wildlife conflict actors',note:'Actors whose own sources show human-wildlife conflict work (prevention, response, compensation support, coexistence, rescue). Tagged from evidence, not from the theme alone.',val:d=>actorsIn(d).filter(a=>(a.subtags||[]).includes('hwc')).length,ramp:SEQ,unit:'actors'},
+ spA:{label:'Species monitoring actors',note:'Actors whose own sources show species documentation or monitoring (surveys, camera traps, inventories, new-species records, biodiversity registers, citizen-science counts).',val:d=>actorsIn(d).filter(a=>(a.subtags||[]).includes('species')).length,ramp:SEQ,unit:'actors'},
  dominant:{label:'Dominant theme',note:'The theme most actors here work on. Top 6 themes across the region get a colour; the rest show as Other.',cat:true},
  gap:{label:'Need vs presence',note:'Our analysis, not a source figure. A district is high need if any of: NITI aspirational district, ISRO Landslide Atlas rank 1 to 50, an NDMA high-risk glacial lake (published for Arunachal and Sikkim only), or NITI MPI headcount 20%+. Presence = actors named in a source.',cat:true},
- rgap:{label:'Risk-matched gaps',note:'Our analysis, not a source figure. Each flagged risk is matched to the area of work that answers it: landslide, glacial-lake and disaster risk to Disaster Risk & Glaciers; stunting to Health & Nutrition; poverty and depopulation to Livelihoods & Rural Dev; forest loss over 5 km² to Forests & Commons. Matching actors exclude registry-only listings (and non-active ones when the Active switch is on).',cat:true},
+ rgap:{label:'Risk-matched gaps',note:'Our analysis, not a source figure. Each flagged risk is matched to the area of work that answers it: landslide, glacial-lake and disaster risk to Disaster Risk & Glaciers; wildlife-attack deaths (3+) to actors tagged for human-wildlife conflict; stunting to Health & Nutrition; poverty and depopulation to Livelihoods & Rural Dev; forest loss over 5 km² to Forests & Commons. Matching actors exclude registry-only listings (and non-active ones when the Active switch is on).',cat:true},
  csr:{label:'CSR ₹ (FY15-25)',note:'Total CSR spend attributed to the district, FY2014-15 to FY2024-25, ₹ Cr (MCA via India Data Portal). Grey = district not in the source (newer districts, Pakistan-administered).',
    val:d=>csrTotal(d),ramp:SEQ,unit:'₹ Cr',money:true},
 };
@@ -380,7 +384,7 @@ function paint(){
 }
 const TSHORT={'Education':'Educ.','Health & Nutrition':'Health','Women & Gender':'Women','Livelihoods & Rural Dev':'Livelih.','Agriculture & Horticulture':'Agri.','Forests & Commons':'Forests','Water & Springs':'Water','Biodiversity & Wildlife':'Biodiv.','Disaster Risk & Glaciers':'Disaster','Climate Action':'Climate','Clean Energy':'Energy','Governance & Rights':'Gov.','Skills & Enterprise':'Skills','Tourism & Culture':'Tourism','Waste & Circularity':'Waste'};
 const thV=t=>'<th class="v" title="'+esc(t)+'" scope="col">'+esc(TSHORT[t]||t)+'</th>';
-const LQ={i_forest_change_km2_2021_23:'Where has forest cover been lost or gained since 2021?',i_hydro_mw_operational:'How much hydropower already runs in each district?',i_hydro_mw_pipeline:'How much more hydropower is being built or planned?',
+const LQ={hwcA:'Who works on human-wildlife conflict here?',spA:'Who documents and monitors species here?',i_hwc_human_deaths:'Where do wild animals kill people?',i_hwc_human_injuries:'Where are people injured by wild animals?',i_forest_change_km2_2021_23:'Where has forest cover been lost or gained since 2021?',i_hydro_mw_operational:'How much hydropower already runs in each district?',i_hydro_mw_pipeline:'How much more hydropower is being built or planned?',
  i_disaster_deaths_2013_26:'Where have disasters killed people since 2013? (floor: district-level figures only)',i_uk_migrants_permanent:'How many people left permanently?',i_disaster_events_2013_26:'How many major disasters has each district had since 2013?',i_uk_ghost_villages:'How many villages have emptied out?',i_tourist_arrivals_latest:'How many tourists and pilgrims come?',
  i_mgnrega_exp_cr:'How much MGNREGA money is spent here? (FY2025-26)',i_abp_blocks:'How many Aspirational Blocks are in each district?',i_mgnrega_persondays_lakh:'How much MGNREGA work is generated?',i_jjm_tap_pct:'What share of rural homes have a tap connection?',i_pmgsy_km:'How many km of rural roads has PMGSY built?',i_dmf_collection_cr:'How much District Mineral Foundation money is there?',i_vvp_villages:'How many villages are in the Vibrant Villages Programme?',
  i_van_panchayats:'How many Van Panchayats govern forests here?',i_van_panchayat_area_km2:'How much forest do Van Panchayats govern?',i_fra_cfr_titles:'How many community forest resource rights have been titled?',i_fra_community_titles:'How many community forest rights titles exist?',i_bmc_count:'How many Biodiversity Management Committees exist?',i_village_councils:'How many village councils govern here?',i_cca_count:'How many community conserved areas are there?',i_sixth_schedule_adc:'Which districts fall under a Sixth Schedule Autonomous District Council?',
@@ -393,7 +397,7 @@ function lensHow(k,L){if(L.cat)return 'Colours are categories; the legend under 
  if(L.div)return 'Violet = loss, blue = gain, pale = little change.';
  if(L.rank)return 'Rank 1 = most exposed; stronger violet = higher exposure.';
  if(L.ramp===VIO)return /^pressures/.test(L.topic||'')?'Stronger violet = more pressure.':'Stronger violet = worse.';return 'Stronger blue = more.';}
-function lensGroup(k,L){if(['actors','rf','breadth','dominant'].includes(k))return'Who works here';if(['gap','rgap'].includes(k))return'Gaps';
+function lensGroup(k,L){if(['actors','rf','breadth','dominant','hwcA','spA'].includes(k))return'Who works here';if(['gap','rgap'].includes(k))return'Gaps';
  if(k==='csr'||L.topic==='public')return'Money';if(/^pressures/.test(L.topic||''))return'Pressures and change';if(L.topic==='community')return'Commons and institutions';return'Need and risk';}
 const LGO=['Who works here','Gaps','Need and risk','Pressures and change','Money','Commons and institutions'];
 const LGS={'Who works here':'Who works here','Gaps':'Gaps','Need and risk':'Need and risk','Pressures and change':'Pressures','Money':'Money','Commons and institutions':'Commons'};
@@ -425,7 +429,7 @@ function idLine(a){const p=[];if(!isNF(a.darpan_id))p.push('Darpan '+esc(a.darpa
 const STL={active:'Active',closed:'Closed',unclear:'No 2025-26 evidence',undated:'Not date-checked',listed:'Registry listing'};
 function stBadge(a){return '<span class="badge st-'+esc(a.status)+'" title="'+esc((a.status==='active'?'Dated evidence from 2025 or 2026. ':'')+(/^\d{4}/.test(a.as_of||'')?'Newest evidence '+a.as_of:'')+(a.closing_date?' · closed '+a.closing_date:''))+'">'+esc(STL[a.status]||a.status)+(/^\d{4}/.test(a.as_of||'')?' · '+esc(a.as_of):'')+'</span>';}
 function orgHtml(a){return '<div class="org"><div class="n"><span class="dot '+esc(a.confidence)+'" title="confidence: '+esc(a.confidence)+'"></span>'+esc(a.name)+
- (a.group==='rf'?' <span class="badge rf">RF partner</span>':'')+' '+stBadge(a)+'</div><div class="m">'+esc(KIND[a.kind]||a.kind)+' · '+esc(a.sector||a.themes.join(', '))+'</div>'+
+ (a.group==='rf'?' <span class="badge rf">RF partner</span>':'')+' '+stBadge(a)+((a.subtags||[]).map(t=>' <span class="badge" title="'+esc(((a.subtag_ev||[]).find(e=>(e.subtags||[]).includes(t))||{}).evidence||'')+'">'+(t==='hwc'?'Human-wildlife conflict':'Species monitoring')+'</span>').join(''))+'</div><div class="m">'+esc(KIND[a.kind]||a.kind)+' · '+esc(a.sector||a.themes.join(', '))+'</div>'+
  (a.what?'<div class="m">'+esc(a.what)+'</div>':'')+((a.programmes||[]).length?'<div class="m"><b>Programmes:</b> '+a.programmes.slice(0,4).map(p=>esc(p.name)+(p.years?' ('+esc(p.years)+')':'')+(p.partners&&p.partners.length?', with '+esc(p.partners.slice(0,3).join(', ')):'')).join('; ')+'</div>':'')+((a.grantees||[]).length?'<div class="m"><b>Funds:</b> '+esc(a.grantees.slice(0,8).join(', '))+'</div>':'')+idLine(a)+'<div class="m">'+(a.sources||[]).slice(0,2).map((s,i)=>'<a href="'+esc(s)+'" target="_blank" rel="noopener">source '+(i+1)+'</a>').join(' · ')+'</div></div>';}
 function spark(by,years){if(!by)return'';const v=years.map(y=>by[y]||0),mx=Math.max(...v,1);const w=320,h=56;
  return '<svg viewBox="0 0 '+w+' '+(h+14)+'" width="100%">'+v.map((x,i)=>{const bw=w/v.length-3,bh=Math.max(1,x/mx*h);return '<rect x="'+(i*(w/v.length))+'" y="'+(h-bh)+'" width="'+bw+'" height="'+bh+'" rx="2" fill="var(--accent)"><title>'+years[i]+': ₹'+fmt(x,2)+' Cr</title></rect>';}).join('')+
@@ -552,7 +556,7 @@ $('#unitSel').onchange=e=>{curUnit=e.target.value;drawUnits();};
 
 /* ---------- partnership leads ---------- */
 const SAB={'Jammu & Kashmir':'J&K','Himachal Pradesh':'HP','Uttarakhand':'UK','Ladakh':'LA','Sikkim':'SK','Arunachal Pradesh':'AR','Meghalaya':'ML','Nagaland':'NL','Manipur':'MN','Mizoram':'MZ','Tripura':'TR','West Bengal (hills)':'WB','Assam (hills)':'AS'};
-const RSHORT={landslide:'Landslide',glof:'Glacial lake',disaster:'Deadly disaster',stunting:'Stunting',mpi:'Poverty',migration:'Depopulation',forest:'Forest loss'};
+const RSHORT={hwc:'Wildlife deaths',landslide:'Landslide',glof:'Glacial lake',disaster:'Deadly disaster',stunting:'Stunting',mpi:'Poverty',migration:'Depopulation',forest:'Forest loss'};
 function drawLeads(){const rows=[];DN.forEach(n=>{if(G.districts[n].nodata)return;riskList(n).forEach(x=>{if(!matchActors(n,x.r.theme).length)rows.push({n,st:D[n].state,rk:x.r.k,risk:x.r.label,val:x.val,theme:x.r.theme,others:D[n].actors.map(i=>A[i]).filter(a=>a.status!=='listed'&&(!activeOnly||a.status==='active')).length});});});
  const by={};rows.forEach(r=>(by[r.theme]=by[r.theme]||[]).push(r));
  const order=Object.keys(by).sort((a,b)=>by[b].length-by[a].length);
@@ -593,8 +597,8 @@ drawLeads();
 /* ---------- directory ---------- */
 [...new Set(A.map(a=>a.kind))].sort().forEach(k=>$('#fKind').add(new Option(KIND[k]||k,k)));
 let dirSort=['name',1];
-function renderDir(){const q=$('#q').value.toLowerCase(),fs=$('#fState').value,ft=$('#fTheme').value,fk=$('#fKind').value,fg=$('#fGroup').value,fi=$('#fId').value,fx=$('#fStatus').value;
- let l=A.filter(a=>(!fx||a.status===fx)&&(!fs||a.states.includes(fs))&&(!ft||a.themes.includes(ft))&&(!fk||a.kind===fk)&&(!fg||a.group===fg)&&
+function renderDir(){const q=$('#q').value.toLowerCase(),fs=$('#fState').value,ft=$('#fTheme').value,fk=$('#fKind').value,fg=$('#fGroup').value,fi=$('#fId').value,fx=$('#fStatus').value,fsb=$('#fSub').value;
+ let l=A.filter(a=>(!fx||a.status===fx)&&(!fsb||(a.subtags||[]).includes(fsb))&&(!fs||a.states.includes(fs))&&(!ft||a.themes.includes(ft))&&(!fk||a.kind===fk)&&(!fg||a.group===fg)&&
   (!fi||(fi==='darpan'?!isNF(a.darpan_id):fi==='cin'?!isNF(a.cin):!hasId(a)))&&
   (!q||[a.name,a.what,a.hq,a.darpan_id,a.cin,...a.districts,...a.states].join(' ').toLowerCase().includes(q)));
  const [k,dir]=dirSort;l.sort((a,b)=>{const x=k==='n'?a.districts.length:String(a[k]||'').toLowerCase(),y=k==='n'?b.districts.length:String(b[k]||'').toLowerCase();return(x>y?1:x<y?-1:0)*dir;});
@@ -604,7 +608,7 @@ function renderDir(){const q=$('#q').value.toLowerCase(),fs=$('#fState').value,f
   '<td class="ids">'+(isNF(a.darpan_id)?'NF':(a.darpan_src?'<a href="'+esc(a.darpan_src)+'" target="_blank" rel="noopener">'+esc(a.darpan_id)+'</a>':esc(a.darpan_id)))+'</td><td class="ids">'+(isNF(a.cin)?'NF':(a.cin_src?'<a href="'+esc(a.cin_src)+'" target="_blank" rel="noopener">'+esc(a.cin)+'</a>':esc(a.cin)))+'</td><td class="ids">'+esc(isNF(a.csr1)?'NF':a.csr1)+'</td>'+
   '<td style="white-space:nowrap"><span class="dot '+esc(a.confidence)+'"></span>'+esc(a.confidence)+'</td><td style="white-space:nowrap">'+(a.sources||[]).slice(0,3).map((s,i)=>'<a href="'+esc(s)+'" target="_blank" rel="noopener">'+(i+1)+'</a>').join(' ')+'</td></tr>').join('')+'</tbody>';
  $$('#dir th').forEach(t=>t.onclick=()=>{dirSort=[t.dataset.k,dirSort[0]===t.dataset.k?-dirSort[1]:1];renderDir();});}
-['#q','#fState','#fTheme','#fKind','#fGroup','#fId','#fStatus'].forEach(s=>$(s).addEventListener('input',()=>{dirDone=true;if(!$('#dirWrap').open)$('#dirWrap').open=true;renderDir();}));
+['#q','#fState','#fTheme','#fKind','#fGroup','#fId','#fStatus','#fSub'].forEach(s=>$(s).addEventListener('input',()=>{dirDone=true;if(!$('#dirWrap').open)$('#dirWrap').open=true;renderDir();}));
 
 /* ---------- district table ---------- */
 let dSort=['actors',-1];
