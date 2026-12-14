@@ -11,9 +11,13 @@ Raw inputs (all under geo/landscape/, gitignored; each download in its own direc
       .../Landscape/Kailash/MapServer/0/query?...(same params)
   icimod_tbl/kangchenjunga.geojson   ICIMOD Kangchenjunga Landscape boundary
       .../Landscape/Kangchenjunga/MapServer/1/query?...(same params)
-  osm_<zone>/<zone>-latest-free.gpkg  Geofabrik OSM extracts (ODbL), zones northern, north-eastern, eastern
+  osm_<zone>/<zone>-latest-free.gpkg  (fallback only) Geofabrik OSM extracts (ODbL), zones northern, north-eastern, eastern
       https://download.geofabrik.de/asia/india/<zone>/<zone>-latest-free.gpkg.zip  (unzip in place)
   geo/LGD_Districts_full.geojson     same district layer as make_geo.py
+
+  osm_overpass_pa/pa_<region>.json  OSM protected areas from Overpass (ODbL); query = OVERPASS_QL per
+      OVERPASS_BBOXES entry, POSTed as data= to an Overpass endpoint (maps.mail.ru mirror used 2026-12-15).
+      `python3 -I scripts/make_landscape.py --print-overpass` prints the six queries.
 
 Run:  python3 -I scripts/make_landscape.py
 Needs only shapely 2 (shapefile and GeoPackage are read with the stdlib, see shpread.py).
@@ -27,7 +31,7 @@ from shapely.strtree import STRtree
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import shpread                                   # noqa: E402
-from make_geo import proj, path, BBOX, FULL, PART  # noqa: E402  (same projection + IHR filter)
+from make_geo import proj, path, BBOX, FULL, PART, NODATA  # noqa: E402  (same projection + IHR filter)
 
 ROOT = os.path.dirname(HERE)
 G = os.path.join(ROOT, 'geo')
@@ -87,6 +91,13 @@ PA_SIMPLIFY = 0.006
 PA_MIN_KM2 = 20.0
 MIN_SHARE = 0.01
 
+OVERPASS_BBOXES = {  # name: (south, west, north, east); one file geo/landscape/osm_overpass_pa/pa_<name>.json each
+    'jk': (32.2, 72.5, 37.1, 80.4), 'hpuk': (28.7, 75.5, 33.3, 81.1), 'sikdar': (26.4, 87.9, 28.2, 89.0),
+    'arun': (26.6, 91.5, 29.5, 97.5), 'neN': (24.0, 89.7, 27.2, 96.3), 'neS': (21.9, 90.9, 24.1, 94.0)}
+OVERPASS_QL = ('[out:json][timeout:300];(way[boundary=protected_area][name]({b});relation[boundary=protected_area][name]({b});'
+               'way[leisure=nature_reserve][name]({b});relation[leisure=nature_reserve][name]({b});'
+               'way[boundary=national_park][name]({b});relation[boundary=national_park][name]({b}););out geom;')
+
 R = 6371.0088
 
 
@@ -116,12 +127,13 @@ def load_districts():
 
 
 def shares(g, districts, dtree):
-    res = []
+    res, ga = [], km2(g)
     for k in dtree.query(g, predicate='intersects'):
         nm, dg, da = districts[k]
-        s = km2(dg.intersection(g)) / da
-        if s >= MIN_SHARE:
-            res.append({'name': nm, 'share': round(s, 2)})
+        ia = km2(dg.intersection(g))
+        s, ou = ia / da, ia / ga
+        if s >= MIN_SHARE or ou >= 0.05:
+            res.append({'name': nm, 'share': round(s, 2), 'of_unit': round(ou, 2)})
     return sorted(res, key=lambda r: -r['share'])
 
 
@@ -184,7 +196,6 @@ def build_basins(districts, dtree, ihr):
             extra_names[aid] = nm
         else:
             unassigned.append(j)
-            print('unassigned', j, p['MAIN_BAS'], p['ENDO'], round(U[j][1].centroid.x, 2), round(U[j][1].centroid.y, 2), p['SUB_AREA'], file=sys.stderr)
     # second pass: other units of a MAIN_BAS anchor group or the endorheic group touching the window stay
     # limited to units touching the IHR (keeps residual groups from sprawling over the plains)
     icimod = json.load(open(os.path.join(L, 'icimod_basin', 'basin_level3.geojson')))
@@ -227,7 +238,7 @@ def build_basins(districts, dtree, ihr):
     return out, notes
 
 
-# ---------------------------------------------------------------- protected areas (OSM via Geofabrik)
+# ---------------------------------------------------------------- protected areas (OSM)
 def gpkg_geom(blob):
     # GeoPackage binary header: 'GP', version, flags, srs_id, envelope (size from flags), then WKB
     flags = blob[3]
@@ -236,61 +247,134 @@ def gpkg_geom(blob):
 
 
 PA_DESIG = [  # derived from the OSM name, in priority order
-    ('Tiger Reserve', r'tiger reserve'), ('National Park', r'national park'),
-    ('Wildlife Sanctuary', r'(wild ?life|wild life|bird|elephant) sanctuary|sanctuary'),
+    ('Tiger Reserve', r'tiger reserve'), ('National Park', r'na[ti]*onal park|\bn\.? ?p\b'),
+    ('Wildlife Sanctuary', r'sanctuary|\bw\.? ?l\.? ?s\b'),
     ('Biosphere Reserve', r'biosphere'), ('Community Reserve', r'community reserve'),
     ('Conservation Reserve', r'conservation reserve'), ('Elephant Reserve', r'elephant reserve'),
 ]
 
 
-def build_pas(districts, dtree, ihr):
-    seen, feats = set(), []
-    files = sorted(glob.glob(os.path.join(L, 'osm_*', '*.gpkg')))
+def read_overpass(files, ihr):
+    """Overpass 'out geom' JSON -> [(osm_ref, tags, geometry)] for closed ways and multipolygon relations."""
+    from shapely.geometry import LineString, Polygon
+    from shapely.ops import polygonize
+    out, seen = [], set()
+    for fp in files:
+        try:
+            d = json.load(open(fp))
+        except ValueError:          # failed Overpass call (HTML error page): skip, refetch it
+            print('skipping non-JSON Overpass file', fp, file=sys.stderr)
+            continue
+        for e in d.get('elements', []):
+            ref = '%s/%s' % (e['type'], e['id'])
+            if ref in seen:
+                continue
+            g = None
+            if e['type'] == 'way':
+                pts = [(n['lon'], n['lat']) for n in e.get('geometry', [])]
+                if len(pts) >= 4 and pts[0] == pts[-1]:
+                    g = Polygon(pts).buffer(0)
+            elif e['type'] == 'relation':
+                outer, inner = [], []
+                for m in e.get('members', []):
+                    if m.get('type') == 'way' and m.get('geometry'):
+                        ln = LineString([(n['lon'], n['lat']) for n in m['geometry']])
+                        (inner if m.get('role') == 'inner' else outer).append(ln)
+                if outer:
+                    g = unary_union(list(polygonize(unary_union(outer)))).buffer(0)
+                    if inner:
+                        g = g.difference(unary_union(list(polygonize(unary_union(inner))))).buffer(0)
+            if g is None or g.is_empty or not g.intersects(ihr):
+                continue
+            seen.add(ref)
+            out.append((ref, e.get('tags', {}), g))
+    return out
+
+
+def read_gpkg(files, ihr):
+    """Geofabrik free GeoPackage fallback -> [(osm_ref, tags, geometry)] (no protect_class tags there)."""
+    out, seen = [], set()
     for fp in files:
         con = sqlite3.connect('file:%s?mode=ro' % fp, uri=True)
-        tables = [r[0] for r in con.execute("select table_name from gpkg_contents")]
-        for t in tables:
-            if 'landuse' not in t and 'protected' not in t and 'natural' not in t:
+        for (t,) in con.execute("select table_name from gpkg_contents"):
+            if 'landuse' not in t:
                 continue
-            cols = [r[1] for r in con.execute('pragma table_info("%s")' % t)]
             gcol = con.execute("select column_name from gpkg_geometry_columns where table_name=?", (t,)).fetchone()[0]
-            if 'fclass' not in cols:
-                continue
-            q = 'select osm_id, fclass, name, "%s" from "%s" where fclass in (%s) and name is not null and name<>""' % (
-                gcol, t, ','.join("'%s'" % c for c in ('nature_reserve', 'national_park', 'protected_area')))
+            q = ('select osm_id, fclass, name, "%s" from "%s" where fclass in '
+                 "('nature_reserve','national_park','protected_area') and name is not null and name<>''" % (gcol, t))
             for osm_id, fcl, nm, blob in con.execute(q):
-                if osm_id in seen:
-                    continue
                 g = gpkg_geom(blob)
-                if g.is_empty or g.geom_type not in ('Polygon', 'MultiPolygon') or not g.intersects(ihr):
+                if osm_id in seen or g.is_empty or g.geom_type not in ('Polygon', 'MultiPolygon') or not g.intersects(ihr):
                     continue
                 seen.add(osm_id)
-                feats.append((osm_id, fcl, nm, g.buffer(0)))
+                out.append(('osm_id/%s' % osm_id, {'name': nm, 'geofabrik_fclass': fcl}, g.buffer(0)))
         con.close()
+    return out
+
+
+def pak_admin():
+    # Pakistan-administered areas (LGD no-data districts Mirpur / Muzaffarabad, plus geoBoundaries PAK ADM1 Gilgit-Baltistan, Azad Kashmir) lie inside the LGD
+    # outlines of Ladakh / J&K; PAs designated there by Pakistan are not IHR units. (The CHN layer is not used:
+    # geoBoundaries CHN overlaps most of Arunachal Pradesh.)
+    d = json.load(open(os.path.join(G, 'PAK.geojson')))
+    return unary_union([shape(f['geometry']).buffer(0) for f in d['features']
+                        if f['properties'].get('shapeName') in ('Gilgit-Baltistan', 'Azad Kashmir')])
+
+
+def build_pas(districts, dtree, ihr):
+    files = sorted(glob.glob(os.path.join(L, 'osm_overpass_pa', 'pa_*.json')))
+    via = 'Overpass API (maps.mail.ru mirror)'
+    feats = read_overpass(files, ihr) if files else []
+    if not feats:
+        files = sorted(glob.glob(os.path.join(L, 'osm_*zone', '*.gpkg')))
+        via = 'Geofabrik GeoPackage extract'
+        feats = read_gpkg(files, ihr)
     # merge features that share a name (OSM sometimes splits one PA into several ways)
     byname = {}
-    for osm_id, fcl, nm, g in feats:
-        byname.setdefault(nm.strip(), []).append((osm_id, fcl, g))
-    out, dropped = [], 0
+    for ref, tags, g in feats:
+        nm = (tags.get('name:en') or tags.get('name') or '').strip()
+        if nm:
+            byname.setdefault(nm, []).append((ref, tags, g))
+    out, dropped, outside, rf = [], 0, [], []
+    pak = pak_admin().union(unary_union([d[1] for d in districts if d[0] in NODATA]))
     for nm, parts in byname.items():
         g = unary_union([p[2] for p in parts]).buffer(0)
         a = km2(g)
         if a < PA_MIN_KM2:
             dropped += 1
             continue
-        desig = 'NF'
+        if re.search(r'reserved? forest', nm, re.I):   # forest-department RFs are not WPA protected areas
+            rf.append(nm)
+            continue
+        a_in = km2(g.intersection(ihr))
+        if a_in < 0.5 * a or km2(g.intersection(pak)) > 0.5 * a:
+            outside.append(nm)
+            continue
+        tags = {}
+        for p in parts:
+            for k, v in p[1].items():
+                tags.setdefault(k, v)
+        title = tags.get('protection_title') or tags.get('designation') or ''
+        desig, desig_src = 'NF', 'NF'
         for dname, rx in PA_DESIG:
-            if re.search(rx, nm, re.I):
-                desig = dname
+            if title and re.search(rx, title, re.I):
+                desig, desig_src = dname, 'protection_title/designation tag'
                 break
-        fcls = sorted({p[1] for p in parts})
-        ids = sorted(p[0] for p in parts)
+        if desig == 'NF':
+            for dname, rx in PA_DESIG:
+                if re.search(rx, nm, re.I):
+                    desig, desig_src = dname, 'name'
+                    break
+        refs = sorted(p[0] for p in parts)
         slug = re.sub(r'[^a-z0-9]+', '-', nm.lower()).strip('-')
         out.append(unit('pa-' + slug, nm, 'protected_area', g, districts, dtree,
-                        'OpenStreetMap (Geofabrik extract), osm_id ' + ','.join(str(i) for i in ids),
-                        PA_SIMPLIFY, designation=desig, osm_class='/'.join(fcls)))
+                        'OpenStreetMap via %s: %s' % (via, ', '.join(refs[:6]) + (' +%d' % (len(refs) - 6) if len(refs) > 6 else '')),
+                        PA_SIMPLIFY, designation=desig, designation_from=desig_src,
+                        protection_title=title or 'NF', protect_class=tags.get('protect_class', 'NF'),
+                        osm_tag=('leisure=nature_reserve' if tags.get('leisure') == 'nature_reserve' else
+                                 'boundary=%s' % tags.get('boundary', tags.get('geofabrik_fclass', 'NF')))))
     out.sort(key=lambda u: -u['area_km2'])
-    return out, dropped, len(feats)
+    return out, dropped, len(feats), via, sorted(outside), sorted(rf)
 
 
 # ---------------------------------------------------------------- transboundary (ICIMOD)
@@ -321,7 +405,7 @@ def main():
     dtree = STRtree([d[1] for d in districts])
     ihr = unary_union([d[1] for d in districts]).buffer(0)
     basins, bnotes = build_basins(districts, dtree, ihr)
-    pas, dropped, nraw = build_pas(districts, dtree, ihr)
+    pas, dropped, nraw, pa_via, pa_outside, pa_rf = build_pas(districts, dtree, ihr)
     tbl = build_tbl(districts, dtree)
     meta = {
         'built_by': 'scripts/make_landscape.py',
@@ -337,8 +421,9 @@ def main():
             {'name': 'ICIMOD transboundary landscape boundaries (Kailash, Kangchenjunga)',
              'url': 'https://geoapps.icimod.org/icimodarcgis/rest/services/Landscape',
              'licence': 'ICIMOD data, attribution required (rds.icimod.org terms)'},
-            {'name': 'OpenStreetMap protected areas via Geofabrik India zone extracts (northern, north-eastern, eastern)',
-             'url': 'https://download.geofabrik.de/asia/india.html',
+            {'name': 'OpenStreetMap protected areas, fetched %s' % pa_via,
+             'url': 'https://maps.mail.ru/osm/tools/overpass/api/interpreter (Overpass QL: way/relation with name and boundary=protected_area, leisure=nature_reserve or boundary=national_park, out geom; six regional bboxes, see OVERPASS_BBOXES)',
+             'fetched': '2026-12-15',
              'licence': 'ODbL 1.0, (c) OpenStreetMap contributors: https://www.openstreetmap.org/copyright'},
             {'name': 'District areas: LGD district layer (geo/LGD_Districts_full.geojson), same IHR filter as make_geo.py'},
         ],
@@ -347,13 +432,14 @@ def main():
             'Basin names: river names follow the cut point; icimod_name gives the ICIMOD HKH basin (L1 / L2 / L3) with the largest overlap as an independent cross-check (NF where the unit lies outside the ICIMOD HKH boundary, e.g. Barak, Meghna). icimod_overlap = share of the unit inside that ICIMOD polygon.',
             'Residual basins ("other tributaries") keep only level-8 units that touch the IHR, so they do not sprawl over the plains.',
             'Basin polygons are clipped to the map window %s.' % (BBOX,),
-            'Protected areas: OSM features tagged leisure=nature_reserve, boundary=national_park or boundary=protected_area (Geofabrik fclass nature_reserve / national_park / protected_area) with a name, intersecting IHR districts; parts with the same name merged; PAs under %g km2 dropped. Geofabrik free extracts do not carry protect_class / protection_title, so designation is read from the OSM name (NF when the name does not say). OSM coverage of Indian PAs is incomplete and boundaries are community-mapped, not gazette boundaries.' % PA_MIN_KM2,
-            'Overpass API was not reachable (overpass-api.de refused this client; kumi.systems and private.coffee mirrors returned database errors; maps.mail.ru timed out), so Geofabrik extracts were used instead.',
-            'District shares: area of the district inside the unit divided by district area (sinusoidal equal-area), 2 dp, shares under %g omitted.' % MIN_SHARE,
+            'Protected areas: OSM ways/relations with a name tagged boundary=protected_area, leisure=nature_reserve or boundary=national_park, intersecting IHR districts; parts with the same name merged; PAs under %g km2 dropped (%d); PAs with under half their area inside IHR districts, or over half inside Pakistan-administered areas (LGD no-data districts Mirpur/Muzaffarabad, geoBoundaries Gilgit-Baltistan/Azad Kashmir), excluded (%d: %s); Reserved Forests excluded (%d). designation is read from protection_title/designation tags when present, else from the OSM name (designation_from says which); protect_class is the raw OSM tag. OSM coverage of Indian PAs is incomplete and boundaries are community-mapped, not gazette boundaries; areas can differ a lot from notified areas (e.g. Changthang WLS, Karakoram Nubra Shyok WLS). No biosphere reserves or community reserves with a name were found in OSM in these bboxes.' % (PA_MIN_KM2, dropped, len(pa_outside), ', '.join(pa_outside), len(pa_rf)),
+            'Overpass: overpass-api.de refused this client and the kumi.systems / private.coffee mirrors returned database errors on 2026-12-14/15; the maps.mail.ru mirror worked after retries. Fallback: read_gpkg() reads Geofabrik free GeoPackage extracts (osm_<zone>zone/*.gpkg) if no Overpass files are present (those lack protect_class / protection_title).',
+            'District shares: share = area of the district inside the unit divided by district area; of_unit = that same area divided by unit area (sinusoidal equal-area, 2 dp). A district is listed when share >= %g or of_unit >= 0.05.' % MIN_SHARE,
             'Transboundary landscapes: Kailash and Kangchenjunga from ICIMOD geoapps. NF: %s (no downloadable boundary found on rds.icimod.org or geoapps.icimod.org, 2026-12-14).' % ', '.join(TBL_NF),
         ] + bnotes,
         'counts': {'basins': len(basins), 'protected_areas': len(pas), 'transboundary': len(tbl),
-                   'pa_features_read': nraw, 'pa_dropped_under_min_area': dropped},
+                   'pa_features_read': nraw, 'pa_dropped_under_min_area': dropped,
+                   'pa_excluded_outside_ihr': len(pa_outside), 'pa_excluded_reserved_forest': len(pa_rf)},
         'transboundary_nf': TBL_NF,
     }
     out = {'meta': meta, 'basins': basins, 'protected_areas': pas, 'transboundary': tbl}
@@ -364,4 +450,8 @@ def main():
 
 
 if __name__ == '__main__':
-    main()
+    if '--print-overpass' in sys.argv:
+        for k, b in OVERPASS_BBOXES.items():
+            print(k, OVERPASS_QL.format(b='%g,%g,%g,%g' % b))
+    else:
+        main()

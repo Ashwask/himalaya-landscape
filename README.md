@@ -20,6 +20,8 @@ Every actor row shows its **NGO Darpan ID**, **MCA CIN** and **CSR-1** number wh
 - **Map lenses:** actors, Rainmatter partners, theme breadth, dominant theme, need vs presence, CSR, aspirational, landslide rank, forest cover, ST population, child stunting, MPI.
 - **Filters:** zoom to a state; filter every lens by one of 15 themes.
 - **Districts × areas of work:** pick a state to see each district against the 15 areas of work; click a number for the actors.
+- **Lens bar:** six categories (Who works here, Gaps, Need and risk, Pressures, Money, Commons) with one Measure dropdown each.
+- **Landscape overlay:** river basins (HydroSHEDS, checked against ICIMOD), protected areas (OpenStreetMap) and ICIMOD cross-border landscapes drawn over any lens; click a unit for its districts, actors and areas of work. Deep link `#unit=basins`.
 - **Risk-matched gaps:** each district risk (landslide, glacial lake, deadly disaster, stunting, poverty, depopulation, forest loss) is matched to the area of work that answers it; a partnership-leads table lists risks no actor there works on. Our analysis, labelled as such.
 - **Pressures and change:** forest-cover change 2021-23 (FSI), hydropower operating and pipeline MW (CEA, Oct 2026), disasters 2013-26, Uttarakhand out-migration, tourist and pilgrim numbers.
 - **Commons and institutions:** Van Panchayats, Mizoram village councils, Meghalaya community reserves, Sixth Schedule councils, and a state table of customary and statutory community bodies with FRA and BMC totals.
