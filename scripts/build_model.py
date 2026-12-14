@@ -257,6 +257,16 @@ def main():
              'notes': {k: (load(os.path.basename(k)) or {}).get('notes', '') for k in sorted(glob.glob(os.path.join(R, '*.json')))
                        if not k.endswith('rf_grove.json')}}
     model['notes'] = {os.path.basename(k)[:-5]: v for k, v in model['notes'].items()}
+    for a in model['actors']:  # fields the page never reads
+        for f in ('founded', 'regions', 'last_evidence_year', 'darpan_src_note', 'cin_note'):
+            a.pop(f, None)
+        for pg in a.get('programmes') or []:
+            for f in ('themes', 'source', 'amount', 'districts'):
+                pg.pop(f, None)
+    for part in ('events', 'points'):
+        for x in model['extra'][part]:
+            for f in ('district_as_reported', 'seen_via', 'deaths_by_district', 'district_basis', 'lat', 'lon', 'agency', 'river', 'note'):
+                x.pop(f, None)
     json.dump(model, open(os.path.join(ROOT, 'data', 'model.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
     print('actors', len(alist), 'rf posts', len(rfwork), 'districts w/ actors',
           sum(1 for d in districts.values() if d['actors']), '/', len(districts))

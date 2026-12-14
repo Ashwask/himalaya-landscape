@@ -45,14 +45,14 @@ h1 small{font-weight:500;color:var(--muted);font-size:15px;margin-left:6px}
 .tabs button.on{color:var(--ink);border-bottom-color:var(--accent);font-weight:600}
 .themebtn{font:inherit;font-size:12px;border:1px solid var(--line);background:var(--card);color:var(--ink2);border-radius:6px;padding:5px 9px;cursor:pointer}
 .panel{display:none}.panel.on{display:block}
-.card{min-width:0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-bottom:14px}
+.card{min-width:0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
 .card h2{font-size:16px;margin:0 0 2px}
 .card .hint{color:var(--muted);font-size:12px;margin:0 0 10px}
-.strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:14px}
+.strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:10px}
 .kpi{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
 .kpi b{display:block;font-size:22px;font-variant-numeric:tabular-nums}
 .kpi span{color:var(--muted);font-size:12px}
-.hero{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:14px;margin-bottom:14px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:10px;margin-bottom:10px}
 @media (max-width:980px){.hero{grid-template-columns:minmax(0,1fr)}}
 .mapcard{padding:0;overflow:hidden;position:relative}
 .ctrl{display:flex;flex-wrap:wrap;gap:6px;padding:12px 14px 6px;align-items:center}
@@ -63,6 +63,10 @@ h1 small{font-weight:500;color:var(--muted);font-size:15px;margin-left:6px}
 .lens button.on{background:var(--accent);color:#fff;border-color:var(--accent);font-weight:600;box-shadow:0 0 0 2px color-mix(in srgb,var(--accent) 30%,transparent)}
 .lens button:hover:not(.on){border-color:var(--accent);color:var(--ink)}
 details.more{margin:8px 0}details.more summary{cursor:pointer;font-size:12px;color:var(--accent2);font-weight:600}.mg{font-size:10.5px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);margin:8px 0 2px}table.kv td{padding:3px 4px;font-size:12px}table.kv td:first-child{color:var(--ink2)}
+.leads{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px}.lb2{border:1px solid var(--line);border-radius:8px;padding:8px 10px;background:var(--soft)}
+.lb2 .lh{display:flex;justify-content:space-between;align-items:baseline;gap:6px}.lb2 .lh span{font-size:11px;color:var(--warn);font-weight:600}.lb2 .lk{margin:4px 0 2px}
+.lb2 ul{list-style:none;margin:4px 0 0;padding:0;max-height:260px;overflow:auto}.lb2 li{display:grid;grid-template-columns:auto auto 1fr auto;gap:6px;align-items:baseline;font-size:12px;padding:3px 0;border-top:1px solid var(--line)}
+.lb2 li .st{font-size:10px;color:var(--muted)}.lb2 li .rv{color:var(--ink2);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.lb2 li .oc{font-variant-numeric:tabular-nums;color:var(--muted)}
 .lensdef{margin:10px 0 2px;padding:8px 12px;border-left:3px solid var(--accent);background:var(--soft);border-radius:0 8px 8px 0;font-size:12.5px;color:var(--ink2);line-height:1.5}
 .lensdef b{color:var(--ink)}.lensdef .lq{color:var(--ink);font-size:13.5px;font-weight:600;display:block}.lensdef .how{color:var(--accent2)}.lensdef details{margin-top:2px}.lensdef summary{cursor:pointer;color:var(--muted);font-size:12px}
 
@@ -105,7 +109,7 @@ select,input[type=search]{font:inherit;font-size:12px;padding:5px 8px;border:1px
 .q{font-size:12px;color:var(--ink2);border-left:3px solid var(--rf);padding:2px 0 2px 8px;margin:4px 0}
 .dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px}
 .dot.high{background:var(--rf)}.dot.med{background:var(--accent)}.dot.low{background:var(--muted)}
-.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
 @media (max-width:900px){.grid2{grid-template-columns:minmax(0,1fr)}}
 .bars .row{display:grid;grid-template-columns:150px 1fr 64px;gap:8px;align-items:center;font-size:12px;margin:3px 0}
 .bars .row .lab{color:var(--ink2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -119,17 +123,16 @@ select,input[type=search]{font:inherit;font-size:12px;padding:5px 8px;border:1px
 .cols .c i{display:block;width:100%;background:var(--accent);border-radius:4px 4px 0 0;min-height:2px}
 .cols .c:hover i{background:var(--accent2)}
 table{border-collapse:collapse;width:100%;font-size:12px}
-th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:break-word}
+th,td{text-align:left;padding:5px 8px;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:break-word}
 .ctab{table-layout:fixed}.ctab td:first-child{width:46%;color:var(--ink2)}
 th{position:sticky;top:0;background:var(--card);color:var(--ink2);cursor:pointer;white-space:nowrap;z-index:1}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .capped{max-height:560px;overflow:auto;border:1px solid var(--line);border-radius:8px}
 .matrix td{text-align:center;padding:4px;min-width:28px;font-variant-numeric:tabular-nums}
-.matrix th.v{vertical-align:bottom;text-align:center;font-weight:500;padding:4px 2px;width:44px}
-.matrix th.v span{writing-mode:vertical-rl;transform:rotate(180deg);display:inline-block;white-space:nowrap;line-height:1.2}
-.matrix td{width:44px}.matrix{width:auto}
+.matrix{width:100%;table-layout:fixed}.matrix th.v{vertical-align:bottom;text-align:center;font-weight:600;font-size:10.5px;padding:4px 1px;color:var(--ink2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.matrix td{padding:5px 1px}.matrix th:first-child,.matrix td:first-child{width:150px}
 #schemes,#funders{min-width:980px}#dir{min-width:1100px}#namedOnly{min-width:640px}
-#dir td:nth-child(6){min-width:230px}#dir td:nth-child(4){min-width:110px;max-width:170px}#dir td:first-child{min-width:170px}.matrix th:first-child{text-align:left;white-space:nowrap}
+#dir td:nth-child(6){min-width:230px}#dir td:nth-child(4){min-width:110px;max-width:170px}#dir td:first-child{min-width:170px}.matrix th:first-child{text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 details>summary{cursor:pointer;font-weight:600;font-size:16px;list-style:none}
 details>summary::before{content:"▸ ";color:var(--muted)}
 details[open]>summary::before{content:"▾ "}
@@ -186,7 +189,7 @@ footer{color:var(--muted);font-size:12px;padding-top:10px;overflow-wrap:anywhere
 
   <div class="card" id="dtCard"><h2>Districts × areas of work</h2><p class="hint">Pick a state: each row is a district, each column an area of work, each number the actors working on it there. "Statewide" = actors who name the state but no district. Click a number for the actors; click a district to open it on the map.</p><div class="row" style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px"><select id="dtState"></select><select id="dtKind"><option value="">All actor types</option></select></div><div style="overflow:auto"><table class="matrix" id="dtMatrix"></table></div><div id="dtList" style="margin-top:10px"></div></div>
   <div class="card" id="basinCard"><h2>Actors by river basin</h2><p class="hint">Actors working in districts that lie mostly (25%+) inside each basin; an actor can count in several basins. Basins from HydroSHEDS, named by cut point, checked against ICIMOD's basin layer. Use the map's landscape overlay to click a basin.</p><div class="bars" id="byBasin"></div></div>
-  <div class="card" id="leadsCard"><h2>Partnership leads: risks nobody here is working on</h2><p class="hint">Our analysis. Each row is a district risk with no actor on the matching area of work (registry-only listings excluded; follows the Active 2025-26 switch). Sorted by number of other actors present, so districts with an ecosystem to work through come first.</p><div class="capped" style="max-height:420px"><table id="leads"></table></div></div>
+  <div class="card" id="leadsCard"><h2>Partnership leads: risks nobody here is working on</h2><p class="hint">Our analysis. Each row is a district risk with no actor on the matching area of work (registry-only listings excluded; follows the Active 2025-26 switch). Grouped by the area of work that is missing; within each, districts with more actors to work through come first.</p><div id="leads" class="leads"></div><p class="note" style="margin-top:6px">Number on the right = other actors already present in the district. Click a district to open it.</p></div>
   <div class="card" id="commonsCard"><h2>Commons and customary institutions</h2><p class="hint">Who governs land and commons, by state: customary and statutory community bodies, with legal basis. District counts exist only where a state publishes them; the rest are state totals.</p><div class="capped" style="max-height:460px"><table id="commons"></table></div><div style="overflow:auto;margin-top:10px"><table id="commonsSt"></table></div></div>
   <div class="card"><h2>State × theme</h2><p class="hint">Number of actors per theme in each state. Stronger colour = more actors; blank = none.</p><div style="overflow:auto"><table class="matrix" id="matrix"></table></div></div>
 
@@ -203,7 +206,7 @@ footer{color:var(--muted);font-size:12px;padding-top:10px;overflow-wrap:anywhere
     <div class="capped"><table id="dir"></table></div>
   </details></div>
 
-  <div class="card"><details><summary>District table</summary><p class="hint">Click a column to sort. Click a row to open it on the map.</p><div class="capped"><table id="dtab"></table></div></details></div>
+  <div class="card"><details id="dtabWrap"><summary>District table</summary><p class="hint">Click a column to sort. Click a row to open it on the map.</p><div class="capped"><table id="dtab"></table></div></details></div>
 </section>
 
 <section class="panel" id="p-money">
@@ -258,7 +261,8 @@ let theme='', curState='', sel=null;
   const n=dark?'light':'dark';document.documentElement.dataset.theme=n;try{localStorage.setItem('hl-theme',n)}catch(e){}paint();(window.REDRAW||[]).forEach(f=>f());};})();
 
 /* ---------- tabs ---------- */
-function showTab(t){$$('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.t===t));$$('.panel').forEach(p=>p.classList.toggle('on',p.id==='p-'+t));
+const LAZY={};function runLazy(t){const f=LAZY[t];if(f){delete LAZY[t];f();}}
+function showTab(t){runLazy(t);$$('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.t===t));$$('.panel').forEach(p=>p.classList.toggle('on',p.id==='p-'+t));
  if(t!=='land')history.replaceState(null,'','#'+t);else history.replaceState(null,'',location.pathname);}
 $$('#tabs button').forEach(b=>b.onclick=()=>showTab(b.dataset.t));
 
@@ -282,7 +286,7 @@ const RISKS=[
  {k:'stunting',label:'Child stunting 35%+',theme:'Health & Nutrition',v:d=>{const x=ind(d,'stunting_pct');return x!=null&&x>=35?fmt(x,1)+'%':null;}},
  {k:'mpi',label:'Multidimensional poverty 20%+',theme:'Livelihoods & Rural Dev',v:d=>{const x=ind(d,'mpi_headcount_pct');return x!=null&&x>=20?fmt(x,1)+'%':null;}},
  {k:'migration',label:'Depopulated villages 50+',theme:'Livelihoods & Rural Dev',v:d=>{const x=ind(d,'uk_ghost_villages');return x!=null&&x>=50?fmt(x)+' villages':null;}},
- {k:'forest',label:'Forest cover loss (ISFR 2021 to 2023)',theme:'Forests & Commons',v:d=>{const x=ind(d,'forest_change_km2_2021_23');return x!=null&&x<0?fmt(x,1)+' km²':null;}}];
+ {k:'forest',label:'Forest cover loss over 5 km² (ISFR 2021 to 2023)',theme:'Forests & Commons',v:d=>{const x=ind(d,'forest_change_km2_2021_23');return x!=null&&x<=-5?fmt(x,1)+' km²':null;}}];
 function riskList(d){return RISKS.map(r=>({r,val:r.v(d)})).filter(x=>x.val);}
 function matchActors(d,t){return D[d].actors.map(i=>A[i]).filter(a=>a.status!=='listed'&&(!activeOnly||a.status==='active')&&a.themes.includes(t));}
 function rgapCat(d){const rl=riskList(d);if(!rl.length)return['No flagged risk','--zero'];
@@ -298,7 +302,7 @@ const lenses={
  breadth:{label:'Theme breadth',note:'How many of the 15 themes at least one actor covers here.',val:d=>new Set(actorsIn(d).flatMap(a=>a.themes)).size,ramp:SEQ,unit:'themes'},
  dominant:{label:'Dominant theme',note:'The theme most actors here work on. Top 6 themes across the region get a colour; the rest show as Other.',cat:true},
  gap:{label:'Need vs presence',note:'Our analysis, not a source figure. A district is high need if any of: NITI aspirational district, ISRO Landslide Atlas rank 1 to 50, an NDMA high-risk glacial lake (published for Arunachal and Sikkim only), or NITI MPI headcount 20%+. Presence = actors named in a source.',cat:true},
- rgap:{label:'Risk-matched gaps',note:'Our analysis, not a source figure. Each flagged risk is matched to the area of work that answers it: landslide, glacial-lake and disaster risk to Disaster Risk & Glaciers; stunting to Health & Nutrition; poverty and depopulation to Livelihoods & Rural Dev; forest loss to Forests & Commons. Matching actors exclude registry-only listings (and non-active ones when the Active switch is on).',cat:true},
+ rgap:{label:'Risk-matched gaps',note:'Our analysis, not a source figure. Each flagged risk is matched to the area of work that answers it: landslide, glacial-lake and disaster risk to Disaster Risk & Glaciers; stunting to Health & Nutrition; poverty and depopulation to Livelihoods & Rural Dev; forest loss over 5 km² to Forests & Commons. Matching actors exclude registry-only listings (and non-active ones when the Active switch is on).',cat:true},
  csr:{label:'CSR ₹ (FY15-25)',note:'Total CSR spend attributed to the district, FY2014-15 to FY2024-25, ₹ Cr (MCA via India Data Portal). Grey = district not in the source (newer districts, Pakistan-administered).',
    val:d=>csrTotal(d),ramp:SEQ,unit:'₹ Cr',money:true},
 };
@@ -370,6 +374,8 @@ function paint(){
  const _o=$('#lensdef details')&&$('#lensdef details').open;
  $('#lensdef').innerHTML='<span class="lq">'+esc(L.label)+': '+esc(lensQ(curLens))+'</span><span class="how">'+esc(lensHow(curLens,L))+'</span>'+(L.note.length>170?'<details'+(_o?' open':'')+'><summary>Definition and source</summary>'+esc(L.note)+'</details>':' '+esc(L.note))+(theme?' <b>Filtered to theme: '+esc(theme)+'.</b>':'')+(activeOnly?' <b>Showing only actors active in 2025-26.</b>':'');
 }
+const TSHORT={'Education':'Educ.','Health & Nutrition':'Health','Women & Gender':'Women','Livelihoods & Rural Dev':'Livelih.','Agriculture & Horticulture':'Agri.','Forests & Commons':'Forests','Water & Springs':'Water','Biodiversity & Wildlife':'Biodiv.','Disaster Risk & Glaciers':'Disaster','Climate Action':'Climate','Clean Energy':'Energy','Governance & Rights':'Gov.','Skills & Enterprise':'Skills','Tourism & Culture':'Tourism','Waste & Circularity':'Waste'};
+const thV=t=>'<th class="v" title="'+esc(t)+'" scope="col">'+esc(TSHORT[t]||t)+'</th>';
 const LQ={i_forest_change_km2_2021_23:'Where has forest cover been lost or gained since 2021?',i_hydro_mw_operational:'How much hydropower already runs in each district?',i_hydro_mw_pipeline:'How much more hydropower is being built or planned?',
  i_disaster_deaths_2013_26:'Where have disasters killed people since 2013? (floor: district-level figures only)',i_uk_migrants_permanent:'How many people left permanently?',i_disaster_events_2013_26:'How many major disasters has each district had since 2013?',i_uk_ghost_villages:'How many villages have emptied out?',i_tourist_arrivals_latest:'How many tourists and pilgrims come?',
  i_mgnrega_exp_cr:'How much MGNREGA money is spent here?',i_mgnrega_persondays_lakh:'How much MGNREGA work is generated?',i_jjm_tap_pct:'What share of rural homes have a tap connection?',i_pmgsy_km:'How many km of rural roads has PMGSY built?',i_dmf_collection_cr:'How much District Mineral Foundation money is there?',i_vvp_villages:'How many villages are in the Vibrant Villages Programme?',
@@ -410,7 +416,7 @@ $('#themeSel').onchange=e=>{theme=e.target.value;paint();if(sel)select(sel);};
 $('#activeOnly').onchange=e=>{activeOnly=e.target.checked;paint();if(sel)select(sel);if(window.drawLeads)drawLeads();};
 
 /* ---------- detail ---------- */
-function idLine(a){const p=[];if(!isNF(a.darpan_id))p.push('Darpan '+esc(a.darpan_id));if(!isNF(a.cin))p.push('CIN '+esc(a.cin));if(!isNF(a.csr1))p.push(esc(a.csr1));
+function idLine(a){const p=[];if(!isNF(a.darpan_id))p.push('Darpan '+esc(a.darpan_id));if(!isNF(a.cin))p.push('CIN '+esc(a.cin));if(!isNF(a.csr1))p.push(esc(a.csr1));if(a.fcra&&!/^NF/.test(a.fcra)&&/\d{6,}/.test(a.fcra))p.push('FCRA '+esc((a.fcra.match(/\d{6,}/)||[''])[0]));
  return p.length?'<div class="ids">'+p.join(' · ')+'</div>':'<div class="ids">IDs: NF</div>';}
 const STL={active:'Active',closed:'Closed',unclear:'No 2025-26 evidence',undated:'Not date-checked',listed:'Registry listing'};
 function stBadge(a){return '<span class="badge st-'+esc(a.status)+'" title="'+esc((a.status==='active'?'Dated evidence from 2025 or 2026. ':'')+(/^\d{4}/.test(a.as_of||'')?'Newest evidence '+a.as_of:'')+(a.closing_date?' · closed '+a.closing_date:''))+'">'+esc(STL[a.status]||a.status)+(/^\d{4}/.test(a.as_of||'')?' · '+esc(a.as_of):'')+'</span>';}
@@ -501,7 +507,7 @@ bars($('#idState'),idRows,{cols:['--accent','--nodata'],names:['ID found','NF'],
 /* ---------- matrix ---------- */
 window.REDRAW=window.REDRAW||[];
 function drawMatrix(){const cnt={};let mx=1;M.states.forEach(s=>{cnt[s]={};M.themes.forEach(t=>{const c=A.filter(a=>a.states.includes(s)&&a.themes.includes(t)).length;cnt[s][t]=c;mx=Math.max(mx,c);});});
- let h='<tr><th></th>'+M.themes.map(t=>'<th class="v"><span>'+esc(t)+'</span></th>').join('')+'</tr>';
+ let h='<tr><th></th>'+M.themes.map(t=>thV(t)).join('')+'</tr>';
  M.states.forEach(s=>{h+='<tr><th style="cursor:default">'+esc(s)+'</th>'+M.themes.map(t=>{const c=cnt[s][t];const i=c?Math.min(6,Math.floor(c/mx*6.99)):-1;
   return '<td title="'+esc(s+' · '+t+': '+c)+'" style="background:'+(c?'var('+SEQ[i]+')':'transparent')+';color:'+(c?inkOn(SEQ[i]):'var(--ink2)')+'">'+(c||'')+'</td>';}).join('')+'</tr>';});
  $('#matrix').innerHTML=h;}
@@ -541,10 +547,16 @@ $('#unitSel').onchange=e=>{curUnit=e.target.value;drawUnits();};
  bars($('#byBasin'),rows,{cols:['--accent','--s2'],names:['Active 2025-26','Other status']});})();
 
 /* ---------- partnership leads ---------- */
-function drawLeads(){const rows=[];DN.forEach(n=>{if(G.districts[n].nodata)return;riskList(n).forEach(x=>{if(!matchActors(n,x.r.theme).length)rows.push({n,st:D[n].state,risk:x.r.label,val:x.val,theme:x.r.theme,others:D[n].actors.map(i=>A[i]).filter(a=>a.status!=='listed'&&(!activeOnly||a.status==='active')).length});});});
- rows.sort((a,b)=>b.others-a.others||a.n.localeCompare(b.n));
- $('#leads').innerHTML='<thead><tr><th>District</th><th>State</th><th>Risk</th><th>Level</th><th>Area of work missing</th><th class="num">Other actors present</th></tr></thead><tbody>'+
-  (rows.length?rows.map(r=>'<tr><td><a href="#" data-n="'+esc(r.n)+'">'+esc(r.n)+'</a></td><td>'+esc(r.st)+'</td><td>'+esc(r.risk)+'</td><td>'+esc(r.val)+'</td><td>'+esc(r.theme)+'</td><td class="num">'+r.others+'</td></tr>').join(''):'<tr><td colspan="6" class="note">No unmatched risks under current filters.</td></tr>')+'</tbody>';}
+const SAB={'Jammu & Kashmir':'J&K','Himachal Pradesh':'HP','Uttarakhand':'UK','Ladakh':'LA','Sikkim':'SK','Arunachal Pradesh':'AR','Meghalaya':'ML','Nagaland':'NL','Manipur':'MN','Mizoram':'MZ','Tripura':'TR','West Bengal (hills)':'WB','Assam (hills)':'AS'};
+const RSHORT={landslide:'Landslide',glof:'Glacial lake',disaster:'Deadly disaster',stunting:'Stunting',mpi:'Poverty',migration:'Depopulation',forest:'Forest loss'};
+function drawLeads(){const rows=[];DN.forEach(n=>{if(G.districts[n].nodata)return;riskList(n).forEach(x=>{if(!matchActors(n,x.r.theme).length)rows.push({n,st:D[n].state,rk:x.r.k,risk:x.r.label,val:x.val,theme:x.r.theme,others:D[n].actors.map(i=>A[i]).filter(a=>a.status!=='listed'&&(!activeOnly||a.status==='active')).length});});});
+ const by={};rows.forEach(r=>(by[r.theme]=by[r.theme]||[]).push(r));
+ const order=Object.keys(by).sort((a,b)=>by[b].length-by[a].length);
+ $('#leads').innerHTML=rows.length?order.map(t=>{const l=by[t].sort((a,b)=>b.others-a.others||a.n.localeCompare(b.n));const ds=new Set(l.map(r=>r.n)).size;
+   const kinds={};l.forEach(r=>kinds[r.rk]=(kinds[r.rk]||0)+1);
+   return '<div class="lb2"><div class="lh"><b>'+esc(t)+'</b><span>'+ds+' district'+(ds>1?'s':'')+'</span></div><div class="lk">'+Object.entries(kinds).map(([k,c])=>'<span class="pill">'+esc(RSHORT[k]||k)+' · '+c+'</span>').join('')+'</div>'+
+    '<ul>'+l.map(r=>'<li><a href="#" data-n="'+esc(r.n)+'">'+esc(r.n)+'</a> <span class="st">'+esc(SAB[r.st]||r.st)+'</span><span class="rv">'+esc(RSHORT[r.rk]||r.risk)+': '+esc(r.val.replace(' (district figures)',''))+'</span><span class="oc" title="other actors present">'+r.others+'</span></li>').join('')+'</ul></div>';}).join('')
+  :'<p class="note">No unmatched risks under current filters.</p>';}
 $('#leads').onclick=e=>{const a=e.target.closest('a[data-n]');if(!a)return;e.preventDefault();select(a.dataset.n);document.getElementById('map').scrollIntoView({behavior:'smooth'});};
 drawLeads();
 
@@ -560,7 +572,7 @@ drawLeads();
   const sw=A.filter(a=>ok(a)&&a.states.includes(st)&&!a.districts.some(d=>D[d]&&D[d].state===st));
   rows.push({n:'Statewide',acts:sw,sw:1});
   let mx=1;rows.forEach(r=>M.themes.forEach(t=>{mx=Math.max(mx,r.acts.filter(a=>a.themes.includes(t)).length);}));
-  let h='<tr><th></th><th class="v"><span>All areas</span></th>'+M.themes.map(t=>'<th class="v"><span>'+esc(t)+'</span></th>').join('')+'</tr>';
+  let h='<tr><th></th><th class="v" scope="col">All</th>'+M.themes.map(t=>thV(t)).join('')+'</tr>';
   rows.forEach((r,ri)=>{h+='<tr'+(r.sw?' style="border-top:2px solid var(--line)"':'')+'><th style="text-align:left;white-space:nowrap;cursor:'+(r.sw?'default':'pointer')+'" data-d="'+(r.sw?'':esc(r.n))+'">'+esc(r.n)+'</th>'+
    '<td data-r="'+ri+'" data-t="" style="font-weight:600;cursor:pointer">'+(r.acts.length||'<span class="note">0</span>')+'</td>'+
    M.themes.map(t=>{const c=r.acts.filter(a=>a.themes.includes(t)).length;const i=c?Math.min(6,Math.floor(c/mx*6.99)):-1;
@@ -588,7 +600,7 @@ function renderDir(){const q=$('#q').value.toLowerCase(),fs=$('#fState').value,f
   '<td class="ids">'+(isNF(a.darpan_id)?'NF':(a.darpan_src?'<a href="'+esc(a.darpan_src)+'" target="_blank" rel="noopener">'+esc(a.darpan_id)+'</a>':esc(a.darpan_id)))+'</td><td class="ids">'+(isNF(a.cin)?'NF':(a.cin_src?'<a href="'+esc(a.cin_src)+'" target="_blank" rel="noopener">'+esc(a.cin)+'</a>':esc(a.cin)))+'</td><td class="ids">'+esc(isNF(a.csr1)?'NF':a.csr1)+'</td>'+
   '<td style="white-space:nowrap"><span class="dot '+esc(a.confidence)+'"></span>'+esc(a.confidence)+'</td><td style="white-space:nowrap">'+(a.sources||[]).slice(0,3).map((s,i)=>'<a href="'+esc(s)+'" target="_blank" rel="noopener">'+(i+1)+'</a>').join(' ')+'</td></tr>').join('')+'</tbody>';
  $$('#dir th').forEach(t=>t.onclick=()=>{dirSort=[t.dataset.k,dirSort[0]===t.dataset.k?-dirSort[1]:1];renderDir();});}
-['#q','#fState','#fTheme','#fKind','#fGroup','#fId','#fStatus'].forEach(s=>$(s).addEventListener('input',renderDir));
+['#q','#fState','#fTheme','#fKind','#fGroup','#fId','#fStatus'].forEach(s=>$(s).addEventListener('input',()=>{dirDone=true;if(!$('#dirWrap').open)$('#dirWrap').open=true;renderDir();}));
 
 /* ---------- district table ---------- */
 let dSort=['actors',-1];
@@ -601,7 +613,7 @@ function renderDtab(){const cols=[['name','District'],['state','State'],['actors
  $$('#dtab tr[data-n]').forEach(t=>t.onclick=()=>{select(t.dataset.n);$('#map').scrollIntoView({behavior:'smooth'});});}
 
 /* ---------- money ---------- */
-(()=>{const yrs=M.csrMeta.years||[];const tot=yrs.map(y=>nd.reduce((s,n)=>s+((D[n].csr&&D[n].csr.byYear&&D[n].csr.byYear[y])||0),0));const mx=Math.max(...tot,1);
+LAZY.money=()=>{const yrs=M.csrMeta.years||[];const tot=yrs.map(y=>nd.reduce((s,n)=>s+((D[n].csr&&D[n].csr.byYear&&D[n].csr.byYear[y])||0),0));const mx=Math.max(...tot,1);
  $('#csrYear').innerHTML=tot.map((v,i)=>'<div class="c" title="'+yrs[i]+': ₹'+fmt(v,1)+' Cr"><span style="color:var(--ink)">'+fmt(v)+'</span><i style="height:'+(v/mx*120)+'px"></i><span>'+yrs[i].slice(2)+'</span></div>').join('');
  const sec={};nd.forEach(n=>Object.entries((D[n].csr||{}).bySector||{}).forEach(([k,v])=>sec[k]=(sec[k]||0)+v));
  bars($('#csrSector'),Object.entries(sec).sort((a,b)=>b[1]-a[1]).slice(0,12).map(([k,v])=>({l:k,v:[v]})));
@@ -616,10 +628,10 @@ function renderDtab(){const cols=[['name','District'],['state','State'],['actors
  $('#schemes').innerHTML='<thead><tr><th>Scheme / programme</th><th>Level</th><th>States</th><th>Amount (as reported)</th><th>Period</th><th>Status 2026</th><th>What</th><th>Src</th></tr></thead><tbody>'+
   [...M.schemes].sort((a,b)=>(b.amount_inr_cr||0)-(a.amount_inr_cr||0)).map(s=>'<tr><td><b>'+esc(s.name)+'</b></td><td>'+esc(s.level)+'</td><td>'+esc((s.states||[]).join(', '))+'</td><td>'+esc(s.amount)+'</td><td>'+esc(s.year)+'</td><td>'+(s.status?stBadge(s):'')+(s.closing_date?'<br><span class="note">'+esc(s.closing_date)+'</span>':'')+'</td><td>'+esc(s.what)+'</td><td>'+lk(s.sources)+'</td></tr>').join('')+'</tbody>';
  $('#funders').innerHTML='<thead><tr><th>Funder</th><th>Type</th><th>Where</th><th>Supports in the IHR</th><th>Amount (as reported)</th><th>Status 2026</th><th>Src</th></tr></thead><tbody>'+
-  [...M.funders].sort((a,b)=>a.type.localeCompare(b.type)).map(f=>'<tr><td><b>'+esc(f.name)+'</b></td><td>'+esc(f.type)+'</td><td>'+esc([...(f.states||[])].join(', '))+(f.districts&&f.districts.length?'<br><span class="note">'+esc(f.districts.join(', '))+'</span>':'')+'</td><td>'+esc((f.supports||[]).join(', '))+'</td><td>'+esc(f.amount)+'</td><td>'+(f.status?stBadge(f):'')+'</td><td>'+lk(f.sources)+'</td></tr>').join('')+'</tbody>';})();
+  [...M.funders].sort((a,b)=>a.type.localeCompare(b.type)).map(f=>'<tr><td><b>'+esc(f.name)+'</b></td><td>'+esc(f.type)+'</td><td>'+esc([...(f.states||[])].join(', '))+(f.districts&&f.districts.length?'<br><span class="note">'+esc(f.districts.join(', '))+'</span>':'')+'</td><td>'+esc((f.supports||[]).join(', '))+'</td><td>'+esc(f.amount)+'</td><td>'+(f.status?stBadge(f):'')+'</td><td>'+lk(f.sources)+'</td></tr>').join('')+'</tbody>';};
 
 /* ---------- arc ---------- */
-(()=>{const T=M.transnational||{};const H=T.icimod_hkh_headlines||{};
+LAZY.arc=()=>{const T=M.transnational||{};const H=T.icimod_hkh_headlines||{};
  const lk=u=>/^http/.test(u||'')?'<a href="'+esc(u)+'" target="_blank" rel="noopener">source</a>':'';
  const HT={hiwise_2023:'ICIMOD HI-WISE outlook (2023)',hkh_assessment_2019:'ICIMOD HKH Assessment (2019)'};
  $('#hkh').innerHTML=Object.entries(H).filter(([k,x])=>x&&x.figures).map(([k,x])=>'<div class="dsec"><h4>'+esc(HT[k]||k.replace(/_/g,' '))+'</h4><ul style="margin:0;padding-left:18px;color:var(--ink2)">'+
@@ -637,9 +649,9 @@ function renderDtab(){const cols=[['name','District'],['state','State'],['actors
   (ta.filter(a=>!rows.some(([k])=>(a.country||'').includes(k))).map(a=>'<div class="card"><h2>'+esc(a.name)+'</h2><p class="m">'+esc(a.country||'')+' · '+esc(a.role||'')+'</p></div>').join(''))+
   (srcs.length?'<div class="card" style="grid-column:1/-1"><h2>Sources for the country cards</h2><ul class="note" style="margin:0;padding-left:18px">'+srcs.map(x=>'<li>'+x+'</li>').join('')+'</ul></div>':'');
  bars($('#hkhPop'),rows.filter(([k,v])=>v.hkh_population_million).map(([k,v])=>({l:k,v:[v.hkh_population_million],t:v.hkh_area_included})).sort((a,b)=>b.v[0]-a.v[0]),{fmt:r=>fmt(r.v[0],1)+'M'});
- })();
+ };
 /* ---------- sources & method ---------- */
-(()=>{const l=M.namedOnly||[];$('#namedOnly').innerHTML='<thead><tr><th>Name</th><th>Districts</th><th>Named by</th><th>Post</th></tr></thead><tbody>'+
+LAZY.src=()=>{(()=>{const l=M.namedOnly||[];$('#namedOnly').innerHTML='<thead><tr><th>Name</th><th>Districts</th><th>Named by</th><th>Post</th></tr></thead><tbody>'+
  l.map(e=>'<tr><td>'+esc(e.name)+'</td><td>'+esc(e.districts.join(', ')||e.states.join(', '))+'</td><td>'+esc(e.via.join(', '))+'</td><td>'+e.urls.slice(0,2).map((u,i)=>'<a href="'+esc(u)+'" target="_blank" rel="noopener">post '+(i+1)+'</a>').join(' ')+'</td></tr>').join('')+'</tbody>';})();
 (()=>{$('#method').innerHTML='<ul class="note" style="color:var(--ink2)">'+
  '<li><b>Geography.</b> 149 LGD districts of the Indian Himalayan Region: J&amp;K, Ladakh, Himachal Pradesh, Uttarakhand, Sikkim, Arunachal Pradesh, Meghalaya, Nagaland, Manipur, Mizoram, Tripura, plus the hill districts of West Bengal (Darjeeling, Kalimpong) and Assam (Dima Hasao, Karbi Anglong, West Karbi Anglong). Mirpur and Muzaffarabad are shown as on the official map but carry no data.</li>'+
@@ -649,17 +661,20 @@ function renderDtab(){const cols=[['name','District'],['state','State'],['actors
  '<li><b>CSR.</b> MCA National CSR Portal data, district and sector wise, FY2014-15 to FY2024-25, via the India Data Portal open CKAN mirror (csr.gov.in blocks automated access). Spend reported only at state or national level is not attributed to districts, so district figures are a floor.</li>'+
  '<li><b>2026 status.</b> Active = a dated 2025 or 2026 item showing work (a site copyright year does not count). Closed = a source says it ended. No 2025-26 evidence = newest dated item is older, or none found. Registry listing = an undated NGO-directory entry only (shown on the map, not counted as presence in the need view). Not date-checked = not yet reviewed.</li>'+
  '<li><b>Need vs presence</b> is our own analysis and is labelled as such. Everything else is a sourced figure.</li></ul>';
- $('#gaps').innerHTML=Object.entries(M.notes||{}).filter(([k,v])=>v).map(([k,v])=>'<div class="dsec"><h4>'+esc(k.replace(/_/g,' '))+'</h4><div class="note" style="white-space:pre-wrap">'+esc(typeof v==='string'?v:JSON.stringify(v,null,1))+'</div></div>').join('');
+ $('#gaps').innerHTML=Object.entries(M.notes||{}).filter(([k,v])=>v).map(([k,v])=>'<details class="more"><summary>'+esc(k.replace(/_/g,' '))+'</summary><div class="note" style="white-space:pre-wrap">'+esc(typeof v==='string'?v:JSON.stringify(v,null,1))+'</div></details>').join('');
  const S=new Map();const add=(u,w)=>{if(/^https?:/.test(u||'')){if(!S.has(u))S.set(u,new Set());S.get(u).add(w);}};
  A.forEach(a=>(a.sources||[]).concat(a.darpan_src||[],a.cin_src||[]).forEach(u=>add(u,a.name)));M.rfwork.forEach(r=>add(r.url,r.partner+' (Grove)'));
  M.funders.forEach(f=>(f.sources||[]).forEach(u=>add(u,f.name)));M.schemes.forEach(s=>(s.sources||[]).forEach(u=>add(u,s.name)));
  Object.values(IND).forEach(m=>add(m.source_url,m.label));add(M.csrMeta.source,'CSR district data');
  $('#srcCount').textContent=S.size+' distinct source URLs.';
  $('#srcTab').innerHTML='<thead><tr><th>Source</th><th>Used for</th></tr></thead><tbody>'+[...S].map(([u,w])=>{let h;try{h=new URL(u).hostname.replace(/^www\./,'')}catch(e){h=u}return'<tr><td><a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(h)+'</a></td><td>'+esc([...w].slice(0,4).join('; '))+(w.size>4?' …':'')+'</td></tr>';}).join('')+'</tbody>';
- $('#buildInfo').textContent='Built '+(M.built||'')+'.';})();
+ })();};
+$('#buildInfo').textContent='Built '+(M.built||'')+'.';
 
 /* ---------- boot ---------- */
-renderDir();renderDtab();intro();
+intro();
+const dw=$('#dirWrap');dw.removeAttribute('open');$('#dirCount').textContent='('+A.length+' actors; open to search and filter)';let dirDone=false;dw.addEventListener('toggle',()=>{if(dw.open&&!dirDone){dirDone=true;renderDir();}});
+const dtw=$('#dtabWrap');let dtDone=false;dtw.addEventListener('toggle',()=>{if(dtw.open&&!dtDone){dtDone=true;renderDtab();}});
 const hs=location.hash;const ml=hs.match(/lens=(\w+)/);if(ml&&lenses[ml[1]])curLens=ml[1];
 paint();if(['#money','#arc','#src'].includes(hs))showTab(hs.slice(1));
 const md=decodeURIComponent(hs).match(/d=([^&]+)/);if(md&&paths[md[1]])select(md[1]);
