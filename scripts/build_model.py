@@ -65,7 +65,10 @@ def main():
     # ---------- actors ----------
     actors, bad = {}, []
     st26 = load('status_2026.json', {}) or {}
-    smap = {(r['name'].strip(), r['file']): r for r in st26.get('records', [])}
+    srecs = list(st26.get('records', []))
+    for f in sorted(glob.glob(os.path.join(R, 'status_dates_*.json'))):  # per-region date checks
+        srecs += json.load(open(f)).get('records', [])
+    smap = {(r['name'].strip(), r['file']): r for r in srecs}
     streams = [(os.path.basename(f)[7:-5], os.path.basename(f), json.load(open(f)).get('actors', []))
                for f in sorted(glob.glob(os.path.join(R, 'actors_*.json')))]
     streams.append(('status_2026', 'status_2026.json', st26.get('new_projects', [])))

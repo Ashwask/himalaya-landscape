@@ -1,0 +1,775 @@
+{
+ "records": [
+  {
+   "name": "Waste Warriors Society",
+   "file": "actors_hp.json",
+   "status": "active",
+   "as_of": "2026-07",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://grove.rainmatter.org/t/waste-warriors-building-knowledge-growing-an-ecosystem-scaling-solutions-apr-25-to-mar-26/5035/1",
+   "note": "Grove post dated 2 Jul 2026: Apr 2025 to Mar 2026 update on HP and Uttarakhand waste operations"
+  },
+  {
+   "name": "Nature Conservation Foundation (High Altitudes programme)",
+   "file": "actors_hp.json",
+   "status": "active",
+   "as_of": "2026-11",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://grove.rainmatter.org/t/nature-conservation-foundation-ncf-updates/4549/9",
+   "note": "Grove NCF updates post dated 16 Nov 2026 (Conservation Social Sciences fieldwork incl. Lug Valley HP)"
+  },
+  {
+   "name": "Kalpavriksh",
+   "file": "actors_hp.json",
+   "status": "active",
+   "as_of": "2026-09",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://kalpavriksh.org/kalpavriksh-webinar-series-4-cbrs-pbrs-e-pbrs-community-participation-in-biodiversity-documentation/",
+   "note": "own site post dated 9 Sep 2026 (webinar series); also Grove post 28 Apr 2026"
+  },
+  {
+   "name": "CSTEP (Center for Study of Science, Technology and Policy)",
+   "file": "actors_hp.json",
+   "status": "active",
+   "as_of": "2026-10",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://grove.rainmatter.org/t/cstep-updates-from-august-to-october-2026/5301/1",
+   "note": "Grove post dated 21 Oct 2026 on HP Forest Dept springshed DSS work"
+  },
+  {
+   "name": "Wild Shaale @ Centre for Wildlife Studies",
+   "file": "actors_hp.json",
+   "status": "active",
+   "as_of": "2025-01",
+   "last_evidence_year": 2025,
+   "closing_date": "",
+   "source": "https://grove.rainmatter.org/t/into-the-wild-with-cws/3334/5",
+   "note": "Grove post dated 14 Jan 2025: HP leopard attack risk study published 7 Jan 2025; cwsindia.org gave no dated item"
+  },
+  {
+   "name": "Himalaya Unnati Mission",
+   "file": "actors_hp.json",
+   "status": "active",
+   "as_of": "2026-01",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://grove.rainmatter.org/t/hum-soth-update-2024-25/4569/1",
+   "note": "Grove post dated 19 Jan 2026: SoTH update adding HP landscapes"
+  },
+  {
+   "name": "Sustainable Futures Collaborative",
+   "file": "actors_hp.json",
+   "status": "active",
+   "as_of": "2026-09",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://grove.rainmatter.org/t/sfcs-annual-report-2025-26-the-year-our-questions-converged/5254/1",
+   "note": "Grove post dated 24 Sep 2026: annual report 2025-26 incl. HP climate HDR"
+  },
+  {
+   "name": "Goonj",
+   "file": "actors_hp.json",
+   "status": "active",
+   "as_of": "2025-03",
+   "last_evidence_year": 2025,
+   "closing_date": "",
+   "source": "https://goonj.org/annual-reports/",
+   "note": "Annual Report 2024-25 listed on own site (FY to Mar 2025); no later full-dated item found"
+  },
+  {
+   "name": "Ecological Restoration Alliance (ERA-India)",
+   "file": "actors_hp.json",
+   "status": "active",
+   "as_of": "2026-08",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://grove.rainmatter.org/t/ecological-restoration-alliance-era-india-2026-2027-updates/5183/1",
+   "note": "Grove post dated 26 Aug 2026: restoration course 1 to 3 Jul 2026 at Theog, Shimla"
+  },
+  {
+   "name": "Jagori Rural Charitable Trust (Jagori Grameen)",
+   "file": "actors_hp.json",
+   "status": "active",
+   "as_of": "2025-02",
+   "last_evidence_year": 2025,
+   "closing_date": "",
+   "source": "https://www.onebillionrising.org/?p=64777",
+   "note": "One Billion Rising post 14 Feb 2025: Jagori Rural Charitable Trust Sadbhavna Yatra in Kangra, 349 participants; note jagorigrameen.org domain now redirects to a domain-sale page"
+  },
+  {
+   "name": "Himdhara Environment Research and Action Collective",
+   "file": "actors_hp.json",
+   "status": "active",
+   "as_of": "2026-12",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://himdhara.org/2026/12/05/article-indias-forest-fires-need-more-than-helicopters/",
+   "note": "own site article dated 5 Dec 2026; also IFR titles Sirmaur post 8 Mar 2026"
+  },
+  {
+   "name": "Ecosphere (Spiti Ecosphere)",
+   "file": "actors_hp.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://spitiecosphere.com",
+   "note": "no date found: site lists fixed-departure trips with day and month but no year; no dated news"
+  },
+  {
+   "name": "MUSE",
+   "file": "actors_hp.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://thecsruniverse.com/organisation/muse",
+   "note": "no date found: only founding year 2002 on profile"
+  },
+  {
+   "name": "Healing Himalayas Foundation",
+   "file": "actors_hp.json",
+   "status": "unclear",
+   "as_of": "2026-12",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://www.mediainfoline.com/awards/pradeep-sangwan-named-ndtvs-earth-guardian-of-the-year-2026",
+   "note": "news dated 8 Dec 2026: founder named NDTV Earth Guardian of the Year 2026 for clean-up work, describes foundation work in present tense; no specific dated 2025-26 campaign found; give.do latest financials 2024 Downgraded by lead: Dec 2026 award article names no dated programme, so it does not meet the active rule."
+  },
+  {
+   "name": "Pragya",
+   "file": "actors_hp.json",
+   "status": "active",
+   "as_of": "2025-07",
+   "last_evidence_year": 2025,
+   "closing_date": "",
+   "source": "https://pragyango.blogspot.com/2025/07/when-old-patterns-stop-making-sense.html",
+   "note": "own blog post dated 2025-07 (date from blog URL path) on Western Himalayan plant assemblages 2020-2024"
+  },
+  {
+   "name": "Sambhaavnaa Institute of Public Policy and Politics",
+   "file": "actors_hp.json",
+   "status": "active",
+   "as_of": "2026-12",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://sambhaavnaa.org/insights-from-media-information-literacy-workshop/",
+   "note": "own site post dated 11 Dec 2026 on a workshop; further programmes scheduled to Feb 2027"
+  },
+  {
+   "name": "Himalayan Research Group",
+   "file": "actors_hp.json",
+   "status": "unclear",
+   "as_of": "2007",
+   "last_evidence_year": 2007,
+   "closing_date": "",
+   "source": "https://thecsruniverse.com/organisation/himalayan-research-group",
+   "note": "newest dated item before 2025: DST national award presented 11 May 2007"
+  },
+  {
+   "name": "Society for Social Uplift Through Rural Action (SUTRA)",
+   "file": "actors_hp.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://thecsruniverse.com/organisation/society-for-social-uplift-through-rural-action-sutra",
+   "note": "no date found: only founding year 1985"
+  },
+  {
+   "name": "Peoples Action for People in Need (PAPN)",
+   "file": "actors_hp.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://thecsruniverse.com/organisation/peoples-action-for-people-in-need",
+   "note": "no date found: only founding year 1983"
+  },
+  {
+   "name": "Society for Rural Development and Action (SRDA)",
+   "file": "actors_hp.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://thecsruniverse.com/organisation/society-for-rural-development-and-action",
+   "note": "no date found: only founding year 1984"
+  },
+  {
+   "name": "Society for Technology and Development (STD)",
+   "file": "actors_hp.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://thecsruniverse.com/organisation/society-for-technology-and-development",
+   "note": "no date found: only founding year 1990"
+  },
+  {
+   "name": "Nav Chetna",
+   "file": "actors_hp.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://give.do/discover/H3D/nav-chetna/",
+   "note": "no date found: give.do shows only founding year 2005; navchetna.ngo has an invalid SSL certificate (another domain's)"
+  },
+  {
+   "name": "Himalyan Chetna Society for Education and Social Welfare",
+   "file": "actors_hp.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://thecsruniverse.com/organisation/himalyan-chetna-society-for-education-and-social-welfare",
+   "note": "no date found: only founding year 2004"
+  },
+  {
+   "name": "Himachal Pradesh Voluntary Health Association (HPVHA)",
+   "file": "actors_hp.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://thecsruniverse.com/organisation/himachal-pradesh-voluntary-health-association",
+   "note": "no date found: only founding year 1987"
+  },
+  {
+   "name": "Mahila Kalyan Parishad",
+   "file": "actors_hp.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://thecsruniverse.com/organisation/mahila-kalyan-parishad",
+   "note": "no date found: only founding year 1988"
+  },
+  {
+   "name": "Himalayan Nature Society",
+   "file": "actors_hp.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://thecsruniverse.com/organisation/himalayan-nature-society",
+   "note": "no date found: only founding year 1999"
+  },
+  {
+   "name": "Rural Centre for Human Interests (RUCHI)",
+   "file": "actors_hp.json",
+   "status": "unclear",
+   "as_of": "2023",
+   "last_evidence_year": 2023,
+   "closing_date": "",
+   "source": "https://give.do/discover/111H/rural-centre-for-human-interests/",
+   "note": "newest dated item before 2025: give.do financials for 2023; ruchi.org.in did not resolve (DNS not found)"
+  },
+  {
+   "name": "The Kalgidhar Society (Baru Sahib)",
+   "file": "actors_hp.json",
+   "status": "unclear",
+   "as_of": "2023",
+   "last_evidence_year": 2023,
+   "closing_date": "",
+   "source": "https://give.do/discover/112F/the-kalgidhar-society/",
+   "note": "newest dated item before 2025: give.do Silver Certified 2023; no financials shown"
+  },
+  {
+   "name": "PARAYAS Society",
+   "file": "actors_hp.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://give.do/discover/18TB/parayas-society/",
+   "note": "no date found: only founding year 2002"
+  },
+  {
+   "name": "Collective Efforts for Voluntary Action (CEVA)",
+   "file": "actors_hp.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://give.do/discover/10YW/collective-efforts-for-voluntary-action/",
+   "note": "no date found: only founding year 2013"
+  },
+  {
+   "name": "Keekli Charitable Trust",
+   "file": "actors_hp.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://give.do/discover/1BS1/keekli-charitable-trust/",
+   "note": "no date found on give.do; keekli.in news portal is published by an individual, not shown as the Trust's work"
+  },
+  {
+   "name": "Chinmaya Organisation for Rural Development (CORD)",
+   "file": "actors_hp.json",
+   "status": "unclear",
+   "as_of": "2022",
+   "last_evidence_year": 2022,
+   "closing_date": "",
+   "source": "https://give.do/discover/H14/chinmaya-organization-for-rural-development-cord/",
+   "note": "newest dated item before 2025: give.do impact metrics for 2021-22"
+  },
+  {
+   "name": "Aavishkaar",
+   "file": "actors_hp.json",
+   "status": "unclear",
+   "as_of": "2024",
+   "last_evidence_year": 2024,
+   "closing_date": "",
+   "source": "https://give.do/discover/10YI/aavishkaar/",
+   "note": "newest dated item before 2025: give.do financials for 2024; aavishkaar.org redirects to aavishkaar.in which refused connection"
+  },
+  {
+   "name": "Global Hands for Rural Development",
+   "file": "actors_hp.json",
+   "status": "unclear",
+   "as_of": "2023",
+   "last_evidence_year": 2023,
+   "closing_date": "",
+   "source": "https://give.do/discover/H1J/global-hands-for-rural-development/",
+   "note": "newest dated item before 2025: give.do Bronze Certified 2023"
+  },
+  {
+   "name": "Community Growth Society (Gamru Village School)",
+   "file": "actors_hp.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://give.do/discover/1BET/community-growth-society-gamru-school/",
+   "note": "no date found: only founding year 2004 and undated programme mentions"
+  },
+  {
+   "name": "Uthan Urban Tribal and Hills Advancement Society",
+   "file": "actors_hp.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://give.do/discover/H4U/uthan-urban-tribal-and-hills-advancement-society/",
+   "note": "no date found on give.do profile"
+  },
+  {
+   "name": "Sarva Shiksha Foundation",
+   "file": "actors_hp.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://give.do/discover/111O/sarva-shiksha-foundation/",
+   "note": "no date found: only founding year 2009 (registration codes not treated as dates)"
+  },
+  {
+   "name": "Mera Gaon Mera Swabhiman",
+   "file": "actors_hp.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://give.do/discover/1B90/mera-gaon-mera-swabhiman/",
+   "note": "no date found: only founding year 2021"
+  },
+  {
+   "name": "Deenbandhu Seva Mandal Bharnal",
+   "file": "actors_hp.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://give.do/discover/H18/deenbandhu-seva-mandal-bharnal/",
+   "note": "no date found: only founding year 1985"
+  },
+  {
+   "name": "Manav Sewa Trust",
+   "file": "actors_hp.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://give.do/discover/1BV0/manav-sewa-trust/",
+   "note": "no date found: only founding year 2014"
+  },
+  {
+   "name": "Sahaj Foundation",
+   "file": "actors_hp.json",
+   "status": "unclear",
+   "as_of": "2023",
+   "last_evidence_year": 2023,
+   "closing_date": "",
+   "source": "https://give.do/discover/199U/sahaj-foundation/",
+   "note": "newest dated item before 2025: give.do Bronze Certified 2023"
+  },
+  {
+   "name": "K S Kalyan Foundation",
+   "file": "actors_hp.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://give.do/discover/189T/k-s-kalyan-foundation/",
+   "note": "no date found: only founding year 2021"
+  },
+  {
+   "name": "Himalyan Educational and Training Society (HEATS)",
+   "file": "actors_hp.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://give.do/discover/1CNY/himalyan-educational-training-society-heats/",
+   "note": "no date found on give.do profile"
+  },
+  {
+   "name": "Foundation for Ecological Security (FES)",
+   "file": "actors_hp.json",
+   "status": "active",
+   "as_of": "2025-03",
+   "last_evidence_year": 2025,
+   "closing_date": "",
+   "source": "https://fes.org.in/",
+   "note": "own site lists Annual Report 2024-25 and statistics 'As on Mar 2025'"
+  },
+  {
+   "name": "S M Sehgal Foundation",
+   "file": "actors_hp.json",
+   "status": "active",
+   "as_of": "2026-10",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://www.smsfoundation.org/wp-content/uploads/2026/10/TG_May_2026_Complete-1.pdf",
+   "note": "own site news item dated 13 Oct 2026 (Terra Green community radio newsletter May 2026)"
+  },
+  {
+   "name": "Ambuja Cement Foundation",
+   "file": "actors_hp.json",
+   "status": "active",
+   "as_of": "2025",
+   "last_evidence_year": 2025,
+   "closing_date": "",
+   "source": "https://give.do/discover/83X/ambuja-cement-foundation/",
+   "note": "give.do financials for 2025 (income and expenses reported); own site did not resolve"
+  },
+  {
+   "name": "People's Science Institute",
+   "file": "actors_hp.json",
+   "status": "unclear",
+   "as_of": "2023",
+   "last_evidence_year": 2023,
+   "closing_date": "",
+   "source": "https://give.do/discover/FOX/peoples-science-institute/",
+   "note": "newest dated item before 2025: give.do financials for 2023; own news page newest item 20 Sep 2018"
+  },
+  {
+   "name": "Shakti Sustainable Energy Foundation",
+   "file": "actors_hp.json",
+   "status": "unclear",
+   "as_of": "2024-06",
+   "last_evidence_year": 2024,
+   "closing_date": "",
+   "source": "https://shaktifoundation.in/wp-content/uploads/2024/07/energy-matters-april-june-24.pdf",
+   "note": "newest dated item before 2025: Energy Matters newsletter Apr to Jun 2024; latest annual report found is 2023"
+  },
+  {
+   "name": "Equitable Tourism Options (EQUATIONS)",
+   "file": "actors_hp.json",
+   "status": "unclear",
+   "as_of": "2023",
+   "last_evidence_year": 2023,
+   "closing_date": "",
+   "source": "https://give.do/discover/192U/equitable-tourism-options/",
+   "note": "newest dated item before 2025: give.do impact metrics 2022-23; equitabletourism.org returned no content"
+  },
+  {
+   "name": "AJSA India",
+   "file": "actors_hp.json",
+   "status": "unclear",
+   "as_of": "2023",
+   "last_evidence_year": 2023,
+   "closing_date": "",
+   "source": "https://give.do/discover/5KL/ajsa-india/",
+   "note": "newest dated item before 2025: give.do metrics 2022-23 and Bronze Certified 2023"
+  },
+  {
+   "name": "Ek Saath - The Earth Foundation",
+   "file": "actors_hp.json",
+   "status": "active",
+   "as_of": "2025",
+   "last_evidence_year": 2025,
+   "closing_date": "",
+   "source": "https://give.do/discover/19S6/ek-saath-the-earth-foundation/",
+   "note": "give.do financials for 2025 and project metrics for 2024-25"
+  },
+  {
+   "name": "Doctors For You",
+   "file": "actors_hp.json",
+   "status": "active",
+   "as_of": "2026",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "http://doctorsforyou.org/assamfloodresponse2026.php",
+   "note": "own site lists Assam Flood Response 2026 and Nepal Flood Response 2026 (year only); no HP item"
+  },
+  {
+   "name": "SEEDS (Sustainable Environment and Ecological Development Society)",
+   "file": "actors_hp.json",
+   "status": "active",
+   "as_of": "2026-02",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://www.seedsindia.org/",
+   "note": "own site India Flood Response 2026 and impact statistics 'Data as of February 2026'"
+  },
+  {
+   "name": "Gram Disha Trust",
+   "file": "actors_hp.json",
+   "status": "unclear",
+   "as_of": "2024-06",
+   "last_evidence_year": 2024,
+   "closing_date": "",
+   "source": "https://give.do/discover/1A6J/gram-disha-trust/",
+   "note": "newest dated item before 2025: interns began Lauhaar Shaastra project in Pangna on 1 Jun 2024"
+  },
+  {
+   "name": "The Goat Trust",
+   "file": "actors_hp.json",
+   "status": "unclear",
+   "as_of": "2023",
+   "last_evidence_year": 2023,
+   "closing_date": "",
+   "source": "https://give.do/discover/CJR/the-goat-trust/",
+   "note": "newest dated item before 2025: give.do Bronze Certified 2023; thegoattrust.org returned no dated content"
+  },
+  {
+   "name": "Mumkin Hai Development Foundation",
+   "file": "actors_hp.json",
+   "status": "unclear",
+   "as_of": "2023",
+   "last_evidence_year": 2023,
+   "closing_date": "",
+   "source": "https://give.do/discover/1BBN/mumkin-hai-development-foundation/",
+   "note": "newest dated item before 2025: give.do Bronze Certified 2023"
+  },
+  {
+   "name": "Institute of Social Studies Trust (ISST)",
+   "file": "actors_hp.json",
+   "status": "active",
+   "as_of": "2026-09",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://www.isstindia.org/event/measuring-womens-work-evidence-and-social-expectations",
+   "note": "own site event dated 10 Sep 2026; also Shram Aur Hum 2026 on 25 Aug 2026"
+  },
+  {
+   "name": "People's Action for National Integration (PANI)",
+   "file": "actors_hp.json",
+   "status": "unclear",
+   "as_of": "2024",
+   "last_evidence_year": 2024,
+   "closing_date": "",
+   "source": "https://give.do/discover/OFP/peoples-action-for-national-integration-pani/",
+   "note": "newest dated item before 2025: give.do financials for 2024"
+  },
+  {
+   "name": "Unnatii Trust",
+   "file": "actors_hp.json",
+   "status": "unclear",
+   "as_of": "2024",
+   "last_evidence_year": 2024,
+   "closing_date": "",
+   "source": "https://give.do/discover/1A8G/unnatii-trust/",
+   "note": "newest dated item before 2025: give.do impact metrics 2019 to 2024"
+  },
+  {
+   "name": "Recity",
+   "file": "actors_hp.json",
+   "status": "unclear",
+   "as_of": "2023-06",
+   "last_evidence_year": 2023,
+   "closing_date": "",
+   "source": "https://recity.in/2023/06/19/plastic-offsetting-5-reasons-to-partner-with-us/",
+   "note": "newest dated item before 2025: own blog post 19 Jun 2023"
+  },
+  {
+   "name": "PURE India Trust",
+   "file": "actors_hp.json",
+   "status": "unclear",
+   "as_of": "2024",
+   "last_evidence_year": 2024,
+   "closing_date": "",
+   "source": "https://give.do/discover/450/pure-india-trust/",
+   "note": "newest dated item before 2025: give.do financials for 2024"
+  },
+  {
+   "name": "G.B. Pant National Institute of Himalayan Environment, Himachal Regional Centre",
+   "file": "actors_hp.json",
+   "status": "unclear",
+   "as_of": "2019-02",
+   "last_evidence_year": 2019,
+   "closing_date": "",
+   "source": "https://gbpihed.gov.in/",
+   "note": "newest dated item before 2025: homepage as fetched shows last updated 19 Feb 2019; no dated item for the Himachal Regional Centre found"
+  },
+  {
+   "name": "CSIR-Institute of Himalayan Bioresource Technology (IHBT)",
+   "file": "actors_hp.json",
+   "status": "active",
+   "as_of": "2026-10",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://www.ihbt.res.in/en/",
+   "note": "own site event dated 26 Oct 2026 (technical brief launch); Palampur workshop 10 Apr 2026"
+  },
+  {
+   "name": "Dr. Y.S. Parmar University of Horticulture and Forestry",
+   "file": "actors_hp.json",
+   "status": "active",
+   "as_of": "2026-12",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://www.uhf.ac.in/",
+   "note": "own site notices dated 4 to 8 Dec 2026; mushroom training 17 to 21 Dec 2026"
+  },
+  {
+   "name": "CSK Himachal Pradesh Krishi Vishvavidyalaya",
+   "file": "actors_hp.json",
+   "status": "active",
+   "as_of": "2026-12",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://www.hillagric.ac.in/",
+   "note": "own site notices dated 9 Dec 2026 (admissions) and 25 Nov 2026 (winter plant sale rates)"
+  },
+  {
+   "name": "Indian Institute of Technology Mandi",
+   "file": "actors_hp.json",
+   "status": "active",
+   "as_of": "2026-06",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://www.iitmandi.ac.in/",
+   "note": "own site event FARC-2026 conference 8 to 10 Jun 2026"
+  },
+  {
+   "name": "Himachal Pradesh Forest Department",
+   "file": "actors_hp.json",
+   "status": "active",
+   "as_of": "2026-12",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://theprint.in/india/hp-govt-signs-rs-246-crore-loan-agreement-with-german-bank-for-climate-proofing-project/3121197/",
+   "note": "KfW climate proofing Phase-II loan signed 8 Dec 2026; carried over from status_2026.json"
+  },
+  {
+   "name": "JICA-assisted Project for Improvement of HP Forest Ecosystems Management and Livelihoods",
+   "file": "actors_hp.json",
+   "status": "active",
+   "as_of": "2026-04",
+   "last_evidence_year": 2026,
+   "closing_date": "2028",
+   "source": "https://www.jica.go.jp/english/overseas/india/activities/__icsFiles/afieldfile/2026/04/09/JICA_Brochure_FY2025-FY2026.pdf",
+   "note": "listed as ongoing JICA loan (signed 2018-03) in JICA India brochure FY2025-26; Tribune mid-term review report says it runs till 2028: https://www.tribuneindia.com/news/himachal/jica-team-arrives-for-mid-term-review-of-forestry-project/; carried over from status_2026.json"
+  },
+  {
+   "name": "KfW HP Forest Ecosystems Climate Proofing Project",
+   "file": "actors_hp.json",
+   "status": "active",
+   "as_of": "2026-12",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://theprint.in/india/hp-govt-signs-rs-246-crore-loan-agreement-with-german-bank-for-climate-proofing-project/3121197/",
+   "note": "Phase-II (HPFECPP) loan Rs 246 cr signed 8 Dec 2026; Phase-I (2015 loan) status NF; carried over from status_2026.json"
+  },
+  {
+   "name": "SECURE Himalaya (HP Forest Department)",
+   "file": "actors_hp.json",
+   "status": "closed",
+   "as_of": "2024-11",
+   "last_evidence_year": 2024,
+   "closing_date": "2024-03-30",
+   "source": "https://erc.undp.org/evaluation/evaluations/detail/15387?tab=info",
+   "note": "UNDP project end date 30 Mar 2024; terminal evaluation completed 30 Nov 2024; carried over from status_2026.json"
+  },
+  {
+   "name": "World Bank Integrated Project for Source Sustainability and Climate Resilient Rain-fed Agriculture (HP IDP)",
+   "file": "actors_hp.json",
+   "status": "unclear",
+   "as_of": "2025-02",
+   "last_evidence_year": 2025,
+   "closing_date": "2026-03-31",
+   "source": "https://projects.worldbank.org/en/projects-operations/project-detail/P165129",
+   "note": "WB portal lists closing 31 Mar 2026 (search API still shows 31 Mar 2025, Active); closing date passed, no closure document seen; newest WB document 2025-02; carried over from status_2026.json"
+  },
+  {
+   "name": "World Bank HP Horticulture Development Project",
+   "file": "actors_hp.json",
+   "status": "closed",
+   "as_of": "2025-01",
+   "last_evidence_year": 2025,
+   "closing_date": "2024-10-31",
+   "source": "https://search.worldbank.org/api/v2/projects?format=json&id=P151744",
+   "note": "carried over from status_2026.json"
+  },
+  {
+   "name": "HP Sub-Tropical Horticulture, Irrigation and Value Addition Project (HPSHIVA)",
+   "file": "actors_hp.json",
+   "status": "active",
+   "as_of": "2026-03",
+   "last_evidence_year": 2026,
+   "closing_date": "2028",
+   "source": "https://hpshiva.hp.gov.in/CMS/en/Home",
+   "note": "farmer training event 23-25 Mar 2026 on project site; ADB FY2023-2028; carried over from status_2026.json"
+  },
+  {
+   "name": "Shimla Water Supply and Sewerage Services Improvement Program (World Bank PforR)",
+   "file": "actors_hp.json",
+   "status": "active",
+   "as_of": "2025-01",
+   "last_evidence_year": 2025,
+   "closing_date": "2026-12-31",
+   "source": "https://search.worldbank.org/api/v2/projects?format=json&id=P174732",
+   "note": "closes 31 Dec 2026 per WB API; newest WB document 2025-01; carried over from status_2026.json"
+  },
+  {
+   "name": "Himachal Pradesh Council for Science, Technology and Environment (HIMCOSTE)",
+   "file": "actors_hp.json",
+   "status": "active",
+   "as_of": "2026-07",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://www.newkerala.com/news/a/himcoste-tdb-host-atmanirbhar-yatra-shimla-boost-himachal-959.htm",
+   "note": "news dated 27 Jul 2026: HIMCOSTE and TDB Atmanirbhar Yatra in Shimla; also hill planning workshop Mar 2026 (keekli.in)"
+  },
+  {
+   "name": "Himachal Pradesh State Biodiversity Board",
+   "file": "actors_hp.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://hpbiodiversity.gov.in/",
+   "note": "no date found: homepage returned no readable content and no dated item found in search"
+  },
+  {
+   "name": "Himachal Pradesh State Disaster Management Authority",
+   "file": "actors_hp.json",
+   "status": "active",
+   "as_of": "2026",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://hpsdma.hp.gov.in/",
+   "note": "own site What's New: corrigendum to RFP under HPDRRPP dated 07/12/2026 (day/month order not stated)"
+  }
+ ],
+ "notes": "Date check of undated actors in actors_hp.json, 2026-12-14. Active requires a dated 2025 or 2026 item; copyright years ignored. give.do financial years and FY annual reports (e.g. 2024-25) treated as dated evidence for that year. 8 records (HP Forest Dept, JICA, KfW, SECURE Himalaya, HP IDP, WB Horticulture, HPSHIVA, Shimla PforR) carried over from status_2026.json, not re-fetched. Pragya date from blog URL path. Healing Himalayas active rests on a Dec 2026 award article with no dated campaign. 5 WebSearch calls used."
+}

@@ -1,0 +1,1135 @@
+{
+ "records": [
+  {
+   "name": "Ashoka Trust for Research in Ecology and the Environment (ATREE)",
+   "file": "actors_east.json",
+   "status": "active",
+   "as_of": "2026-09",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://grove.rainmatter.org/t/site-specific-chatbots-for-community-led-biodiversity-conservation-and-agroecosystem-management-in-the-western-ghats-and-the-eastern-himalayas/5207/1",
+   "note": "Grove update 5 Sep 2026: GaonSahayog chatbot (Eastern Himalaya) first community pilot May 2026, second pilot planned Sep 2026"
+  },
+  {
+   "name": "Himalaya Unnati Mission (HUM)",
+   "file": "actors_east.json",
+   "status": "active",
+   "as_of": "2026-01",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://grove.rainmatter.org/t/hum-soth-update-2024-25/4569/1",
+   "note": "Grove HUM SoTH update posted 19 Jan 2026; Phase-2 proposal due Feb 2026"
+  },
+  {
+   "name": "Nature Conservation Foundation (NCF)",
+   "file": "actors_east.json",
+   "status": "active",
+   "as_of": "2026-04",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://grove.rainmatter.org/t/nature-conservation-foundation-ncf-updates/4549/2",
+   "note": "Grove update 30 Apr 2026: NCF collaborated with Pakke Tiger Reserve at Pakke Paga Hornbill Festival from 18 Jan 2026"
+  },
+  {
+   "name": "ComMutiny: The Youth Collective",
+   "file": "actors_east.json",
+   "status": "active",
+   "as_of": "2025-09",
+   "last_evidence_year": 2025,
+   "closing_date": "",
+   "source": "https://grove.rainmatter.org/t/celebrating-a-milestone-of-our-changelooms-youth-leaders-in-climate-action-project/4244/1",
+   "note": "Grove post 4 Sep 2025 on Changelooms youth climate action milestone (Arunachal agripreneurs)"
+  },
+  {
+   "name": "IndusTree",
+   "file": "actors_east.json",
+   "status": "active",
+   "as_of": "2026-10",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://grove.rainmatter.org/t/building-the-next-phase-of-nagalands-bamboo-economy/5268/1",
+   "note": "Grove post 6 Oct 2026 (per rf_grove.json): MoU with Nagaland SRLM as bamboo technical partner; also 2 Feb 2026 post on NE bamboo work"
+  },
+  {
+   "name": "Ecotourism and Conservation Society of Sikkim (ECOSS)",
+   "file": "actors_east.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://sikkimnow.blogspot.com/2011/08/ecoss-agm-takes-stock-and-plans-ahead.html",
+   "note": "newest dated item found is 2011 AGM report; own website unreachable; no dated 2025-26 item found"
+  },
+  {
+   "name": "The Mountain Institute India (TMI-India)",
+   "file": "actors_east.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://sikkimnow.blogspot.com/2011/05/tmi-leads-research-trek-to-budang-gadi.html?m=0",
+   "note": "newest dated item found is 2011 news / 2017-18 NMHS project listing; no dated 2025-26 item found"
+  },
+  {
+   "name": "Khangchendzonga Conservation Committee (KCC)",
+   "file": "actors_east.json",
+   "status": "active",
+   "as_of": "2026-06",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://www.ipsnews.net/?p=195571",
+   "note": "IPS article 17 Jun 2026 quotes KCC (Tshering Uden) on Yuksom tourism; describes KCC training guides and porters on trail monitoring and waste"
+  },
+  {
+   "name": "Ecotourism Service Providers Association of Yuksom (ESPAY)",
+   "file": "actors_east.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": 2004,
+   "closing_date": "",
+   "source": "https://vikalpsangam.org/article/conserving-sacred-spaces-kanchendzonga-conservation-committee-sikkim/",
+   "note": "only source is undated Vikalp Sangam article (association formed 2004); no dated 2025-26 item found"
+  },
+  {
+   "name": "WWF-India (Sikkim and Western Arunachal programmes)",
+   "file": "actors_east.json",
+   "status": "active",
+   "as_of": "2026-06",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://www.darwininitiative.org.uk/news/2026/06/01/hidden-cats-of-the-himalaya/",
+   "note": "Darwin Initiative news 1 Jun 2026: WWF-India implemented wild cat monitoring in alpine rangelands of Tawang and West Kameng"
+  },
+  {
+   "name": "Rural Management and Development Department, Sikkim: Dhara Vikas",
+   "file": "actors_east.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://www.undp.org/india/publications/dhara-vikas-handbook",
+   "note": "not re-verified this pass; no dated 2025-26 evidence in file (carried over from status_2026.json)"
+  },
+  {
+   "name": "Sikkim Organic Mission / Sikkim Organic Farming Development Agency (SOFDA)",
+   "file": "actors_east.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://agri.sikkim.gov.in/Department/AgriMenuDetails?ContID=62",
+   "note": "not re-verified this pass; no dated 2025-26 evidence in file (carried over from status_2026.json)"
+  },
+  {
+   "name": "Sikkim State Rural Livelihoods Mission (SSRLM)",
+   "file": "actors_east.json",
+   "status": "active",
+   "as_of": "2025-03",
+   "last_evidence_year": 2025,
+   "closing_date": "",
+   "source": "https://indiatodayne.in/sikkim/story/sikkims-bankers-committee-hold-outreach-camp-on-shg-credit-linkage-at-chongrang-1190910-2025-03-29",
+   "note": " (carried over from status_2026.json)"
+  },
+  {
+   "name": "Voluntary Health Association of Sikkim (VHAS)",
+   "file": "actors_east.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://give.do/discover/6T6/voluntary-health-association-of-sikkim/",
+   "note": "give.do profile undated; own website unreachable; no dated item found"
+  },
+  {
+   "name": "Society of Promotion of Art, Culture, Education and Environmental Excellence (SPACE)",
+   "file": "actors_east.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://give.do/discover/1B60/society-of-promotion-of-art-culture-education-environmental-excellence/",
+   "note": "give.do profile and website carry no dated programme item"
+  },
+  {
+   "name": "Gorkha Women's Welfare Forum",
+   "file": "actors_east.json",
+   "status": "unclear",
+   "as_of": "2023",
+   "last_evidence_year": 2023,
+   "closing_date": "",
+   "source": "https://www.gorkhawomensforum.org/",
+   "note": "newest dated work on own site is Teesta flood relief 2023; give.do lists FY2025 financials only (not a work item)"
+  },
+  {
+   "name": "Sikkim University",
+   "file": "actors_east.json",
+   "status": "active",
+   "as_of": "2026-12",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://cus.ac.in/",
+   "note": "university homepage notices for academic session 2026-27 (PhD admissions, viva notices)"
+  },
+  {
+   "name": "G.B. Pant NIHE Sikkim Regional Centre",
+   "file": "actors_east.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://gbpihed.gov.in/Sikkim_Unit_details.php",
+   "note": "unit page undated (only a site last-updated stamp); institute news page shows only 2019 items; no dated 2025-26 Sikkim centre item found"
+  },
+  {
+   "name": "Integrated Mountain Initiative (IMI)",
+   "file": "actors_east.json",
+   "status": "active",
+   "as_of": "2026-12",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://www.mountaininitiative.in/",
+   "note": "IMI site events: Himalayan Food Festival 2026 and THYME launch dated 2 Dec 2026; consultations Apr 2026"
+  },
+  {
+   "name": "SELCO Foundation",
+   "file": "actors_east.json",
+   "status": "active",
+   "as_of": "2026-07",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://selcofoundation.org/wp-content/uploads/2026/07/Sikkim-Final-Report-IDEANE.pdf",
+   "note": "SELCO-commissioned Sikkim FPO study report uploaded Jul 2026"
+  },
+  {
+   "name": "Sikkim State Co-operative Supply and Marketing Federation (SIMFED)",
+   "file": "actors_east.json",
+   "status": "active",
+   "as_of": "2026-07",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://selcofoundation.org/wp-content/uploads/2026/07/Sikkim-Final-Report-IDEANE.pdf",
+   "note": "named as CBBO in report published 2026-07 (carried over from status_2026.json)"
+  },
+  {
+   "name": "SwitchON Foundation",
+   "file": "actors_east.json",
+   "status": "active",
+   "as_of": "2026-09",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://www.switchon.org.in/",
+   "note": "own site event: Move for Earth Symposium 2026, Ranchi, 18 Sep 2026 (not Sikkim; no dated Sikkim item found)"
+  },
+  {
+   "name": "Indian Grameen Services",
+   "file": "actors_east.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://igsindia.org.in/",
+   "note": "own site has no dated item; Sikkim role described only for early FPO years in 2026 SELCO report"
+  },
+  {
+   "name": "Advanced Centre for Water Resources Development and Management (ACWADAM)",
+   "file": "actors_east.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://www.indiawaterportal.org/agriculture/farm/reviving-dying-springs-sikkim",
+   "note": "own site returned no content; sources undated; no dated 2025-26 item found"
+  },
+  {
+   "name": "Pendam Gram Vikash Sangathan",
+   "file": "actors_east.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://nmhs.org.in/SG_02_2017_18.php",
+   "note": "only source is 2017-18 NMHS project listing; no dated 2025-26 item found"
+  },
+  {
+   "name": "Darjeeling Ladenla Road Prerna (DLR Prerna)",
+   "file": "actors_east.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://www.no-burn.org/?p=93870",
+   "note": "own website unreachable; GAIA member page undated; no dated 2025-26 item found"
+  },
+  {
+   "name": "Zero Waste Himalaya",
+   "file": "actors_east.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://www.no-burn.org/?p=93870",
+   "note": "own website unreachable; GAIA member page undated; no dated 2025-26 item found"
+  },
+  {
+   "name": "Sanjukta Vikas Cooperative (Mineral Springs)",
+   "file": "actors_east.json",
+   "status": "unclear",
+   "as_of": "2011",
+   "last_evidence_year": 2011,
+   "closing_date": "",
+   "source": "https://www.resilience.org/stories/2011-01-18/challenging-convention-sanjukta-vikas-cooperative-darjeeling-india/",
+   "note": "newest dated item is Jan 2011 article"
+  },
+  {
+   "name": "Hayden Hall",
+   "file": "actors_east.json",
+   "status": "unclear",
+   "as_of": "2022",
+   "last_evidence_year": 2022,
+   "closing_date": "",
+   "source": "https://jesuits.ca/stories/investing-in-women-transforming-communities/",
+   "note": "newest dated item is Jesuits Canada story 10 Feb 2022; haydenhall.org domain now serves unrelated content"
+  },
+  {
+   "name": "Human Life Development and Research Centre (HLDRC)",
+   "file": "actors_east.json",
+   "status": "unclear",
+   "as_of": "2022",
+   "last_evidence_year": 2022,
+   "closing_date": "",
+   "source": "https://jesuits.ca/stories/hldrc-empowering-women-in-darjeeling/",
+   "note": "newest dated item is Jesuits Canada story 29 Oct 2022"
+  },
+  {
+   "name": "Save The Hills",
+   "file": "actors_east.json",
+   "status": "active",
+   "as_of": "2026-11",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://savethehills.blogspot.com/2026/11/snippets-from-7th-world-landslide-forum.html",
+   "note": "own blog posts Nov-Dec 2026 on 7th World Landslide Forum (23-27 Nov 2026) and Faridabad Declaration on Landslides"
+  },
+  {
+   "name": "Kalimpong Krishak Kalyan Sangathan (KKKS)",
+   "file": "actors_east.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://www.tofler.in/kalimpong-krishak-kalyan-sangathan-producer-company-limited/company/U01100WB2019PTC234566",
+   "note": "linked producer company shown Active with Mar 2026 filings (registry data, not a work item); no dated 2025-26 society activity found"
+  },
+  {
+   "name": "Kalimpong Himalayan Organic Product Promotion Society",
+   "file": "actors_east.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://thecsruniverse.com/organisation/kalimpong-himalayan-organic-product-promotion-society",
+   "note": "directory profile undated; no dated item found"
+  },
+  {
+   "name": "Siliguri Himalayan Nature and Adventure Foundation (HNAF)",
+   "file": "actors_east.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://thecsruniverse.com/organisation/siliguri-himalayan-nature-and-adventure-foundation",
+   "note": "own site and directory profiles carry no dated programme item"
+  },
+  {
+   "name": "Eastern Himalayan Foundation (EHF)",
+   "file": "actors_east.json",
+   "status": "active",
+   "as_of": "2026",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://www.easternhimalayanfoundation.org/",
+   "note": "own site features State of the Youth Report 2026; SVP India Fast Pitch 2025"
+  },
+  {
+   "name": "Tieedi Permaculture Foundation",
+   "file": "actors_east.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://give.do/discover/1A92/tieedi-permaculture-foundation/",
+   "note": "own site unreachable; give.do shows Darpan ID registered 2025 (registration, not a work item)"
+  },
+  {
+   "name": "DJHimali Agro Farmers Producer Company (Himali Tea Farmers Producer Organisation)",
+   "file": "actors_east.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://abif.iitkgp.ac.in/fpo/himali-tea-farmers-producer-organisation-djhimali-agro-farmers-producer-company-limited",
+   "note": "FPO directory page undated"
+  },
+  {
+   "name": "ICLEI South Asia",
+   "file": "actors_east.json",
+   "status": "active",
+   "as_of": "2026",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://southasia.iclei.org/",
+   "note": "ICLEI South Asia site lists Youth and Sustainability Hackathon 2026 (org-level); Darjeeling CLAP page published Apr 2024, start 30 Sep 2023, no dated 2025-26 Darjeeling item"
+  },
+  {
+   "name": "Anugyalaya Darjeeling Diocese Social Service Society",
+   "file": "actors_east.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://discover.give.do/CV8/anugyalaya-darjeeling-diocese-social-service-society",
+   "note": "directory profile undated"
+  },
+  {
+   "name": "Future Generations Arunachal",
+   "file": "actors_east.json",
+   "status": "unclear",
+   "as_of": "2025-10",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://www.future.org/?p=30",
+   "note": "Future Generations Arunachal overview page posted 5 Oct 2025 describes long-running programmes but no dated 2025-26 activity"
+  },
+  {
+   "name": "Research Institute of World's Ancient Traditions, Cultures and Heritage (RIWATCH)",
+   "file": "actors_east.json",
+   "status": "active",
+   "as_of": "2026-08",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://riwatch.in/",
+   "note": "own site: 10-day Panchkarma training 17-26 Aug 2026; Adi language programme in Lower Dibang Valley 23 Jul 2026"
+  },
+  {
+   "name": "Wildlife Trust of India (WTI)",
+   "file": "actors_east.json",
+   "status": "active",
+   "as_of": "2026-05",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://www.ifaw.org/journal/rescued-asiatic-black-bear-cubs-second-chance-life-india",
+   "note": "IFAW story 18 May 2026 on bear cubs at WTI-IFAW CBRC in Pakke Tiger Reserve"
+  },
+  {
+   "name": "Ghora Aabhe (Pakke village elders' council)",
+   "file": "actors_east.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://www.downtoearth.org.in/coverage/hunters-are-invited-2419",
+   "note": "only source undated; no dated 2025-26 item found"
+  },
+  {
+   "name": "Singchung Bugun Village Community Reserve Management Committee",
+   "file": "actors_east.json",
+   "status": "unclear",
+   "as_of": "2023-08",
+   "last_evidence_year": 2023,
+   "closing_date": "",
+   "source": "https://sites.iiserpune.ac.in/~rathreya/Eaglenest/abc_sbvcr.html",
+   "note": "newest dated item is Eaglenest page of 31 Aug 2023 mapping the reserve; mongabay 2018"
+  },
+  {
+   "name": "Eaglenest Biodiversity Project (IISER Pune, Ramana Athreya)",
+   "file": "actors_east.json",
+   "status": "unclear",
+   "as_of": "2023-08",
+   "last_evidence_year": 2023,
+   "closing_date": "",
+   "source": "https://sites.iiserpune.ac.in/~rathreya/Eaglenest/abc_sbvcr.html",
+   "note": "newest dated item is project page dated 31 Aug 2023"
+  },
+  {
+   "name": "Aaranyak",
+   "file": "actors_east.json",
+   "status": "active",
+   "as_of": "2025-12",
+   "last_evidence_year": 2025,
+   "closing_date": "",
+   "source": "https://nenews.in/arunachal-pradesh/aaranyak-conducts-hoolock-gibbon-awareness-programmes-in-arunachal-pradeshs-namsai/38447/",
+   "note": "Northeast News 29 Dec 2025: Aaranyak hoolock gibbon programmes in Namsai schools since 12 Nov 2025"
+  },
+  {
+   "name": "Arunachal State Rural Livelihoods Mission (ArSRLM)",
+   "file": "actors_east.json",
+   "status": "active",
+   "as_of": "2026-07",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://newsonair.gov.in/15-day-micro-enterprise-development-programme-for-women-shgs-concludes-in-arunachal-pradeshs-tawang/",
+   "note": "News On AIR 4 Jul 2026: 15-day micro-enterprise programme for SHG women concluded in Tawang"
+  },
+  {
+   "name": "Rajiv Gandhi University",
+   "file": "actors_east.json",
+   "status": "active",
+   "as_of": "2026-12",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://rgu.ac.in/",
+   "note": "university notice board items dated Dec 2026 (PhD viva, national seminar circular)"
+  },
+  {
+   "name": "North Eastern Regional Institute of Science and Technology (NERIST)",
+   "file": "actors_east.json",
+   "status": "active",
+   "as_of": "2026",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://nerist.ac.in/",
+   "note": "12th Convocation and PhD 2026-27 admissions announced on own site"
+  },
+  {
+   "name": "G.B. Pant NIHE North East Regional Centre",
+   "file": "actors_east.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://gbpihed.gov.in/",
+   "note": "institute homepage shows only 2019 dated items; no dated 2025-26 NE centre item found"
+  },
+  {
+   "name": "Sauramandala Foundation",
+   "file": "actors_ne_hills.json",
+   "status": "active",
+   "as_of": "2026-04",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://grove.rainmatter.org/t/alt-eff-updates-festival-report/4850/1",
+   "note": "ALT EFF Grove post 30 Apr 2026 (per rf_grove.json): rural travelling Film Club piloted in Shillong with Sauramandala; own Grove updates 24 Jun 2025"
+  },
+  {
+   "name": "TRIF",
+   "file": "actors_ne_hills.json",
+   "status": "active",
+   "as_of": "2026-11",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://www.trif.in/wp-content/uploads/2026/11/Social-Return-on-Investment.pdf",
+   "note": "Social Return on Investment report uploaded Nov 2026 on own site"
+  },
+  {
+   "name": "WRI India",
+   "file": "actors_ne_hills.json",
+   "status": "active",
+   "as_of": "2026-08",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://grove.rainmatter.org/t/transforming-indias-city-regions/4976/14",
+   "note": "Grove post 31 Aug 2026 (per rf_grove.json): regional spatial strategy with Bodoland Territorial Council; site events through Dec 2026"
+  },
+  {
+   "name": "Praja Foundation",
+   "file": "actors_ne_hills.json",
+   "status": "active",
+   "as_of": "2026-07",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://www.praja.org/events",
+   "note": "Praja events page: Governance and Climate Action Fellowship Programme 2026, Assam Cohort 2, 29 Jul 2026; Grove 18 Jun 2026 Dibrugarh MC workshop"
+  },
+  {
+   "name": "Common Ground",
+   "file": "actors_ne_hills.json",
+   "status": "active",
+   "as_of": "2026-10",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://commongroundinitiative.in/wp-content/uploads/2026/12/October-2026-Factsheet.pdf",
+   "note": "October 2026 factsheet and Annual Report 2025-26 on own site"
+  },
+  {
+   "name": "Shakti Sustainable Energy Foundation",
+   "file": "actors_ne_hills.json",
+   "status": "unclear",
+   "as_of": "2024-08",
+   "last_evidence_year": 2024,
+   "closing_date": "",
+   "source": "https://shaktifoundation.in/",
+   "note": "newest dated items on own site are Aug 2024 convenings and Apr-Jun 2024 newsletter"
+  },
+  {
+   "name": "YouthNet",
+   "file": "actors_ne_hills.json",
+   "status": "active",
+   "as_of": "2026",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://www.youthnet.org.in/",
+   "note": "own site news: Nagaland State Entrepreneurs Conclave 2026"
+  },
+  {
+   "name": "Project DEFY",
+   "file": "actors_ne_hills.json",
+   "status": "unclear",
+   "as_of": "2026-01",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://projectdefy.org/blogs/",
+   "note": "only dated item is blog post 31 Jan 2026 (not a programme item); no dated NE activity found"
+  },
+  {
+   "name": "PRIME Meghalaya",
+   "file": "actors_ne_hills.json",
+   "status": "active",
+   "as_of": "2026-12",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://www.primemeghalaya.com/",
+   "note": "CMECC 7.0 results declared 1 Dec 2026 on PRIME Meghalaya site"
+  },
+  {
+   "name": "The Nudge Institute",
+   "file": "actors_ne_hills.json",
+   "status": "active",
+   "as_of": "2026-05",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://www.thenudge.org/",
+   "note": "own site insights/news dated Jan-May 2026 (Digital Naukri Challenge finalists 9 Apr 2026)"
+  },
+  {
+   "name": "MBMA",
+   "file": "actors_ne_hills.json",
+   "status": "active",
+   "as_of": "2026-05",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://www.ifad.org/en/w/news/ifad-and-india-deepen-collaboration-to-scale-investment-in-sustainable-rural-development",
+   "note": "IFAD May 2026 release (seen in search result; page blocks fetch) reports field visit to Megha-LAMP in Ri-Bhoi; WB CLLMP (P157836) closed 30 Jun 2024 (carried over from status_2026.json)"
+  },
+  {
+   "name": "Sunbird Trust",
+   "file": "actors_ne_hills.json",
+   "status": "active",
+   "as_of": "2026-10",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://sunbirdtrust.com/",
+   "note": "own site impact figures stated as of October 2026 (scholarships, schools and hostels)"
+  },
+  {
+   "name": "Barefoot College",
+   "file": "actors_ne_hills.json",
+   "status": "unclear",
+   "as_of": "2025",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://barefoot.college/",
+   "note": "own site mentions a 2025 letter from King Charles III only; no dated 2025-26 programme or NE item found"
+  },
+  {
+   "name": "NEIDA (Tata Trusts)",
+   "file": "actors_ne_hills.json",
+   "status": "unclear",
+   "as_of": "2022",
+   "last_evidence_year": 2022,
+   "closing_date": "",
+   "source": "https://neida.org.in/news-and-events/",
+   "note": "newest dated news item is 2022 Nagaland CSR conclave stall"
+  },
+  {
+   "name": "PRADAN",
+   "file": "actors_ne_hills.json",
+   "status": "active",
+   "as_of": "2026-03",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://www.pradan.net/",
+   "note": "own site reach figures as of 31 March 2026 (154 districts, 10 states; NE not confirmed)"
+  },
+  {
+   "name": "North East Network",
+   "file": "actors_ne_hills.json",
+   "status": "active",
+   "as_of": "2026-03",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://northeastnetwork.org/",
+   "note": "own site: International Women's Day 2026 celebrations in Assam, Meghalaya and Nagaland; One Billion Rising 2026"
+  },
+  {
+   "name": "Bosco Reach Out",
+   "file": "actors_ne_hills.json",
+   "status": "active",
+   "as_of": "2026-02",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://boscoreachout.org/",
+   "note": "own site beneficiary stories dated 5-6 Feb 2026 (Goalpara, Kamrup Rural)"
+  },
+  {
+   "name": "Impulse NGO Network",
+   "file": "actors_ne_hills.json",
+   "status": "unclear",
+   "as_of": "2020",
+   "last_evidence_year": 2020,
+   "closing_date": "",
+   "source": "https://impulsengonetwork.org/",
+   "note": "newest dated items on own site are May 2020 webinars"
+  },
+  {
+   "name": "Entrepreneurs Associates",
+   "file": "actors_ne_hills.json",
+   "status": "unclear",
+   "as_of": "2024-04",
+   "last_evidence_year": 2024,
+   "closing_date": "",
+   "source": "https://www.eanagaland.org/",
+   "note": "own site: trees planted as of April 2024; no dated 2025-26 item"
+  },
+  {
+   "name": "Prodigals' Home",
+   "file": "actors_ne_hills.json",
+   "status": "unclear",
+   "as_of": "2015",
+   "last_evidence_year": 2015,
+   "closing_date": "",
+   "source": "https://prodigalshome.in/",
+   "note": "own site programme entries dated 19 Aug 2015 only"
+  },
+  {
+   "name": "Bethany Society",
+   "file": "actors_ne_hills.json",
+   "status": "active",
+   "as_of": "2026-04",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://bethanysociety.org/news/",
+   "note": "own news: NEEPCO CSR initiative inauguration 21 Apr 2026; vocational awards 3 Mar 2026"
+  },
+  {
+   "name": "BAKDIL",
+   "file": "actors_ne_hills.json",
+   "status": "unclear",
+   "as_of": "2021",
+   "last_evidence_year": 2021,
+   "closing_date": "",
+   "source": "https://www.bakdil.org/",
+   "note": "own site figures for 2020-21 only"
+  },
+  {
+   "name": "FES",
+   "file": "actors_ne_hills.json",
+   "status": "active",
+   "as_of": "2025-03",
+   "last_evidence_year": 2025,
+   "closing_date": "",
+   "source": "https://fes.org.in/",
+   "note": "own site collaborative reach stated as on Mar 2025 (national; NE not confirmed)"
+  },
+  {
+   "name": "NESFAS",
+   "file": "actors_ne_hills.json",
+   "status": "active",
+   "as_of": "2026-11",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://nesfas.in/",
+   "note": "own site articles dated Aug-Nov 2026 (community restoration 31 Aug 2026)"
+  },
+  {
+   "name": "Grassroots (Hills)",
+   "file": "actors_ne_hills.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://grassrootshillong.org/blog/",
+   "note": "blog posts carry no dates"
+  },
+  {
+   "name": "WWF India (NE)",
+   "file": "actors_ne_hills.json",
+   "status": "active",
+   "as_of": "2026-06",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://www.darwininitiative.org.uk/news/2026/06/01/hidden-cats-of-the-himalaya/",
+   "note": "Darwin Initiative news 1 Jun 2026: WWF-India wild cat monitoring in Tawang and West Kameng, Arunachal (no dated Brahmaputra item found)"
+  },
+  {
+   "name": "Caritas India (NE)",
+   "file": "actors_ne_hills.json",
+   "status": "active",
+   "as_of": "2026-12",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://caritasindia.org/",
+   "note": "own site news dated 11 Dec 2026 (Caritas Asia Regional Women's Forum, Safeguarding Phase 2); NE not confirmed"
+  },
+  {
+   "name": "Arghyam",
+   "file": "actors_ne_hills.json",
+   "status": "active",
+   "as_of": "2026-04",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://en.wikipedia.org/wiki/Arghyam",
+   "note": "Wikipedia (citing Vijay Karnataka 20 Apr 2026): Arghyam launched JalSoochak in April 2026"
+  },
+  {
+   "name": "ICLEI South Asia",
+   "file": "actors_ne_hills.json",
+   "status": "active",
+   "as_of": "2026",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://southasia.iclei.org/",
+   "note": "ICLEI South Asia site lists Youth and Sustainability Hackathon 2026 (org-level; no dated NE item)"
+  },
+  {
+   "name": "NIUA",
+   "file": "actors_ne_hills.json",
+   "status": "active",
+   "as_of": "2026-11",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://niua.in/",
+   "note": "NIUA Research Digest issue 51 (1-15 Nov 2026); hill-city sanitation product 2026"
+  },
+  {
+   "name": "Zizira",
+   "file": "actors_ne_hills.json",
+   "status": "unclear",
+   "as_of": "2021-06",
+   "last_evidence_year": 2021,
+   "closing_date": "",
+   "source": "https://thebetterindia.com/256143/",
+   "note": "newest dated item is Better India 3 Jun 2021; own site returns 402"
+  },
+  {
+   "name": "RGVN",
+   "file": "actors_ne_hills.json",
+   "status": "unclear",
+   "as_of": "2024",
+   "last_evidence_year": 2024,
+   "closing_date": "",
+   "source": "https://rgvn.org/",
+   "note": "own site latest annual report listed is 2023-24; no dated 2025-26 item"
+  },
+  {
+   "name": "Zubaan",
+   "file": "actors_ne_hills.json",
+   "status": "active",
+   "as_of": "2026",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://zubaanprojects.org/",
+   "note": "own site calls: GreeNE Feminist Lab 2026, Culinary Lab Fellowship 2026"
+  },
+  {
+   "name": "IIM Shillong Incubator (IIMSFIE)",
+   "file": "actors_ne_hills.json",
+   "status": "unclear",
+   "as_of": "2026-09",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://www.iimshillong.ac.in/iimsfie",
+   "note": "only dated item is IIMSFIE recruitment notice uploaded Sep 2026 (not a programme item)"
+  },
+  {
+   "name": "IIT Guwahati (RuTAG)",
+   "file": "actors_ne_hills.json",
+   "status": "active",
+   "as_of": "2025-04",
+   "last_evidence_year": 2025,
+   "closing_date": "",
+   "source": "https://aninews.in/news/national/general-news/iit-guwahati-hdfc-parivartan-launch-tech-based-rural-development-initiatives-in-assam-meghalaya20250417145501/",
+   "note": "ANI 17 Apr 2025: IIT Guwahati and HDFC Parivartan launch rural tech initiatives in Assam and Meghalaya"
+  },
+  {
+   "name": "Martin Luther Christian University",
+   "file": "actors_ne_hills.json",
+   "status": "active",
+   "as_of": "2026-12",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://www.mlcuniv.in/",
+   "note": "own site: NMHS tenure from Dec 2026; 2026-27 programmes"
+  },
+  {
+   "name": "Assam SRLM (ASRLM)",
+   "file": "actors_ne_hills.json",
+   "status": "active",
+   "as_of": "2026-06",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://www.newkerala.com/news/a/asrlm-observe-international-day-yoga-across-rural-assam-741.htm",
+   "note": "news 20 Jun 2026 (seen in search result): ASRLM SHG members statewide Yoga Day programme; Jul 2026 cabinet stamp duty waiver for ASRLM SHG loans"
+  },
+  {
+   "name": "Meghalaya SRLS (MSRLS)",
+   "file": "actors_ne_hills.json",
+   "status": "active",
+   "as_of": "2026-12",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://msrls.nic.in",
+   "note": "own site: RFP for SHG Institutional Health Monitoring system and notifications dated Nov-Dec 2026"
+  },
+  {
+   "name": "Mizoram SRLM (MzSRLM)",
+   "file": "actors_ne_hills.json",
+   "status": "unclear",
+   "as_of": "2026-11",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://srlm.mizoram.gov.in/posts",
+   "note": "posts archive Aug-Nov 2026 are recruitment notices only; no dated programme item"
+  },
+  {
+   "name": "Nagaland SRLM (NSRLM)",
+   "file": "actors_ne_hills.json",
+   "status": "active",
+   "as_of": "2026",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://nsrlm.nagaland.gov.in/about-us/",
+   "note": "own site: NSSF Guidance Note 2026; IndusTree MoU with NSRLM (Grove 6 Oct 2026)"
+  },
+  {
+   "name": "Imphal Smart City Ltd",
+   "file": "actors_ne_hills.json",
+   "status": "unclear",
+   "as_of": "2025-06",
+   "last_evidence_year": 2025,
+   "closing_date": "2025-03-31",
+   "source": "https://visionias.in/current-affairs/news-today/2025-06-11/schemes-in-news/mohua-issues-advisory-for-repurposing-of-smart-city-special-purpose-vehicles",
+   "note": "Smart Cities Mission ended 31 Mar 2025; MoHUA advised SPVs to continue/repurpose (Jun 2025); SPV-specific status NF (carried over from status_2026.json)"
+  },
+  {
+   "name": "Agartala Smart City Ltd",
+   "file": "actors_ne_hills.json",
+   "status": "unclear",
+   "as_of": "2025-06",
+   "last_evidence_year": 2025,
+   "closing_date": "2025-03-31",
+   "source": "https://visionias.in/current-affairs/news-today/2025-06-11/schemes-in-news/mohua-issues-advisory-for-repurposing-of-smart-city-special-purpose-vehicles",
+   "note": "Smart Cities Mission ended 31 Mar 2025; MoHUA advised SPVs to continue/repurpose (Jun 2025); SPV-specific status NF (carried over from status_2026.json)"
+  },
+  {
+   "name": "Shillong Smart City Ltd",
+   "file": "actors_ne_hills.json",
+   "status": "unclear",
+   "as_of": "2025-06",
+   "last_evidence_year": 2025,
+   "closing_date": "2025-03-31",
+   "source": "https://visionias.in/current-affairs/news-today/2025-06-11/schemes-in-news/mohua-issues-advisory-for-repurposing-of-smart-city-special-purpose-vehicles",
+   "note": "Smart Cities Mission ended 31 Mar 2025; MoHUA advised SPVs to continue/repurpose (Jun 2025); SPV-specific status NF (carried over from status_2026.json)"
+  },
+  {
+   "name": "NERCORMP (North Eastern Region Community Resource Management Project, IFAD/NEC)",
+   "file": "actors_ne_hills.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://landportal.info/node/90989",
+   "note": "IFAD-funded phases; current phase status NF (not re-verified this pass; no dated 2025-26 evidence in file) (carried over from status_2026.json)"
+  },
+  {
+   "name": "Karbi Anglong Community Resource Management Society",
+   "file": "actors_ne_hills.json",
+   "status": "unclear",
+   "as_of": "2018-07",
+   "last_evidence_year": 2018,
+   "closing_date": "",
+   "source": "https://kalpavriksh.org/khawrakrai-village/",
+   "note": "newest dated item is Kalpavriksh case study (2009) published Jul 2018"
+  },
+  {
+   "name": "North Cachar Hills Community Resource Management Society",
+   "file": "actors_ne_hills.json",
+   "status": "unclear",
+   "as_of": "2018-07",
+   "last_evidence_year": 2018,
+   "closing_date": "",
+   "source": "https://kalpavriksh.org/?p=10218",
+   "note": "newest dated item is Kalpavriksh case study (2009) published Jul 2018"
+  },
+  {
+   "name": "Tripura Rural Livelihood Mission (TRLM)",
+   "file": "actors_ne_hills.json",
+   "status": "active",
+   "as_of": "2026-09",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://trlm.tripura.gov.in",
+   "note": "own site: TRLM progress as on 10-09-2026 (58 blocks)"
+  },
+  {
+   "name": "Manipur State Rural Livelihoods Mission (MSRLM)",
+   "file": "actors_ne_hills.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://cmdashboard.mn.gov.in/mt/departments/rural-development-department/national-rural-livelihood-mission-nrlm-aajeevika",
+   "note": "not re-verified this pass; no dated 2025-26 evidence in file (carried over from status_2026.json)"
+  },
+  {
+   "name": "Project for Sustainable Catchment Forest Management in Tripura (SCATFORM, JICA)",
+   "file": "actors_ne_hills.json",
+   "status": "active",
+   "as_of": "2026-04",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://www.jica.go.jp/english/overseas/india/activities/__icsFiles/afieldfile/2026/04/09/JICA_Brochure_FY2025-FY2026.pdf",
+   "note": "listed as ongoing JICA loan (signed 2018-10) in JICA India brochure FY2025-26 (portfolio as of Apr 2025) (carried over from status_2026.json)"
+  },
+  {
+   "name": "Nagaland Forest Management Project (NFMP, JICA)",
+   "file": "actors_ne_hills.json",
+   "status": "active",
+   "as_of": "2026-04",
+   "last_evidence_year": 2026,
+   "closing_date": "2027",
+   "source": "https://www.jica.go.jp/english/overseas/india/activities/__icsFiles/afieldfile/2026/04/09/JICA_Brochure_FY2025-FY2026.pdf",
+   "note": "listed as ongoing JICA loan (signed 2017-03) in JICA India brochure FY2025-26; 2017-2027 per file (carried over from status_2026.json)"
+  },
+  {
+   "name": "NEPED (Nagaland Empowerment of People through Economic Development)",
+   "file": "actors_ne_hills.json",
+   "status": "active",
+   "as_of": "2026-11",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://www.morungexpress.com/nagalands-neped-goes-digital-after-30-years-of-community-based-work",
+   "note": "Morung Express 13 Nov 2026: NEPED website launch; MoU with NagaEd 10 Jun 2026"
+  },
+  {
+   "name": "Mizoram Biodiversity Conservation and Forest Enrichment Project (JICA)",
+   "file": "actors_ne_hills.json",
+   "status": "unclear",
+   "as_of": "2026-04",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://www.jica.go.jp/english/our_work/social_environmental/id/asia/south/india/tn44q1000000zz8f.html",
+   "note": "JICA env page gives no signing date or monitoring entries; not listed among ongoing JICA loans in FY2025-26 brochure, so signing/implementation unconfirmed (carried over from status_2026.json)"
+  },
+  {
+   "name": "Meghalaya Basin Development Authority (MBDA)",
+   "file": "actors_ne_hills.json",
+   "status": "active",
+   "as_of": "2026-04",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://www.jica.go.jp/english/overseas/india/activities/__icsFiles/afieldfile/2026/04/09/JICA_Brochure_FY2025-FY2026.pdf",
+   "note": "JICA Community-Based Forest Management and Livelihoods Improvement in Meghalaya (2020-03) listed ongoing in FY2025-26 brochure; MBDA as implementer per money.json (carried over from status_2026.json)"
+  },
+  {
+   "name": "Khasi Hills Community REDD+ Project (Ka Synjuk Ki Hima Arliang Wah Umiam Mawphlang Welfare Society)",
+   "file": "actors_ne_hills.json",
+   "status": "unclear",
+   "as_of": "2023",
+   "last_evidence_year": 2023,
+   "closing_date": "",
+   "source": "https://www.planvivo.org/projects/khasi-hills-community-redd-project-india",
+   "note": "Plan Vivo project page lists annual reports up to 2023"
+  },
+  {
+   "name": "Aaranyak",
+   "file": "actors_ne_hills.json",
+   "status": "active",
+   "as_of": "2026-11",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://aaranyak.org/2026/11/27/from-roadkill-to-canopy-crossings-how-local-grief-engineered-a-lifeline-for-assams-endangered-langur/",
+   "note": "own post 27 Nov 2026 on canopy crossings for Assam langur"
+  },
+  {
+   "name": "Wildlife Trust of India (WTI)",
+   "file": "actors_ne_hills.json",
+   "status": "active",
+   "as_of": "2026-12",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://www.wti.org.in/",
+   "note": "own news 4 Dec 2026: conflict mitigation training for frontline staff of West Garo Hills"
+  },
+  {
+   "name": "Grameen Sahara",
+   "file": "actors_ne_hills.json",
+   "status": "active",
+   "as_of": "2026-02",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://www.sentinelassam.com/north-east-india-news/assam-news/haflong-nabard-supported-fspf-project-launched-in-retzawl-dima-hasao",
+   "note": "Sentinel 19 Feb 2026: NABARD-supported FSPF project launched in Retzawl, Dima Hasao"
+  },
+  {
+   "name": "Hills Development Society (HDS), Haflong",
+   "file": "actors_ne_hills.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://thecsruniverse.com/organisation/hasao-development-society",
+   "note": "directory profile undated; no dated item found"
+  },
+  {
+   "name": "A Ray of Hope (AROH)",
+   "file": "actors_ne_hills.json",
+   "status": "active",
+   "as_of": "2026-08",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://eastmojo.com/assam/2026/08/10/a-ray-of-hope-the-hope-dealers-of-dima-hasao/",
+   "note": "EastMojo 10 Aug 2026 feature on AROH services in Dima Hasao"
+  },
+  {
+   "name": "Conservation Mizoram",
+   "file": "actors_ne_hills.json",
+   "status": "active",
+   "as_of": "2026-02",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://idronline.org/kn-in/ground-up-stories/a-birdwatching-festival-in-mizoram-challenges-hunting-rituals/",
+   "note": "IDR story (Feb 2026) reports 273 species in 2025 Chapchar Awllen bird census"
+  },
+  {
+   "name": "Natural Nagas",
+   "file": "actors_ne_hills.json",
+   "status": "unclear",
+   "as_of": "2016-09",
+   "last_evidence_year": 2016,
+   "closing_date": "",
+   "source": "https://thebetterindia.com/68915/bano-haralu-doyang-nagaland-amur-falcon/amp",
+   "note": "newest dated item is Better India 22 Sep 2016"
+  },
+  {
+   "name": "Loktak Development Authority",
+   "file": "actors_ne_hills.json",
+   "status": "active",
+   "as_of": "2026-10",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://loktaklake.mn.gov.in",
+   "note": "own site: 37th Loktak Day 25-27 Oct 2026; eviction notice 28 Oct 2026"
+  },
+  {
+   "name": "ICAR Research Complex for NEH Region",
+   "file": "actors_ne_hills.json",
+   "status": "active",
+   "as_of": "2026-12",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://icar.org.in/en/icar-rc-neh-region-organises-two-day-research-advisory-committee-meeting-review-research-progress",
+   "note": "ICAR news (seen in search result): RAC meeting at ICAR RC NEH Umiam, 3-4 Dec 2026"
+  }
+ ],
+ "notes": "Date-check pass 2026-12-14 for undated actors in actors_east.json and actors_ne_hills.json. Method: bulk fetch of each actor's website and existing sources, scan for dated 2025-26 items, WebFetch on key pages, 5 WebSearch calls. Active requires a dated 2025 or 2026 item of work; copyright years, site last-updated stamps, favicon upload paths, registrations and registry filings were not counted. Records for state missions, smart city SPVs, JICA/IFAD projects not re-checked here are carried over from status_2026.json and flagged in note. Grove items marked 'per rf_grove.json' come from the project's Grove extract. Two items (ASRLM, ICAR RC NEH) rest on search-result snippets of dated pages. Org-level evidence (not region-specific) is flagged in note where no dated Himalayan item was found. No closures were found; unclear does not mean inactive."
+}
