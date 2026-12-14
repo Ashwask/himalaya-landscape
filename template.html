@@ -72,6 +72,8 @@ select,input[type=search]{font:inherit;font-size:12px;padding:5px 8px;border:1px
 #map .d{stroke:var(--ctx-stroke);stroke-width:.5;cursor:pointer;transition:fill .25s}
 #map .d:hover{stroke:var(--ink);stroke-width:1.4}
 #map .d.sel{stroke:var(--ink);stroke-width:2}
+#map .lu{fill:transparent;stroke:var(--accent2);stroke-width:1.2;stroke-dasharray:4 2;vector-effect:non-scaling-stroke;cursor:pointer}#map .lu:hover,#map .lu.on{fill:color-mix(in srgb,var(--accent) 18%,transparent);stroke-width:2.2;stroke-dasharray:none}
+#map .lu.pa{fill:color-mix(in srgb,var(--rf) 22%,transparent);stroke:var(--rf);stroke-dasharray:none}#map text.lul{font-size:8.5px;fill:var(--accent2);font-weight:600;pointer-events:none;paint-order:stroke;stroke:var(--bg);stroke-width:2.5px}
 #map .st{fill:none;stroke:var(--state);stroke-width:1;opacity:.55;pointer-events:none}
 #map .ctx-in{fill:var(--ctx-in);stroke:none}
 #map .ctx-nb{fill:var(--ctx-nb);stroke:var(--line);stroke-width:.6;cursor:pointer}
@@ -162,6 +164,7 @@ footer{color:var(--muted);font-size:12px;padding-top:10px;overflow-wrap:anywhere
       <div class="lensdef" id="lensdef" aria-live="polite"></div>
       <div class="ctrl">
         <select id="stateSel" aria-label="Zoom to state"><option value="">All IHR states</option></select>
+        <select id="unitSel" aria-label="Landscape overlay"><option value="">No landscape overlay</option><option value="basins">River basins</option><option value="protected_areas">Protected areas</option><option value="transboundary">Cross-border landscapes</option></select>
         <select id="themeSel" aria-label="Theme filter"><option value="">All themes</option></select>
         <label class="note" style="display:inline-flex;align-items:center;gap:4px"><input type="checkbox" id="activeOnly"> Active 2025-26 only</label>
         <span class="note" id="filterNote"></span>
@@ -181,6 +184,7 @@ footer{color:var(--muted);font-size:12px;padding-top:10px;overflow-wrap:anywhere
   <div class="card"><h2>Hazard at state level</h2><p class="hint">Published only as state totals, so not mapped by district. NF = not published.</p><div class="capped" style="max-height:none"><table id="stRisk"></table></div></div>
 
   <div class="card" id="dtCard"><h2>Districts × areas of work</h2><p class="hint">Pick a state: each row is a district, each column an area of work, each number the actors working on it there. "Statewide" = actors who name the state but no district. Click a number for the actors; click a district to open it on the map.</p><div class="row" style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px"><select id="dtState"></select><select id="dtKind"><option value="">All actor types</option></select></div><div style="overflow:auto"><table class="matrix" id="dtMatrix"></table></div><div id="dtList" style="margin-top:10px"></div></div>
+  <div class="card" id="basinCard"><h2>Actors by river basin</h2><p class="hint">Actors working in districts that lie mostly (25%+) inside each basin; an actor can count in several basins. Basins from HydroSHEDS, named by cut point, checked against ICIMOD's basin layer. Use the map's landscape overlay to click a basin.</p><div class="bars" id="byBasin"></div></div>
   <div class="card" id="leadsCard"><h2>Partnership leads: risks nobody here is working on</h2><p class="hint">Our analysis. Each row is a district risk with no actor on the matching area of work (registry-only listings excluded; follows the Active 2025-26 switch). Sorted by number of other actors present, so districts with an ecosystem to work through come first.</p><div class="capped" style="max-height:420px"><table id="leads"></table></div></div>
   <div class="card" id="commonsCard"><h2>Commons and customary institutions</h2><p class="hint">Who governs land and commons, by state: customary and statutory community bodies, with legal basis. District counts exist only where a state publishes them; the rest are state totals.</p><div class="capped" style="max-height:460px"><table id="commons"></table></div><div style="overflow:auto;margin-top:10px"><table id="commonsSt"></table></div></div>
   <div class="card"><h2>State × theme</h2><p class="hint">Number of actors per theme in each state. Stronger colour = more actors; blank = none.</p><div style="overflow:auto"><table class="matrix" id="matrix"></table></div></div>
@@ -317,7 +321,7 @@ function breaks(vals,rank){const v=vals.filter(x=>x!=null&&x>0).sort((a,b)=>a-b)
 const svg=$('#map'), NS='http://www.w3.org/2000/svg';svg.setAttribute('viewBox',G.viewBox);
 const base=G.viewBox.split(' ').map(Number);
 function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);(p||svg).appendChild(e);return e;}
-const gCtx=el('g',{}),gD=el('g',{}),gS=el('g',{}),gL=el('g',{});
+const gCtx=el('g',{}),gD=el('g',{}),gS=el('g',{}),gU=el('g',{}),gL=el('g',{});
 G.context.forEach(c=>{const p=el('path',{d:c.d,class:c.cls},gCtx);if(c.label){p.onclick=()=>{showTab('arc');const t=document.getElementById('arc-'+c.code);if(t)t.scrollIntoView({behavior:'smooth'});};
  p.onmousemove=e=>tip(e,'<b>'+esc(c.label)+'</b><br>Context only. Click for the arc view.');p.onmouseleave=untip;
  const tx=el('text',{x:c.lx,y:c.ly,'text-anchor':'middle'},gL);tx.textContent=c.label;}});
@@ -392,7 +396,7 @@ $('#stateSel').onchange=e=>{curState=e.target.value;zoom();};
 function zoom(){if(!curState){svg.setAttribute('viewBox',G.viewBox);$$('#map text').forEach(t=>t.style.fontSize='');return;}
  let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9;DN.filter(n=>G.districts[n].state===curState).forEach(n=>{const b=paths[n].getBBox();x0=Math.min(x0,b.x);y0=Math.min(y0,b.y);x1=Math.max(x1,b.x+b.width);y1=Math.max(y1,b.y+b.height);});
  const pad=Math.max(x1-x0,y1-y0)*.12;let w=x1-x0+2*pad,h=y1-y0+2*pad;const ar=base[2]/base[3];if(w/h<ar)w=h*ar;else h=w/ar;
- const k=w/base[2];$$('#map text').forEach(t=>{t.style.fontSize=(t.classList.contains('stl')?10:12)*k+'px';});
+ const k=w/base[2];$$('#map text').forEach(t=>{const lu=t.classList.contains('lul');t.style.fontSize=(t.classList.contains('stl')?10:lu?8.5:12)*k+'px';if(lu)t.style.strokeWidth=2.5*k+'px';});
  const cx=(x0+x1)/2,cy=(y0+y1)/2;svg.setAttribute('viewBox',[cx-w/2,cy-h/2,w,h].map(v=>v.toFixed(1)).join(' '));}
 M.themes.forEach(t=>{$('#themeSel').add(new Option(t,t));$('#fTheme').add(new Option(t,t));});
 $('#themeSel').onchange=e=>{theme=e.target.value;paint();if(sel)select(sel);};
@@ -504,6 +508,30 @@ drawMatrix();REDRAW.push(drawMatrix);
  const ks=['fra_community_titles','fra_community_claims','bmc_count','pbr_count'].filter(k=>IND[k]&&IND[k].state_values&&Object.keys(IND[k].state_values).length);
  if(ks.length)$('#commonsSt').innerHTML='<thead><tr><th>State totals</th>'+ks.map(k=>'<th class="num">'+esc(IND[k].short||IND[k].label)+'</th>').join('')+'</tr></thead><tbody>'+
   M.states.map(s=>'<tr><td>'+esc(s)+'</td>'+ks.map(k=>{const v=IND[k].state_values[up(s)];return '<td class="num">'+(v==null?'NF':fmt(v))+'</td>';}).join('')+'</tr>').join('')+'</tbody><tfoot><tr><td colspan="'+(ks.length+1)+'" class="note">'+ks.map(k=>esc(IND[k].short)+': '+esc(IND[k].source)+' ('+esc(IND[k].year)+')').join('<br>')+'<br>Assam and West Bengal figures are whole-state, not hill districts only. NF = state not implementing or not reported.</td></tr></tfoot>';})();
+
+/* ---------- landscape units ---------- */
+const LS=M.landscape||{};const KINDL={basins:'River basin',protected_areas:'Protected area',transboundary:'Cross-border landscape'};
+function unitActors(u,min){const ds=(u.districts||[]).filter(x=>x.share>=(min??0.25)&&D[x.name]).map(x=>x.name);const set=new Set();ds.forEach(d=>D[d].actors.forEach(i=>{const a=A[i];if(a.status!=='listed'&&(!activeOnly||a.status==='active')&&(!theme||a.themes.includes(theme)))set.add(i);}));return{ds,acts:[...set].map(i=>A[i])};}
+let curUnit='';
+function drawUnits(){gU.innerHTML='';$$('#map text.lul').forEach(t=>t.remove());if(!curUnit||!LS[curUnit])return;
+ LS[curUnit].forEach(u=>{const p=el('path',{d:u.d,class:'lu'+(curUnit==='protected_areas'?' pa':'')},gU);
+  p.onmousemove=e=>{const r=unitActors(u);tip(e,'<b>'+esc(u.name)+'</b><br>'+esc(KINDL[curUnit])+(u.designation?' · '+esc(u.designation):'')+' · '+fmt(u.area_km2)+' km²<br>'+r.acts.length+' actors in '+r.ds.length+' districts mostly inside');};p.onmouseleave=untip;
+  p.onclick=e=>{e.stopPropagation();$$('#map .lu').forEach(x=>x.classList.remove('on'));p.classList.add('on');showUnit(u);};
+  if(curUnit!=='protected_areas'||u.area_km2>800){const t=el('text',{x:u.lx,y:u.ly,'text-anchor':'middle',class:'lul'},gL);t.textContent=u.name.replace(/ \(.*\)$/,'');}});
+ if(curState)zoom();}
+function showUnit(u){const r=unitActors(u);const tc={};r.acts.forEach(a=>a.themes.forEach(t=>tc[t]=(tc[t]||0)+1));
+ const act=r.acts.filter(a=>a.status==='active').length,rfc=r.acts.filter(a=>a.group==='rf').length;
+ let h='<h3>'+esc(u.name)+'</h3><div class="note">'+esc(KINDL[curUnit])+(u.designation?' · '+esc(u.designation):'')+' · '+fmt(u.area_km2)+' km²</div>'+
+  '<div class="mini"><div><b>'+r.acts.length+'</b><span>actors in its districts</span></div><div><b>'+act+'</b><span>active 2025-26</span></div><div><b>'+rfc+'</b><span>RF partners</span></div><div><b>'+r.ds.length+'</b><span>districts mostly inside (25%+)</span></div></div>'+
+  '<div class="dsec"><h4>Districts in this unit</h4>'+(u.districts||[]).filter(x=>x.share>=0.05).sort((a,b)=>b.share-a.share).map(x=>'<span class="pill" style="cursor:pointer" data-n="'+esc(x.name)+'">'+esc(x.name)+' '+Math.round(x.share*100)+'%</span>').join('')+'<p class="note">% = share of the district\'s area inside the unit. Actors are counted from districts with 25%+ inside.</p></div>'+
+  '<div class="dsec"><h4>Areas of work</h4>'+Object.entries(tc).sort((a,b)=>b[1]-a[1]).map(([t,c])=>'<span class="pill">'+esc(t)+' · '+c+'</span>').join('')+(Object.keys(tc).length<M.themes.length?'<p class="note">Not covered here: '+esc(M.themes.filter(t=>!tc[t]).join(', '))+'.</p>':'')+'</div>'+
+  '<div class="dsec"><h4>Actors ('+r.acts.length+')</h4>'+r.acts.sort((a,b)=>(b.status==='active')-(a.status==='active')||a.name.localeCompare(b.name)).slice(0,40).map(orgHtml).join('')+(r.acts.length>40?'<p class="note">and '+(r.acts.length-40)+' more; use the directory filters.</p>':'')+'</div>'+
+  '<p class="note">Boundary: '+esc(u.source||'')+'</p>';
+ $('#detail').innerHTML=h;$('#detail').scrollTop=0;$$('#detail .pill[data-n]').forEach(p=>p.onclick=()=>select(p.dataset.n));}
+$('#unitSel').onchange=e=>{curUnit=e.target.value;drawUnits();};
+(()=>{if(!(LS.basins||[]).length){$('#basinCard').style.display='none';return;}
+ const rows=LS.basins.filter(u=>!u.residual).map(u=>{const r=unitActors(u);return{l:u.name.replace(/ \(.*\)$/,''),v:[r.acts.filter(a=>a.status==='active').length,r.acts.filter(a=>a.status!=='active').length],t:r.ds.join(', ')};}).filter(r=>r.v[0]+r.v[1]>0).sort((a,b)=>(b.v[0]+b.v[1])-(a.v[0]+a.v[1]));
+ bars($('#byBasin'),rows,{cols:['--accent','--s2'],names:['Active 2025-26','Other status']});})();
 
 /* ---------- partnership leads ---------- */
 function drawLeads(){const rows=[];DN.forEach(n=>{if(G.districts[n].nodata)return;riskList(n).forEach(x=>{if(!matchActors(n,x.r.theme).length)rows.push({n,st:D[n].state,risk:x.r.label,val:x.val,theme:x.r.theme,others:D[n].actors.map(i=>A[i]).filter(a=>a.status!=='listed'&&(!activeOnly||a.status==='active')).length});});});
@@ -628,6 +656,7 @@ renderDir();renderDtab();intro();
 const hs=location.hash;const ml=hs.match(/lens=(\w+)/);if(ml&&lenses[ml[1]])curLens=ml[1];
 paint();if(['#money','#arc','#src'].includes(hs))showTab(hs.slice(1));
 const md=decodeURIComponent(hs).match(/d=([^&]+)/);if(md&&paths[md[1]])select(md[1]);
+const mun=decodeURIComponent(hs).match(/unit=([a-z_]+)/);if(mun&&LS[mun[1]]){curUnit=mun[1];$('#unitSel').value=curUnit;drawUnits();}
 const mst=decodeURIComponent(hs).match(/state=([^&]+)/);if(mst&&M.states.includes(mst[1])){curState=mst[1];$('#stateSel').value=curState;zoom();}
 </script>
 </body>
