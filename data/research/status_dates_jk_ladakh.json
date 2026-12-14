@@ -1,0 +1,595 @@
+{
+ "records": [
+  {
+   "name": "Students' Educational and Cultural Movement of Ladakh (SECMOL)",
+   "file": "actors_jk_ladakh.json",
+   "status": "active",
+   "as_of": "2026-05",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://newsable.asianetnews.com/amp/india/dinesh-shahra-visits-ladakhs-secmol-to-promote-conscious-leadership-articleshow-d2sy2wx",
+   "note": "Asianet report 4 May 2026: campus visit, Campus Director P Othsal, session with students and faculty. Also Tribune (updated 1 Oct 2025) says residential programme continues with 30+ students; FCRA registration cancelled 26 Sep 2025 per indiacsr.in (not a closure)"
+  },
+  {
+   "name": "Himalayan Institute of Alternatives, Ladakh (HIAL)",
+   "file": "actors_jk_ladakh.json",
+   "status": "active",
+   "as_of": "2026-06",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://grove.rainmatter.org/t/alternatives-courses-and-decentres/4361/4",
+   "note": "Kalpavriksh Grove Q4 update (posted 30 Jun 2026): online meeting with HIAL team 9 Jun 2026; HIAL offering two fellowships this year (HELM, Social and Political Leadership)"
+  },
+  {
+   "name": "Ladakh Ecological Development Group (LEDeG)",
+   "file": "actors_jk_ladakh.json",
+   "status": "active",
+   "as_of": "2026-04",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://ladakh.gov.in/?p=55456",
+   "note": "attended UT Ladakh Chief Secretary's meeting with conservation NGOs on joint action for 2026-27, Leh, 2 Apr 2026 (published 3 Apr 2026). Earlier: MoU with Development Alternatives and LAHDC, 5 May 2025 (devalt.org/resources-detail/365). Note ledeg.org domain now serves unrelated casino content; do not link it"
+  },
+  {
+   "name": "Ladakh Environment and Health Organization (LEHO)",
+   "file": "actors_jk_ladakh.json",
+   "status": "active",
+   "as_of": "2026-04",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://ladakh.gov.in/?p=55456",
+   "note": "attended UT Ladakh Chief Secretary's meeting with conservation NGOs on joint action for 2026-27, Leh, 2 Apr 2026 (published 3 Apr 2026)"
+  },
+  {
+   "name": "Leh Nutrition Project (LNP)",
+   "file": "actors_jk_ladakh.json",
+   "status": "active",
+   "as_of": "2026-09",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://lnp.org.in/reports-blogs/",
+   "note": "Own reports page lists Annual Report 2026 and Audit Report 2025-26 (files uploaded 2026-09), plus Annual Report 2024-25"
+  },
+  {
+   "name": "Women's Alliance of Ladakh (Ama Tsogspa)",
+   "file": "actors_jk_ladakh.json",
+   "status": "unclear",
+   "as_of": "2016",
+   "last_evidence_year": 2016,
+   "closing_date": "",
+   "source": "https://reachladakh.com/news/social-news/women-s-alliance-strives-to-end-dowry-system-in-ladakh",
+   "note": "Newest dated item in file sources is a 2016 Reach Ladakh report. A 'Ladakh Women Alliance' attended the 2 Apr 2026 UT conservation NGO meeting (ladakh.gov.in/?p=55456) but the page does not confirm it is the same org"
+  },
+  {
+   "name": "Snow Leopard Conservancy India Trust (SLC-IT)",
+   "file": "actors_jk_ladakh.json",
+   "status": "active",
+   "as_of": "2026-04",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://ladakh.gov.in/?p=55456",
+   "note": "attended UT Ladakh Chief Secretary's meeting with conservation NGOs on joint action for 2026-27, Leh, 2 Apr 2026 (published 3 Apr 2026). Also Junoon Award (Civic Participation, Junoon '25) article 12 Jan 2026 describing Zanskar homestay, corral and water work (thelogicalindian.com)"
+  },
+  {
+   "name": "Nature Conservation Foundation: High Altitudes Programme",
+   "file": "actors_jk_ladakh.json",
+   "status": "active",
+   "as_of": "2026-11",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://grove.rainmatter.org/t/nature-conservation-foundation-ncf-updates/4549/9",
+   "note": "NCF Grove update 16 Nov 2026 (Conservation Social Sciences programme) shows participatory mapping with nomadic pastoralists in Changthang, Ladakh. ERA-India Grove post (Aug 2026) records a Ladakh restoration visioning workshop with the NCF high altitude team, 2 to 4 Jun 2025"
+  },
+  {
+   "name": "WWF-India (Ladakh high altitude wetlands)",
+   "file": "actors_jk_ladakh.json",
+   "status": "active",
+   "as_of": "2026-04",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://ladakh.gov.in/?p=55456",
+   "note": "attended UT Ladakh Chief Secretary's meeting with conservation NGOs on joint action for 2026-27, Leh, 2 Apr 2026 (published 3 Apr 2026) (listed as World Wide Fund for Nature)"
+  },
+  {
+   "name": "Tsomoriri Conservation Trust",
+   "file": "actors_jk_ladakh.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://wwfindia.org/about_wwf/critical_regions/high_altitude_wetlands/solutions",
+   "note": "No dated evidence found; existing sources undated or 2005"
+  },
+  {
+   "name": "Wetlands International South Asia",
+   "file": "actors_jk_ladakh.json",
+   "status": "active",
+   "as_of": "2026-10",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://south-asia.wetlands.org/",
+   "note": "Own site: blog dated 27 Oct 2026 and Annual Report 2025-26; org-level, not Ladakh-specific. Ladakh expedition item is dated 3 Oct 2023"
+  },
+  {
+   "name": "GERES (Groupe Energies Renouvelables, Environnement et Solidarites)",
+   "file": "actors_jk_ladakh.json",
+   "status": "active",
+   "as_of": "2026-10",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://www.geres.eu/en/news/",
+   "note": "Own news page: 50th anniversary event 1 Oct 2026 (posted 16 Oct 2026) and 2026 project news (Mongolia, Morocco, Mali); org-level only, no dated India/Ladakh item found (India page returned 404)"
+  },
+  {
+   "name": "Zero Waste Ladakh",
+   "file": "actors_jk_ladakh.json",
+   "status": "unclear",
+   "as_of": "2024",
+   "last_evidence_year": 2024,
+   "closing_date": "",
+   "source": "https://give.do/discover/19FP/zero-waste-ladakh/",
+   "note": "Newest dated item is give.do metric for 2023-24 (Zero Waste Period camps); no 2025-26 item found"
+  },
+  {
+   "name": "17000 ft Foundation",
+   "file": "actors_jk_ladakh.json",
+   "status": "active",
+   "as_of": "2025",
+   "last_evidence_year": 2025,
+   "closing_date": "",
+   "source": "https://www.17000ft.org/audited-reports",
+   "note": "Own site lists audited Financial Statement FY 2024-25 and FCRA Return 2024-25 (period to Mar 2025); no 2025-26 report listed and homepage testimonials end 2023"
+  },
+  {
+   "name": "Health Inc.",
+   "file": "actors_jk_ladakh.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://www.healthladakh.org/",
+   "note": "No dated activity found; only blog post dated 2019 and footer copyright 2026 (not counted)"
+  },
+  {
+   "name": "Himmotthan Society",
+   "file": "actors_jk_ladakh.json",
+   "status": "active",
+   "as_of": "2026",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://www.himmotthan.org/mountain/annual_reports.aspx",
+   "note": "Own annual reports page lists Himmotthan Annual Report 2025-26 (and 2024-25); report not opened, Ladakh content not confirmed"
+  },
+  {
+   "name": "Pragya",
+   "file": "actors_jk_ladakh.json",
+   "status": "active",
+   "as_of": "2025-07",
+   "last_evidence_year": 2025,
+   "closing_date": "",
+   "source": "https://pragyango.blogspot.com/2025/07/when-old-patterns-stop-making-sense.html",
+   "note": "Voices from the Field post, Jul 2025, on shifts in Western Himalayan plant assemblages 2020-2024; no Ladakh/Kargil mention found"
+  },
+  {
+   "name": "Local Futures",
+   "file": "actors_jk_ladakh.json",
+   "status": "active",
+   "as_of": "2026",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://www.localfutures.org/",
+   "note": "Own homepage: new magazine 'Rooted in Place' launched on World Localization Day 2026; org-level, not Ladakh-specific"
+  },
+  {
+   "name": "Ladakh Arts and Media Organisation (LAMO)",
+   "file": "actors_jk_ladakh.json",
+   "status": "active",
+   "as_of": "2026-10",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://lamo.org.in/",
+   "note": "Own homepage: exhibition 'Young Hands and Voices Shaping Old Legacies' opened Leh 17 Oct 2026 (Wanla 5 Sep 2026); Aug 2026 talks and screenings"
+  },
+  {
+   "name": "Kalpavriksh",
+   "file": "actors_jk_ladakh.json",
+   "status": "active",
+   "as_of": "2026-09",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://kalpavriksh.org/",
+   "note": "Own homepage: Webinar Series #4 announcement 9 Sep 2026; Bhimashankar report 29 Aug 2026. Grove Q4 update 30 Jun 2026 on Alternatives Decentres incl. HIAL Ladakh"
+  },
+  {
+   "name": "ComMutiny: The Youth Collective",
+   "file": "actors_jk_ladakh.json",
+   "status": "active",
+   "as_of": "2025-02",
+   "last_evidence_year": 2025,
+   "closing_date": "",
+   "source": "https://grove.rainmatter.org/t/commutiny-the-youth-collective/2939/35",
+   "note": "Newest Grove update 28 Feb 2025 (youth climate learning content); no later post found. Ladakh link is Berang film post, 1 Dec 2024"
+  },
+  {
+   "name": "Ecological Restoration Alliance (ERA-India)",
+   "file": "actors_jk_ladakh.json",
+   "status": "active",
+   "as_of": "2026-08",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://grove.rainmatter.org/t/ecological-restoration-alliance-era-india-2025-2026-updates/5144/1",
+   "note": "ERA-India 2025-2026 Grove update posted 11 Aug 2026; includes Ladakh restoration visioning workshop with NCF high altitude team, 2 to 4 Jun 2025"
+  },
+  {
+   "name": "Development Alternatives",
+   "file": "actors_jk_ladakh.json",
+   "status": "active",
+   "as_of": "2026-11",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://www.devalt.org/",
+   "note": "Own homepage: announcement dated 30 Nov 2026 and November 2026 newsletter (org-level). Ladakh: MoU with LAHDC and LEDeG 5 May 2025 (devalt.org/resources-detail/365)"
+  },
+  {
+   "name": "Ladakh Autonomous Hill Development Council, Leh (LAHDC Leh)",
+   "file": "actors_jk_ladakh.json",
+   "status": "active",
+   "as_of": "2025-05",
+   "last_evidence_year": 2025,
+   "closing_date": "",
+   "source": "https://devalt.org/resources-detail/365",
+   "note": "MoU signed by LAHDC, Development Alternatives and LEDeG, Leh, 5 May 2025, on ecotourism, waste management and green construction"
+  },
+  {
+   "name": "University of Ladakh",
+   "file": "actors_jk_ladakh.json",
+   "status": "active",
+   "as_of": "2026-07",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://uol.ac.in/",
+   "note": "Own homepage: Assistant Professor eligibility lists against Advertisement Notice No. 01 of 2026 dated 13 Jul 2026 (administrative notice)"
+  },
+  {
+   "name": "Department of Wildlife Protection and Wetland Authority, UT Ladakh",
+   "file": "actors_jk_ladakh.json",
+   "status": "active",
+   "as_of": "2026-04",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://ladakh.gov.in/?p=55456",
+   "note": "PCCF and Chief Wildlife Warden and Wildlife Warden took part in UT meeting with conservation NGOs on joint action for 2026-27, Leh, 2 Apr 2026"
+  },
+  {
+   "name": "GoI-UNDP-GEF SECURE Himalaya Project (Changthang)",
+   "file": "actors_jk_ladakh.json",
+   "status": "closed",
+   "as_of": "2024-11",
+   "last_evidence_year": 2024,
+   "closing_date": "2024-03-30",
+   "source": "https://erc.undp.org/evaluation/evaluations/detail/15387?tab=info",
+   "note": "UNDP project end date 30 Mar 2024; terminal evaluation completed 30 Nov 2024 (carried from status_2026.json)"
+  },
+  {
+   "name": "SAVE Changthang",
+   "file": "actors_jk_ladakh.json",
+   "status": "unclear",
+   "as_of": "2023",
+   "last_evidence_year": 2023,
+   "closing_date": "",
+   "source": "https://ladakh.gov.in/?p=22444",
+   "note": "Only source is a 2023 UT Ladakh item; no later evidence found"
+  },
+  {
+   "name": "WRI India",
+   "file": "actors_jk_ladakh.json",
+   "status": "active",
+   "as_of": "2026-03",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://grove.rainmatter.org/t/wri-india-thriving-eco-city-regions/1218/61",
+   "note": "Grove update posted 4 May 2026: post-budget webinar presentation 3 Mar 2026 (org-level). J&K: MoU with Srinagar Development Authority 20 Aug 2025 (post 57)"
+  },
+  {
+   "name": "Srinagar Development Authority",
+   "file": "actors_jk_ladakh.json",
+   "status": "active",
+   "as_of": "2025-08",
+   "last_evidence_year": 2025,
+   "closing_date": "",
+   "source": "https://grove.rainmatter.org/t/wri-india-thriving-eco-city-regions/1218/57",
+   "note": "WRI India Grove post (11 Sep 2025): MoU signed with Srinagar Development Authority as knowledge partner, 20 Aug 2025"
+  },
+  {
+   "name": "Srinagar Metropolitan Region Development Authority (SMRDA)",
+   "file": "actors_jk_ladakh.json",
+   "status": "unclear",
+   "as_of": "2024-07",
+   "last_evidence_year": 2024,
+   "closing_date": "",
+   "source": "https://grove.rainmatter.org/t/wri-india-thriving-eco-city-regions/1218/47",
+   "note": "Newest evidence WRI India Grove posts Jun/Jul 2024 on SMR 2047 regional plan"
+  },
+  {
+   "name": "Jammu Metropolitan Region Development Authority (JMRDA)",
+   "file": "actors_jk_ladakh.json",
+   "status": "unclear",
+   "as_of": "2024-07",
+   "last_evidence_year": 2024,
+   "closing_date": "",
+   "source": "https://grove.rainmatter.org/t/wri-india-thriving-eco-city-regions/1218/47",
+   "note": "Newest evidence WRI India Grove post 10 Jul 2024 (RfP support for Jammu regional plan, 10 to 11 Jun 2024)"
+  },
+  {
+   "name": "Help Foundation",
+   "file": "actors_jk_ladakh.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://give.do/discover/H80/help-foundation/",
+   "note": "No dated item on give.do; own website did not load"
+  },
+  {
+   "name": "Jammu and Kashmir Yateem Trust",
+   "file": "actors_jk_ladakh.json",
+   "status": "unclear",
+   "as_of": "2024",
+   "last_evidence_year": 2024,
+   "closing_date": "",
+   "source": "https://give.do/discover/19EA/jammu-and-kashmir-yateem-trust/",
+   "note": "Newest dated item is give.do financials labelled 2024; no 2025-26 item found"
+  },
+  {
+   "name": "Child Nurture and Relief Kashmir (Chinar Kashmir)",
+   "file": "actors_jk_ladakh.json",
+   "status": "unclear",
+   "as_of": "2024",
+   "last_evidence_year": 2024,
+   "closing_date": "",
+   "source": "https://give.do/discover/16OB/child-nurture-and-relief-kashmir-chinar-kashmir/",
+   "note": "Newest dated item is give.do financials labelled 2024. Sister entity Chinar International shows 2026 activity, not counted for this entity"
+  },
+  {
+   "name": "Child Nurture and Relief (Chinar International)",
+   "file": "actors_jk_ladakh.json",
+   "status": "active",
+   "as_of": "2026",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://www.chinarinternational.org/",
+   "note": "Own site: Ramadan kit distribution 2026; staff joined Dec 2025 as Field Monitor for Budgam region; internship blog posts dated Dec 2026"
+  },
+  {
+   "name": "Mooj Kasheer Welfare Trust",
+   "file": "actors_jk_ladakh.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://give.do/discover/18LG/mooj-kasheer-welfare-trust/",
+   "note": "No dated item found; website shows title only"
+  },
+  {
+   "name": "Kashmir Athrout",
+   "file": "actors_jk_ladakh.json",
+   "status": "unclear",
+   "as_of": "2015",
+   "last_evidence_year": 2015,
+   "closing_date": "",
+   "source": "https://www.athrout.org/",
+   "note": "Newest dated activity on own site is 2015 (swine flu response); footer 2026 not counted"
+  },
+  {
+   "name": "Kashmir Humanity Foundation",
+   "file": "actors_jk_ladakh.json",
+   "status": "unclear",
+   "as_of": "2023",
+   "last_evidence_year": 2023,
+   "closing_date": "",
+   "source": "http://www.jkhfindia.org",
+   "note": "Newest dated item on own site: programmes for 2022 and 2023"
+  },
+  {
+   "name": "She Hope Society for Women Entrepreneurs (SHSFWE)",
+   "file": "actors_jk_ladakh.json",
+   "status": "unclear",
+   "as_of": "2024",
+   "last_evidence_year": 2024,
+   "closing_date": "",
+   "source": "https://give.do/discover/HDI/she-hope-society-for-women-entrepreneurs-shsfwe/",
+   "note": "give.do metrics show 2023-24 beneficiaries; 2024-25 shows 0; no 2025-26 item"
+  },
+  {
+   "name": "Self Employed Women's Association (SEWA) J&K",
+   "file": "actors_jk_ladakh.json",
+   "status": "active",
+   "as_of": "2026-11",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://www.sewa.org/",
+   "note": "SEWA news 3 Nov 2026 (Kaushalya skill institute launch); About lists Kashmir and Leh Ladakh among operating states; newest Kashmir-specific item 30 Dec 2024"
+  },
+  {
+   "name": "Emmanuel Hospital Association",
+   "file": "actors_jk_ladakh.json",
+   "status": "active",
+   "as_of": "2026-10",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://eha-health.org/",
+   "note": "Own homepage: admission notice Herbertpur Christian Hospital 15 Oct 2026; SAM community treatment story 28 Sep 2026; org-level"
+  },
+  {
+   "name": "SEEDS (Sustainable Environment and Ecological Development Society)",
+   "file": "actors_jk_ladakh.json",
+   "status": "active",
+   "as_of": "2025-07",
+   "last_evidence_year": 2025,
+   "closing_date": "",
+   "source": "https://www.seedsindia.org/india-flood-response-2025",
+   "note": "India flood response 2025 page (carried from actors_global.json, org-level)"
+  },
+  {
+   "name": "Rangsutra Craft India Limited",
+   "file": "actors_jk_ladakh.json",
+   "status": "active",
+   "as_of": "2025",
+   "last_evidence_year": 2025,
+   "closing_date": "",
+   "source": "https://drive.google.com/file/d/1NA5Fx64XAtoCsHqgaidgGYLGgs6GeZCq/view?usp=sharing",
+   "note": "'Impact Report 2025' linked from rangsutra.com footer (file not opened); also 'Result of Voting 2025'"
+  },
+  {
+   "name": "Collective Efforts for Voluntary Action (CEVA)",
+   "file": "actors_jk_ladakh.json",
+   "status": "unclear",
+   "as_of": "2024",
+   "last_evidence_year": 2024,
+   "closing_date": "",
+   "source": "http://cevahimalayan.org/",
+   "note": "Newest dated item on own site: 2024 MoU with SBI and RBI for MoneyWise centres"
+  },
+  {
+   "name": "Wildlife Conservation Trust",
+   "file": "actors_jk_ladakh.json",
+   "status": "active",
+   "as_of": "2026-10",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://www.wildlifeconservationtrust.org/",
+   "note": "Own blog 7 Oct 2026; Annual Review Meet 6 to 9 Sep 2026; org-level, no J&K item seen"
+  },
+  {
+   "name": "Wildlife SOS",
+   "file": "actors_jk_ladakh.json",
+   "status": "active",
+   "as_of": "2026-11",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://news.wildlifesos.org/from-awareness-to-coexistence-in-jammu-kashmir/",
+   "note": "Wildlife SOS news 'From Awareness To Coexistence In Jammu & Kashmir', 27 Nov 2026"
+  },
+  {
+   "name": "Centre for Environment Education (CEE)",
+   "file": "actors_jk_ladakh.json",
+   "status": "unclear",
+   "as_of": "2022-03",
+   "last_evidence_year": 2022,
+   "closing_date": "",
+   "source": "https://www.ceeindia.org/cee-in-media",
+   "note": "No dated 2025-26 item on own site; newest media item 22 Mar 2022; J&K page undated"
+  },
+  {
+   "name": "Digital Empowerment Foundation",
+   "file": "actors_jk_ladakh.json",
+   "status": "active",
+   "as_of": "2026-12",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://www.defindia.org/",
+   "note": "Own homepage: Digital Citizen Summit 9 to 10 Dec 2026; org-level"
+  },
+  {
+   "name": "Borderless World Foundation",
+   "file": "actors_jk_ladakh.json",
+   "status": "unclear",
+   "as_of": "2024-05",
+   "last_evidence_year": 2024,
+   "closing_date": "",
+   "source": "https://borderlessworldfoundation.org/gallery",
+   "note": "Newest dated work item: medical camp in Akhnoor, 15 May 2024; a 2026 award to the founder is not counted as work"
+  },
+  {
+   "name": "TYCIA Foundation",
+   "file": "actors_jk_ladakh.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://give.do/discover/19BC/tycia-foundation/",
+   "note": "No dated item; own website failed (certificate error)"
+  },
+  {
+   "name": "Shakti Sustainable Energy Foundation",
+   "file": "actors_jk_ladakh.json",
+   "status": "unclear",
+   "as_of": "2024-08",
+   "last_evidence_year": 2024,
+   "closing_date": "",
+   "source": "https://shaktifoundation.in/",
+   "note": "Newest dated items on own site: Apr to Jun 2024 newsletter and Jul 2024 post; no closure statement found"
+  },
+  {
+   "name": "Lupin Human Welfare and Research Foundation (LHWRF)",
+   "file": "actors_jk_ladakh.json",
+   "status": "active",
+   "as_of": "2026",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://www.lupinfoundation.in/about-us/",
+   "note": "Own site: CII National Award for Excellence in Water Management 2026 and Global ESG Awards 2026 for its programmes; no J&K/Samba item found"
+  },
+  {
+   "name": "Bharti Foundation",
+   "file": "actors_jk_ladakh.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://give.do/discover/GOF/bharti-foundation/",
+   "note": "No dated item verified; own website refused connection"
+  },
+  {
+   "name": "Aga Khan Trust for Culture",
+   "file": "actors_jk_ladakh.json",
+   "status": "active",
+   "as_of": "2026-02",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://the.akdn/en/resources-media/whats-new/news-release/world-leaders-discover-indias-living-heritage-at-humayuns-tomb-during-ai-impact-summit",
+   "note": "AKDN news release 24 Feb 2026: AKTC hosted international delegations at Humayun's Tomb (Delhi); seen in search result, not opened; no J&K item"
+  },
+  {
+   "name": "Sher-e-Kashmir University of Agricultural Sciences and Technology of Kashmir (SKUAST-K)",
+   "file": "actors_jk_ladakh.json",
+   "status": "active",
+   "as_of": "2026-12",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://www.skuastkashmir.ac.in/",
+   "note": "Own homepage: training on waste utilisation 2 to 4 Dec 2026; UG counselling 2026-27"
+  },
+  {
+   "name": "Sher-e-Kashmir University of Agricultural Sciences and Technology of Jammu (SKUAST-J)",
+   "file": "actors_jk_ladakh.json",
+   "status": "active",
+   "as_of": "2026-11",
+   "last_evidence_year": 2026,
+   "closing_date": "",
+   "source": "https://skuastjammu.ac.in/",
+   "note": "Own homepage news 30 Nov 2026 (J&K Agricultural Science Congress 2 to 4 Dec 2026); ZREAC Rabi 2026-27 meeting 6 Nov 2026"
+  },
+  {
+   "name": "Wildlife Trust of India",
+   "file": "actors_jk_ladakh.json",
+   "status": "active",
+   "as_of": "2025-11",
+   "last_evidence_year": 2025,
+   "closing_date": "",
+   "source": "https://www.wti.org.in/wp-content/uploads/2025/11/Annual-Report-24-25.pdf",
+   "note": "Annual Report 2024-25 published Nov 2025 (carried from actors_global.json)"
+  },
+  {
+   "name": "South Asian Voluntary Association of Environmentalists (SAVE)",
+   "file": "actors_jk_ladakh.json",
+   "status": "unclear",
+   "as_of": "",
+   "last_evidence_year": null,
+   "closing_date": "",
+   "source": "https://en.wikipedia.org/wiki/Wular_Lake",
+   "note": "No dated evidence found"
+  }
+ ],
+ "notes": "Pass 2026-12-14. All 59 actors in actors_jk_ladakh.json lacked a status field. Evidence from org websites (incl. annual-report and audit listings), Grove topic JSON, give.do, ladakh.gov.in, and 5 WebSearch calls (SECMOL, SLC-IT, LEDeG, Zero Waste Ladakh, AKTC). Copyright years and media upload paths were not counted. For national or international orgs, 'active' often rests on org-level 2025-26 evidence; note says when no J&K/Ladakh-specific dated item was found. Reused dated evidence: SECURE Himalaya closure from status_2026.json; SEEDS and WTI from actors_global.json (noted per record). FY 2024-25 financial statements (17000 ft) counted as 2025 evidence. ladakh.gov.in/?p=55456 (3 Apr 2026) lists NGOs at a UT conservation meeting: BNHS, WWF, Wildlife Conservation and Birds Club of Ladakh, LEDeG, LEHO, SLC-IT, Ladakh Animal Care Society, Ladakh Centre for Peace and Sustainable Development, Brown Bear Trust, Ladakh Women Alliance, Himalayan Ground Trust; useful for adding new actors. Flags: ledeg.org now serves casino content; SECMOL FCRA cancelled 26 Sep 2025 (indiacsr.in) but campus operating May 2026; 'unclear' does not mean inactive, only that no dated 2025-26 item was verified."
+}

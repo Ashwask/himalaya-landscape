@@ -59,6 +59,7 @@ h1 small{font-weight:500;color:var(--muted);font-size:15px;margin-left:6px}
 .lens button{font:inherit;font-size:12px;border:1px solid var(--line);background:var(--card);color:var(--ink2);border-radius:999px;padding:4px 10px;cursor:pointer}
 .lens button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .lens{display:flex;flex-wrap:wrap;gap:6px}
+input[type=search]{min-width:200px}
 select,input[type=search]{font:inherit;font-size:12px;padding:5px 8px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)}
 #map{width:100%;height:auto;display:block;touch-action:manipulation}
 #map path{vector-effect:non-scaling-stroke}
@@ -77,7 +78,7 @@ select,input[type=search]{font:inherit;font-size:12px;padding:5px 8px;border:1px
 #tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--bg);padding:6px 9px;border-radius:6px;font-size:12px;z-index:9;display:none;max-width:280px}
 #detail{max-height:860px;overflow:auto}
 #detail h3{margin:0;font-size:18px}
-.badge{display:inline-block;font-size:11px;padding:1px 7px;border-radius:999px;border:1px solid var(--line);color:var(--ink2);margin:2px 4px 2px 0}
+.badge{white-space:nowrap;display:inline-block;font-size:11px;padding:1px 7px;border-radius:999px;border:1px solid var(--line);color:var(--ink2);margin:2px 4px 2px 0}
 .badge.flag{border-color:var(--flag);color:var(--flag)}
 .badge.rf{border-color:var(--rf);color:var(--rf)}
 .badge.st-active{border-color:var(--rf);color:var(--rf)}.badge.st-closed{border-style:dashed}
@@ -115,7 +116,11 @@ th{position:sticky;top:0;background:var(--card);color:var(--ink2);cursor:pointer
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .capped{max-height:560px;overflow:auto;border:1px solid var(--line);border-radius:8px}
 .matrix td{text-align:center;padding:4px;min-width:28px;font-variant-numeric:tabular-nums}
-.matrix th.v{writing-mode:vertical-rl;transform:rotate(180deg);height:178px;vertical-align:bottom;text-align:left;font-weight:500}
+.matrix th.v{vertical-align:bottom;text-align:center;font-weight:500;padding:4px 2px;width:44px}
+.matrix th.v span{writing-mode:vertical-rl;transform:rotate(180deg);display:inline-block;white-space:nowrap;line-height:1.2}
+.matrix td{width:44px}.matrix{width:auto}
+#schemes,#funders{min-width:980px}#dir{min-width:1100px}#namedOnly{min-width:640px}
+#dir td:nth-child(6){min-width:230px}#dir td:nth-child(4){min-width:110px;max-width:170px}#dir td:first-child{min-width:170px}.matrix th:first-child{text-align:left;white-space:nowrap}
 details>summary{cursor:pointer;font-weight:600;font-size:16px;list-style:none}
 details>summary::before{content:"▸ ";color:var(--muted)}
 details[open]>summary::before{content:"▾ "}
@@ -169,7 +174,7 @@ footer{color:var(--muted);font-size:12px;padding-top:10px;overflow-wrap:anywhere
   <div class="card"><h2>Hazard at state level</h2><p class="hint">Published only as state totals, so not mapped by district. NF = not published.</p><div class="capped" style="max-height:none"><table id="stRisk"></table></div></div>
 
   <div class="card" id="dtCard"><h2>Districts × areas of work</h2><p class="hint">Pick a state: each row is a district, each column an area of work, each number the actors working on it there. "Statewide" = actors who name the state but no district. Click a number for the actors; click a district to open it on the map.</p><div class="row" style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px"><select id="dtState"></select><select id="dtKind"><option value="">All actor types</option></select></div><div style="overflow:auto"><table class="matrix" id="dtMatrix"></table></div><div id="dtList" style="margin-top:10px"></div></div>
-  <div class="card"><h2>State × theme</h2><p class="hint">Number of actors per theme in each state. Darker = more actors. Empty columns are whitespace.</p><div style="overflow:auto"><table class="matrix" id="matrix"></table></div></div>
+  <div class="card"><h2>State × theme</h2><p class="hint">Number of actors per theme in each state. Stronger colour = more actors; blank = none.</p><div style="overflow:auto"><table class="matrix" id="matrix"></table></div></div>
 
   <div class="card"><details id="dirWrap" open><summary>Actor directory <span class="note" id="dirCount"></span></summary>
     <div class="filters">
@@ -222,6 +227,8 @@ const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmt=(n,d=0)=>n==null||isNaN(n)?'NF':Number(n).toLocaleString('en-IN',{maximumFractionDigits:d,minimumFractionDigits:0});
 const css=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+function inkOn(v){const h=css(v).replace('#','');if(h.length<6)return'var(--ink)';const l=[0,2,4].map(i=>{const c=parseInt(h.substr(i,2),16)/255;return c<=0.03928?c/12.92:Math.pow((c+0.055)/1.055,2.4);});
+ const L=0.2126*l[0]+0.7152*l[1]+0.0722*l[2];return L>0.36?'#0f1b2a':'#ffffff';}
 const hasId=a=>(a.darpan_id&&a.darpan_id!=='NF')||(a.cin&&a.cin!=='NF');
 const isNF=v=>!v||v==='NF';
 const SEQ=['--s1','--s2','--s3','--s4','--s5','--s6','--s7'], VIO=['--v1','--v2','--v3','--v4','--v5','--v6','--v7'];
@@ -234,7 +241,7 @@ let theme='', curState='', sel=null;
 (()=>{const b=$('#themeBtn');let t=null;try{t=localStorage.getItem('hl-theme')}catch(e){}
  if(t)document.documentElement.dataset.theme=t;
  b.onclick=()=>{const dark=document.documentElement.dataset.theme?document.documentElement.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;
-  const n=dark?'light':'dark';document.documentElement.dataset.theme=n;try{localStorage.setItem('hl-theme',n)}catch(e){}paint();};})();
+  const n=dark?'light':'dark';document.documentElement.dataset.theme=n;try{localStorage.setItem('hl-theme',n)}catch(e){}paint();(window.REDRAW||[]).forEach(f=>f());};})();
 
 /* ---------- tabs ---------- */
 function showTab(t){$$('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.t===t));$$('.panel').forEach(p=>p.classList.toggle('on',p.id==='p-'+t));
@@ -341,8 +348,8 @@ $('#activeOnly').onchange=e=>{activeOnly=e.target.checked;paint();if(sel)select(
 /* ---------- detail ---------- */
 function idLine(a){const p=[];if(!isNF(a.darpan_id))p.push('Darpan '+esc(a.darpan_id));if(!isNF(a.cin))p.push('CIN '+esc(a.cin));if(!isNF(a.csr1))p.push(esc(a.csr1));
  return p.length?'<div class="ids">'+p.join(' · ')+'</div>':'<div class="ids">IDs: NF</div>';}
-const STL={active:'Active 2025-26',closed:'Closed',unclear:'No 2025-26 evidence',undated:'Not date-checked',listed:'Registry listing only'};
-function stBadge(a){return '<span class="badge st-'+esc(a.status)+'" title="'+esc((a.as_of?'Newest evidence '+a.as_of:'')+(a.closing_date?' · closed '+a.closing_date:''))+'">'+esc(STL[a.status]||a.status)+(a.as_of?' · '+esc(a.as_of):'')+'</span>';}
+const STL={active:'Active',closed:'Closed',unclear:'No 2025-26 evidence',undated:'Not date-checked',listed:'Registry listing'};
+function stBadge(a){return '<span class="badge st-'+esc(a.status)+'" title="'+esc((a.status==='active'?'Dated evidence from 2025 or 2026. ':'')+(/^\d{4}/.test(a.as_of||'')?'Newest evidence '+a.as_of:'')+(a.closing_date?' · closed '+a.closing_date:''))+'">'+esc(STL[a.status]||a.status)+(/^\d{4}/.test(a.as_of||'')?' · '+esc(a.as_of):'')+'</span>';}
 function orgHtml(a){return '<div class="org"><div class="n"><span class="dot '+esc(a.confidence)+'" title="confidence: '+esc(a.confidence)+'"></span>'+esc(a.name)+
  (a.group==='rf'?' <span class="badge rf">RF partner</span>':'')+' '+stBadge(a)+'</div><div class="m">'+esc(KIND[a.kind]||a.kind)+' · '+esc(a.sector||a.themes.join(', '))+'</div>'+
  (a.what?'<div class="m">'+esc(a.what)+'</div>':'')+((a.programmes||[]).length?'<div class="m"><b>Programmes:</b> '+a.programmes.slice(0,4).map(p=>esc(p.name)+(p.years?' ('+esc(p.years)+')':'')+(p.partners&&p.partners.length?', with '+esc(p.partners.slice(0,3).join(', ')):'')).join('; ')+'</div>':'')+((a.grantees||[]).length?'<div class="m"><b>Funds:</b> '+esc(a.grantees.slice(0,8).join(', '))+'</div>':'')+idLine(a)+'<div class="m">'+(a.sources||[]).slice(0,2).map((s,i)=>'<a href="'+esc(s)+'" target="_blank" rel="noopener">source '+(i+1)+'</a>').join(' · ')+'</div></div>';}
@@ -410,11 +417,13 @@ bars($('#idState'),idRows,{cols:['--accent','--nodata'],names:['ID found','NF'],
   (IND.glof_highrisk_lakes&&IND.glof_highrisk_lakes.national?'<br>National: '+esc(Object.entries(IND.glof_highrisk_lakes.national).map(([a,b])=>a.replace(/_/g,' ')+' '+b).join(', ')):'')+'</td></tr></tfoot>';})();
 
 /* ---------- matrix ---------- */
-(()=>{const cnt={};let mx=1;M.states.forEach(s=>{cnt[s]={};M.themes.forEach(t=>{const c=A.filter(a=>a.states.includes(s)&&a.themes.includes(t)).length;cnt[s][t]=c;mx=Math.max(mx,c);});});
- let h='<tr><th></th>'+M.themes.map(t=>'<th class="v">'+esc(t)+'</th>').join('')+'</tr>';
+window.REDRAW=window.REDRAW||[];
+function drawMatrix(){const cnt={};let mx=1;M.states.forEach(s=>{cnt[s]={};M.themes.forEach(t=>{const c=A.filter(a=>a.states.includes(s)&&a.themes.includes(t)).length;cnt[s][t]=c;mx=Math.max(mx,c);});});
+ let h='<tr><th></th>'+M.themes.map(t=>'<th class="v"><span>'+esc(t)+'</span></th>').join('')+'</tr>';
  M.states.forEach(s=>{h+='<tr><th style="cursor:default">'+esc(s)+'</th>'+M.themes.map(t=>{const c=cnt[s][t];const i=c?Math.min(6,Math.floor(c/mx*6.99)):-1;
-  return '<td title="'+esc(s+' · '+t+': '+c)+'" style="background:'+(c?'var('+SEQ[i]+')':'transparent')+';color:'+(i>=3?'#fff':'var(--ink2)')+'">'+(c||'')+'</td>';}).join('')+'</tr>';});
- $('#matrix').innerHTML=h;})();
+  return '<td title="'+esc(s+' · '+t+': '+c)+'" style="background:'+(c?'var('+SEQ[i]+')':'transparent')+';color:'+(c?inkOn(SEQ[i]):'var(--ink2)')+'">'+(c||'')+'</td>';}).join('')+'</tr>';});
+ $('#matrix').innerHTML=h;}
+drawMatrix();REDRAW.push(drawMatrix);
 
 /* ---------- districts x areas of work ---------- */
 (()=>{const ds=$('#dtState'),dk=$('#dtKind');M.states.forEach(s=>ds.add(new Option(s,s)));
@@ -428,17 +437,17 @@ bars($('#idState'),idRows,{cols:['--accent','--nodata'],names:['ID found','NF'],
   const sw=A.filter(a=>ok(a)&&a.states.includes(st)&&!a.districts.some(d=>D[d]&&D[d].state===st));
   rows.push({n:'Statewide',acts:sw,sw:1});
   let mx=1;rows.forEach(r=>M.themes.forEach(t=>{mx=Math.max(mx,r.acts.filter(a=>a.themes.includes(t)).length);}));
-  let h='<tr><th></th><th class="v">All areas</th>'+M.themes.map(t=>'<th class="v">'+esc(t)+'</th>').join('')+'</tr>';
+  let h='<tr><th></th><th class="v"><span>All areas</span></th>'+M.themes.map(t=>'<th class="v"><span>'+esc(t)+'</span></th>').join('')+'</tr>';
   rows.forEach((r,ri)=>{h+='<tr'+(r.sw?' style="border-top:2px solid var(--line)"':'')+'><th style="text-align:left;white-space:nowrap;cursor:'+(r.sw?'default':'pointer')+'" data-d="'+(r.sw?'':esc(r.n))+'">'+esc(r.n)+'</th>'+
    '<td data-r="'+ri+'" data-t="" style="font-weight:600;cursor:pointer">'+(r.acts.length||'<span class="note">0</span>')+'</td>'+
    M.themes.map(t=>{const c=r.acts.filter(a=>a.themes.includes(t)).length;const i=c?Math.min(6,Math.floor(c/mx*6.99)):-1;
-    return '<td data-r="'+ri+'" data-t="'+esc(t)+'" title="'+esc(r.n+' · '+t+': '+c)+'" style="cursor:'+(c?'pointer':'default')+';background:'+(c?'var('+SEQ[i]+')':'transparent')+';color:'+(i>=3?'#fff':'var(--ink2)')+'">'+(c||'')+'</td>';}).join('')+'</tr>';});
+    return '<td data-r="'+ri+'" data-t="'+esc(t)+'" title="'+esc(r.n+' · '+t+': '+c)+'" style="cursor:'+(c?'pointer':'default')+';background:'+(c?'var('+SEQ[i]+')':'transparent')+';color:'+(c?inkOn(SEQ[i]):'var(--ink2)')+'">'+(c||'')+'</td>';}).join('')+'</tr>';});
   $('#dtMatrix').innerHTML=h;cur=rows;$('#dtList').innerHTML='';}
  $('#dtMatrix').onclick=e=>{const th=e.target.closest('th[data-d]');if(th&&th.dataset.d){select(th.dataset.d);document.getElementById('map').scrollIntoView({behavior:'smooth'});return;}
   const td=e.target.closest('td[data-r]');if(!td)return;const r=cur[+td.dataset.r],t=td.dataset.t;
   const l=r.acts.filter(a=>!t||a.themes.includes(t)).sort((a,b)=>a.name.localeCompare(b.name));if(!l.length)return;
   $('#dtList').innerHTML='<h4 style="margin:0 0 6px">'+esc(r.n)+' · '+esc(t||'all areas of work')+' ('+l.length+')</h4><div class="arc">'+l.map(orgHtml).join('')+'</div>';};
- ds.onchange=draw;dk.onchange=draw;
+ ds.onchange=draw;dk.onchange=draw;REDRAW.push(draw);
  const so=$('#stateSel').onchange;$('#stateSel').onchange=e=>{so(e);if(e.target.value&&M.states.includes(e.target.value)){ds.value=e.target.value;draw();}};
  draw();})();
 
@@ -454,7 +463,7 @@ function renderDir(){const q=$('#q').value.toLowerCase(),fs=$('#fState').value,f
  const th=[['name','Actor'],['kind','Kind'],['status','Status'],['states','States'],['n','Districts'],['themes','Themes'],['darpan_id','NGO Darpan ID'],['cin','MCA CIN'],['csr1','CSR-1'],['confidence','Conf.'],['src','Source']];
  $('#dir').innerHTML='<thead><tr>'+th.map(t=>'<th data-k="'+t[0]+'"'+(t[0]==='n'?' class="num"':'')+'>'+t[1]+'</th>').join('')+'</tr></thead><tbody>'+l.map(a=>'<tr><td><b>'+esc(a.name)+'</b>'+(a.group==='rf'?' <span class="badge rf">RF</span>':'')+(a.website?'<br><a href="'+esc(a.website)+'" target="_blank" rel="noopener" class="note">site</a>':'')+'</td><td>'+esc(KIND[a.kind]||a.kind)+'</td><td>'+stBadge(a)+'</td><td>'+esc(a.states.join(', '))+'</td><td class="num" title="'+esc(a.districts.join(', '))+'">'+(a.districts.length||'statewide')+'</td><td>'+esc(a.themes.join(', '))+'</td>'+
   '<td class="ids">'+(isNF(a.darpan_id)?'NF':(a.darpan_src?'<a href="'+esc(a.darpan_src)+'" target="_blank" rel="noopener">'+esc(a.darpan_id)+'</a>':esc(a.darpan_id)))+'</td><td class="ids">'+(isNF(a.cin)?'NF':(a.cin_src?'<a href="'+esc(a.cin_src)+'" target="_blank" rel="noopener">'+esc(a.cin)+'</a>':esc(a.cin)))+'</td><td class="ids">'+esc(isNF(a.csr1)?'NF':a.csr1)+'</td>'+
-  '<td><span class="dot '+esc(a.confidence)+'"></span>'+esc(a.confidence)+'</td><td>'+(a.sources||[]).slice(0,3).map((s,i)=>'<a href="'+esc(s)+'" target="_blank" rel="noopener">'+(i+1)+'</a>').join(' ')+'</td></tr>').join('')+'</tbody>';
+  '<td style="white-space:nowrap"><span class="dot '+esc(a.confidence)+'"></span>'+esc(a.confidence)+'</td><td style="white-space:nowrap">'+(a.sources||[]).slice(0,3).map((s,i)=>'<a href="'+esc(s)+'" target="_blank" rel="noopener">'+(i+1)+'</a>').join(' ')+'</td></tr>').join('')+'</tbody>';
  $$('#dir th').forEach(t=>t.onclick=()=>{dirSort=[t.dataset.k,dirSort[0]===t.dataset.k?-dirSort[1]:1];renderDir();});}
 ['#q','#fState','#fTheme','#fKind','#fGroup','#fId','#fStatus'].forEach(s=>$(s).addEventListener('input',renderDir));
 
@@ -480,7 +489,7 @@ function renderDtab(){const cols=[['name','District'],['state','State'],['actors
  const ms=[['₹'+fmt(csrAll)+' Cr','CSR to IHR districts, FY15-25'],[M.schemes.length,'schemes and programmes listed'],[M.funders.length,'funders listed'],
   [M.schemes.filter(s=>s.amount_inr_cr).length,'schemes with a ₹ figure']];
  $('#mstrip').innerHTML=ms.map(k=>'<div class="kpi"><b>'+k[0]+'</b><span>'+k[1]+'</span></div>').join('');
- const lk=s=>(s||[]).slice(0,3).map((u,i)=>'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+(i+1)+'</a>').join(' ');
+ const lk=s=>(s||[]).slice(0,3).map((u,i)=>'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+(i+1)+'</a>').join(' ').replace(/^/,'<span style="white-space:nowrap">').replace(/$/,'</span>');
  $('#schemes').innerHTML='<thead><tr><th>Scheme / programme</th><th>Level</th><th>States</th><th>Amount (as reported)</th><th>Period</th><th>Status 2026</th><th>What</th><th>Src</th></tr></thead><tbody>'+
   [...M.schemes].sort((a,b)=>(b.amount_inr_cr||0)-(a.amount_inr_cr||0)).map(s=>'<tr><td><b>'+esc(s.name)+'</b></td><td>'+esc(s.level)+'</td><td>'+esc((s.states||[]).join(', '))+'</td><td>'+esc(s.amount)+'</td><td>'+esc(s.year)+'</td><td>'+(s.status?stBadge(s):'')+(s.closing_date?'<br><span class="note">'+esc(s.closing_date)+'</span>':'')+'</td><td>'+esc(s.what)+'</td><td>'+lk(s.sources)+'</td></tr>').join('')+'</tbody>';
  $('#funders').innerHTML='<thead><tr><th>Funder</th><th>Type</th><th>Where</th><th>Supports in the IHR</th><th>Amount (as reported)</th><th>Status 2026</th><th>Src</th></tr></thead><tbody>'+
@@ -511,10 +520,11 @@ function renderDtab(){const cols=[['name','District'],['state','State'],['actors
  l.map(e=>'<tr><td>'+esc(e.name)+'</td><td>'+esc(e.districts.join(', ')||e.states.join(', '))+'</td><td>'+esc(e.via.join(', '))+'</td><td>'+e.urls.slice(0,2).map((u,i)=>'<a href="'+esc(u)+'" target="_blank" rel="noopener">post '+(i+1)+'</a>').join(' ')+'</td></tr>').join('')+'</tbody>';})();
 (()=>{$('#method').innerHTML='<ul class="note" style="color:var(--ink2)">'+
  '<li><b>Geography.</b> 149 LGD districts of the Indian Himalayan Region: J&amp;K, Ladakh, Himachal Pradesh, Uttarakhand, Sikkim, Arunachal Pradesh, Meghalaya, Nagaland, Manipur, Mizoram, Tripura, plus the hill districts of West Bengal (Darjeeling, Kalimpong) and Assam (Dima Hasao, Karbi Anglong, West Karbi Anglong). Mirpur and Muzaffarabad are shown as on the official map but carry no data.</li>'+
- '<li><b>Actors.</b> Public web research per region: own websites and annual reports first, then credible third parties (give.do, CSR Universe, government pages). Each actor carries a confidence level: high = its own source names the district, med = a third party does, low = state only. NE hill-state actors carry over from the Northeast landscape and were re-checked for IDs.</li>'+
+ '<li><b>Actors.</b> The whole ecosystem, not only Rainmatter partners: NGOs, CSOs and community bodies, producer groups and social enterprises, research bodies, government and multilateral programmes, company CSR, philanthropies, international NGOs and UN agencies. Public web research per region: own websites and annual reports first, then credible third parties (give.do, CSR Universe, government pages). Each actor carries a confidence level: high = its own source names the district, med = a third party does, low = state only. NE hill-state actors carry over from the Northeast landscape and were re-checked for IDs.</li>'+
  '<li><b>Registration IDs.</b> NGO Darpan unique ID, MCA CIN and CSR-1 numbers are shown exactly as reported in the linked source, or NF. ngodarpan.gov.in sits behind a captcha, so most Darpan IDs come from the NGO\'s self-filed give.do profile; verify on the portal before relying on one.</li>'+
  '<li><b>Rainmatter partners.</b> Tagged only if listed on rainmatter.org/partners. Their district work comes from their own posts on The Grove (verbatim quotes, linked); town names were mapped to districts by us.</li>'+
  '<li><b>CSR.</b> MCA National CSR Portal data, district and sector wise, FY2014-15 to FY2024-25, via the India Data Portal open CKAN mirror (csr.gov.in blocks automated access). Spend reported only at state or national level is not attributed to districts, so district figures are a floor.</li>'+
+ '<li><b>2026 status.</b> Active = a dated 2025 or 2026 item showing work (a site copyright year does not count). Closed = a source says it ended. No 2025-26 evidence = newest dated item is older, or none found. Registry listing = an undated NGO-directory entry only (shown on the map, not counted as presence in the need view). Not date-checked = not yet reviewed.</li>'+
  '<li><b>Need vs presence</b> is our own analysis and is labelled as such. Everything else is a sourced figure.</li></ul>';
  $('#gaps').innerHTML=Object.entries(M.notes||{}).filter(([k,v])=>v).map(([k,v])=>'<div class="dsec"><h4>'+esc(k.replace(/_/g,' '))+'</h4><div class="note" style="white-space:pre-wrap">'+esc(typeof v==='string'?v:JSON.stringify(v,null,1))+'</div></div>').join('');
  const S=new Map();const add=(u,w)=>{if(/^https?:/.test(u||'')){if(!S.has(u))S.set(u,new Set());S.get(u).add(w);}};
