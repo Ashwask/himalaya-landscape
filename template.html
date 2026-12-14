@@ -56,12 +56,14 @@ h1 small{font-weight:500;color:var(--muted);font-size:15px;margin-left:6px}
 @media (max-width:980px){.hero{grid-template-columns:minmax(0,1fr)}}
 .mapcard{padding:0;overflow:hidden;position:relative}
 .ctrl{display:flex;flex-wrap:wrap;gap:6px;padding:12px 14px 6px;align-items:center}
+.lens{display:flex;flex-direction:column;gap:5px}.lens .lrow{display:flex;flex-wrap:wrap;gap:5px;align-items:center}.lens .lg{font-size:10.5px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);width:150px;flex:none}
+@media (max-width:700px){.lens .lg{width:100%}}
 .lens button{font:inherit;font-size:12px;border:1px solid var(--line);background:var(--card);color:var(--ink2);border-radius:999px;padding:4px 10px;cursor:pointer}
 .lens button.on{background:var(--accent);color:#fff;border-color:var(--accent);font-weight:600;box-shadow:0 0 0 2px color-mix(in srgb,var(--accent) 30%,transparent)}
 .lens button:hover:not(.on){border-color:var(--accent);color:var(--ink)}
 .lensdef{margin:10px 0 2px;padding:8px 12px;border-left:3px solid var(--accent);background:var(--soft);border-radius:0 8px 8px 0;font-size:12.5px;color:var(--ink2);line-height:1.5}
 .lensdef b{color:var(--ink)}.lensdef .lq{color:var(--ink);font-size:13.5px;font-weight:600;display:block}.lensdef .how{color:var(--accent2)}.lensdef details{margin-top:2px}.lensdef summary{cursor:pointer;color:var(--muted);font-size:12px}
-.lens{display:flex;flex-wrap:wrap;gap:6px}
+
 input[type=search]{min-width:200px}
 select,input[type=search]{font:inherit;font-size:12px;padding:5px 8px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)}
 #map{width:100%;height:auto;display:block;touch-action:manipulation}
@@ -267,7 +269,7 @@ function needFlags(d){const f=[];if(ind(d,'aspirational'))f.push('Aspirational d
 /* ---------- risk-matched gaps (our analysis) ---------- */
 const RISKS=[
  {k:'landslide',label:'Landslide exposure (Atlas rank 1 to 50)',theme:'Disaster Risk & Glaciers',v:d=>{const r=ind(d,'landslide_rank');return r!=null&&r<=50?'rank #'+r:null;}},
- {k:'glof',label:'High-risk glacial lake',theme:'Disaster Risk & Glaciers',v:d=>{const g=(ind(d,'glof_highrisk_lakes')||0)+(ind(d,'glof_catA_lakes_sikkim')||0);return g?g+' lake'+(g>1?'s':''):null;}},
+ {k:'glof',label:'High-risk glacial lake',theme:'Disaster Risk & Glaciers',v:d=>{const g=(ind(d,'glof_highrisk_lakes')||0)+(ind(d,'glof_catA_lakes_sikkim')||0)+(ind(d,'glof_catA_lakes_uttarakhand')||0);return g?g+' lake'+(g>1?'s':''):null;}},
  {k:'disaster',label:'Deadly disasters 2013-26 (10+ deaths)',theme:'Disaster Risk & Glaciers',v:d=>{const x=ind(d,'disaster_deaths_2013_26');return x!=null&&x>=10?fmt(x)+' deaths':null;}},
  {k:'stunting',label:'Child stunting 35%+',theme:'Health & Nutrition',v:d=>{const x=ind(d,'stunting_pct');return x!=null&&x>=35?fmt(x,1)+'%':null;}},
  {k:'mpi',label:'Multidimensional poverty 20%+',theme:'Livelihoods & Rural Dev',v:d=>{const x=ind(d,'mpi_headcount_pct');return x!=null&&x>=20?fmt(x,1)+'%':null;}},
@@ -292,10 +294,10 @@ const lenses={
  csr:{label:'CSR ₹ (FY15-25)',note:'Total CSR spend attributed to the district, FY2014-15 to FY2024-25, ₹ Cr (MCA via India Data Portal). Grey = district not in the source (newer districts, Pakistan-administered).',
    val:d=>csrTotal(d),ramp:SEQ,unit:'₹ Cr',money:true},
 };
-for(const [k,m] of Object.entries(IND)){
+for(const [k,m] of Object.entries(IND).sort((a,b)=>(a[1].order??99)-(b[1].order??99))){
  if(k==='aspirational'){lenses.asp={label:'Aspirational',note:'NITI Aayog Aspirational Districts ('+m.year+'). Source: '+m.source+'.',cat:true};continue;}
  if(!m.lens)continue;const rank=/rank/.test(k);
- lenses['i_'+k]={label:m.short,note:m.label+', '+m.year+'. '+m.n+' of 149 districts have a value. Source: '+m.source+'.'+(m.note?' '+m.note:''),val:d=>ind(d,k),ramp:(m.higher_is==='worse'||rank)?VIO:SEQ,unit:m.unit==='%'?'%':'',rank:rank,ind:true};
+ lenses['i_'+k]={label:m.short,note:m.label+', '+m.year+'. '+m.n+' of 149 districts have a value. Source: '+m.source+'.'+(m.note?' '+m.note:''),val:d=>ind(d,k),ramp:(m.higher_is==='worse'||rank)?VIO:SEQ,unit:m.unit==='%'?'%':(m.unit||''),rank:rank,ind:true,div:!!m.div,topic:m.topic||''};
 }
 let curLens='actors';
 function rfIn(d){const s=new Set(D[d].actors.map(i=>A[i]).filter(a=>a.group==='rf'&&(!theme||a.themes.includes(theme))).map(a=>a.rfName||a.name));
@@ -340,6 +342,10 @@ function paint(){
    legend=['A risk with no matching actor','A risk with only 1-2 matching actors','Every risk has 3+ matching actors','No flagged risk'].filter(c=>seen[c]).map(c=>'<span><i style="background:var('+seen[c]+')'+(c==='No flagged risk'?';border:1px solid var(--line)':'')+'"></i>'+c+' ('+DN.filter(n=>!G.districts[n].nodata&&rgapCat(n)[0]===c).length+')</span>').join('');}
  else if(curLens==='asp'){DN.forEach(n=>paths[n].style.fill=G.districts[n].nodata?css('--nodata'):ind(n,'aspirational')?css('--flag'):css('--zero'));
    legend='<span><i style="background:var(--flag)"></i>Aspirational ('+DN.filter(n=>ind(n,'aspirational')).length+')</span><span><i style="background:var(--zero);border:1px solid var(--line)"></i>Not aspirational</span>';}
+ else if(L.div){const B=[[-1e9,-10,'--v5','Loss over 10'],[-10,-1,'--v3','Loss 1 to 10'],[-1,1,'--zero','Little change (under 1)'],[1,10,'--s3','Gain 1 to 10'],[10,1e9,'--s5','Gain over 10']];
+   const bin=v=>B.find(b=>v>b[0]&&v<=b[1])||B[2];const seen={};
+   DN.forEach(n=>{const v=G.districts[n].nodata?null:L.val(n);if(v==null){paths[n].style.fill=css('--nodata');return;}const b=bin(v);seen[b[3]]=(seen[b[3]]||0)+1;paths[n].style.fill=css(b[2]);});
+   legend=B.filter(b=>seen[b[3]]).map(b=>'<span><i style="background:var('+b[2]+')'+(b[2]==='--zero'?';border:1px solid var(--line)':'')+'"></i>'+b[3]+' '+esc(L.unit)+' ('+seen[b[3]]+')</span>').join('')+'<span><i style="background:var(--nodata)"></i>NF</span>';}
  else{const vals=DN.map(n=>G.districts[n].nodata?null:L.val(n));let br=breaks(vals,L.rank);const ramp=L.ramp;
    const step=v=>{let i=0;while(i<br.length&&v>br[i])i++;return Math.min(i+(L.rank?0:0),ramp.length-1);};
    DN.forEach((n,i)=>{const v=vals[i];let f;
@@ -356,15 +362,26 @@ function paint(){
  const _o=$('#lensdef details')&&$('#lensdef details').open;
  $('#lensdef').innerHTML='<span class="lq">'+esc(L.label)+': '+esc(lensQ(curLens))+'</span><span class="how">'+esc(lensHow(curLens,L))+'</span>'+(L.note.length>170?'<details'+(_o?' open':'')+'><summary>Definition and source</summary>'+esc(L.note)+'</details>':' '+esc(L.note))+(theme?' <b>Filtered to theme: '+esc(theme)+'.</b>':'')+(activeOnly?' <b>Showing only actors active in 2025-26.</b>':'');
 }
-const LQ={actors:'How many organisations work in each district?',rf:'Where do Rainmatter partners work?',breadth:'How many different areas of work are covered in each district?',
+const LQ={i_forest_change_km2_2021_23:'Where has forest cover been lost or gained since 2021?',i_hydro_mw_operational:'How much hydropower already runs in each district?',i_hydro_mw_pipeline:'How much more hydropower is being built or planned?',
+ i_disaster_deaths_2013_26:'Where have disasters killed people since 2013?',i_disaster_events_2013_26:'How many major disasters has each district had since 2013?',i_uk_ghost_villages:'How many villages have emptied out?',i_tourist_arrivals_latest:'How many tourists and pilgrims come?',
+ i_mgnrega_exp_cr:'How much MGNREGA money is spent here?',i_mgnrega_persondays_lakh:'How much MGNREGA work is generated?',i_jjm_tap_pct:'What share of rural homes have a tap connection?',i_pmgsy_km:'How many km of rural roads has PMGSY built?',i_dmf_collection_cr:'How much District Mineral Foundation money is there?',i_vvp_villages:'How many villages are in the Vibrant Villages Programme?',
+ i_van_panchayats:'How many Van Panchayats govern forests here?',i_van_panchayat_area_km2:'How much forest do Van Panchayats govern?',i_fra_cfr_titles:'How many community forest resource rights have been titled?',i_fra_community_titles:'How many community forest rights titles exist?',i_bmc_count:'How many Biodiversity Management Committees exist?',i_village_councils:'How many village councils govern here?',i_cca_count:'How many community conserved areas are there?',
+ actors:'How many organisations work in each district?',rf:'Where do Rainmatter partners work?',breadth:'How many different areas of work are covered in each district?',
  dominant:'What do most organisations here work on?',gap:'Where is need high but few organisations are present?',csr:'How much company CSR money reached each district?',
  asp:'Which districts are on NITI Aayog\'s Aspirational Districts list?',i_landslide_rank:'How exposed is each district to landslides?',i_forest_cover_pct:'What share of the district is forest?',
  i_st_pct:'What share of people belong to Scheduled Tribes?',i_stunting_pct:'What share of children under 5 are stunted?',i_mpi_headcount_pct:'What share of people are multidimensionally poor?',rgap:'Where does a district face a risk that no organisation there is working on?'};
 function lensQ(k){return LQ[k]||(lenses[k]&&lenses[k].label)||'';}
 function lensHow(k,L){if(L.cat)return 'Colours are categories; the legend under the map names them.';
+ if(L.div)return 'Violet = loss, blue = gain, pale = little change.';
  if(L.rank)return 'Rank 1 = most exposed; darker violet = higher exposure.';
  if(L.ramp===VIO)return 'Darker violet = worse.';return 'Darker blue = more.';}
-const lensBox=$('#lens');Object.entries(lenses).forEach(([k,L])=>{const b=document.createElement('button');b.textContent=L.label;b.dataset.k=k;b.title=lensQ(k);b.onclick=()=>{curLens=k;paint();history.replaceState(null,'','#lens='+k);};lensBox.appendChild(b);});
+function lensGroup(k,L){if(['actors','rf','breadth','dominant'].includes(k))return'Who works here';if(['gap','rgap'].includes(k))return'Gaps';
+ if(k==='csr'||L.topic==='public')return'Money';if(/^pressures/.test(L.topic||''))return'Pressures and change';if(L.topic==='community')return'Commons and institutions';
+ if(['i_forest_cover_pct','i_st_pct'].includes(k))return'Place and people';return'Need and risk';}
+const LGO=['Who works here','Gaps','Need and risk','Pressures and change','Money','Commons and institutions','Place and people'];
+const lensBox=$('#lens');const lgRows={};LGO.forEach(g=>{const r=document.createElement('div');r.className='lrow';r.innerHTML='<span class="lg">'+g+'</span>';lgRows[g]=r;});
+Object.entries(lenses).forEach(([k,L])=>{const b=document.createElement('button');b.textContent=L.label;b.dataset.k=k;b.title=lensQ(k);b.onclick=()=>{curLens=k;paint();history.replaceState(null,'','#lens='+k);};lgRows[lensGroup(k,L)].appendChild(b);});
+LGO.forEach(g=>{if(lgRows[g].querySelector('button'))lensBox.appendChild(lgRows[g]);});
 
 /* zoom to state */
 M.states.forEach(s=>{const o=new Option(s,s);$('#stateSel').add(o);$('#fState').add(new Option(s,s));});
@@ -404,6 +421,9 @@ function select(n){sel=n;try{history.replaceState(null,'','#d='+encodeURICompone
  const posts=d.rf.map(j=>M.rfwork[j]);
  if(posts.length)h+='<div class="dsec"><h4>In their own words (Rainmatter Grove posts)</h4>'+posts.map(p=>'<div class="org"><div class="n">'+esc(p.partner)+(p.registry?' <span class="badge rf">RF</span>':' <span class="badge">Grove, not on partner list</span>')+'</div><div class="m">'+esc(p.strand)+'</div>'+(p.quote?'<div class="q">“'+esc(p.quote)+'”</div>':'')+'<div class="m"><a href="'+esc(p.url)+'" target="_blank" rel="noopener">Grove post</a> · '+esc(p.date)+'</div></div>').join('')+'</div>';
  const byK={};acts.forEach(a=>(byK[a.kind]=byK[a.kind]||[]).push(a));
+ const ev=[...(M.extra.points||[]),...(M.extra.events||[])].filter(x=>(x.districts||[]).includes(n)||x.district===n);
+ if(ev.length){const by={};ev.forEach(x=>(by[x.type||'other']=by[x.type||'other']||[]).push(x));
+  h+='<div class="dsec"><h4>Pressures and change here ('+ev.length+')</h4>'+Object.entries(by).map(([t,l])=>'<div class="m"><b>'+esc(t.charAt(0).toUpperCase()+t.slice(1))+'</b> ('+l.length+'): '+l.slice(0,8).map(x=>esc(x.name)+(x.status?' <span class="note">'+esc(String(x.status).replace(/_/g,' '))+'</span>':'')+(x.capacity_mw?' '+esc(x.capacity_mw)+' MW':'')+(x.date&&t!=='hydro'?' <span class="note">'+esc(x.date)+'</span>':'')+(x.source?' <a href="'+esc(x.source)+'" target="_blank" rel="noopener">src</a>':'')).join('; ')+(l.length>8?'; and '+(l.length-8)+' more':'')+'</div>').join('')+'</div>';}
  const rl=riskList(n);if(rl.length)h+='<div class="dsec"><h4>Risks and who works on them</h4><p class="note">Our matching of risk to area of work; registry-only listings excluded.</p>'+rl.map(x=>{const m=matchActors(n,x.r.theme);
    return '<div class="org"><div class="n">'+esc(x.r.label)+' <span class="note">'+esc(x.val)+'</span></div><div class="m">'+esc(x.r.theme)+': '+(m.length?'<b>'+m.length+'</b> actor'+(m.length>1?'s':'')+' · '+esc(m.slice(0,5).map(a=>a.name).join(', '))+(m.length>5?' and more':''):'<b style="color:var(--warn)">no actor found</b>')+'</div></div>';}).join('')+'</div>';
  h+='<div class="dsec"><h4>Actors named here ('+acts.length+')</h4>'+(acts.length?Object.entries(byK).sort((a,b)=>b[1].length-a[1].length).map(([k,l])=>l.sort((a,b)=>(b.group==='rf')-(a.group==='rf')).map(orgHtml).join('')).join(''):'<p class="note">No actor names this district in a source we found.</p>')+'</div>';

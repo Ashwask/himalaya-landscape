@@ -229,7 +229,14 @@ def main():
              'stunting_pct': 'Child stunting %', 'mpi_headcount_pct': 'MPI poor %', 'population': 'Population 2011',
              'glof_highrisk_lakes': 'High-risk glacial lakes', 'glof_catA_lakes_sikkim': 'Cat A glacial lakes (Sikkim)',
              'landslide_inventory_state': 'Landslides mapped (NRSC)', 'glacial_lake_inventory_state': 'Glacial lakes in inventory'}
-    LENS = ['landslide_rank', 'mpi_headcount_pct', 'stunting_pct', 'forest_cover_pct', 'st_pct']
+    LENS = ['landslide_rank', 'mpi_headcount_pct', 'stunting_pct', 'forest_cover_pct', 'st_pct',
+            # pass-3 topic lenses (shown only if the indicator exists with values)
+            'forest_change_km2_2021_23', 'hydro_mw_operational', 'hydro_mw_pipeline', 'disaster_deaths_2013_26',
+            'disaster_events_2013_26', 'uk_ghost_villages', 'tourist_arrivals_latest',
+            'mgnrega_exp_cr', 'mgnrega_persondays_lakh', 'jjm_tap_pct', 'pmgsy_km', 'dmf_collection_cr', 'vvp_villages',
+            'van_panchayats', 'van_panchayat_area_km2', 'fra_cfr_titles', 'fra_community_titles', 'bmc_count',
+            'village_councils', 'cca_count']
+    DIVERGING = {'forest_change_km2_2021_23'}
     ind_meta = {}
     for k, v in (ind.get('indicators') or {}).items():
         if not v.get('values') and not v.get('state_values'):
@@ -237,6 +244,8 @@ def main():
         mm = {kk: vv for kk, vv in v.items() if kk not in ('values', 'nf_districts', 'unmatched_source_units', 'st_population')}
         mm['short'] = SHORT.get(k, v.get('short') or v.get('label'))
         mm['lens'] = k in LENS
+        mm['div'] = k in DIVERGING
+        mm['order'] = LENS.index(k) if k in LENS else 99
         mm['n'] = len(v.get('values') or {})
         ind_meta[k] = mm
     model = {'themes': THEMES, 'states': list(dict.fromkeys(dist_state[d] for d in geo['districts'])),
