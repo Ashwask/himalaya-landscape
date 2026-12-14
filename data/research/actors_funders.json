@@ -1,0 +1,1304 @@
+{
+ "actors": [
+  {
+   "name": "The Hans Foundation",
+   "kind": "funder",
+   "group": "broader",
+   "states": [
+    "Uttarakhand",
+    "Himachal Pradesh",
+    "Meghalaya"
+   ],
+   "districts": [
+    "Pauri Garhwal",
+    "Haridwar",
+    "Bageshwar",
+    "Udam Singh Nagar",
+    "Ri Bhoi"
+   ],
+   "themes": [
+    "Health & Nutrition",
+    "Education",
+    "Forests & Commons",
+    "Water & Springs",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Gurugram, Haryana (contact address on website; registered address not stated)",
+   "website": "https://thehansfoundation.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "high",
+   "sources": [
+    "https://thehansfoundation.org/wp-content/uploads/2026/03/THF_Annual-Report-2024-2025-Digital.pdf",
+    "https://thehansfoundation.org/our-work/",
+    "https://thehansfoundation.org/"
+   ],
+   "what": "Runs hospitals, rural development, water, forest-fire and health programmes in Uttarakhand, Himachal and Meghalaya (Annual Report 2024-25).",
+   "as_of": "2025-03",
+   "status": "active",
+   "last_evidence_year": 2025,
+   "sector": "health systems, rural development, water supply, forest fire mitigation",
+   "programmes": [
+    {
+     "name": "THF General Hospital, Satpuli (200 beds) and THF Clinic, Kotdwar",
+     "districts": [
+      "Pauri Garhwal"
+     ],
+     "themes": [
+      "Health & Nutrition"
+     ],
+     "partners": [],
+     "years": "2024-25",
+     "amount": "NF",
+     "source": "https://thehansfoundation.org/wp-content/uploads/2026/03/THF_Annual-Report-2024-2025-Digital.pdf"
+    },
+    {
+     "name": "THF Eye Care Centre, Haridwar",
+     "districts": [
+      "Haridwar"
+     ],
+     "themes": [
+      "Health & Nutrition"
+     ],
+     "partners": [],
+     "years": "2024-25",
+     "amount": "NF",
+     "source": "https://thehansfoundation.org/wp-content/uploads/2026/03/THF_Annual-Report-2024-2025-Digital.pdf"
+    },
+    {
+     "name": "Holistic Rural Development Project (HRDP), Kurkhyal village",
+     "districts": [
+      "Pauri Garhwal"
+     ],
+     "themes": [
+      "Livelihoods & Rural Dev"
+     ],
+     "partners": [],
+     "years": "2024-25",
+     "amount": "NF",
+     "source": "https://thehansfoundation.org/wp-content/uploads/2026/03/THF_Annual-Report-2024-2025-Digital.pdf"
+    },
+    {
+     "name": "Forest Fire Mitigation and Prevention Project (Gwaldey village; with forest department)",
+     "districts": [
+      "Bageshwar"
+     ],
+     "themes": [
+      "Forests & Commons",
+      "Disaster Risk & Glaciers"
+     ],
+     "partners": [
+      "Forest department"
+     ],
+     "years": "2024-25",
+     "amount": "NF",
+     "source": "https://thehansfoundation.org/wp-content/uploads/2026/03/THF_Annual-Report-2024-2025-Digital.pdf"
+    },
+    {
+     "name": "Kanya+ (4,300 adolescent girls, 4 govt girls inter-colleges)",
+     "districts": [
+      "Udam Singh Nagar"
+     ],
+     "themes": [
+      "Education",
+      "Women & Gender"
+     ],
+     "partners": [],
+     "years": "2024-25 (data as of March 2025)",
+     "amount": "NF",
+     "source": "https://thehansfoundation.org/wp-content/uploads/2026/03/THF_Annual-Report-2024-2025-Digital.pdf"
+    },
+    {
+     "name": "Upgraded health Sub-Centres (Amjong village)",
+     "districts": [
+      "Ri Bhoi"
+     ],
+     "themes": [
+      "Health & Nutrition"
+     ],
+     "partners": [],
+     "years": "2024-25",
+     "amount": "NF",
+     "source": "https://thehansfoundation.org/wp-content/uploads/2026/03/THF_Annual-Report-2024-2025-Digital.pdf"
+    },
+    {
+     "name": "Hans Jal Dhara piped drinking water (195 villages, 58,510 beneficiaries reported; districts not named in report)",
+     "districts": [],
+     "themes": [
+      "Water & Springs"
+     ],
+     "partners": [],
+     "years": "2024-25",
+     "amount": "NF",
+     "source": "https://thehansfoundation.org/wp-content/uploads/2026/03/THF_Annual-Report-2024-2025-Digital.pdf"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Tata Trusts (incl. Sir Dorabji Tata Trust)",
+   "kind": "funder",
+   "group": "broader",
+   "states": [
+    "Uttarakhand",
+    "Himachal Pradesh",
+    "Ladakh"
+   ],
+   "districts": [
+    "Tehri Garhwal",
+    "Bageshwar",
+    "Chamoli",
+    "Leh Ladakh",
+    "Mandi"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Agriculture & Horticulture",
+    "Water & Springs",
+    "Disaster Risk & Glaciers"
+   ],
+   "hq": "NF",
+   "website": "https://www.tatatrusts.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "high",
+   "sources": [
+    "https://horizons.tatatrusts.org/2024/august/tata-trusts-horizons-picturing-the-story.html",
+    "https://iitmandi.ac.in/pdf/pressreleases/IIT_Mandi_Receives_Grant_Tata_Trusts_Disaster.pdf",
+    "https://horizons.tatatrusts.org/2018/july/himmotthan-pariyojana-rural-households-uttarakhand.html",
+    "https://horizons.tatatrusts.org/2020/august/tata-trusts-ladakh-leh-livelihood-initiative.html"
+   ],
+   "what": "Funds Himmotthan Society (associate org) for mountain agriculture, water and livelihoods, and IIT Mandi for Himalayan disaster resilience.",
+   "as_of": "2025-10",
+   "status": "active",
+   "last_evidence_year": 2025,
+   "sector": "mountain livelihoods, agriculture, WASH, disaster resilience research",
+   "programmes": [
+    {
+     "name": "Maximising Himalayan Agriculture Initiative (MHAI), five-year project sanctioned Oct 2023",
+     "districts": [],
+     "themes": [
+      "Agriculture & Horticulture",
+      "Livelihoods & Rural Dev"
+     ],
+     "partners": [
+      "Himmotthan Society"
+     ],
+     "years": "2023-2028",
+     "amount": "NF",
+     "source": "https://horizons.tatatrusts.org/2024/august/tata-trusts-horizons-picturing-the-story.html"
+    },
+    {
+     "name": "Himmotthan Pariyojana (50,000+ households, 600 villages; JJM support in 290 villages)",
+     "districts": [
+      "Tehri Garhwal",
+      "Bageshwar",
+      "Chamoli"
+     ],
+     "themes": [
+      "Water & Springs",
+      "Livelihoods & Rural Dev"
+     ],
+     "partners": [
+      "Himmotthan Society"
+     ],
+     "years": "2001 onward (feature 2018)",
+     "amount": "NF",
+     "source": "https://horizons.tatatrusts.org/2024/august/tata-trusts-horizons-picturing-the-story.html"
+    },
+    {
+     "name": "Leh Livelihoods Initiative (30 villages)",
+     "districts": [
+      "Leh Ladakh"
+     ],
+     "themes": [
+      "Livelihoods & Rural Dev",
+      "Agriculture & Horticulture"
+     ],
+     "partners": [
+      "Himmotthan Society"
+     ],
+     "years": "feature 2020",
+     "amount": "NF",
+     "source": "https://horizons.tatatrusts.org/2024/august/tata-trusts-horizons-picturing-the-story.html"
+    },
+    {
+     "name": "Tata Trusts SAFER Hills (C3DAR, IIT Mandi; grantee located in Mandi, scope Himalayan region)",
+     "districts": [
+      "Mandi"
+     ],
+     "themes": [
+      "Disaster Risk & Glaciers"
+     ],
+     "partners": [
+      "IIT Mandi"
+     ],
+     "years": "Aug 2025 to Jul 2030",
+     "amount": "NF",
+     "source": "https://iitmandi.ac.in/pdf/pressreleases/IIT_Mandi_Receives_Grant_Tata_Trusts_Disaster.pdf"
+    }
+   ],
+   "grantees": [
+    "Himmotthan Society",
+    "Indian Institute of Technology Mandi"
+   ]
+  },
+  {
+   "name": "Gates Foundation",
+   "kind": "funder",
+   "group": "broader",
+   "states": [
+    "Meghalaya"
+   ],
+   "districts": [],
+   "themes": [
+    "Health & Nutrition"
+   ],
+   "hq": "NF",
+   "website": "https://www.gatesfoundation.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "low",
+   "sources": [
+    "https://gatesfoundation.org/about/committed-grants/2024/11/inv-069583",
+    "https://www.gatesfoundation.org/about/committed-grants/2024/11/inv-071773",
+    "https://gatesfoundation.org/about/committed-grants/2024/10/inv-071028",
+    "https://gatesfoundation.org/about/committed-grants/2024/12/inv-080294",
+    "https://www.gatesfoundation.org/where-we-work/india-office"
+   ],
+   "what": "Committed 2024 grants for Meghalaya population health, maternal anemia, immunisation and stunting (state level).",
+   "as_of": "2024-12",
+   "status": "active",
+   "last_evidence_year": 2024,
+   "sector": "maternal and child health, immunisation, nutrition (state partnership)",
+   "programmes": [
+    {
+     "name": "Population health outcomes via strengthened state institutions",
+     "districts": [],
+     "themes": [
+      "Health & Nutrition"
+     ],
+     "partners": [
+      "Meghalaya State Health Society"
+     ],
+     "years": "Nov 2024, 52 months",
+     "amount": "USD 4,995,581",
+     "source": "https://gatesfoundation.org/about/committed-grants/2024/11/inv-069583"
+    },
+    {
+     "name": "Maternal anemia screen-refer-track-treat",
+     "districts": [],
+     "themes": [
+      "Health & Nutrition"
+     ],
+     "partners": [
+      "Meghalaya State Health Society"
+     ],
+     "years": "Nov 2024, 48 months",
+     "amount": "USD 1,296,756",
+     "source": "https://www.gatesfoundation.org/about/committed-grants/2024/11/inv-071773"
+    },
+    {
+     "name": "Community engagement for zero-dose and under-immunised children (select Meghalaya districts, not named)",
+     "districts": [],
+     "themes": [
+      "Health & Nutrition"
+     ],
+     "partners": [
+      "Public Health Foundation of India"
+     ],
+     "years": "Oct 2024, 36 months",
+     "amount": "USD 258,595",
+     "source": "https://gatesfoundation.org/about/committed-grants/2024/10/inv-071028"
+    },
+    {
+     "name": "Support Government of Meghalaya to reduce stunting",
+     "districts": [],
+     "themes": [
+      "Health & Nutrition"
+     ],
+     "partners": [
+      "Indian Institute of Technology Bombay"
+     ],
+     "years": "Dec 2024, 25 months",
+     "amount": "USD 658,387",
+     "source": "https://gatesfoundation.org/about/committed-grants/2024/12/inv-080294"
+    }
+   ],
+   "grantees": [
+    "Meghalaya State Health Society",
+    "Public Health Foundation of India",
+    "Indian Institute of Technology Bombay"
+   ]
+  },
+  {
+   "name": "Mariwala Health Initiative (MHI)",
+   "kind": "funder",
+   "group": "broader",
+   "states": [
+    "Jammu and Kashmir",
+    "Uttarakhand",
+    "Himachal Pradesh",
+    "West Bengal",
+    "Nagaland"
+   ],
+   "districts": [
+    "Srinagar",
+    "Kupwara",
+    "Dehradun",
+    "Kangra",
+    "Darjeeling"
+   ],
+   "themes": [
+    "Health & Nutrition",
+    "Women & Gender"
+   ],
+   "hq": "NF",
+   "website": "https://mhi.org.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "high",
+   "sources": [
+    "https://mhi.org.in/partners"
+   ],
+   "what": "Mental health grant-maker whose partner list includes organisations in Kashmir, Uttarakhand, Kangra, Darjeeling and Nagaland.",
+   "as_of": "2026-12",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "community mental health grantmaking",
+   "programmes": [
+    {
+     "name": "Kashmir Lifeline: helpline and counselling (Srinagar, outreach in three Valley districts)",
+     "districts": [
+      "Srinagar"
+     ],
+     "themes": [
+      "Health & Nutrition"
+     ],
+     "partners": [
+      "Kashmir Lifeline"
+     ],
+     "years": "partner since NF (org active since 2011)",
+     "amount": "NF",
+     "source": "https://mhi.org.in/partners"
+    },
+    {
+     "name": "Anhad community centre and library, Khumriyal",
+     "districts": [
+      "Kupwara"
+     ],
+     "themes": [
+      "Education"
+     ],
+     "partners": [
+      "Anhad"
+     ],
+     "years": "NF",
+     "amount": "NF",
+     "source": "https://mhi.org.in/partners"
+    },
+    {
+     "name": "Stand for Kashmiri Youth (SKY) Trust: women mental health and GBV awareness (MHI first institutional funder)",
+     "districts": [],
+     "themes": [
+      "Women & Gender",
+      "Health & Nutrition"
+     ],
+     "partners": [
+      "Stand for Kashmiri Youth (SKY) Trust"
+     ],
+     "years": "NF",
+     "amount": "NF",
+     "source": "https://mhi.org.in/partners"
+    },
+    {
+     "name": "Burans (Emmanuel Hospital Association): psychosocial disability support, ASHA training",
+     "districts": [
+      "Dehradun"
+     ],
+     "themes": [
+      "Health & Nutrition"
+     ],
+     "partners": [
+      "Emmanuel Hospital Association"
+     ],
+     "years": "since 2014",
+     "amount": "NF",
+     "source": "https://mhi.org.in/partners"
+    },
+    {
+     "name": "UKNP+: support for people living with HIV/AIDS",
+     "districts": [],
+     "themes": [
+      "Health & Nutrition"
+     ],
+     "partners": [
+      "Uttarakhand Association for Positive People Living with HIV/AIDS"
+     ],
+     "years": "NF",
+     "amount": "NF",
+     "source": "https://mhi.org.in/partners"
+    },
+    {
+     "name": "Parvatiya Mahila Vikas Trust: panchayat women psychological first aid",
+     "districts": [
+      "Kangra"
+     ],
+     "themes": [
+      "Women & Gender",
+      "Health & Nutrition"
+     ],
+     "partners": [
+      "Parvatiya Mahila Vikas Trust"
+     ],
+     "years": "NF",
+     "amount": "NF",
+     "source": "https://mhi.org.in/partners"
+    },
+    {
+     "name": "DLR Prerna Broadleaf: teacher-delivered school mental health",
+     "districts": [
+      "Darjeeling"
+     ],
+     "themes": [
+      "Health & Nutrition",
+      "Education"
+     ],
+     "partners": [
+      "DLR Prerna"
+     ],
+     "years": "NF",
+     "amount": "NF",
+     "source": "https://mhi.org.in/partners"
+    },
+    {
+     "name": "The Listening Station: helpline in Nagaland",
+     "districts": [],
+     "themes": [
+      "Health & Nutrition"
+     ],
+     "partners": [
+      "The Listening Station"
+     ],
+     "years": "NF",
+     "amount": "NF",
+     "source": "https://mhi.org.in/partners"
+    }
+   ],
+   "grantees": [
+    "Kashmir Lifeline",
+    "Anhad",
+    "Stand for Kashmiri Youth (SKY) Trust",
+    "Emmanuel Hospital Association (Burans)",
+    "Uttarakhand Association for Positive People Living with HIV/AIDS",
+    "Parvatiya Mahila Vikas Trust",
+    "DLR Prerna",
+    "The Listening Station"
+   ]
+  },
+  {
+   "name": "Rohini Nilekani Philanthropies",
+   "kind": "funder",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Dehradun"
+   ],
+   "themes": [
+    "Health & Nutrition"
+   ],
+   "hq": "NF",
+   "website": "https://rohininilekaniphilanthropies.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://rohininilekaniphilanthropies.org/grantees"
+   ],
+   "what": "Grantee list includes Herbertpur Christian Hospital, Burans Project (mental health); no other IHR grantee among 12 listed.",
+   "as_of": "2026-12",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "mental health grant (one IHR grantee)",
+   "programmes": [
+    {
+     "name": "Herbertpur Christian Hospital, Burans Project (Herbertpur, Dehradun district mapped from hospital name)",
+     "districts": [
+      "Dehradun"
+     ],
+     "themes": [
+      "Health & Nutrition"
+     ],
+     "partners": [
+      "Herbertpur Christian Hospital"
+     ],
+     "years": "NF",
+     "amount": "NF",
+     "source": "https://rohininilekaniphilanthropies.org/grantees"
+    }
+   ],
+   "grantees": [
+    "Herbertpur Christian Hospital (Burans Project)"
+   ]
+  },
+  {
+   "name": "Whitley Fund for Nature",
+   "kind": "funder",
+   "group": "broader",
+   "states": [
+    "West Bengal",
+    "Nagaland"
+   ],
+   "districts": [
+    "Darjeeling",
+    "Longleng"
+   ],
+   "themes": [
+    "Biodiversity & Wildlife",
+    "Water & Springs"
+   ],
+   "hq": "NF",
+   "website": "https://whitleyaward.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "high",
+   "sources": [
+    "https://whitleyaward.org/winners/barkha-subba-survivor-of-a-lost-world-saving-the-himalayan-salamander-and-its-wetlands/",
+    "https://whitleyaward.org/2026/04/28/indias-dr-barkha-subba-wins-2026-whitley-award-to-lead-first-grassroots-protection-for-himalayan-salamander-wetlands-habitat-in-darjeeling/",
+    "https://eastmojo.com/sikkim/2026/04/30/darjeeling-conservationist-barkha-subba-wins-whitley-award-2026/",
+    "https://india.mongabay.com/short-article/2026/04/himalayan-salamander-conservationist-wins-award-for-grassroots-protection-of-the-amphibian/",
+    "https://currentaffairs.adda247.com/nagaland-conservationist-nuklu-phom-gets-prestigious-whitley-awards-2021/amp/"
+   ],
+   "what": "UK award-grant body; 2026 Whitley Award to Barkha Subba (FOSEP) for Himalayan salamander wetlands in Darjeeling.",
+   "as_of": "2026-04",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "grassroots wildlife conservation awards",
+   "programmes": [
+    {
+     "name": "Survivor of a Lost World: Himalayan salamander wetlands (Margaret's Hope, Nakhapani, Namthing, Majhidura, Mirik, Pokhriabong)",
+     "districts": [
+      "Darjeeling"
+     ],
+     "themes": [
+      "Biodiversity & Wildlife",
+      "Water & Springs"
+     ],
+     "partners": [
+      "Federation of Societies for Environmental Protection (FOSEP)"
+     ],
+     "years": "2026",
+     "amount": "GBP 50,000 (as reported in 2026 coverage)",
+     "source": "https://whitleyaward.org/winners/barkha-subba-survivor-of-a-lost-world-saving-the-himalayan-salamander-and-its-wetlands/"
+    },
+    {
+     "name": "Whitley Award 2021 to Nuklu Phom, Longleng",
+     "districts": [
+      "Longleng"
+     ],
+     "themes": [
+      "Biodiversity & Wildlife"
+     ],
+     "partners": [],
+     "years": "2021",
+     "amount": "NF",
+     "source": "https://currentaffairs.adda247.com/nagaland-conservationist-nuklu-phom-gets-prestigious-whitley-awards-2021/amp/"
+    }
+   ],
+   "grantees": [
+    "Federation of Societies for Environmental Protection (FOSEP)"
+   ]
+  },
+  {
+   "name": "The Rufford Foundation",
+   "kind": "funder",
+   "group": "broader",
+   "states": [
+    "Manipur"
+   ],
+   "districts": [],
+   "themes": [
+    "Biodiversity & Wildlife"
+   ],
+   "hq": "NF",
+   "website": "https://www.rufford.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "low",
+   "sources": [
+    "https://www.rufford.org/projects/?country=india"
+   ],
+   "what": "Small conservation grants; Nov 2026 listing includes a Manipur Bush Rat community conservation project.",
+   "as_of": "2026-11",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "small grants for nature conservation",
+   "programmes": [
+    {
+     "name": "Manipur Bush Rat (Hadromys humei) distribution and community-led conservation (Sourav Gupta)",
+     "districts": [],
+     "themes": [
+      "Biodiversity & Wildlife"
+     ],
+     "partners": [],
+     "years": "listed 18 Nov 2026",
+     "amount": "NF",
+     "source": "https://www.rufford.org/projects/?country=india"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "John D. and Catherine T. MacArthur Foundation",
+   "kind": "funder",
+   "group": "broader",
+   "states": [
+    "Sikkim"
+   ],
+   "districts": [],
+   "themes": [
+    "Biodiversity & Wildlife",
+    "Climate Action"
+   ],
+   "hq": "NF",
+   "website": "https://www.macfound.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "low",
+   "sources": [
+    "http://www.macfound.org/custom-redirect?redirect=/grantees/437/",
+    "http://www.macfound.org/custom-redirect?redirect=/grantees/53/"
+   ],
+   "what": "Past conservation grants to ICIMOD (Eastern Himalaya, incl. Sikkim corridors) and ATREE (Northeast India small grants).",
+   "as_of": "2010-12",
+   "status": "unclear",
+   "last_evidence_year": 2010,
+   "sector": "biodiversity conservation (legacy grants)",
+   "programmes": [
+    {
+     "name": "ICIMOD: corridors linking protected areas of eastern Nepal, Sikkim and western Bhutan",
+     "districts": [],
+     "themes": [
+      "Biodiversity & Wildlife"
+     ],
+     "partners": [
+      "ICIMOD"
+     ],
+     "years": "2002, 3 years",
+     "amount": "USD 350,000",
+     "source": "http://www.macfound.org/custom-redirect?redirect=/grantees/437/"
+    },
+    {
+     "name": "ICIMOD: climate change impacts on Eastern Himalayas biodiversity",
+     "districts": [],
+     "themes": [
+      "Climate Action",
+      "Biodiversity & Wildlife"
+     ],
+     "partners": [
+      "ICIMOD"
+     ],
+     "years": "2010, 2 years",
+     "amount": "USD 400,000",
+     "source": "http://www.macfound.org/custom-redirect?redirect=/grantees/437/"
+    },
+    {
+     "name": "ATREE: small grants fund for biodiversity in Northeast India",
+     "districts": [],
+     "themes": [
+      "Biodiversity & Wildlife"
+     ],
+     "partners": [
+      "ATREE"
+     ],
+     "years": "2009, 2 years",
+     "amount": "USD 250,000",
+     "source": "http://www.macfound.org/custom-redirect?redirect=/grantees/53/"
+    }
+   ],
+   "grantees": [
+    "ICIMOD",
+    "ATREE"
+   ]
+  },
+  {
+   "name": "Ford Foundation",
+   "kind": "funder",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Disaster Risk & Glaciers"
+   ],
+   "hq": "NF",
+   "website": "https://www.fordfoundation.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "low",
+   "sources": [
+    "https://www.fordfoundation.org/work/our-grants/awarded-grants/grants-database/ashoka-trust-for-research-in-ecology-and-the-environment-105741",
+    "https://www.fordfoundation.org/work/our-grants/awarded-grants/grants-database/ideosync-media-combine-122959/"
+   ],
+   "what": "Grants database shows past grants to ATREE (Eastern Himalayas livelihoods small grants) and Ideosync (Uttarakhand disaster communication).",
+   "as_of": "2019-12",
+   "status": "unclear",
+   "last_evidence_year": 2019,
+   "sector": "natural resource livelihoods, media for disaster mitigation",
+   "programmes": [
+    {
+     "name": "ATREE small grants: natural resource-based livelihoods in the Eastern Himalayas",
+     "districts": [],
+     "themes": [
+      "Livelihoods & Rural Dev",
+      "Forests & Commons"
+     ],
+     "partners": [
+      "ATREE"
+     ],
+     "years": "2007",
+     "amount": "USD 450,000",
+     "source": "https://www.fordfoundation.org/work/our-grants/awarded-grants/grants-database/ashoka-trust-for-research-in-ecology-and-the-environment-105741"
+    },
+    {
+     "name": "Ideosync Media Combine: digital inclusion for disaster mitigation in Uttarakhand",
+     "districts": [],
+     "themes": [
+      "Disaster Risk & Glaciers"
+     ],
+     "partners": [
+      "Ideosync Media Combine"
+     ],
+     "years": "2017-2019",
+     "amount": "NF",
+     "source": "https://www.fordfoundation.org/work/our-grants/awarded-grants/grants-database/ideosync-media-combine-122959/"
+    }
+   ],
+   "grantees": [
+    "ATREE",
+    "Ideosync Media Combine"
+   ]
+  },
+  {
+   "name": "Australian Himalayan Foundation",
+   "kind": "funder",
+   "group": "broader",
+   "states": [
+    "Ladakh"
+   ],
+   "districts": [
+    "Kargil"
+   ],
+   "themes": [
+    "Biodiversity & Wildlife"
+   ],
+   "hq": "NF",
+   "website": "https://www.australianhimalayanfoundation.org.au",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://www.australianhimalayanfoundation.org.au/what-we-do/stories/snow-leopard-conservation-changing-perspectives-through-livestock-corrals-in-ladakh",
+    "http://www.australianhimalayanfoundation.org.au/what-we-do/environment"
+   ],
+   "what": "Funds Snow Leopard Conservancy India Trust (partner since 2011) for predator-proof livestock corrals in Zanskar, Ladakh.",
+   "as_of": "2023-12",
+   "status": "unclear",
+   "last_evidence_year": 2023,
+   "sector": "snow leopard conservation, human-wildlife conflict",
+   "programmes": [
+    {
+     "name": "Livestock corrals in five villages of Zanskar Valley incl. Kumic (Zanskar mapped to Kargil district)",
+     "districts": [
+      "Kargil"
+     ],
+     "themes": [
+      "Biodiversity & Wildlife"
+     ],
+     "partners": [
+      "Snow Leopard Conservancy India Trust"
+     ],
+     "years": "2011 onward; attacks fell 74 to 2 over 2020-2023",
+     "amount": "NF",
+     "source": "https://www.australianhimalayanfoundation.org.au/what-we-do/stories/snow-leopard-conservation-changing-perspectives-through-livestock-corrals-in-ladakh"
+    }
+   ],
+   "grantees": [
+    "Snow Leopard Conservancy India Trust"
+   ]
+  },
+  {
+   "name": "American Himalayan Foundation",
+   "kind": "funder",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh"
+   ],
+   "districts": [
+    "Lohit"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "NF",
+   "website": "https://www.himalayan-foundation.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "low",
+   "sources": [
+    "https://www.globalgiving.org/donate/6363/american-himalayan-foundation/"
+   ],
+   "what": "GlobalGiving listing references AHF aid to Tibetan refugees in exile in Tezu, India; no current India programme found on AHF site.",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": null,
+   "sector": "Tibetan refugee aid (India), mainly Nepal programmes",
+   "programmes": [
+    {
+     "name": "Tibetan refugees in exile in Tezu: bridges, emergency aid, co-op distribution centre (Tezu mapped to Lohit)",
+     "districts": [
+      "Lohit"
+     ],
+     "themes": [
+      "Livelihoods & Rural Dev"
+     ],
+     "partners": [],
+     "years": "NF",
+     "amount": "NF",
+     "source": "https://www.globalgiving.org/donate/6363/american-himalayan-foundation/"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "World Land Trust",
+   "kind": "funder",
+   "group": "broader",
+   "states": [
+    "Meghalaya"
+   ],
+   "districts": [
+    "West Garo Hills"
+   ],
+   "themes": [
+    "Forests & Commons",
+    "Biodiversity & Wildlife"
+   ],
+   "hq": "NF",
+   "website": "https://www.worldlandtrust.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://www.wti.org.in/projects/garo-green-spine-conservation-project/",
+    "https://www.worldlandtrust.org/?p=46026",
+    "https://www.wti.org.in/news/felicitating-conservation-champions-the-nokmas-of-garo-hills-meghalaya/"
+   ],
+   "what": "UK land-purchase charity funding Wildlife Trust of India's Garo Green Spine community forest reserves since 2003.",
+   "as_of": "2025-12",
+   "status": "active",
+   "last_evidence_year": 2025,
+   "sector": "elephant corridors, village reserve forests",
+   "programmes": [
+    {
+     "name": "Garo Green Spine (42 Village Reserve Forests, 7,522+ ha)",
+     "districts": [
+      "West Garo Hills"
+     ],
+     "themes": [
+      "Forests & Commons",
+      "Biodiversity & Wildlife"
+     ],
+     "partners": [
+      "Wildlife Trust of India",
+      "Garo Hills Autonomous District Council"
+     ],
+     "years": "2003-2025",
+     "amount": "NF",
+     "source": "https://www.wti.org.in/projects/garo-green-spine-conservation-project/"
+    }
+   ],
+   "grantees": [
+    "Wildlife Trust of India"
+   ]
+  },
+  {
+   "name": "Azim Premji Foundation (grants)",
+   "kind": "funder",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh",
+    "Assam",
+    "Manipur",
+    "Mizoram",
+    "Nagaland",
+    "Uttarakhand",
+    "Meghalaya"
+   ],
+   "districts": [],
+   "themes": [
+    "Governance & Rights",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "NF",
+   "website": "https://azimpremjifoundation.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "low",
+   "sources": [
+    "https://azimpremjifoundation.org/call-for-applications-early-stage-csos/",
+    "https://www.startupgrantsindia.com/azim-premji-foundation-social-startups-programme",
+    "https://ukhrultimes.com/azim-premji-foundation-round-2-applications/"
+   ],
+   "what": "Grant calls for early-stage CSOs and social startups explicitly cover Uttarakhand and Northeast states; no named IHR grantee found.",
+   "as_of": "2026-12",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "grants to grassroots civil society organisations",
+   "programmes": [
+    {
+     "name": "Grants for early-stage CSOs (Arunachal, Assam, Manipur, Mizoram, Nagaland, Uttarakhand among geographies)",
+     "districts": [],
+     "themes": [
+      "Governance & Rights"
+     ],
+     "partners": [],
+     "years": "call deadline 31 May 2024",
+     "amount": "NF",
+     "source": "https://azimpremjifoundation.org/call-for-applications-early-stage-csos/"
+    },
+    {
+     "name": "Social Startups Programme (North-East geography incl. Meghalaya, Mizoram, Nagaland)",
+     "districts": [],
+     "themes": [
+      "Governance & Rights"
+     ],
+     "partners": [],
+     "years": "applications to 31 Dec 2026",
+     "amount": "honorarium then two-year grant; amount NF",
+     "source": "https://www.startupgrantsindia.com/azim-premji-foundation-social-startups-programme"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "EdelGive Foundation",
+   "kind": "funder",
+   "group": "broader",
+   "states": [
+    "Jammu and Kashmir",
+    "Uttarakhand",
+    "Nagaland",
+    "Assam"
+   ],
+   "districts": [],
+   "themes": [
+    "Governance & Rights"
+   ],
+   "hq": "NF",
+   "website": "https://www.edelgive.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "low",
+   "sources": [
+    "https://www.businesswireindia.com/edelgive-foundations-grow-fund-announces-its-cohort-of-100-ngo-grantees-76972.html"
+   ],
+   "what": "GROW Fund 2022 cohort of 100 NGOs spanned geographies including J&K, Uttarakhand, Nagaland and Assam; IHR grantees not named in source.",
+   "as_of": "2022-01",
+   "status": "unclear",
+   "last_evidence_year": 2022,
+   "sector": "unrestricted capacity grants to grassroots NGOs",
+   "programmes": [
+    {
+     "name": "GROW Fund cohort of 100 NGO grantees",
+     "districts": [],
+     "themes": [
+      "Governance & Rights"
+     ],
+     "partners": [],
+     "years": "2022",
+     "amount": "NF",
+     "source": "https://www.businesswireindia.com/edelgive-foundations-grow-fund-announces-its-cohort-of-100-ngo-grantees-76972.html"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Wipro Foundation",
+   "kind": "funder",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Haridwar"
+   ],
+   "themes": [
+    "Biodiversity & Wildlife",
+    "Water & Springs"
+   ],
+   "hq": "NF",
+   "website": "https://www.wiprofoundation.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://www.wiprofoundation.org/ecology_programs/community-ecology-program/"
+   ],
+   "what": "2022 Community Ecology grants were open for Haridwar among 15 locations; no named IHR grantee found.",
+   "as_of": "2022-12",
+   "status": "unclear",
+   "last_evidence_year": 2022,
+   "sector": "community ecology and urban water grants",
+   "programmes": [
+    {
+     "name": "Community Ecology grants 2022 (Haridwar among eligible locations)",
+     "districts": [
+      "Haridwar"
+     ],
+     "themes": [
+      "Biodiversity & Wildlife"
+     ],
+     "partners": [],
+     "years": "2022",
+     "amount": "NF",
+     "source": "https://www.wiprofoundation.org/ecology_programs/community-ecology-program/"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "National Geographic Society",
+   "kind": "funder",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [],
+   "themes": [
+    "Forests & Commons",
+    "Disaster Risk & Glaciers"
+   ],
+   "hq": "NF",
+   "website": "https://www.nationalgeographic.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "low",
+   "sources": [
+    "https://www.kcl.ac.uk/news/geography-phd-researcher-awarded-national-geographical-society-grant"
+   ],
+   "what": "2022 grant to KCL researcher Kapil Yadav for forest fire management research in the Uttarakhand Himalaya.",
+   "as_of": "2022-12",
+   "status": "unclear",
+   "last_evidence_year": 2022,
+   "sector": "explorer research grants",
+   "programmes": [
+    {
+     "name": "Contested Forest Fire Management in the Uttarakhand Himalaya",
+     "districts": [],
+     "themes": [
+      "Forests & Commons"
+     ],
+     "partners": [
+      "King's College London (Kapil Yadav)"
+     ],
+     "years": "2022",
+     "amount": "USD 13,000",
+     "source": "https://www.kcl.ac.uk/news/geography-phd-researcher-awarded-national-geographical-society-grant"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "The/Nudge Institute",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Meghalaya",
+    "Tripura"
+   ],
+   "districts": [],
+   "themes": [
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "NF",
+   "website": "https://www.thenudge.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "low",
+   "sources": [
+    "https://www.prnewswire.com/in/news-releases/meghalaya-government-and-thenudge-institute-sign-mou-for-livelihood-development-of-50-000-poorest-of-the-poor-households-302263525.html",
+    "https://news.fundsforngos.org/2025/09/24/j-pal-south-asia-and-the-nudge-institute-launch-graduation-approach-to-reduce-poverty-in-indian-states/"
+   ],
+   "what": "Non-profit (not a grant-maker) running Graduation Approach economic inclusion with Meghalaya and Tripura rural livelihood missions.",
+   "as_of": "2025-09",
+   "status": "active",
+   "last_evidence_year": 2025,
+   "sector": "ultra-poor graduation, economic inclusion",
+   "programmes": [
+    {
+     "name": "MoU with Government of Meghalaya: 50,000 most vulnerable households",
+     "districts": [],
+     "themes": [
+      "Livelihoods & Rural Dev"
+     ],
+     "partners": [
+      "Meghalaya State Rural Livelihoods Society"
+     ],
+     "years": "announced Sep 2024",
+     "amount": "NF",
+     "source": "https://www.prnewswire.com/in/news-releases/meghalaya-government-and-thenudge-institute-sign-mou-for-livelihood-development-of-50-000-poorest-of-the-poor-households-302263525.html"
+    },
+    {
+     "name": "Graduation Approach scale-up with J-PAL South Asia (SRLMs incl. Meghalaya, Tripura)",
+     "districts": [],
+     "themes": [
+      "Livelihoods & Rural Dev"
+     ],
+     "partners": [
+      "J-PAL South Asia"
+     ],
+     "years": "2025",
+     "amount": "NF",
+     "source": "https://news.fundsforngos.org/2025/09/24/j-pal-south-asia-and-the-nudge-institute-launch-graduation-approach-to-reduce-poverty-in-indian-states/"
+    }
+   ],
+   "grantees": []
+  }
+ ],
+ "notes": "Funder-first pass, 2026-12-14. Confidence follows SPEC (low = state-level only), so state-level records from funders' own grant databases (e.g. Gates) are still 'low'. Several primary sources were blocked to automated fetch: Ford Foundation grants database (bot check; Ford records rely on search-result snippets of its database pages), EdelGive AR 2024-25 PDF (403), Azim Premji Foundation site (403), Tata Trusts programme pages (redirect to home) and AR PDF (404). Tata Trusts MHAI district list (12 mountain districts; Leh and Kargil in Ladakh) appeared only in search summaries, so MHAI districts left []. HDFC-funded Himmotthan Ladakh work belongs in CSR files, not here. MHI and RNP partner pages are undated: status 'unclear', as_of = access month. Australian Himalayan Foundation (Zanskar mapped to Kargil) and World Land Trust are added beyond the brief because they fund IHR work. The/Nudge is kind 'ngo' (implementer, not grant-maker). Whitley 2026 amount GBP 50,000 is from press coverage, not the winner page. Hans Jal Dhara districts not named in AR 2024-25, so not mapped. Earthjust: no organisation of that name could be identified; searches returned only Earthjustice (US environmental law nonprofit), mainly a grant recipient; no IHR evidence found. Mission Himalaya: no organisation identified under that name. Rainmatter partners page checked: no funder in this list is a Rainmatter partner with IHR work except India Climate Collaborative (2023 partner, no IHR evidence found); Himalaya Unnati Mission (2022) and Waste Warriors are RF partners but are implementers, not funders. Checked, no IHR evidence found: A.T.E. Chandra Foundation, H.T. Parekh Foundation, India Climate Collaborative, Dasra, Asia Foundation, Rockefeller Foundation, IKEA Foundation, Bloomberg Philanthropies, Global Greengrants Fund, Rainforest Trust, Synchronicity Earth (site 404), Oak Foundation (grants page 404), Himalayan Trust (UK; Nepal only), Earthjustice. Pass 3 (WebFetch only, own sites): checked, no IHR evidence found on fetched pages: CIFF (ciff.org/programmes/india names only Rajasthan; grant portfolio page has no India grant text), ClimateWorks Foundation (homepage, no India programme page reachable), IKEA Foundation (grants page lists India partners FES, CEEW, PRADAN, SELCO Foundation, Villgro, FPA India, JA India, Sustain Plus, but no grant geography shown, so no IHR claim), Packard (grants database and site search, no India or Himalaya hit), Oak Foundation (AR 2025 online, no India mention), Rockefeller Foundation (grants landing pages, no grant records visible), Good Energies (Porticus page, no India named), Quadrature Climate Foundation (qcf.org is a 'launching soon' placeholder), Hilton Foundation (no grant listings returned). Could not be checked (site blocked or 404 to automated fetch): Systemiq India (403), Bezos Earth Fund grants page (404), Laudes Foundation (404), Bloomberg Philanthropies (403), Global Methane Hub (403), Synchronicity Earth (page truncated/404). Not checked at all: Bharti Foundation (see other research files), Paul Hamlyn Foundation, Shiv Nadar Foundation, GiveIndia, Keystone. CIN/FCRA: none reported on the pages fetched (Hans Foundation homepage and AR 2024-25 checked); all remain NF. Registration IDs (Darpan, CIN, CSR-1, FCRA) were not researched in this pass: all NF.",
+ "sources": [
+  "http://www.australianhimalayanfoundation.org.au/what-we-do/environment",
+  "http://www.macfound.org/custom-redirect?redirect=/grantees/437/",
+  "http://www.macfound.org/custom-redirect?redirect=/grantees/53/",
+  "https://ar.oakfnd.org/2025/",
+  "https://azimpremjifoundation.org/call-for-applications-early-stage-csos/",
+  "https://ciff.org/programmes/india/",
+  "https://currentaffairs.adda247.com/nagaland-conservationist-nuklu-phom-gets-prestigious-whitley-awards-2021/amp/",
+  "https://eastmojo.com/sikkim/2026/04/30/darjeeling-conservationist-barkha-subba-wins-whitley-award-2026/",
+  "https://gatesfoundation.org/about/committed-grants/2024/10/inv-071028",
+  "https://gatesfoundation.org/about/committed-grants/2024/11/inv-069583",
+  "https://gatesfoundation.org/about/committed-grants/2024/12/inv-080294",
+  "https://horizons.tatatrusts.org/2018/july/himmotthan-pariyojana-rural-households-uttarakhand.html",
+  "https://horizons.tatatrusts.org/2020/august/tata-trusts-ladakh-leh-livelihood-initiative.html",
+  "https://horizons.tatatrusts.org/2024/august/tata-trusts-horizons-picturing-the-story.html",
+  "https://iitmandi.ac.in/pdf/pressreleases/IIT_Mandi_Receives_Grant_Tata_Trusts_Disaster.pdf",
+  "https://ikeafoundation.org/grants/",
+  "https://india.mongabay.com/short-article/2026/04/himalayan-salamander-conservationist-wins-award-for-grassroots-protection-of-the-amphibian/",
+  "https://mhi.org.in/partners",
+  "https://news.fundsforngos.org/2025/09/24/j-pal-south-asia-and-the-nudge-institute-launch-graduation-approach-to-reduce-poverty-in-indian-states/",
+  "https://rainmatter.org/partners",
+  "https://rohininilekaniphilanthropies.org/grantees",
+  "https://thehansfoundation.org/",
+  "https://thehansfoundation.org/our-work/",
+  "https://thehansfoundation.org/wp-content/uploads/2026/03/THF_Annual-Report-2024-2025-Digital.pdf",
+  "https://ukhrultimes.com/azim-premji-foundation-round-2-applications/",
+  "https://whitleyaward.org/2026/04/28/indias-dr-barkha-subba-wins-2026-whitley-award-to-lead-first-grassroots-protection-for-himalayan-salamander-wetlands-habitat-in-darjeeling/",
+  "https://whitleyaward.org/winners/barkha-subba-survivor-of-a-lost-world-saving-the-himalayan-salamander-and-its-wetlands/",
+  "https://www.australianhimalayanfoundation.org.au/what-we-do/stories/snow-leopard-conservation-changing-perspectives-through-livestock-corrals-in-ladakh",
+  "https://www.businesswireindia.com/edelgive-foundations-grow-fund-announces-its-cohort-of-100-ngo-grantees-76972.html",
+  "https://www.fordfoundation.org/work/our-grants/awarded-grants/grants-database/ashoka-trust-for-research-in-ecology-and-the-environment-105741",
+  "https://www.fordfoundation.org/work/our-grants/awarded-grants/grants-database/ideosync-media-combine-122959/",
+  "https://www.gatesfoundation.org/about/committed-grants/2024/11/inv-071773",
+  "https://www.gatesfoundation.org/where-we-work/india-office",
+  "https://www.globalgiving.org/donate/6363/american-himalayan-foundation/",
+  "https://www.kcl.ac.uk/news/geography-phd-researcher-awarded-national-geographical-society-grant",
+  "https://www.porticus.com/what-we-do/earth/good-energies-foundation/",
+  "https://www.prnewswire.com/in/news-releases/meghalaya-government-and-thenudge-institute-sign-mou-for-livelihood-development-of-50-000-poorest-of-the-poor-households-302263525.html",
+  "https://www.rufford.org/projects/?country=india",
+  "https://www.startupgrantsindia.com/azim-premji-foundation-social-startups-programme",
+  "https://www.wiprofoundation.org/ecology_programs/community-ecology-program/",
+  "https://www.worldlandtrust.org/?p=46026",
+  "https://www.wti.org.in/news/felicitating-conservation-champions-the-nokmas-of-garo-hills-meghalaya/",
+  "https://www.wti.org.in/projects/garo-green-spine-conservation-project/"
+ ]
+}

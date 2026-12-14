@@ -1,0 +1,495 @@
+{
+ "actors": [
+  {
+   "name": "Green Hub (Dusty Foot Foundation with North East Network)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Assam",
+    "Himachal Pradesh",
+    "Arunachal Pradesh",
+    "Nagaland",
+    "Mizoram",
+    "Meghalaya",
+    "Manipur",
+    "Sikkim",
+    "Uttarakhand",
+    "Ladakh",
+    "Jammu and Kashmir"
+   ],
+   "districts": [
+    "Shimla",
+    "Pakke Kessang",
+    "West Kameng",
+    "Lower Subansiri",
+    "Tirap",
+    "Mon",
+    "Noklak",
+    "Peren",
+    "Phek",
+    "Longleng",
+    "Kiphire",
+    "Karbi Anglong",
+    "Mamit",
+    "Kolasib",
+    "East Khasi Hills",
+    "Churachandpur",
+    "Ukhrul"
+   ],
+   "themes": [
+    "Biodiversity & Wildlife",
+    "Forests & Commons",
+    "Tourism & Culture",
+    "Skills & Enterprise",
+    "Education"
+   ],
+   "hq": "Tezpur (KP Memorial School, Poruwa Chariali), Sonitpur, Assam; DFF registered office Vasant Kunj, New Delhi",
+   "website": "https://www.greenhubindia.net/",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "U74140DL2014NPL272862",
+   "cin_src": "https://paperli.ai/company/dusty-foot-foundation-U74140DL2014NPL272862",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2014",
+   "confidence": "high",
+   "sources": [
+    "https://www.greenhubindia.net/",
+    "https://www.greenhubindia.net/about-us",
+    "https://www.greenhubindia.net/_files/ugd/9c6867_1db5bcbed0874fcba3605462b3bab00f.pdf",
+    "https://www.royalenfield.com/content/dam/social-mission/hub-of-heart-jath-publication.pdf",
+    "https://www.deccanchronicle.com/lifestyle/royal-enfield-supports-launch-of-3rd-green-hub-western-himalayas-fellowship-1920839",
+    "https://kashmirlife.net/applications-open-for-the-green-hub-western-himalayas-royal-enfield-responsible-tourism-fellowship-2025-2026-377342/",
+    "https://ngobox.org/full_grant_announcement_Applications-Invited-for-Green-Hub---Royal-Enfield-Conservation-Grants-2025-_12885",
+    "https://www.indiatodayne.in/assam/story/green-hub-festival-2025-in-tezpur-celebrates-youth-led-conservation-and-indigenous-wisdom-in-northeast-1215821-2025-05-19",
+    "https://grove.rainmatter.org/t/ecological-restoration-alliance-era-india-2026-2027-updates/5183/1",
+    "https://grove.rainmatter.org/t/nature-conservation-foundation-ncf-updates/4549/6",
+    "https://images.assettype.com/ncfindia/2026-09-09/rh956v99/WTFT_full_pdf_for_web_pages.pdf",
+    "https://give.do/discover/18ZS/dusty-foot-foundation/",
+    "https://paperli.ai/company/dusty-foot-foundation-U74140DL2014NPL272862",
+    "https://rainmatter.org/partners"
+   ],
+   "what": "Youth video and conservation fellowships, alumni grants and restoration; hubs at Tezpur (Northeast) and Theog, Shimla (Western Himalayas, with Royal Enfield).",
+   "as_of": "2026-09",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "youth conservation filmmaking fellowships, alumni conservation grants, responsible tourism, community forest restoration",
+   "programmes": [
+    {
+     "name": "Green Hub Northeast video fellowship (Tezpur hub; fellows from Assam, Arunachal, Manipur, Meghalaya, Mizoram, Nagaland)",
+     "districts": [],
+     "themes": [
+      "Biodiversity & Wildlife",
+      "Skills & Enterprise"
+     ],
+     "partners": [
+      "North East Network",
+      "Rohini Nilekani Philanthropies",
+      "Royal Enfield Social Mission",
+      "Titli Trust",
+      "ATREE",
+      "Pabhoi Greens"
+     ],
+     "years": "2015-2026",
+     "amount": "NF",
+     "source": "https://www.indiatodayne.in/assam/story/green-hub-festival-2025-in-tezpur-celebrates-youth-led-conservation-and-indigenous-wisdom-in-northeast-1215821-2025-05-19"
+    },
+    {
+     "name": "6th batch internship placements incl. Pakke Tiger Reserve and Arunachal Pradesh Forest Department (West Kameng)",
+     "districts": [
+      "Pakke Kessang",
+      "West Kameng"
+     ],
+     "themes": [
+      "Biodiversity & Wildlife"
+     ],
+     "partners": [
+      "Pakke Tiger Reserve",
+      "Arunachal Pradesh Forest Department (West Kameng)",
+      "Aaranyak",
+      "ATREE",
+      "Biodiversity Management Committee (Changlangshu)",
+      "North East Network"
+     ],
+     "years": "2022-2023",
+     "amount": "NF",
+     "source": "https://www.greenhubindia.net/_files/ugd/9c6867_1db5bcbed0874fcba3605462b3bab00f.pdf"
+    },
+    {
+     "name": "Green Hub Western Himalayas - Royal Enfield fellowship, Royal Enfield Himalayan Hub, Theog, Shimla (youth from UK, HP, Ladakh, J&K)",
+     "districts": [
+      "Shimla"
+     ],
+     "themes": [
+      "Tourism & Culture",
+      "Biodiversity & Wildlife",
+      "Skills & Enterprise"
+     ],
+     "partners": [
+      "Royal Enfield"
+     ],
+     "years": "2024-2027",
+     "amount": "NF",
+     "source": "https://www.deccanchronicle.com/lifestyle/royal-enfield-supports-launch-of-3rd-green-hub-western-himalayas-fellowship-1920839"
+    },
+    {
+     "name": "Green Hub - Royal Enfield Conservation Grants, Western Himalayas (projects in Ladakh, J&K, HP, Uttarakhand; mentoring at Theog)",
+     "districts": [
+      "Shimla"
+     ],
+     "themes": [
+      "Biodiversity & Wildlife",
+      "Tourism & Culture"
+     ],
+     "partners": [
+      "Royal Enfield CSR"
+     ],
+     "years": "2025",
+     "amount": "NF",
+     "source": "https://ngobox.org/full_grant_announcement_Applications-Invited-for-Green-Hub---Royal-Enfield-Conservation-Grants-2025-_12885"
+    },
+    {
+     "name": "Royal Enfield Ambassadors for a Resilient Future (Green Hub Small Grants), NE alumni: Changlangshu (Mon), Tirap biodiversity book, Ziro birds, Dapkhan CR Mizoram, Kigwema, North Sikkim Lepcha museum",
+     "districts": [
+      "Mon",
+      "Tirap",
+      "Lower Subansiri"
+     ],
+     "themes": [
+      "Biodiversity & Wildlife",
+      "Tourism & Culture",
+      "Forests & Commons"
+     ],
+     "partners": [
+      "Eicher Group Foundation"
+     ],
+     "years": "2022-2023",
+     "amount": "INR 1.5 to 5 lakh per project",
+     "source": "https://www.greenhubindia.net/_files/ugd/9c6867_1db5bcbed0874fcba3605462b3bab00f.pdf"
+    },
+    {
+     "name": "Alumni conservation stipends: Choklangan (Noklak), Damparengpui (Mamit), Hebamlo (Peren)",
+     "districts": [
+      "Noklak",
+      "Mamit",
+      "Peren"
+     ],
+     "themes": [
+      "Biodiversity & Wildlife",
+      "Forests & Commons"
+     ],
+     "partners": [],
+     "years": "2022-2023",
+     "amount": "NF",
+     "source": "https://www.greenhubindia.net/_files/ugd/9c6867_1db5bcbed0874fcba3605462b3bab00f.pdf"
+    },
+    {
+     "name": "Youth for Forests restoration: Changlangshu (Mon, 100+ ha jhum) and Sedang Terang (Karbi Anglong)",
+     "districts": [
+      "Mon",
+      "Karbi Anglong"
+     ],
+     "themes": [
+      "Forests & Commons"
+     ],
+     "partners": [
+      "Nature Conservation Foundation",
+      "Ecological Restoration Alliance (ERA-India)"
+     ],
+     "years": "2019-2023",
+     "amount": "NF",
+     "source": "https://www.greenhubindia.net/_files/ugd/9c6867_1db5bcbed0874fcba3605462b3bab00f.pdf"
+    },
+    {
+     "name": "Green Hub - Royal Enfield Responsible Tourism Fellowship sites: Hebamlo (Nagaland), Chullyu, Monigong, Gobuk (Arunachal)",
+     "districts": [
+      "Peren"
+     ],
+     "themes": [
+      "Tourism & Culture"
+     ],
+     "partners": [
+      "Eicher Group Foundation"
+     ],
+     "years": "2022-2023",
+     "amount": "NF",
+     "source": "https://www.greenhubindia.net/_files/ugd/9c6867_1db5bcbed0874fcba3605462b3bab00f.pdf"
+    },
+    {
+     "name": "NEBI (UNDP GEF SGP) monitoring and video documentation: Churachandpur, Phalee (Ukhrul), Pynursla (East Khasi Hills), Longleng, Phek incl. Porba (Pfutsero), Hong Nitti (Ziro)",
+     "districts": [
+      "Churachandpur",
+      "Ukhrul",
+      "East Khasi Hills",
+      "Longleng",
+      "Phek",
+      "Lower Subansiri"
+     ],
+     "themes": [
+      "Biodiversity & Wildlife",
+      "Governance & Rights"
+     ],
+     "partners": [
+      "UNDP",
+      "MoEFCC",
+      "National Biodiversity Authority"
+     ],
+     "years": "2022-2023",
+     "amount": "NF",
+     "source": "https://www.greenhubindia.net/_files/ugd/9c6867_1db5bcbed0874fcba3605462b3bab00f.pdf"
+    },
+    {
+     "name": "Green School Gobuk and Super Meimei programme, Arunachal Pradesh",
+     "districts": [],
+     "themes": [
+      "Education",
+      "Tourism & Culture",
+      "Women & Gender"
+     ],
+     "partners": [
+      "Canopy Collective",
+      "Royal Enfield Social Mission"
+     ],
+     "years": "2025",
+     "amount": "NF",
+     "source": "https://www.royalenfield.com/content/dam/social-mission/hub-of-heart-jath-publication.pdf"
+    },
+    {
+     "name": "Decoding Nature Education (2023) and NEAD (2024) workshops at Pakke Tiger Reserve; manual Where the Forest Teaches",
+     "districts": [
+      "Pakke Kessang"
+     ],
+     "themes": [
+      "Education",
+      "Biodiversity & Wildlife"
+     ],
+     "partners": [
+      "Nature Conservation Foundation",
+      "Canopy Collective",
+      "Pakke Tiger Reserve Management",
+      "Whitley Fund for Nature",
+      "DTCC India Enterprise Services Pvt Ltd"
+     ],
+     "years": "2023-2026",
+     "amount": "NF",
+     "source": "https://images.assettype.com/ncfindia/2026-09-09/rh956v99/WTFT_full_pdf_for_web_pages.pdf"
+    },
+    {
+     "name": "ERA-India Introduction to Restoration course for Green Hub fellows: Tezpur (29 Jun to 1 Jul 2026) and Theog, Shimla (1 to 3 Jul 2026)",
+     "districts": [
+      "Shimla"
+     ],
+     "themes": [
+      "Forests & Commons",
+      "Skills & Enterprise"
+     ],
+     "partners": [
+      "Ecological Restoration Alliance (ERA-India)",
+      "Adavi Trust"
+     ],
+     "years": "2026",
+     "amount": "NF",
+     "source": "https://grove.rainmatter.org/t/ecological-restoration-alliance-era-india-2026-2027-updates/5183/1"
+    },
+    {
+     "name": "Pilot sites per GiveDo profile: Pakke Tiger Sanctuary (listed under East Kameng), Dampa Tiger Reserve (listed under Kolasib), Kiphire",
+     "districts": [
+      "Kiphire",
+      "Kolasib"
+     ],
+     "themes": [
+      "Biodiversity & Wildlife"
+     ],
+     "partners": [],
+     "years": "NF",
+     "amount": "NF",
+     "source": "https://give.do/discover/18ZS/dusty-foot-foundation/"
+    }
+   ],
+   "grantees": [
+    "Wanmei Konyak (Changlangshu, Mon)",
+    "Thangsoi M Khiamniungan (Choklangan, Noklak)",
+    "Seela Lepcha (North Sikkim)",
+    "Chajo Lowang and Sara Khongsai (Tirap)",
+    "Millo Tako (Ziro)",
+    "Lalvohbika (Dapkhan Community Reserve, Mizoram)",
+    "Thejavikho Chase (Kigwema)",
+    "Raibah Living Library (Meghalaya)",
+    "Karamat Ali, School for Van Gujjar Children (Corbett, Uttarakhand)",
+    "Aakriti Dhiman, Lost Art of Tankri (Himachal Pradesh)",
+    "Green School Gobuk (Arunachal Pradesh)"
+   ]
+  },
+  {
+   "name": "Canopy Collective",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh",
+    "West Bengal"
+   ],
+   "districts": [
+    "Pakke Kessang"
+   ],
+   "themes": [
+    "Biodiversity & Wildlife",
+    "Education",
+    "Tourism & Culture"
+   ],
+   "hq": "NF (works around Pakke Tiger Reserve, Arunachal Pradesh)",
+   "website": "NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2023",
+   "confidence": "med",
+   "sources": [
+    "https://images.assettype.com/ncfindia/2026-09-09/rh956v99/WTFT_full_pdf_for_web_pages.pdf",
+    "https://www.ncf-india.org/amp/story/eastern-himalaya%2Fwhere-the-forest-teaches",
+    "https://grove.rainmatter.org/t/nature-conservation-foundation-ncf-updates/4549/6",
+    "https://www.royalenfield.com/content/dam/social-mission/hub-of-heart-jath-publication.pdf",
+    "https://main--cfe-demo-site.netlify.app/co-design/models/canopy/"
+   ],
+   "what": "Art-science-action collective (founded 2023, led by Nandini Velho) co-running NE nature educator network at Pakke with NCF and Green Hub.",
+   "as_of": "2026-09",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "wildlife conservation communication, nature education, community-led research in northeast India",
+   "programmes": [
+    {
+     "name": "Decoding Nature Education (2023) and NEAD (2024) workshops at Pakke Tiger Reserve; manual Where the Forest Teaches",
+     "districts": [
+      "Pakke Kessang"
+     ],
+     "themes": [
+      "Education",
+      "Biodiversity & Wildlife"
+     ],
+     "partners": [
+      "Nature Conservation Foundation",
+      "Green Hub",
+      "Pakke Tiger Reserve Management"
+     ],
+     "years": "2023-2026",
+     "amount": "NF",
+     "source": "https://images.assettype.com/ncfindia/2026-09-09/rh956v99/WTFT_full_pdf_for_web_pages.pdf"
+    },
+    {
+     "name": "NE nature educator network (15+ organisations, Northeast India and North Bengal incl. Neora Valley trainings)",
+     "districts": [],
+     "themes": [
+      "Education"
+     ],
+     "partners": [
+      "Nature Conservation Foundation",
+      "Green Hub"
+     ],
+     "years": "2023-2025",
+     "amount": "NF",
+     "source": "https://grove.rainmatter.org/t/nature-conservation-foundation-ncf-updates/4549/6"
+    },
+    {
+     "name": "Green School Gobuk and Super Meimei programme, Arunachal Pradesh",
+     "districts": [],
+     "themes": [
+      "Education",
+      "Women & Gender"
+     ],
+     "partners": [
+      "Green Hub",
+      "Royal Enfield Social Mission"
+     ],
+     "years": "2025",
+     "amount": "NF",
+     "source": "https://www.royalenfield.com/content/dam/social-mission/hub-of-heart-jath-publication.pdf"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "DTCC India Enterprise Services Pvt Ltd",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh",
+    "West Bengal"
+   ],
+   "districts": [
+    "Pakke Kessang"
+   ],
+   "themes": [
+    "Education",
+    "Biodiversity & Wildlife"
+   ],
+   "hq": "NF",
+   "website": "NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://images.assettype.com/ncfindia/2026-09-09/rh956v99/WTFT_full_pdf_for_web_pages.pdf",
+    "https://www.ncf-india.org/amp/story/eastern-himalaya%2Fwhere-the-forest-teaches",
+    "https://grove.rainmatter.org/t/nature-conservation-foundation-ncf-updates/4549/6"
+   ],
+   "what": "Company named as supporter (with Whitley Fund for Nature) of NCF's Eastern Himalaya nature education work at Pakke.",
+   "as_of": "2026-09",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "corporate supporter of nature education",
+   "programmes": [
+    {
+     "name": "Support to NCF Eastern Himalaya Nature Education Program and Where the Forest Teaches manual (Pakke Tiger Reserve)",
+     "districts": [
+      "Pakke Kessang"
+     ],
+     "themes": [
+      "Education",
+      "Biodiversity & Wildlife"
+     ],
+     "partners": [
+      "Nature Conservation Foundation",
+      "Canopy Collective",
+      "Green Hub"
+     ],
+     "years": "2023-2026",
+     "amount": "NF",
+     "source": "https://images.assettype.com/ncfindia/2026-09-09/rh956v99/WTFT_full_pdf_for_web_pages.pdf"
+    }
+   ],
+   "grantees": [
+    "Nature Conservation Foundation"
+   ]
+  }
+ ],
+ "notes": "Green Hub is not a separate legal entity: the DFF 2022-23 annual report says Dusty Foot Foundation is a Section 8 company; About page describes Green Hub as a partnership of North East Network and Dusty Foot Foundation (begun Dec 2014 in Tezpur with Dusty Foot Productions). CIN U74140DL2014NPL272862 is from a third-party aggregator (paperli.ai), consistent with GiveDo registration number 272862; not checked on MCA. Darpan, CSR-1, FCRA NF (GiveDo lists CSR-1 and FCRA as Not Available). Not on rainmatter.org/partners, so group broader; Green Hub appears in Grove only as co-partner of ERA-India and NCF. Sonitpur (Tezpur hub) and Karimganj alumni work are outside the IHR and left out of districts. Pakke mapped to Pakke Kessang (GiveDo lists it under East Kameng, pre-bifurcation; East Kameng not added). Karbi Anglong taken as written in the annual report (Sedang Terang). Ziro and Hong Nitti mapped to Lower Subansiri; Pfutsero to Phek. Gobuk, Chullyu, Monigong, Kigwema, Corbett (Karamat Ali), Raibah, North Sikkim not mapped to districts (not named or not unambiguous). Western Himalayas fellowship: inaugural edition announced Dec 2024 (Kashmir Life); 3rd edition announced Dec 2025 starting Mar 2026 (Deccan Chronicle); RE publication cites a 2024 batch, so edition counts conflict. DFF annual report funders 2022-23: RNPF, Eicher Group Foundation, BRLF, WCT, UNDP. Most district-level programme detail is from the 2022-23 report (newer reports not found on the site); 2025-26 evidence is fellowship calls, the May 2025 Tezpur festival, the Dec 2025 RE publication and Grove posts (Jul to Sep 2026). Co-partners: Canopy Collective has no own website found; facts from NCF manual, Grove NCF post, RE publication and a third-party demo site (founding 2023). DTCC expanded only as 'DTCC India Enterprise Services Pvt Ltd' in the NCF manual; CIN not looked up. Adavi Trust (ERA co-partner) skipped: no source found showing its own work in IHR districts. Whitley Fund, Rohini Nilekani Philanthropies, North East Network, NCF, Titli Trust already exist in other actors files.",
+ "sources": [
+  "https://give.do/discover/18ZS/dusty-foot-foundation/",
+  "https://greenhubindia.net/fellowship",
+  "https://grove.rainmatter.org/t/ecological-restoration-alliance-era-india-2026-2027-updates/5183/1",
+  "https://grove.rainmatter.org/t/nature-conservation-foundation-ncf-updates/4549/6",
+  "https://images.assettype.com/ncfindia/2026-09-09/rh956v99/WTFT_full_pdf_for_web_pages.pdf",
+  "https://kashmirlife.net/applications-open-for-the-green-hub-western-himalayas-royal-enfield-responsible-tourism-fellowship-2025-2026-377342/",
+  "https://main--cfe-demo-site.netlify.app/co-design/models/canopy/",
+  "https://ngobox.org/full_grant_announcement_Applications-Invited-for-Green-Hub---Royal-Enfield-Conservation-Grants-2025-_12885",
+  "https://paperli.ai/company/dusty-foot-foundation-U74140DL2014NPL272862",
+  "https://rainmatter.org/partners",
+  "https://roundglasssustain.com/heroes/nandini-velho",
+  "https://www.deccanchronicle.com/lifestyle/royal-enfield-supports-launch-of-3rd-green-hub-western-himalayas-fellowship-1920839",
+  "https://www.greenhubindia.net/",
+  "https://www.greenhubindia.net/_files/ugd/9c6867_1db5bcbed0874fcba3605462b3bab00f.pdf",
+  "https://www.greenhubindia.net/about-us",
+  "https://www.greenhubindia.net/reports",
+  "https://www.greenhubindia.net/rt-fellowship",
+  "https://www.indiatodayne.in/assam/story/green-hub-festival-2025-in-tezpur-celebrates-youth-led-conservation-and-indigenous-wisdom-in-northeast-1215821-2025-05-19",
+  "https://www.ncf-india.org/amp/story/eastern-himalaya%2Fwhere-the-forest-teaches",
+  "https://www.royalenfield.com/content/dam/social-mission/hub-of-heart-jath-publication.pdf"
+ ]
+}

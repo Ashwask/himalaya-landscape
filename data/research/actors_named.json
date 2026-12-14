@@ -1,0 +1,75 @@
+{
+ "actors": [
+  {
+   "name": "EarthJust Ecosystems (Earthjust)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Solan"
+   ],
+   "themes": [
+    "Education",
+    "Climate Action"
+   ],
+   "hq": "Lawi Khurd, Solan, Himachal Pradesh",
+   "website": "https://www.earthjust.org/",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF (site footer shows ©2021)",
+   "confidence": "low",
+   "sources": [
+    "https://www.earthjust.org/who-we-are",
+    "https://www.earthjust.org/satat-faqs",
+    "https://www.earthjust.org/copy-of-gallery-photo-video",
+    "https://www.earthjust.org/copy-of-satat-samudaya-sammaan"
+   ],
+   "what": "Runs Satat Shikshak Samudaya, a community of Eco-Club teachers doing sustainability projects, to strengthen HIMCOSTE's NGC (EEP) programme; recognised by the HP Chief Minister on 5 June 2023",
+   "sector": "sustainability education, school Eco-Club teachers' community",
+   "as_of": "2024",
+   "status": "unclear",
+   "last_evidence_year": 2024,
+   "programmes": [
+    {
+     "name": "Satat Shikshak Samudaya (Cohort 1, 2023: 14 teacher projects with corporate collaborators; 2024 cohort named)",
+     "districts": [],
+     "themes": [
+      "Education",
+      "Climate Action"
+     ],
+     "partners": [
+      "HIMCOSTE"
+     ],
+     "years": "2023-2024",
+     "amount": "NF",
+     "source": "https://www.earthjust.org/projects-7"
+    },
+    {
+     "name": "Eco-Satat Sammellan (30 Sep to 1 Oct 2023)",
+     "districts": [],
+     "themes": [
+      "Education"
+     ],
+     "partners": [],
+     "years": "2023",
+     "amount": "NF",
+     "source": "https://www.earthjust.org/copy-of-satat-samudaya-sammaan"
+    }
+   ],
+   "grantees": []
+  }
+ ],
+ "notes": "User-named actors added by hand from their own sites. EarthJust: site gives no legal form, founding year, registration IDs, funders or district names beyond the Solan address; programme is statewide (HP Eco-Club teachers). Newest explicit date 30 Sep to 1 Oct 2023; '2024' cohort named in navigation, so status unclear. Not a grant-maker per its own site.",
+ "sources": [
+  "https://www.earthjust.org/who-we-are",
+  "https://www.earthjust.org/satat-faqs",
+  "https://www.earthjust.org/copy-of-gallery-photo-video",
+  "https://www.earthjust.org/copy-of-satat-samudaya-sammaan"
+ ]
+}

@@ -1,0 +1,1982 @@
+{
+ "actors": [
+  {
+   "name": "The Nature Conservancy India (Nature Conservancy India Solutions)",
+   "kind": "ingo",
+   "group": "broader",
+   "states": [
+    "Meghalaya",
+    "Nagaland",
+    "Sikkim"
+   ],
+   "districts": [],
+   "themes": [
+    "Biodiversity & Wildlife",
+    "Agriculture & Horticulture",
+    "Forests & Commons",
+    "Climate Action"
+   ],
+   "hq": "New Delhi",
+   "website": "https://www.nature.org/en-us/about-us/where-we-work/india/",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "low",
+   "sources": [
+    "https://www.nature.org/en-us/about-us/where-we-work/india/projects-in-india/",
+    "https://www.nature.org/en-us/about-us/where-we-work/india/projects-in-india/forest-pathways-for-carbon-markets-sikkim/"
+   ],
+   "what": "Community-based conservation with Meghalaya and Nagaland biodiversity boards; forest carbon pre-feasibility study for Sikkim.",
+   "as_of": "2025-03",
+   "status": "active",
+   "last_evidence_year": 2025,
+   "sector": "community conservation, agroecology, natural climate solutions",
+   "programmes": [
+    {
+     "name": "Strengthen Community-based Conservation in North-east India",
+     "districts": [],
+     "themes": [
+      "Biodiversity & Wildlife",
+      "Agriculture & Horticulture"
+     ],
+     "partners": [
+      "Meghalaya Biodiversity Board",
+      "Nagaland State Biodiversity Board",
+      "Karvansarai Investments (funder)",
+      "Sir Ratan Tata Trust (funder)"
+     ],
+     "years": "2022-2030",
+     "amount": "NF",
+     "source": "https://www.nature.org/en-us/about-us/where-we-work/india/projects-in-india/"
+    },
+    {
+     "name": "Cost-Effective Forest Pathways for Sikkim to Enter Voluntary Carbon Markets (state-wide scoping study)",
+     "districts": [],
+     "themes": [
+      "Forests & Commons",
+      "Climate Action"
+     ],
+     "partners": [
+      "Sikkim Forest and Environment Department",
+      "TerraCarbon"
+     ],
+     "years": "2024-2025",
+     "amount": "NF",
+     "source": "https://www.nature.org/en-us/about-us/where-we-work/india/projects-in-india/forest-pathways-for-carbon-markets-sikkim/"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "IUCN India Country Office",
+   "kind": "ingo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir",
+    "Ladakh",
+    "Uttarakhand",
+    "Himachal Pradesh",
+    "Sikkim"
+   ],
+   "districts": [
+    "Champawat",
+    "Dehradun",
+    "Gangtok",
+    "Hamirpur",
+    "Haridwar",
+    "Jammu",
+    "Kullu",
+    "Lahul And Spiti",
+    "Leh Ladakh",
+    "Mangan",
+    "Nainital",
+    "Namchi",
+    "Rudra Prayag",
+    "Shimla"
+   ],
+   "themes": [
+    "Climate Action",
+    "Biodiversity & Wildlife",
+    "Disaster Risk & Glaciers",
+    "Forests & Commons",
+    "Education"
+   ],
+   "hq": "New Delhi",
+   "website": "https://iucn.org/our-work/region/asia/countries/india",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://iucn.org/node/44055",
+    "https://iucn.org/node/44199",
+    "https://iucn.org/node/44100",
+    "https://nmhs.org.in/C2_01_2025_26.php",
+    "https://news.fundsforngos.org/2026/06/05/iucn-secures-us23-million-gef-portfolio-to-tackle-biodiversity-loss-and-boost-climate-resilience/",
+    "https://www.iucnsos.org/?p=10252"
+   ],
+   "what": "Runs Himalaya for the Future (IUCN-TATA, TCS Foundation); co-leads NMHS HUBS hill-city project; lead GEF agency for a 2026 Uttarakhand landscape project.",
+   "as_of": "2026-06",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "nature-based solutions, Himalayan youth leadership, urban ecosystems, tiger habitat",
+   "programmes": [
+    {
+     "name": "Himalaya for the Future: Youth4Himalaya 'Himalayan Changemakers' workshops (Leh, Jammu, Dehradun, Shimla, Sikkim)",
+     "districts": [
+      "Leh Ladakh",
+      "Jammu",
+      "Dehradun",
+      "Shimla"
+     ],
+     "themes": [
+      "Education",
+      "Climate Action"
+     ],
+     "partners": [
+      "TERI",
+      "TCS Foundation",
+      "MoEFCC (Mission LiFE)"
+     ],
+     "years": "2025",
+     "amount": "NF",
+     "source": "https://iucn.org/node/44055"
+    },
+    {
+     "name": "Himalaya for the Future: Call for NbS case studies across 13 IHR states/UTs",
+     "districts": [],
+     "themes": [
+      "Climate Action"
+     ],
+     "partners": [
+      "India Climate Collaborative"
+     ],
+     "years": "2025",
+     "amount": "NF",
+     "source": "https://iucn.org/node/44199"
+    },
+    {
+     "name": "Himalaya for the Future: Stories of Hope Media Fellowship (8 fellows)",
+     "districts": [],
+     "themes": [
+      "Climate Action"
+     ],
+     "partners": [
+      "TCS"
+     ],
+     "years": "2025",
+     "amount": "INR 70,000 per fellow",
+     "source": "https://iucn.org/node/44100"
+    },
+    {
+     "name": "Himalayan Urban Bio-Sheds (HUBS), NMHS (Nainital, Haridwar, Kedarnath, Champawat, Manali, Keylong, Hamirpur, Gangtok, Namchi, Jorethang)",
+     "districts": [
+      "Nainital",
+      "Haridwar",
+      "Rudra Prayag",
+      "Champawat",
+      "Kullu",
+      "Lahul And Spiti",
+      "Hamirpur",
+      "Gangtok",
+      "Namchi"
+     ],
+     "themes": [
+      "Climate Action",
+      "Water & Springs",
+      "Forests & Commons"
+     ],
+     "partners": [
+      "National Institute of Urban Affairs (lead)"
+     ],
+     "years": "2026 (sanctioned 10.03.2026)",
+     "amount": "Rs 10.98 crore (Rs 1,09,822,812)",
+     "source": "https://nmhs.org.in/C2_01_2025_26.php"
+    },
+    {
+     "name": "GEF: Accelerating Community-led Actions for Ecosystem Resilience and Biodiversity Conservation through Integrated Landscape Management (Uttarakhand and Jharkhand)",
+     "districts": [],
+     "themes": [
+      "Forests & Commons",
+      "Biodiversity & Wildlife"
+     ],
+     "partners": [
+      "MoEFCC (executing)",
+      "UNDP (co-implementing)"
+     ],
+     "years": "2026-2031",
+     "amount": "USD 7.28 million (GEF)",
+     "source": "https://news.fundsforngos.org/2026/06/05/iucn-secures-us23-million-gef-portfolio-to-tackle-biodiversity-loss-and-boost-climate-resilience/"
+    },
+    {
+     "name": "ITHCP: Investigating and Addressing Tiger Conservation in Sikkim (Kyongnosla, Shingba, Lachung, Chungthang, KNP North, Pangolakha)",
+     "districts": [
+      "Gangtok",
+      "Mangan"
+     ],
+     "themes": [
+      "Biodiversity & Wildlife"
+     ],
+     "partners": [
+      "Global Tiger Forum",
+      "SARAH",
+      "Sikkim Forest and Environment Department",
+      "KfW (funder)"
+     ],
+     "years": "NF (published 2026-02)",
+     "amount": "NF",
+     "source": "https://www.iucnsos.org/?p=10252"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "United Nations Development Programme (UNDP) India",
+   "kind": "un",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh",
+    "Meghalaya",
+    "Nagaland",
+    "Himachal Pradesh",
+    "Uttarakhand",
+    "Sikkim",
+    "Assam"
+   ],
+   "districts": [
+    "East Khasi Hills",
+    "Kullu",
+    "Pakke Kessang",
+    "West Kameng"
+   ],
+   "themes": [
+    "Biodiversity & Wildlife",
+    "Governance & Rights",
+    "Climate Action",
+    "Agriculture & Horticulture"
+   ],
+   "hq": "New Delhi",
+   "website": "https://www.undp.org/india",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://undp.org/sites/g/files/zskgke326/files/2024-11/2024_rev_undp_north_east_booklet_7x7.pdf",
+    "https://www.sgp.undp.org/resources-155/our-stories/791-a-bio-cultural-treasure-revitalizing-traditional-knowledge-and-promoting-ecosystem-based-solutions-in-north-east-india.html",
+    "https://www.undp.org/node/533201",
+    "https://www.undp.org/india/publications/himachal-pradesh-human-development-report-2025-building-future-climate-impacted-world",
+    "https://www.undp.org/india/projects/support-centre-public-policy-good-governance-uttarakhand",
+    "https://www.undp.org/node/599921"
+   ],
+   "what": "Beyond SECURE Himalaya: wild cats project in Pakke-Eaglenest, Garo Hills biodiversity governance, GEF SGP North-East Biocultural Initiative, HP HDR 2025, NER District SDG Index.",
+   "as_of": "2026-08",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "biodiversity, SDG localisation, state human development reports",
+   "programmes": [
+    {
+     "name": "Conservation of Wild Cats (UNDP-GEF, WWF GEF agency docs) in Pakke-Eaglenest landscape",
+     "districts": [
+      "Pakke Kessang",
+      "West Kameng"
+     ],
+     "themes": [
+      "Biodiversity & Wildlife"
+     ],
+     "partners": [
+      "MoEFCC",
+      "Arunachal Pradesh Forest & Wildlife Department",
+      "Global Tiger Forum"
+     ],
+     "years": "2021-NF",
+     "amount": "NF",
+     "source": "https://undp.org/sites/g/files/zskgke326/files/2024-11/2024_rev_undp_north_east_booklet_7x7.pdf"
+    },
+    {
+     "name": "Strengthening institutional capacities for biodiversity conservation commitments (Garo Hills, Meghalaya)",
+     "districts": [],
+     "themes": [
+      "Biodiversity & Wildlife",
+      "Governance & Rights"
+     ],
+     "partners": [
+      "MoEFCC",
+      "Government of Meghalaya"
+     ],
+     "years": "2024 (to be implemented)",
+     "amount": "NF",
+     "source": "https://undp.org/sites/g/files/zskgke326/files/2024-11/2024_rev_undp_north_east_booklet_7x7.pdf"
+    },
+    {
+     "name": "GEF Small Grants Programme: North-East India Biocultural Initiative (Maw-ah village)",
+     "districts": [
+      "East Khasi Hills"
+     ],
+     "themes": [
+      "Biodiversity & Wildlife",
+      "Tourism & Culture"
+     ],
+     "partners": [
+      "GEF",
+      "ICCA-GSI",
+      "National Biodiversity Authority",
+      "State Biodiversity Boards"
+     ],
+     "years": "2024-2026",
+     "amount": "NF",
+     "source": "https://www.sgp.undp.org/resources-155/our-stories/791-a-bio-cultural-treasure-revitalizing-traditional-knowledge-and-promoting-ecosystem-based-solutions-in-north-east-india.html"
+    },
+    {
+     "name": "GEF SGP seventh grants cycle in Assam and Meghalaya",
+     "districts": [],
+     "themes": [
+      "Biodiversity & Wildlife",
+      "Climate Action"
+     ],
+     "partners": [],
+     "years": "2024",
+     "amount": "NF",
+     "source": "https://undp.org/sites/g/files/zskgke326/files/2024-11/2024_rev_undp_north_east_booklet_7x7.pdf"
+    },
+    {
+     "name": "SDG Coordination Centre, Nagaland",
+     "districts": [],
+     "themes": [
+      "Governance & Rights"
+     ],
+     "partners": [
+      "Government of Nagaland"
+     ],
+     "years": "NF",
+     "amount": "NF",
+     "source": "https://undp.org/sites/g/files/zskgke326/files/2024-11/2024_rev_undp_north_east_booklet_7x7.pdf"
+    },
+    {
+     "name": "NER District SDG Index Report 2023-24 (second edition, released July 2025)",
+     "districts": [],
+     "themes": [
+      "Governance & Rights"
+     ],
+     "partners": [
+      "NITI Aayog",
+      "MDoNER"
+     ],
+     "years": "2025",
+     "amount": "NF",
+     "source": "https://www.undp.org/node/533201"
+    },
+    {
+     "name": "Himachal Pradesh Human Development Report 2025: Building the Future in a Climate-Impacted World",
+     "districts": [],
+     "themes": [
+      "Governance & Rights",
+      "Climate Action"
+     ],
+     "partners": [
+      "Government of Himachal Pradesh"
+     ],
+     "years": "2025",
+     "amount": "NF",
+     "source": "https://www.undp.org/india/publications/himachal-pradesh-human-development-report-2025-building-future-climate-impacted-world"
+    },
+    {
+     "name": "Support to Centre for Public Policy and Good Governance, Uttarakhand (State and District Indicator Frameworks)",
+     "districts": [],
+     "themes": [
+      "Governance & Rights"
+     ],
+     "partners": [
+      "Government of Uttarakhand (CPPGG)"
+     ],
+     "years": "NF",
+     "amount": "NF",
+     "source": "https://www.undp.org/india/projects/support-centre-public-policy-good-governance-uttarakhand"
+    },
+    {
+     "name": "Himalayan food systems work (HP, Uttarakhand, Meghalaya, Nagaland; Kullu example)",
+     "districts": [
+      "Kullu"
+     ],
+     "themes": [
+      "Agriculture & Horticulture"
+     ],
+     "partners": [],
+     "years": "2026",
+     "amount": "NF",
+     "source": "https://www.undp.org/node/599921"
+    },
+    {
+     "name": "SECURE Himalaya (covered in actors_jk_ladakh / money.json; Sikkim component noted)",
+     "districts": [],
+     "themes": [
+      "Biodiversity & Wildlife"
+     ],
+     "partners": [
+      "MoEFCC",
+      "GEF"
+     ],
+     "years": "2017-NF",
+     "amount": "NF",
+     "source": "https://undp.org/sites/g/files/zskgke326/files/2024-11/2024_rev_undp_north_east_booklet_7x7.pdf"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "UNICEF India (Assam field office covering NE; J&K; Uttarakhand)",
+   "kind": "un",
+   "group": "broader",
+   "states": [
+    "Meghalaya",
+    "Jammu & Kashmir",
+    "Assam",
+    "Nagaland",
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Anantnag",
+    "Bandipora",
+    "Baramulla",
+    "Budgam",
+    "Ganderbal",
+    "Kulgam",
+    "Kupwara",
+    "Pulwama",
+    "Shopian",
+    "Srinagar"
+   ],
+   "themes": [
+    "Health & Nutrition",
+    "Education",
+    "Governance & Rights"
+   ],
+   "hq": "New Delhi",
+   "website": "https://www.unicef.org/india/",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://meghalaya.gov.in/sites/default/files/press_release/Press_Release_DIPR_14th_May_2026_1.pdf",
+    "https://www.uniindia.com/historic-training-programme-for-over-3-000-aayas-concludes-across-kashmir/north/news/3669637.html",
+    "https://www2.fundsforngos.org/community-development-2/call-for-eois-ensuring-child-protection-in-jammu-and-kashmir-india/",
+    "https://dpe.gov.in/sites/default/files/Report%20of%20Guwahati%20workshop.pdf",
+    "https://www.unicef.org/india/where-we-work/assam"
+   ],
+   "what": "Child health, immunisation and nutrition with Meghalaya NHM; early childhood and child protection work in J&K; NE CSR and media platforms.",
+   "as_of": "2026-05",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "child health, immunisation, nutrition, early childhood, child protection",
+   "programmes": [
+    {
+     "name": "Meghalaya: GAVI HSS-3 in seven priority districts; Mission 1000 Days, Young People's Action Group (delegation review May 2026)",
+     "districts": [],
+     "themes": [
+      "Health & Nutrition"
+     ],
+     "partners": [
+      "National Health Mission Meghalaya",
+      "Government of Meghalaya"
+     ],
+     "years": "2025-2026",
+     "amount": "NF",
+     "source": "https://meghalaya.gov.in/sites/default/files/press_release/Press_Release_DIPR_14th_May_2026_1.pdf"
+    },
+    {
+     "name": "Training of 3,000+ Aayas across the 10 Kashmir districts (300 per district)",
+     "districts": [
+      "Srinagar",
+      "Budgam",
+      "Ganderbal",
+      "Anantnag",
+      "Kulgam",
+      "Pulwama",
+      "Shopian",
+      "Baramulla",
+      "Kupwara",
+      "Bandipora"
+     ],
+     "themes": [
+      "Education"
+     ],
+     "partners": [
+      "SCERT Kashmir",
+      "Directorate of School Education Kashmir",
+      "J&K Association of Social Workers"
+     ],
+     "years": "Nov-Dec 2025",
+     "amount": "NF",
+     "source": "https://www.uniindia.com/historic-training-programme-for-over-3-000-aayas-concludes-across-kashmir/north/news/3669637.html"
+    },
+    {
+     "name": "Call for EOIs: strengthening child protection systems in J&K incl. five border villages",
+     "districts": [],
+     "themes": [
+      "Governance & Rights"
+     ],
+     "partners": [],
+     "years": "2026",
+     "amount": "INR 5,000,000 indicative",
+     "source": "https://www2.fundsforngos.org/community-development-2/call-for-eois-ensuring-child-protection-in-jammu-and-kashmir-india/"
+    },
+    {
+     "name": "DPE-UNICEF CSR workshop on aspirational districts of the eight NE states (Guwahati)",
+     "districts": [],
+     "themes": [
+      "Health & Nutrition",
+      "Education"
+     ],
+     "partners": [
+      "Department of Public Enterprises"
+     ],
+     "years": "Sept 2025",
+     "amount": "NF",
+     "source": "https://dpe.gov.in/sites/default/files/Report%20of%20Guwahati%20workshop.pdf"
+    },
+    {
+     "name": "Assam field office: child protection, education, nutrition, health, WASH",
+     "districts": [],
+     "themes": [
+      "Health & Nutrition",
+      "Education"
+     ],
+     "partners": [
+      "Government of Assam"
+     ],
+     "years": "NF",
+     "amount": "NF",
+     "source": "https://www.unicef.org/india/where-we-work/assam"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Food and Agriculture Organization (FAO) India",
+   "kind": "un",
+   "group": "broader",
+   "states": [
+    "Mizoram",
+    "Uttarakhand",
+    "Nagaland"
+   ],
+   "districts": [
+    "Mamit"
+   ],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Biodiversity & Wildlife",
+    "Forests & Commons"
+   ],
+   "hq": "New Delhi",
+   "website": "https://www.fao.org/india/",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.fao.org/india/resources/success-stories/enhancing-crop-yield-and-food-security-in-mizoram-through-winter-vegetables-with-fao-s-green-ag-farmer-field-schools/en",
+    "https://www.thegef.org/projects-operations/projects/9243",
+    "https://www.fao.org/india/programmes-and-projects/projects/en"
+   ],
+   "what": "FAO is implementing agency for GEF Green-Ag (Mizoram jhum landscape incl. Mamit villages; Uttarakhand high value forests landscape), 2019-2026.",
+   "as_of": "2025-03",
+   "status": "active",
+   "last_evidence_year": 2025,
+   "sector": "sustainable agriculture, agrobiodiversity, farmer field schools",
+   "programmes": [
+    {
+     "name": "Green-Ag Mizoram: Farmer Field Schools (Khwahnai and Marpara S villages, 13 villages, 547 farmers in 2024)",
+     "districts": [
+      "Mamit"
+     ],
+     "themes": [
+      "Agriculture & Horticulture"
+     ],
+     "partners": [
+      "Department of Agriculture, Government of Mizoram",
+      "GEF"
+     ],
+     "years": "2019-2026",
+     "amount": "GEF grant USD 33,558,716 (whole project, 5 states)",
+     "source": "https://www.fao.org/india/resources/success-stories/enhancing-crop-yield-and-food-security-in-mizoram-through-winter-vegetables-with-fao-s-green-ag-farmer-field-schools/en"
+    },
+    {
+     "name": "Green-Ag Uttarakhand landscape (90,000 ha high value forests; 13,000 ha farms under SLWM)",
+     "districts": [],
+     "themes": [
+      "Agriculture & Horticulture",
+      "Forests & Commons"
+     ],
+     "partners": [
+      "DAC&FW (national executing agency)"
+     ],
+     "years": "2019-2026",
+     "amount": "NF",
+     "source": "https://www.thegef.org/projects-operations/projects/9243"
+    },
+    {
+     "name": "TCP/IND/3703 and 3704: Sustainable agricultural value chains in Mizoram and Nagaland",
+     "districts": [],
+     "themes": [
+      "Agriculture & Horticulture"
+     ],
+     "partners": [
+      "State governments"
+     ],
+     "years": "2019-2021 (closed)",
+     "amount": "NF",
+     "source": "https://www.fao.org/india/programmes-and-projects/projects/en"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "World Food Programme (WFP) India",
+   "kind": "un",
+   "group": "broader",
+   "states": [
+    "Meghalaya",
+    "Uttarakhand",
+    "Sikkim",
+    "Assam",
+    "Mizoram",
+    "Tripura",
+    "Jammu & Kashmir",
+    "Himachal Pradesh"
+   ],
+   "districts": [],
+   "themes": [
+    "Health & Nutrition",
+    "Governance & Rights"
+   ],
+   "hq": "New Delhi",
+   "website": "https://www.wfp.org/countries/india",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "low",
+   "sources": [
+    "https://docs.wfp.org/api/documents/WFP-0000171955/download",
+    "https://docs.wfp.org/api/documents/WFP-0000172866/download"
+   ],
+   "what": "State-level technical support: Meghalaya TPDS 5-year vision, rice fortification training and Annapurti grain ATM assessment in Uttarakhand, Flospan storage in Sikkim.",
+   "as_of": "2026-04",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "food security, public distribution system, fortification",
+   "programmes": [
+    {
+     "name": "Meghalaya TPDS supply chain automation and 5-year vision (Shillong workshop 20 Nov 2025)",
+     "districts": [],
+     "themes": [
+      "Health & Nutrition",
+      "Governance & Rights"
+     ],
+     "partners": [
+      "Government of Meghalaya"
+     ],
+     "years": "2021-2026",
+     "amount": "NF",
+     "source": "https://docs.wfp.org/api/documents/WFP-0000171955/download"
+    },
+    {
+     "name": "Uttarakhand: rice fortification QA training (15 rice millers) and Annapurti grain ATM assessment",
+     "districts": [],
+     "themes": [
+      "Health & Nutrition"
+     ],
+     "partners": [
+      "State food departments"
+     ],
+     "years": "2025",
+     "amount": "NF",
+     "source": "https://docs.wfp.org/api/documents/WFP-0000172866/download"
+    },
+    {
+     "name": "Sikkim: one Flospan storage structure deployed",
+     "districts": [],
+     "themes": [
+      "Health & Nutrition"
+     ],
+     "partners": [],
+     "years": "2025",
+     "amount": "NF",
+     "source": "https://docs.wfp.org/api/documents/WFP-0000172866/download"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "International Centre for Integrated Mountain Development (ICIMOD), India work",
+   "kind": "un",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh",
+    "Uttarakhand",
+    "Sikkim"
+   ],
+   "districts": [
+    "Mandi"
+   ],
+   "themes": [
+    "Disaster Risk & Glaciers",
+    "Water & Springs",
+    "Forests & Commons"
+   ],
+   "hq": "Kathmandu, Nepal",
+   "website": "https://www.icimod.org/country/india",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.icimod.org/press-release/repeated-disasters-push-himachal-pradesh-to-test-nature-based-solutions/",
+    "https://www.icimod.org/2025/09/",
+    "https://lib.icimod.org/records/0qt67-k9g77/files/Science%20in%20Spring%20Restoration.pdf"
+   ],
+   "what": "Intergovernmental mountain centre; piloting nature-based flood and landslide solutions in Mandi with HPSDMA and Caritas India (UK funded).",
+   "as_of": "2025-11",
+   "status": "active",
+   "last_evidence_year": 2025,
+   "sector": "mountain disaster risk, nature-based solutions, springs",
+   "programmes": [
+    {
+     "name": "Nature-based solutions for floods and landslides, Mandi",
+     "districts": [
+      "Mandi"
+     ],
+     "themes": [
+      "Disaster Risk & Glaciers"
+     ],
+     "partners": [
+      "Himachal Pradesh State Disaster Management Authority",
+      "Caritas India",
+      "UK International Development (funder)"
+     ],
+     "years": "2025-NF",
+     "amount": "NF",
+     "source": "https://www.icimod.org/press-release/repeated-disasters-push-himachal-pradesh-to-test-nature-based-solutions/"
+    },
+    {
+     "name": "EOI: study on sustainable harnessing of forest resources and community engagement in Uttarakhand",
+     "districts": [],
+     "themes": [
+      "Forests & Commons"
+     ],
+     "partners": [],
+     "years": "2025",
+     "amount": "NF",
+     "source": "https://www.icimod.org/2025/09/"
+    },
+    {
+     "name": "Spring restoration science pilots (HP, Uttarakhand, Sikkim)",
+     "districts": [],
+     "themes": [
+      "Water & Springs"
+     ],
+     "partners": [],
+     "years": "NF",
+     "amount": "NF",
+     "source": "https://lib.icimod.org/records/0qt67-k9g77/files/Science%20in%20Spring%20Restoration.pdf"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Global Tiger Forum (GTF)",
+   "kind": "un",
+   "group": "broader",
+   "states": [
+    "Sikkim",
+    "Arunachal Pradesh"
+   ],
+   "districts": [
+    "Gangtok",
+    "Mangan",
+    "Pakke Kessang",
+    "West Kameng"
+   ],
+   "themes": [
+    "Biodiversity & Wildlife"
+   ],
+   "hq": "New Delhi",
+   "website": "https://globaltigerforum.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.iucnsos.org/?p=10252",
+    "https://undp.org/sites/g/files/zskgke326/files/2024-11/2024_rev_undp_north_east_booklet_7x7.pdf"
+   ],
+   "what": "Intergovernmental tiger-range body; Sikkim high-altitude tiger project (IUCN ITHCP, KfW) and partner in UNDP wild cats work in Pakke-Eaglenest.",
+   "as_of": "2026-02",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "tiger and wild cat conservation",
+   "programmes": [
+    {
+     "name": "Investigating and Addressing Tiger Conservation in Sikkim (Kyongnosla, Shingba, Lachung, Chungthang, KNP North)",
+     "districts": [
+      "Gangtok",
+      "Mangan"
+     ],
+     "themes": [
+      "Biodiversity & Wildlife"
+     ],
+     "partners": [
+      "IUCN ITHCP",
+      "KfW (funder)",
+      "SARAH",
+      "Sikkim Forest and Environment Department"
+     ],
+     "years": "NF (published 2026-02)",
+     "amount": "NF",
+     "source": "https://www.iucnsos.org/?p=10252"
+    },
+    {
+     "name": "Wild cats landscape conservation, Pakke-Eaglenest (with UNDP)",
+     "districts": [
+      "Pakke Kessang",
+      "West Kameng"
+     ],
+     "themes": [
+      "Biodiversity & Wildlife"
+     ],
+     "partners": [
+      "UNDP",
+      "MoEFCC",
+      "Arunachal Pradesh Forest Department"
+     ],
+     "years": "NF",
+     "amount": "NF",
+     "source": "https://undp.org/sites/g/files/zskgke326/files/2024-11/2024_rev_undp_north_east_booklet_7x7.pdf"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "WWF-India",
+   "kind": "ingo",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh",
+    "Ladakh",
+    "Sikkim",
+    "West Bengal",
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Darjeeling",
+    "Kargil",
+    "Leh Ladakh",
+    "Tawang",
+    "West Kameng"
+   ],
+   "themes": [
+    "Biodiversity & Wildlife",
+    "Forests & Commons",
+    "Tourism & Culture",
+    "Education",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "New Delhi",
+   "website": "https://www.wwfindia.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "high",
+   "sources": [
+    "https://www.wwfindia.org/our_work/our_landscapes/western_arunachal/",
+    "https://www.wwfindia.org/our_work/our_landscapes/western_himalayas/",
+    "https://www.darwininitiative.org.uk/documents/DAR30018/27767/30-018 AR2 - edited.pdf",
+    "https://www.wwfindia.org/our_work/our_landscapes/khangchendzonga/",
+    "https://cdnbbsr.s3waas.gov.in/s3fcdb3b4550e745d29a64a696047067b7/uploads/2025/10/202510231667977864.pdf"
+   ],
+   "what": "Landscapes: Western Arunachal (Tawang, West Kameng CCAs), Changthang and Kargil in Ladakh, Khangchendzonga (Sikkim, Darjeeling Project SERVE).",
+   "as_of": "2025-10",
+   "status": "active",
+   "last_evidence_year": 2025,
+   "sector": "snow leopard, red panda, rangelands, community conserved areas",
+   "programmes": [
+    {
+     "name": "Western Arunachal Landscape: 9 Community Conserved Areas, Brokpa Rangeland Vision across 15 pastoral villages",
+     "districts": [
+      "Tawang",
+      "West Kameng"
+     ],
+     "themes": [
+      "Biodiversity & Wildlife",
+      "Forests & Commons"
+     ],
+     "partners": [
+      "Brokpa and Monpa village institutions",
+      "Arunachal Pradesh Forest Department"
+     ],
+     "years": "2004-2026",
+     "amount": "NF",
+     "source": "https://www.wwfindia.org/our_work/our_landscapes/western_arunachal/"
+    },
+    {
+     "name": "Western Himalayas: Changthang and Hanle Valley wildlife monitoring, rangeland vision (16 villages)",
+     "districts": [
+      "Leh Ladakh"
+     ],
+     "themes": [
+      "Biodiversity & Wildlife",
+      "Livelihoods & Rural Dev"
+     ],
+     "partners": [
+      "LAHDC Leh",
+      "Changpa community"
+     ],
+     "years": "NF-2026",
+     "amount": "NF",
+     "source": "https://www.wwfindia.org/our_work/our_landscapes/western_himalayas/"
+    },
+    {
+     "name": "Coexistence with Himalayan brown bear in Kargil",
+     "districts": [
+      "Kargil"
+     ],
+     "themes": [
+      "Biodiversity & Wildlife"
+     ],
+     "partners": [],
+     "years": "NF",
+     "amount": "NF",
+     "source": "https://www.wwfindia.org/our_work/our_landscapes/western_himalayas/"
+    },
+    {
+     "name": "Darwin Initiative 30-018: Reviving Trans-Himalayan Rangelands (Changthang; Mago-Chu in Tawang and West Kameng)",
+     "districts": [
+      "Leh Ladakh",
+      "Tawang",
+      "West Kameng"
+     ],
+     "themes": [
+      "Biodiversity & Wildlife",
+      "Livelihoods & Rural Dev"
+     ],
+     "partners": [
+      "WWF-UK (lead)",
+      "Centre for Pastoralism",
+      "Looms of Ladakh",
+      "LAHDC Leh"
+     ],
+     "years": "Apr 2023-Mar 2026",
+     "amount": "GBP 583,995",
+     "source": "https://www.darwininitiative.org.uk/documents/DAR30018/27767/30-018 AR2 - edited.pdf"
+    },
+    {
+     "name": "Khangchendzonga Landscape: Project SERVE forest restoration in Darjeeling hills (since 1996); Sikkim snow leopard plan and red panda work",
+     "districts": [
+      "Darjeeling"
+     ],
+     "themes": [
+      "Forests & Commons",
+      "Biodiversity & Wildlife",
+      "Tourism & Culture"
+     ],
+     "partners": [
+      "Sikkim Forest Department",
+      "West Bengal Forest Department",
+      "ECOSS"
+     ],
+     "years": "1996-2026",
+     "amount": "NF",
+     "source": "https://www.wwfindia.org/our_work/our_landscapes/khangchendzonga/"
+    },
+    {
+     "name": "Technical support to Uttarakhand State Wetland Authority",
+     "districts": [],
+     "themes": [
+      "Water & Springs"
+     ],
+     "partners": [
+      "Uttarakhand State Wetland Authority"
+     ],
+     "years": "2024-2025",
+     "amount": "NF",
+     "source": "https://cdnbbsr.s3waas.gov.in/s3fcdb3b4550e745d29a64a696047067b7/uploads/2025/10/202510231667977864.pdf"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Wildlife Conservation Society - India (WCS-India)",
+   "kind": "ingo",
+   "group": "broader",
+   "states": [
+    "Nagaland"
+   ],
+   "districts": [
+    "Peren"
+   ],
+   "themes": [
+    "Biodiversity & Wildlife",
+    "Forests & Commons",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Bengaluru",
+   "website": "https://india.wcs.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "high",
+   "sources": [
+    "https://wcsindia.org/?p=2615"
+   ],
+   "what": "Community conservation and livelihoods in 26 fringe villages of Ntangki National Park landscape, Peren (tiger corridor, ITHCP Phase II).",
+   "as_of": "2026-03",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "lowland rainforest and tiger corridor conservation",
+   "programmes": [
+    {
+     "name": "Nagaland Community Conservation & Livelihoods (Ntangki NP landscape, 26 fringe villages)",
+     "districts": [
+      "Peren"
+     ],
+     "themes": [
+      "Biodiversity & Wildlife",
+      "Livelihoods & Rural Dev"
+     ],
+     "partners": [
+      "Village Councils",
+      "Nagaland Forest Department",
+      "IUCN ITHCP Phase II (since Sept 2023)"
+     ],
+     "years": "2023-2026",
+     "amount": "NF",
+     "source": "https://wcsindia.org/?p=2615"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Snow Leopard Trust (India programme with Nature Conservation Foundation)",
+   "kind": "ingo",
+   "group": "broader",
+   "states": [
+    "Ladakh",
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Lahul And Spiti"
+   ],
+   "themes": [
+    "Biodiversity & Wildlife",
+    "Livelihoods & Rural Dev",
+    "Education"
+   ],
+   "hq": "Seattle, USA",
+   "website": "https://snowleopard.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://snowleopard.org/our-work/where-we-work/india/",
+    "https://eastmojo.com/premium/2025/10/18/himachals-united-effort-tracks-elusive-snow-leopards-in-record-time/"
+   ],
+   "what": "Works in Ladakh and Spiti through NCF (livestock insurance, corrals, Snow Leopard Enterprises); supported 2025 HP snow leopard survey.",
+   "as_of": "2025-10",
+   "status": "active",
+   "last_evidence_year": 2025,
+   "sector": "snow leopard conservation, community incentives",
+   "programmes": [
+    {
+     "name": "Ladakh and Upper Spiti: livestock insurance, grazing set-asides, corrals, Snow Leopard Enterprises",
+     "districts": [
+      "Lahul And Spiti"
+     ],
+     "themes": [
+      "Biodiversity & Wildlife",
+      "Livelihoods & Rural Dev"
+     ],
+     "partners": [
+      "Nature Conservation Foundation"
+     ],
+     "years": "1998-2026",
+     "amount": "NF",
+     "source": "https://snowleopard.org/our-work/where-we-work/india/"
+    },
+    {
+     "name": "Himachal Pradesh snow leopard survey (estimate 83)",
+     "districts": [],
+     "themes": [
+      "Biodiversity & Wildlife"
+     ],
+     "partners": [
+      "Nature Conservation Foundation",
+      "HP Forest Department Wildlife Wing",
+      "Royal Enfield Social Mission"
+     ],
+     "years": "2025",
+     "amount": "NF",
+     "source": "https://eastmojo.com/premium/2025/10/18/himachals-united-effort-tracks-elusive-snow-leopards-in-record-time/"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Conservation International (Mountains to Mangroves)",
+   "kind": "ingo",
+   "group": "broader",
+   "states": [
+    "Sikkim",
+    "West Bengal",
+    "Assam",
+    "Nagaland"
+   ],
+   "districts": [
+    "Darjeeling",
+    "Kalimpong"
+   ],
+   "themes": [
+    "Forests & Commons",
+    "Agriculture & Horticulture",
+    "Climate Action"
+   ],
+   "hq": "Arlington, USA",
+   "website": "https://www.conservation.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.conservation.org/projects/mountains-to-mangroves"
+   ],
+   "what": "Eastern Himalaya restoration initiative; India partners ATREE (Sikkim, Darjeeling, Kalimpong) and TERI (Assam, Nagaland agroforestry).",
+   "as_of": "2024-12",
+   "status": "unclear",
+   "last_evidence_year": 2024,
+   "sector": "landscape restoration, agroforestry, carbon",
+   "programmes": [
+    {
+     "name": "Mountains to Mangroves (ATREE: Sikkim, Kalimpong, Darjeeling)",
+     "districts": [
+      "Darjeeling",
+      "Kalimpong"
+     ],
+     "themes": [
+      "Forests & Commons"
+     ],
+     "partners": [
+      "ATREE"
+     ],
+     "years": "2023-2030",
+     "amount": "NF",
+     "source": "https://www.conservation.org/projects/mountains-to-mangroves"
+    },
+    {
+     "name": "Mountains to Mangroves (TERI: Assam and Nagaland agroforestry, regenerative agriculture)",
+     "districts": [],
+     "themes": [
+      "Agriculture & Horticulture",
+      "Climate Action"
+     ],
+     "partners": [
+      "TERI"
+     ],
+     "years": "2023-2030",
+     "amount": "NF",
+     "source": "https://www.conservation.org/projects/mountains-to-mangroves"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Wildlife Trust of India (WTI)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Meghalaya",
+    "Arunachal Pradesh",
+    "Jammu & Kashmir",
+    "Manipur",
+    "Nagaland",
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Pakke Kessang",
+    "Pulwama",
+    "Senapati",
+    "West Garo Hills"
+   ],
+   "themes": [
+    "Biodiversity & Wildlife",
+    "Forests & Commons"
+   ],
+   "hq": "Noida",
+   "website": "https://www.wti.org.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "high",
+   "sources": [
+    "https://www.wti.org.in/wp-content/uploads/2025/11/Annual-Report-24-25.pdf"
+   ],
+   "what": "Indian NGO (included for update): Garo Green Spine, bear rehab centre at Pakke, hangul and markhor recovery, pangolin work in Manipur and Nagaland.",
+   "as_of": "2025-11",
+   "status": "active",
+   "last_evidence_year": 2025,
+   "sector": "wildlife rescue, corridors, species recovery",
+   "programmes": [
+    {
+     "name": "Garo Green Spine: 1,462.1 ha Village Reserve Forests notified FY 2024-25 (West Garo Hills to Nokrek and Balpakram)",
+     "districts": [
+      "West Garo Hills"
+     ],
+     "themes": [
+      "Forests & Commons",
+      "Biodiversity & Wildlife"
+     ],
+     "partners": [
+      "Garo community",
+      "Meghalaya Forest Department"
+     ],
+     "years": "2003-2025",
+     "amount": "NF",
+     "source": "https://www.wti.org.in/wp-content/uploads/2025/11/Annual-Report-24-25.pdf"
+    },
+    {
+     "name": "Centre for Bear Rehabilitation and Conservation, Pakke Tiger Reserve",
+     "districts": [
+      "Pakke Kessang"
+     ],
+     "themes": [
+      "Biodiversity & Wildlife"
+     ],
+     "partners": [
+      "Arunachal Pradesh Department of Environment and Forest"
+     ],
+     "years": "2024-2025",
+     "amount": "NF",
+     "source": "https://www.wti.org.in/wp-content/uploads/2025/11/Annual-Report-24-25.pdf"
+    },
+    {
+     "name": "Hangul and Kashmir Markhor Recovery (Tral-Shikargah; Kazinag NP)",
+     "districts": [
+      "Pulwama"
+     ],
+     "themes": [
+      "Biodiversity & Wildlife"
+     ],
+     "partners": [
+      "J&K Wildlife Protection Department"
+     ],
+     "years": "2024-2025",
+     "amount": "NF",
+     "source": "https://www.wti.org.in/wp-content/uploads/2025/11/Annual-Report-24-25.pdf"
+    },
+    {
+     "name": "Countering Pangolin Trafficking: 252 villages in six Manipur districts; Pangolin Cup 2025 Senapati",
+     "districts": [
+      "Senapati"
+     ],
+     "themes": [
+      "Biodiversity & Wildlife"
+     ],
+     "partners": [
+      "SDOAM",
+      "Manipur Forest Department",
+      "Pangolin Crisis Fund"
+     ],
+     "years": "2024-2025",
+     "amount": "NF",
+     "source": "https://www.wti.org.in/wp-content/uploads/2025/11/Annual-Report-24-25.pdf"
+    },
+    {
+     "name": "Green Corridor Champions: 11 elephant corridors in Uttarakhand",
+     "districts": [],
+     "themes": [
+      "Biodiversity & Wildlife"
+     ],
+     "partners": [
+      "6 Green Corridor Champions"
+     ],
+     "years": "2024-2025",
+     "amount": "NF",
+     "source": "https://www.wti.org.in/wp-content/uploads/2025/11/Annual-Report-24-25.pdf"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Bal Raksha Bharat (Save the Children India)",
+   "kind": "ingo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh",
+    "Uttarakhand",
+    "Meghalaya",
+    "Nagaland",
+    "Sikkim",
+    "Jammu & Kashmir",
+    "Ladakh"
+   ],
+   "districts": [
+    "Anantnag",
+    "Bandipora",
+    "Baramulla",
+    "Budgam",
+    "Dehradun",
+    "Dimapur",
+    "East Khasi Hills",
+    "Ganderbal",
+    "Kulgam",
+    "Kullu",
+    "Kupwara",
+    "Leh Ladakh",
+    "Namchi",
+    "Ri Bhoi",
+    "Sirmaur",
+    "Solan",
+    "Srinagar"
+   ],
+   "themes": [
+    "Education",
+    "Health & Nutrition",
+    "Disaster Risk & Glaciers",
+    "Governance & Rights"
+   ],
+   "hq": "Gurugram",
+   "website": "https://balrakshabharat.org",
+   "darpan_id": "HR/2017/0152906",
+   "darpan_src": "https://balrakshabharat.org/pdfs/New-Annual-Report-2025-26.pdf",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "CSR00000065",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "high",
+   "sources": [
+    "https://balrakshabharat.org/pdfs/New-Annual-Report-2025-26.pdf"
+   ],
+   "what": "Child rights organisation; FY 2025-26 footprint table names IHR districts across HP, Uttarakhand, Meghalaya, Nagaland, Sikkim, J&K, Ladakh.",
+   "as_of": "2026-02",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "child health, nutrition, education, child protection",
+   "programmes": [
+    {
+     "name": "Himachal Pradesh projects (3)",
+     "districts": [
+      "Kullu",
+      "Sirmaur",
+      "Solan"
+     ],
+     "themes": [
+      "Education",
+      "Health & Nutrition"
+     ],
+     "partners": [],
+     "years": "Apr 2025-Feb 2026",
+     "amount": "NF",
+     "source": "https://balrakshabharat.org/pdfs/New-Annual-Report-2025-26.pdf"
+    },
+    {
+     "name": "Uttarakhand project (1)",
+     "districts": [
+      "Dehradun"
+     ],
+     "themes": [
+      "Education"
+     ],
+     "partners": [],
+     "years": "Apr 2025-Feb 2026",
+     "amount": "NF",
+     "source": "https://balrakshabharat.org/pdfs/New-Annual-Report-2025-26.pdf"
+    },
+    {
+     "name": "North-East: Meghalaya (2), Nagaland (1), Sikkim (1)",
+     "districts": [
+      "East Khasi Hills",
+      "Ri Bhoi",
+      "Dimapur",
+      "Namchi"
+     ],
+     "themes": [
+      "Health & Nutrition",
+      "Livelihoods & Rural Dev"
+     ],
+     "partners": [],
+     "years": "Apr 2025-Feb 2026",
+     "amount": "NF",
+     "source": "https://balrakshabharat.org/pdfs/New-Annual-Report-2025-26.pdf"
+    },
+    {
+     "name": "J&K region: 8 districts incl. Breath of Life (childhood pneumonia) and 35 Eat Right Schools in Srinagar",
+     "districts": [
+      "Anantnag",
+      "Bandipora",
+      "Baramulla",
+      "Budgam",
+      "Ganderbal",
+      "Kulgam",
+      "Kupwara",
+      "Srinagar"
+     ],
+     "themes": [
+      "Health & Nutrition",
+      "Education"
+     ],
+     "partners": [
+      "Harish & Bina Shah Foundation (funder, Breath of Life)"
+     ],
+     "years": "2025-2026",
+     "amount": "NF",
+     "source": "https://balrakshabharat.org/pdfs/New-Annual-Report-2025-26.pdf"
+    },
+    {
+     "name": "Ladakh project (1)",
+     "districts": [
+      "Leh Ladakh"
+     ],
+     "themes": [
+      "Health & Nutrition"
+     ],
+     "partners": [],
+     "years": "Apr 2025-Feb 2026",
+     "amount": "NF",
+     "source": "https://balrakshabharat.org/pdfs/New-Annual-Report-2025-26.pdf"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Plan International (India Chapter) / Plan India",
+   "kind": "ingo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand",
+    "Himachal Pradesh",
+    "Manipur",
+    "Meghalaya",
+    "Arunachal Pradesh",
+    "Sikkim",
+    "Nagaland",
+    "Mizoram"
+   ],
+   "districts": [
+    "Dehradun",
+    "Shimla",
+    "Uttar Kashi"
+   ],
+   "themes": [
+    "Education",
+    "Climate Action",
+    "Health & Nutrition",
+    "Disaster Risk & Glaciers"
+   ],
+   "hq": "New Delhi",
+   "website": "https://www.planindia.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.planindia.org/wp-content/uploads/2026/02/Plan-International-India-Chapter-Annual-Report-2024-25.pdf",
+    "https://www.planindia.org/?p=7708"
+   ],
+   "what": "Dettol Climate Resilient Schools in Uttarakhand, post-disaster school at Samej (HP), adolescent health programme across six NE states.",
+   "as_of": "2025-12",
+   "status": "active",
+   "last_evidence_year": 2025,
+   "sector": "girls' rights, education, climate-resilient schools, humanitarian",
+   "programmes": [
+    {
+     "name": "Dettol Climate Resilient Schools, Uttarakhand (Waste to Wonder at a school in Uttarkashi)",
+     "districts": [
+      "Uttar Kashi"
+     ],
+     "themes": [
+      "Education",
+      "Climate Action",
+      "Waste & Circularity"
+     ],
+     "partners": [
+      "Reckitt (Dettol)"
+     ],
+     "years": "2024-2025",
+     "amount": "NF",
+     "source": "https://www.planindia.org/wp-content/uploads/2026/02/Plan-International-India-Chapter-Annual-Report-2024-25.pdf"
+    },
+    {
+     "name": "Children's Creativity Festival, 2nd edition at UCOST Dehradun",
+     "districts": [
+      "Dehradun"
+     ],
+     "themes": [
+      "Education"
+     ],
+     "partners": [
+      "UCOST",
+      "Uttarakhand SCPCR"
+     ],
+     "years": "2024-2025",
+     "amount": "NF",
+     "source": "https://www.planindia.org/wp-content/uploads/2026/02/Plan-International-India-Chapter-Annual-Report-2024-25.pdf"
+    },
+    {
+     "name": "Rising from the Rubble: Mahila Mandir learning space near Samej village after disaster",
+     "districts": [
+      "Shimla"
+     ],
+     "themes": [
+      "Education",
+      "Disaster Risk & Glaciers"
+     ],
+     "partners": [
+      "Local community"
+     ],
+     "years": "2024-2025",
+     "amount": "NF",
+     "source": "https://www.planindia.org/wp-content/uploads/2026/02/Plan-International-India-Chapter-Annual-Report-2024-25.pdf"
+    },
+    {
+     "name": "Adolescent health initiative (Manipur, Meghalaya, Arunachal, Sikkim, Nagaland, Mizoram)",
+     "districts": [],
+     "themes": [
+      "Health & Nutrition"
+     ],
+     "partners": [
+      "State Commissions for Protection of Child Rights",
+      "State AIDS Control Societies"
+     ],
+     "years": "2024-2025",
+     "amount": "NF",
+     "source": "https://www.planindia.org/wp-content/uploads/2026/02/Plan-International-India-Chapter-Annual-Report-2024-25.pdf"
+    },
+    {
+     "name": "Uttarkashi flood response (Dharali, Harshil)",
+     "districts": [
+      "Uttar Kashi"
+     ],
+     "themes": [
+      "Disaster Risk & Glaciers"
+     ],
+     "partners": [],
+     "years": "Aug 2025",
+     "amount": "NF",
+     "source": "https://www.planindia.org/?p=7708"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "ActionAid Association (ActionAid India)",
+   "kind": "ingo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand",
+    "Himachal Pradesh",
+    "Jammu & Kashmir",
+    "Manipur"
+   ],
+   "districts": [
+    "Budgam",
+    "Mandi",
+    "Uttar Kashi"
+   ],
+   "themes": [
+    "Disaster Risk & Glaciers",
+    "Governance & Rights",
+    "Climate Action",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "New Delhi",
+   "website": "https://www.actionaidindia.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "high",
+   "sources": [
+    "https://www.actionaidindia.org/wp-content/uploads/2026/08/ActionAid-Association-Annual-Report-2025-26-compressed-1.pdf"
+   ],
+   "what": "FY 2025-26: Uttarkashi flash flood relief, Mandi flood relief, winter relief to ponywala and tribal families in Kashmir, worker collectives in Budgam.",
+   "as_of": "2026-03",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "rights of informal workers, humanitarian response, climate action",
+   "programmes": [
+    {
+     "name": "Humanitarian response to Uttarkashi flash floods (Dharali and surrounding villages)",
+     "districts": [
+      "Uttar Kashi"
+     ],
+     "themes": [
+      "Disaster Risk & Glaciers"
+     ],
+     "partners": [],
+     "years": "Aug 2025",
+     "amount": "NF",
+     "source": "https://www.actionaidindia.org/wp-content/uploads/2026/08/ActionAid-Association-Annual-Report-2025-26-compressed-1.pdf"
+    },
+    {
+     "name": "Himachal Pradesh flood response: 50 households in Mandi",
+     "districts": [
+      "Mandi"
+     ],
+     "themes": [
+      "Disaster Risk & Glaciers"
+     ],
+     "partners": [],
+     "years": "2025",
+     "amount": "NF",
+     "source": "https://www.actionaidindia.org/wp-content/uploads/2026/08/ActionAid-Association-Annual-Report-2025-26-compressed-1.pdf"
+    },
+    {
+     "name": "Kashmir: Mazdoor Pathshalas with ponywalas at Yusmarg; Earth Day programme in Budgam; winter relief to 400 families in four districts",
+     "districts": [
+      "Budgam"
+     ],
+     "themes": [
+      "Governance & Rights",
+      "Livelihoods & Rural Dev"
+     ],
+     "partners": [],
+     "years": "2025-2026",
+     "amount": "NF",
+     "source": "https://www.actionaidindia.org/wp-content/uploads/2026/08/ActionAid-Association-Annual-Report-2025-26-compressed-1.pdf"
+    },
+    {
+     "name": "Manipur: community cleaning of water bodies",
+     "districts": [],
+     "themes": [
+      "Water & Springs",
+      "Climate Action"
+     ],
+     "partners": [],
+     "years": "2025-2026",
+     "amount": "NF",
+     "source": "https://www.actionaidindia.org/wp-content/uploads/2026/08/ActionAid-Association-Annual-Report-2025-26-compressed-1.pdf"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Medecins Sans Frontieres (MSF) India",
+   "kind": "ingo",
+   "group": "broader",
+   "states": [
+    "Manipur"
+   ],
+   "districts": [
+    "Bishnupur",
+    "Churachandpur",
+    "Imphal East",
+    "Imphal West",
+    "Kakching",
+    "Tengnoupal"
+   ],
+   "themes": [
+    "Health & Nutrition"
+   ],
+   "hq": "New Delhi",
+   "website": "https://msfsouthasia.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "high",
+   "sources": [
+    "https://msfsouthasia.org/?p=6318"
+   ],
+   "what": "HIV care in Manipur since 2005, TB since 2007; 2024 relief-camp clinics, vaccination and WatSan across six Manipur districts.",
+   "as_of": "2024-03",
+   "status": "unclear",
+   "last_evidence_year": 2024,
+   "sector": "medical humanitarian aid, HIV/TB",
+   "programmes": [
+    {
+     "name": "Manipur relief camps: mobile clinics, MR and vitamin A vaccination, WatSan, mental health",
+     "districts": [
+      "Imphal East",
+      "Imphal West",
+      "Bishnupur",
+      "Kakching",
+      "Churachandpur",
+      "Tengnoupal"
+     ],
+     "themes": [
+      "Health & Nutrition"
+     ],
+     "partners": [
+      "Manipur state health department"
+     ],
+     "years": "Jan-Mar 2024",
+     "amount": "NF",
+     "source": "https://msfsouthasia.org/?p=6318"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Goonj",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir",
+    "Himachal Pradesh",
+    "Uttarakhand",
+    "Manipur",
+    "Assam"
+   ],
+   "districts": [
+    "Ramban"
+   ],
+   "themes": [
+    "Disaster Risk & Glaciers",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "New Delhi",
+   "website": "https://goonj.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://goonj.org/wp-content/uploads/2025/12/Dignity-Diary-Ground-Report-76.pdf"
+   ],
+   "what": "Indian NGO (update): 2025 disaster response across 80 districts in 21 states incl. Himalayan states; Kanthi village footpath work in Ramban.",
+   "as_of": "2025-12",
+   "status": "active",
+   "last_evidence_year": 2025,
+   "sector": "disaster relief, material-for-work",
+   "programmes": [
+    {
+     "name": "2025 disaster response; Dignity for Work footpath repair, Kanthi village",
+     "districts": [
+      "Ramban"
+     ],
+     "themes": [
+      "Disaster Risk & Glaciers"
+     ],
+     "partners": [
+      "Local partners"
+     ],
+     "years": "Apr-Nov 2025",
+     "amount": "NF",
+     "source": "https://goonj.org/wp-content/uploads/2025/12/Dignity-Diary-Ground-Report-76.pdf"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Room to Read India",
+   "kind": "ingo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand",
+    "Himachal Pradesh"
+   ],
+   "districts": [],
+   "themes": [
+    "Education"
+   ],
+   "hq": "New Delhi",
+   "website": "https://www.roomtoread.org/countries/india/",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "low",
+   "sources": [
+    "https://www.roomtoread.org/countries/india/room-to-read-india-approach"
+   ],
+   "what": "Literacy and girls' life skills programmes; lists Uttarakhand and Himachal Pradesh among 13 Indian states, no districts named.",
+   "as_of": "2025-12",
+   "status": "active",
+   "last_evidence_year": 2025,
+   "sector": "foundational literacy, girls' education",
+   "programmes": [
+    {
+     "name": "Literacy Program (state presence)",
+     "districts": [],
+     "themes": [
+      "Education"
+     ],
+     "partners": [
+      "State governments"
+     ],
+     "years": "2025",
+     "amount": "NF",
+     "source": "https://www.roomtoread.org/countries/india/room-to-read-india-approach"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "SEEDS (Sustainable Environment and Ecological Development Society)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand",
+    "Himachal Pradesh"
+   ],
+   "districts": [],
+   "themes": [
+    "Disaster Risk & Glaciers"
+   ],
+   "hq": "New Delhi",
+   "website": "https://www.seedsindia.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "low",
+   "sources": [
+    "https://www.seedsindia.org/india-flood-response-2025"
+   ],
+   "what": "Indian NGO (update): India Flood Response 2025 page names Uttarakhand and HP among affected states; no IHR district named.",
+   "as_of": "2025-07",
+   "status": "active",
+   "last_evidence_year": 2025,
+   "sector": "disaster response and preparedness",
+   "programmes": [
+    {
+     "name": "India Flood Response 2025",
+     "districts": [],
+     "themes": [
+      "Disaster Risk & Glaciers"
+     ],
+     "partners": [],
+     "years": "2025",
+     "amount": "NF",
+     "source": "https://www.seedsindia.org/india-flood-response-2025"
+    }
+   ],
+   "grantees": []
+  }
+ ],
+ "notes": "Scope: international NGOs, India arms and UN/intergovernmental bodies in the IHR, plus updates for big Indian NGOs (WTI, Goonj, SEEDS) recorded with kind 'ngo'. Darpan/CIN/FCRA: only Bal Raksha Bharat reports Darpan HR/2017/0152906 and CSR-1 CSR00000065 in its 2025-26 annual report; all others NF in sources opened. District mapping from place names: Kedarnath to Rudra Prayag, Manali to Kullu, Keylong to Lahul And Spiti, Jorethang to Namchi, Kyongnosla to Gangtok, Lachung/Chungthang/Shingba to Mangan, Eaglenest to West Kameng, Pakke to Pakke Kessang, Changthang/Hanle to Leh Ladakh, Tral to Pulwama, Samej to Shimla, Yusmarg to Budgam; UNICEF Aaya training 'all 10 Kashmir districts' expanded to the 10 Kashmir-division districts. Not found / no IHR district evidence in this pass (2024-2026): CARE India, Oxfam India (only older Nainital 2022 and NE flood pages), Welthungerhilfe (India work in Odisha/Jharkhand/MP), Helvetas (works via Partners in Prosperity, no Himalayan district named), Mercy Corps, Christian Aid, Habitat for Humanity India, WaterAid India (undated MoU with JJM Assam only), Water.org, Sightsavers (2025 Assam work in Hailakandi/Golaghat, not IHR), HelpAge India, Smile Foundation, Teach For India, Pratham (SCALE-TaRL, no IHR district named), Doctors For You (2023 HP flood report only), Indian Red Cross state branches, BNHS (Himalaya programme page undated, Brahmaputra grassland focus), Panthera, Fauna & Flora, UNEP, UN Women (only an undated Meghalaya roundtable), UNFPA. World Vision India: World Vision Canada states its FCRA licence was cancelled in May 2023; no current IHR district evidence. Covered elsewhere, not duplicated: GIZ, IKI, SDC, KfW, IFAD, World Bank, ADB, JICA (money.json funders); SECURE Himalaya (actors_jk_ladakh, money.json); Snow Leopard Conservancy India Trust and Aga Khan Trust for Culture (actors_jk_ladakh); UNESCO's intangible heritage partnership with Royal Enfield covered elsewhere (note only). Caveats: UNDP pages returned 403 so some UNDP programme lines rely on search-result snippets (Kullu food systems story Aug 2026, HP HDR 2025, CPPGG Uttarakhand). WFP work is state-level only. Conservation International India evidence is the 2024 impact report, so status unclear. MSF newest evidence March 2024, status unclear. Kind choices: IUCN recorded as 'ingo' (membership union); ICIMOD and Global Tiger Forum recorded as 'un' (intergovernmental).",
+ "sources": [
+  "https://balrakshabharat.org/pdfs/New-Annual-Report-2025-26.pdf",
+  "https://cdnbbsr.s3waas.gov.in/s3fcdb3b4550e745d29a64a696047067b7/uploads/2025/10/202510231667977864.pdf",
+  "https://docs.wfp.org/api/documents/WFP-0000171955/download",
+  "https://docs.wfp.org/api/documents/WFP-0000172866/download",
+  "https://dpe.gov.in/sites/default/files/Report%20of%20Guwahati%20workshop.pdf",
+  "https://eastmojo.com/premium/2025/10/18/himachals-united-effort-tracks-elusive-snow-leopards-in-record-time/",
+  "https://eficor.org/2025-relief-interventions/",
+  "https://goonj.org/wp-content/uploads/2025/12/Dignity-Diary-Ground-Report-76.pdf",
+  "https://iucn.org/node/44055",
+  "https://iucn.org/node/44100",
+  "https://iucn.org/node/44199",
+  "https://lib.icimod.org/records/0qt67-k9g77/files/Science%20in%20Spring%20Restoration.pdf",
+  "https://meghalaya.gov.in/sites/default/files/press_release/Press_Release_DIPR_14th_May_2026_1.pdf",
+  "https://msfsouthasia.org/?p=6318",
+  "https://news.fundsforngos.org/2026/06/05/iucn-secures-us23-million-gef-portfolio-to-tackle-biodiversity-loss-and-boost-climate-resilience/",
+  "https://nmhs.org.in/C2_01_2025_26.php",
+  "https://our-work.worldvision.ca/india",
+  "https://snowleopard.org/our-work/where-we-work/india/",
+  "https://undp.org/sites/g/files/zskgke326/files/2024-11/2024_rev_undp_north_east_booklet_7x7.pdf",
+  "https://wcsindia.org/?p=2615",
+  "https://www.actionaidindia.org/wp-content/uploads/2026/08/ActionAid-Association-Annual-Report-2025-26-compressed-1.pdf",
+  "https://www.conservation.org/projects/mountains-to-mangroves",
+  "https://www.darwininitiative.org.uk/documents/DAR30018/27767/30-018 AR2 - edited.pdf",
+  "https://www.fao.org/india/programmes-and-projects/projects/en",
+  "https://www.fao.org/india/resources/success-stories/enhancing-crop-yield-and-food-security-in-mizoram-through-winter-vegetables-with-fao-s-green-ag-farmer-field-schools/en",
+  "https://www.helvetas.org/en/switzerland/what-we-do/where-we-work/partner-countries/india",
+  "https://www.icimod.org/2025/09/",
+  "https://www.icimod.org/press-release/repeated-disasters-push-himachal-pradesh-to-test-nature-based-solutions/",
+  "https://www.iucnsos.org/?p=10252",
+  "https://www.nature.org/en-us/about-us/where-we-work/india/projects-in-india/",
+  "https://www.nature.org/en-us/about-us/where-we-work/india/projects-in-india/forest-pathways-for-carbon-markets-sikkim/",
+  "https://www.planindia.org/?p=7708",
+  "https://www.planindia.org/wp-content/uploads/2026/02/Plan-International-India-Chapter-Annual-Report-2024-25.pdf",
+  "https://www.roomtoread.org/countries/india/room-to-read-india-approach",
+  "https://www.seedsindia.org/india-flood-response-2025",
+  "https://www.sgp.undp.org/resources-155/our-stories/791-a-bio-cultural-treasure-revitalizing-traditional-knowledge-and-promoting-ecosystem-based-solutions-in-north-east-india.html",
+  "https://www.sightsaversindia.org/?p=32817",
+  "https://www.thegef.org/projects-operations/projects/9243",
+  "https://www.undp.org/india/projects/support-centre-public-policy-good-governance-uttarakhand",
+  "https://www.undp.org/india/publications/himachal-pradesh-human-development-report-2025-building-future-climate-impacted-world",
+  "https://www.undp.org/node/533201",
+  "https://www.undp.org/node/599921",
+  "https://www.unicef.org/india/where-we-work/assam",
+  "https://www.uniindia.com/historic-training-programme-for-over-3-000-aayas-concludes-across-kashmir/north/news/3669637.html",
+  "https://www.wti.org.in/wp-content/uploads/2025/11/Annual-Report-24-25.pdf",
+  "https://www.wwfindia.org/our_work/our_landscapes/khangchendzonga/",
+  "https://www.wwfindia.org/our_work/our_landscapes/western_arunachal/",
+  "https://www.wwfindia.org/our_work/our_landscapes/western_himalayas/",
+  "https://www2.fundsforngos.org/community-development-2/call-for-eois-ensuring-child-protection-in-jammu-and-kashmir-india/"
+ ]
+}

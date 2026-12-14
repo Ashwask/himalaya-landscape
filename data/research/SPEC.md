@@ -32,3 +32,19 @@ group "rf" = listed on rainmatter.org/partners (check that page).
 Write your output as a single JSON file: {"actors":[...], "notes":"gaps/caveats", "sources":[...]} at the path given.
 Aim for depth: as many genuinely present actors as you can verify (target 40+ for a big region).
 Keep prose out of the file; keep "what" to one short factual line. No em-dashes in any text.
+
+## Addendum, pass 2 (2026-12-14): 2026 currency, funders, companies, global bodies
+New `kind` values: `csr` (company / corporate foundation running CSR here), `funder` (philanthropy or grant-maker,
+Indian or global), `ingo` (international NGO or its India arm), `un` (UN agency or intergovernmental body).
+Extra fields on EVERY record (keep the base fields too):
+  "as_of": "YYYY-MM" date of the newest source that shows this work,
+  "status": "active" (evidence dated 2025 or 2026) | "closed" (source says ended) | "unclear" (newest evidence before 2025),
+  "last_evidence_year": 2026,
+  "sector": "one short line on the sector/domain, e.g. 'snow leopard conservation, community conservancies'",
+  "programmes": [{"name":"", "districts":[], "themes":[], "partners":["implementing NGO/CBO names"], "years":"2024-2026",
+                  "amount":"as reported or NF", "source":"https://..."}],
+  "grantees": ["org names this funder/company funds in the IHR, only if a source names them"]
+Rules: prefer the org's own 2025-26 annual report, CSR report (CSR-2 / annual action plan), grants database or
+programme page. A programme only counts for a district if a source names the district or a place you can map
+unambiguously (give the place in the programme name). Mark status honestly; do not drop older work, flag it unclear.
+Web search budget is shared and limited: use at most ~20 WebSearch calls, then WebFetch known URLs directly.

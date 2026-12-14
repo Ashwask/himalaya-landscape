@@ -6,10 +6,12 @@ A district-level map of the Indian Himalayan Region (IHR), from Ladakh to Mizora
 
 It answers four questions, district by district:
 
-1. **Who works here?** 329 researched actors (NGOs, social enterprises, research bodies, government programmes), each with a confidence level and source links.
+1. **Who works here?** 572 researched actors: NGOs, CSOs and community bodies, social enterprises and producer groups, research bodies, government and multilateral programmes, company CSR (e.g. Royal Enfield Social Mission, HDFC Parivartan, hydro PSUs), philanthropies, international NGOs and UN agencies. Each has a confidence level, source links and a 2026 status.
 2. **Where are Rainmatter partners?** Partners listed on rainmatter.org/partners, with their own words from The Grove.
 3. **Where does money land?** MCA CSR spend for 122 districts, FY2014-15 to FY2024-25, by year and sector; public schemes, multilateral loans and funders.
 4. **Where is need high and presence thin?** NITI aspirational districts, ISRO landslide exposure rank, NDMA high-risk glacial lakes, NITI MPI, NFHS-5 stunting, forest cover.
+
+Every actor carries a **2026 status**: Active 2025-26 (dated evidence from 2025 or 2026), Closed, No 2025-26 evidence, Registry listing only (a registered body with no dated programme; shown on the map but not counted as coverage in the need view), or Not date-checked (first-pass records). The map has an "Active 2025-26 only" switch.
 
 Every actor row shows its **NGO Darpan ID**, **MCA CIN** and **CSR-1** number where a public source reports one, or `NF` (not found).
 
@@ -17,6 +19,7 @@ Every actor row shows its **NGO Darpan ID**, **MCA CIN** and **CSR-1** number wh
 
 - **Map lenses:** actors, Rainmatter partners, theme breadth, dominant theme, need vs presence, CSR, aspirational, landslide rank, forest cover, ST population, child stunting, MPI.
 - **Filters:** zoom to a state; filter every lens by one of 15 themes.
+- **Districts × areas of work:** pick a state to see each district against the 15 areas of work; click a number for the actors.
 - **Click a district** for its actors, IDs, Grove posts, CSR by year and sector, funders and need flags.
 - **Deep links:** `#d=Pithoragarh`, `#lens=gap`, `#state=Sikkim`, `#money`, `#arc`, `#src`.
 - **Tabs:** Landscape, Money, Himalayan arc, Sources & method (every source URL, plus each dataset's caveats).
@@ -27,7 +30,9 @@ Every actor row shows its **NGO Darpan ID**, **MCA CIN** and **CSR-1** number wh
 - **Confidence:** `high` means the actor's own site or report names the district; `med` means a credible third party does; `low` means a state-level source only.
 - **Darpan IDs:** ngodarpan.gov.in sits behind a captcha, so most Darpan IDs come from the NGO's self-filed give.do profile. Check them on the portal before relying on one.
 - **CSR:** csr.gov.in blocks automated access, so CSR comes from the India Data Portal's open CKAN mirror of MCA data. District figures are a floor: spend reported only at state or national level is not attributed to a district.
-- **Need vs presence** is our own analysis and is labelled as such on the page.
+- **Need vs presence** is our own analysis and is labelled as such on the page. Registry-only listings do not count as presence.
+- **Partners named but not profiled:** organisations named only inside another organisation's Grove post are listed on the Sources tab, so none are silently dropped.
+- **Funders checked with no Himalayan evidence** (e.g. CIFF, IKEA Foundation, Packard, Oak) and those whose sites could not be read (e.g. Systemiq, Bezos Earth Fund, Laudes) are listed in the dataset notes, not as records.
 - **Boundaries:** LGD 2024 district layer via Bharatlas (Survey of India depiction). Mirpur and Muzaffarabad appear as on the official map but carry no data. Neighbours come from geoBoundaries and are context only.
 
 ## Build

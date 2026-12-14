@@ -1,0 +1,3764 @@
+{
+ "actors": [
+  {
+   "name": "Royal Enfield (Eicher Motors Ltd) / Eicher Group Foundation: Royal Enfield Social Mission",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh",
+    "Ladakh",
+    "Uttarakhand",
+    "Sikkim",
+    "Arunachal Pradesh",
+    "Nagaland",
+    "Meghalaya",
+    "Jammu & Kashmir",
+    "Mizoram"
+   ],
+   "districts": [
+    "Shimla",
+    "Kullu",
+    "Lahul And Spiti",
+    "Chamba",
+    "Kargil",
+    "Leh Ladakh",
+    "Mangan",
+    "Tawang",
+    "West Kameng",
+    "Kiphire",
+    "Mamit"
+   ],
+   "themes": [
+    "Tourism & Culture",
+    "Skills & Enterprise",
+    "Climate Action",
+    "Women & Gender",
+    "Waste & Circularity",
+    "Biodiversity & Wildlife",
+    "Education"
+   ],
+   "hq": "Gurugram, Haryana (Eicher Group Foundation regd. office Saket, New Delhi)",
+   "website": "https://www.royalenfield.com/in/en/journeying-across-the-himalayas",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "L34102DL1982PLC129877",
+   "cin_src": "https://nsearchives.nseindia.com/corporate/BRSR_505200_25072026151943.pdf",
+   "csr1": "CSR00005785 (Eicher Group Foundation, implementing agency)",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "high",
+   "sources": [
+    "https://eicher.in/content/dam/eicher-motors/investor/corporate-governance/corporate-social-responsibility/corporate-social-resposibility-report-2025-2026.pdf",
+    "https://www.eicher.in/content/dam/eicher-motors/investor/financial-and-reports/annual-reports/royal-enfield-sustainability-journal-2024-25.pdf",
+    "https://nsearchives.nseindia.com/corporate/BRSR_505200_25072026151943.pdf",
+    "https://www.eicher.in/content/dam/eicher-motors/investor/corporate-governance/details-of-csr-projects/csr-projects-approved-by-the-board-for-the-financial-year-2025-26.pdf",
+    "https://www.eicher.in/content/dam/eicher-motors/investor/corporate-governance/details-of-csr-projects/csr-projects-approved-by-the-board-for-the-financial-year-2026-27.pdf",
+    "https://www.eicher.in/content/dam/eicher-motors/investor/corporate-governance/corporate-social-responsibility/himalayan-hub-waste-warriors-impact-assessment-report-egf-sambodhi.pdf",
+    "https://www.autocarpro.in/news/unesco-and-royal-enfield-launch-fourth-great-himalayan-exploration-in-himachal-pradesh-128259?amp=1",
+    "https://indiacsr.in/royal-enfield-pledges-for-snow-leopard-conservation/"
+   ],
+   "what": "Social Mission targets partnering 100 Himalayan communities by 2030; Himalayan Hub campus at Theog, Green Pit Stops at Kharu and Babeli, wool centres in Kullu and Lahaul.",
+   "as_of": "2026-07",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "Himalayan Social Mission: responsible travel, craft livelihoods, intangible heritage, snow leopard and keystone species conservation, waste",
+   "programmes": [
+    {
+     "name": "Himalayan Hub campus, Theog (Blara Farms, Village Ghanel)",
+     "districts": [
+      "Shimla"
+     ],
+     "themes": [
+      "Tourism & Culture",
+      "Skills & Enterprise",
+      "Climate Action"
+     ],
+     "partners": [
+      "Green Hub (Royal Enfield x Green Hub Western Himalayas Fellowship)",
+      "BehaviorSMART"
+     ],
+     "years": "2024-2026",
+     "amount": "Rs 0.47 crore capital assets at Theog in FY 2025-26 (computers Rs 0.05 cr, furniture Rs 0.42 cr)",
+     "source": "https://eicher.in/content/dam/eicher-motors/investor/corporate-governance/corporate-social-responsibility/corporate-social-resposibility-report-2025-2026.pdf"
+    },
+    {
+     "name": "Green Pit Stops: Kharu (Leh-Manali highway) and Babeli (Kullu-Manali highway)",
+     "districts": [
+      "Leh Ladakh",
+      "Kullu"
+     ],
+     "themes": [
+      "Tourism & Culture",
+      "Women & Gender",
+      "Waste & Circularity"
+     ],
+     "partners": [
+      "Leh Development Authority",
+      "DRDA Kullu",
+      "Cluster Level Federation Nayi Umang (175+ SHGs)"
+     ],
+     "years": "2024-2026",
+     "amount": "Rs 0.11 crore furniture at Babeli, FY 2025-26",
+     "source": "https://www.eicher.in/content/dam/eicher-motors/investor/financial-and-reports/annual-reports/royal-enfield-sustainability-journal-2024-25.pdf"
+    },
+    {
+     "name": "The Himalayan Knot: wool centres at Babeli, Badhai (Kullu) and Lahaul (Ghoshal, Jispa, Darcha)",
+     "districts": [
+      "Kullu",
+      "Lahul And Spiti"
+     ],
+     "themes": [
+      "Skills & Enterprise",
+      "Women & Gender",
+      "Tourism & Culture"
+     ],
+     "partners": [
+      "The Woolknitters",
+      "Countrymade",
+      "Raffughar x Commitment to Kashmir",
+      "Looms of Ladakh",
+      "EKA",
+      "The Action Northeast Trust",
+      "Suket Dhir"
+     ],
+     "years": "2024-2026",
+     "amount": "NF",
+     "source": "https://www.eicher.in/content/dam/eicher-motors/investor/financial-and-reports/annual-reports/royal-enfield-sustainability-journal-2024-25.pdf"
+    },
+    {
+     "name": "The Great Himalayan Exploration (with UNESCO), 4th edition launched from Theog Aug 2025; Lepcha ICH documented at Dzongu",
+     "districts": [
+      "Shimla",
+      "Mangan"
+     ],
+     "themes": [
+      "Tourism & Culture"
+     ],
+     "partners": [
+      "UNESCO"
+     ],
+     "years": "2022-2026",
+     "amount": "NF",
+     "source": "https://www.autocarpro.in/news/unesco-and-royal-enfield-launch-fourth-great-himalayan-exploration-in-himachal-pradesh-128259?amp=1"
+    },
+    {
+     "name": "Snow leopard conservation: Tar village Community Conserved Area (41 sq km)",
+     "districts": [
+      "Leh Ladakh"
+     ],
+     "themes": [
+      "Biodiversity & Wildlife"
+     ],
+     "partners": [
+      "Snow Leopard Conservancy India Trust"
+     ],
+     "years": "2024-2025",
+     "amount": "NF",
+     "source": "https://www.eicher.in/content/dam/eicher-motors/investor/financial-and-reports/annual-reports/royal-enfield-sustainability-journal-2024-25.pdf"
+    },
+    {
+     "name": "Winter corrals at Khera Pullu, Kargyam Sato and Sumdo (Ladakh)",
+     "districts": [],
+     "themes": [
+      "Biodiversity & Wildlife"
+     ],
+     "partners": [
+      "Nature Conservation Foundation"
+     ],
+     "years": "2024-2025",
+     "amount": "NF",
+     "source": "https://www.eicher.in/content/dam/eicher-motors/investor/financial-and-reports/annual-reports/royal-enfield-sustainability-journal-2024-25.pdf"
+    },
+    {
+     "name": "Snow leopard pledge and Ladakh Nature Centre, Saspotsey (planned)",
+     "districts": [],
+     "themes": [
+      "Biodiversity & Wildlife"
+     ],
+     "partners": [
+      "Nature Conservation Foundation",
+      "ATREE",
+      "Snow Leopard Conservancy India Trust",
+      "Centre for Pastoralism",
+      "Ladakh Autonomous Hill Development Council"
+     ],
+     "years": "2026",
+     "amount": "More than Rs 3 crore",
+     "source": "https://indiacsr.in/royal-enfield-pledges-for-snow-leopard-conservation/"
+    },
+    {
+     "name": "Himalayan Fringes Project, Zemithang Circle (festival waste with Monpa community)",
+     "districts": [
+      "Tawang"
+     ],
+     "themes": [
+      "Waste & Circularity"
+     ],
+     "partners": [
+      "Further and Beyond Foundation"
+     ],
+     "years": "2024-2026",
+     "amount": "Rs 73.0 lakh (BRSR FY 2025-26 aspirational district 'Zemithang')",
+     "source": "https://nsearchives.nseindia.com/corporate/BRSR_505200_25072026151943.pdf"
+    },
+    {
+     "name": "Camera-trap biodiversity work with Sherdukpen community near Shergaon",
+     "districts": [
+      "West Kameng"
+     ],
+     "themes": [
+      "Biodiversity & Wildlife"
+     ],
+     "partners": [],
+     "years": "2024-2025",
+     "amount": "NF",
+     "source": "https://www.eicher.in/content/dam/eicher-motors/investor/financial-and-reports/annual-reports/royal-enfield-sustainability-journal-2024-25.pdf"
+    },
+    {
+     "name": "Responsible tourism: Sissu, Koksar (Lahaul), Palchan (Kullu), Pangi guides; Chongri herders trail (West Sikkim); Hebamlo lodge (Nagaland)",
+     "districts": [
+      "Lahul And Spiti",
+      "Kullu"
+     ],
+     "themes": [
+      "Tourism & Culture"
+     ],
+     "partners": [
+      "Green Hub"
+     ],
+     "years": "2024-2025",
+     "amount": "NF",
+     "source": "https://www.eicher.in/content/dam/eicher-motors/investor/financial-and-reports/annual-reports/royal-enfield-sustainability-journal-2024-25.pdf"
+    },
+    {
+     "name": "Education: Project-Based Learning in Kargil; Alternative Learning Centres across Ladakh; Bhoti classes in Lahaul",
+     "districts": [
+      "Kargil",
+      "Lahul And Spiti"
+     ],
+     "themes": [
+      "Education"
+     ],
+     "partners": [
+      "rZamba Trust",
+      "Snow Leopard Conservancy India Trust"
+     ],
+     "years": "2024-2025",
+     "amount": "NF",
+     "source": "https://www.eicher.in/content/dam/eicher-motors/investor/financial-and-reports/annual-reports/royal-enfield-sustainability-journal-2024-25.pdf"
+    },
+    {
+     "name": "Winter sports: Royal Enfield Ice Hockey League (Ladakh) and Spiti Cup",
+     "districts": [
+      "Lahul And Spiti"
+     ],
+     "themes": [
+      "Tourism & Culture"
+     ],
+     "partners": [],
+     "years": "2024-2025",
+     "amount": "NF",
+     "source": "https://www.eicher.in/content/dam/eicher-motors/investor/financial-and-reports/annual-reports/royal-enfield-sustainability-journal-2024-25.pdf"
+    },
+    {
+     "name": "CSR in aspirational districts FY 2025-26: Chamba, Kiphire, Mamit",
+     "districts": [
+      "Chamba",
+      "Kiphire",
+      "Mamit"
+     ],
+     "themes": [],
+     "partners": [],
+     "years": "2025-26",
+     "amount": "Chamba Rs 82.3 lakh; Kiphire Rs 9.8 lakh; Mamit Rs 4.0 lakh",
+     "source": "https://nsearchives.nseindia.com/corporate/BRSR_505200_25072026151943.pdf"
+    },
+    {
+     "name": "Solid waste management around Jim Corbett (Paryavaran Sakhis), Dec 2021 to Nov 2024 (concluded)",
+     "districts": [],
+     "themes": [
+      "Waste & Circularity",
+      "Women & Gender"
+     ],
+     "partners": [
+      "Waste Warriors Society"
+     ],
+     "years": "2021-2024",
+     "amount": "NF",
+     "source": "https://eicher.in/content/dam/eicher-motors/investor/corporate-governance/corporate-social-responsibility/corporate-social-resposibility-report-2025-2026.pdf"
+    }
+   ],
+   "grantees": [
+    "Waste Warriors Society",
+    "Snow Leopard Conservancy India Trust",
+    "Nature Conservation Foundation",
+    "ATREE",
+    "Centre for Pastoralism",
+    "Further and Beyond Foundation",
+    "rZamba Trust",
+    "The Woolknitters",
+    "Green Hub"
+   ]
+  },
+  {
+   "name": "HDFC Bank Parivartan",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "Uttarakhand",
+    "Himachal Pradesh",
+    "Meghalaya",
+    "Assam",
+    "Jammu & Kashmir",
+    "Ladakh",
+    "Arunachal Pradesh",
+    "Nagaland",
+    "Manipur",
+    "Mizoram",
+    "Tripura",
+    "Sikkim"
+   ],
+   "districts": [
+    "Ganderbal",
+    "Kupwara",
+    "Baramulla",
+    "Budgam",
+    "Srinagar",
+    "Pulwama",
+    "Udhampur",
+    "Ramban",
+    "Reasi",
+    "Jammu",
+    "Samba",
+    "Rajouri",
+    "Kathua",
+    "Doda",
+    "Kishtwar",
+    "Solan",
+    "Sirmaur",
+    "Shimla",
+    "Kullu",
+    "Kinnaur",
+    "Mandi",
+    "Bilaspur",
+    "Hamirpur",
+    "Kangra",
+    "Una",
+    "Chamba",
+    "Haridwar",
+    "Pauri Garhwal",
+    "Tehri Garhwal",
+    "Uttar Kashi",
+    "Dehradun",
+    "Chamoli",
+    "Bageshwar",
+    "Almora",
+    "Pithoragarh",
+    "Champawat",
+    "Udam Singh Nagar",
+    "Nainital",
+    "Leh Ladakh",
+    "Ri Bhoi",
+    "East Jaintia Hills",
+    "West Jaintia Hills",
+    "East Khasi Hills",
+    "East Garo Hills",
+    "West Garo Hills",
+    "Lower Dibang Valley",
+    "Lohit",
+    "Shi Yomi",
+    "Papum Pare",
+    "Mon",
+    "Kohima",
+    "Peren",
+    "Karbi Anglong",
+    "Dima Hasao",
+    "Noney",
+    "Churachandpur",
+    "Pherzawl",
+    "Chandel",
+    "Tengnoupal",
+    "Ukhrul",
+    "Lunglei",
+    "North Tripura",
+    "Dhalai",
+    "West Tripura"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Education",
+    "Water & Springs",
+    "Skills & Enterprise",
+    "Agriculture & Horticulture",
+    "Waste & Circularity",
+    "Health & Nutrition"
+   ],
+   "hq": "Mumbai, Maharashtra",
+   "website": "https://v.hdfcbank.com/csr/state-reports.html",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "high",
+   "sources": [
+    "https://v.hdfc.bank.in/content/dam/hdfc-aem-microsites/csr/pdfs/state-report/2025-26/CSR_Booklet_2025-26_Uttarakhand.pdf",
+    "https://v.hdfc.bank.in/content/dam/hdfc-aem-microsites/csr/pdfs/state-report/2025-26/CSR_Booklet_2025-26_Himachal_Pradesh.pdf",
+    "https://v.hdfc.bank.in/content/dam/hdfc-aem-microsites/csr/pdfs/state-report/2025-26/CSR_Booklet_2025-26_Meghalaya.pdf",
+    "https://v.hdfc.bank.in/content/dam/hdfc-aem-microsites/csr/pdfs/state-report/2025-26/CSR_Booklet_2025-26_Assam.pdf",
+    "https://v.hdfc.bank.in/content/dam/hdfc-aem-microsites/csr/pdfs/state-report/2025-26/CSR_Booklet_2025-26_Jammu_and_Kashmir.pdf",
+    "https://v.hdfcbank.com/content/dam/hdfc-aem-microsites/csr/pdfs/state-report/CSR_Booklet_Ladakh_March2025.pdf",
+    "https://v.hdfcbank.com/content/dam/hdfc-aem-microsites/csr/pdfs/state-report/CSR_Booklet_ArunachalPradesh_March2025.pdf",
+    "https://v.hdfc.bank.in/content/dam/hdfc-aem-microsites/csr/pdfs/state-report/CSR_Booklet_NagalandManipur_March2025.pdf",
+    "https://v.hdfcbank.com/content/dam/hdfc-aem-microsites/csr/pdfs/state-report/CSR_Booklet_Mizoram_March2025.pdf",
+    "https://v.hdfcbank.com/content/dam/hdfc-aem-microsites/csr/pdfs/state-report/CSR_Booklet_Tripura_March2025.pdf",
+    "https://v.hdfcbank.com/content/dam/hdfc-aem-microsites/csr/pdfs/state-report/CSR_Booklet_Sikkim_March2025.pdf"
+   ],
+   "what": "State reports (March 2026) list HRDP and FDP districts in Uttarakhand, Himachal, Meghalaya, Assam and J&K; March 2025 reports cover Ladakh, Arunachal, Nagaland, Manipur, Mizoram, Tripura, Sikkim.",
+   "as_of": "2026-03",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "Bank CSR: Holistic Rural Development Programme (HRDP) and Focused Development Programmes across rural development, education, skills, health, NRM, financial literacy",
+   "programmes": [
+    {
+     "name": "HRDP + FDP Uttarakhand (HRDP 20 villages, Chamoli)",
+     "districts": [
+      "Almora",
+      "Bageshwar",
+      "Chamoli",
+      "Champawat",
+      "Dehradun",
+      "Haridwar",
+      "Nainital",
+      "Pauri Garhwal",
+      "Pithoragarh",
+      "Tehri Garhwal",
+      "Udam Singh Nagar",
+      "Uttar Kashi"
+     ],
+     "themes": [
+      "Livelihoods & Rural Dev",
+      "Education",
+      "Water & Springs",
+      "Skills & Enterprise"
+     ],
+     "partners": [
+      "Ambuja Foundation",
+      "Goonj",
+      "Himmotthan Society",
+      "Learning Links Foundation",
+      "Mahatma Gandhi Sewa Ashram",
+      "Manjari Foundation",
+      "Mount Valley Development Association",
+      "Plan International India Chapter",
+      "S M Sehgal Foundation",
+      "Sambhav Foundation",
+      "Sarthak Educational Trust",
+      "Smile Foundation",
+      "SUVIDHA"
+     ],
+     "years": "to March 2026",
+     "amount": "NF",
+     "source": "https://v.hdfc.bank.in/content/dam/hdfc-aem-microsites/csr/pdfs/state-report/2025-26/CSR_Booklet_2025-26_Uttarakhand.pdf"
+    },
+    {
+     "name": "HRDP (Chamba, Hamirpur, Kangra, Shimla, Sirmaur) + FDP Himachal Pradesh",
+     "districts": [
+      "Bilaspur",
+      "Chamba",
+      "Hamirpur",
+      "Kangra",
+      "Kinnaur",
+      "Kullu",
+      "Mandi",
+      "Shimla",
+      "Solan",
+      "Una",
+      "Sirmaur"
+     ],
+     "themes": [
+      "Livelihoods & Rural Dev",
+      "Agriculture & Horticulture",
+      "Waste & Circularity",
+      "Education"
+     ],
+     "partners": [
+      "Ambuja Foundation",
+      "Appropriate Technology India",
+      "AROH Foundation",
+      "Ashray Foundation",
+      "Doctors For You",
+      "EFRAH",
+      "Gramin Vikas Trust",
+      "Himmotthan Society",
+      "ISAP India Foundation",
+      "Mount Valley Development Association",
+      "Orion Educational Society",
+      "Plan International India Chapter",
+      "Sanjeevani Vikas Evam Jan Kalyan Samiti",
+      "SACH",
+      "The Hans Foundation",
+      "Waste Warriors Society",
+      "Yuva Unstoppable"
+     ],
+     "years": "to March 2026",
+     "amount": "NF",
+     "source": "https://v.hdfc.bank.in/content/dam/hdfc-aem-microsites/csr/pdfs/state-report/2025-26/CSR_Booklet_2025-26_Himachal_Pradesh.pdf"
+    },
+    {
+     "name": "HRDP (Ri Bhoi, East Khasi Hills, West Jaintia Hills) + FDP Meghalaya",
+     "districts": [
+      "East Garo Hills",
+      "East Khasi Hills",
+      "East Jaintia Hills",
+      "Ri Bhoi",
+      "West Garo Hills",
+      "West Jaintia Hills"
+     ],
+     "themes": [
+      "Livelihoods & Rural Dev",
+      "Health & Nutrition",
+      "Education"
+     ],
+     "partners": [
+      "Anudip Foundation",
+      "AROH Foundation",
+      "CEE",
+      "Foundation for MSME Clusters",
+      "FXB India Suraksha",
+      "Gramin Vikas Trust",
+      "Indian Cancer Society",
+      "IIT Guwahati",
+      "Mantra4Change",
+      "Nudge Lifeskills Foundation",
+      "People to People Health Foundation",
+      "Project Concern International",
+      "SACH",
+      "Shri Mahakal Education and Charitable Trust",
+      "SUVIDHA",
+      "Tomorrow's Foundation"
+     ],
+     "years": "to March 2026",
+     "amount": "NF",
+     "source": "https://v.hdfc.bank.in/content/dam/hdfc-aem-microsites/csr/pdfs/state-report/2025-26/CSR_Booklet_2025-26_Meghalaya.pdf"
+    },
+    {
+     "name": "HRDP Karbi Anglong (13 villages) and FDP Dima Hasao (Assam hill districts)",
+     "districts": [
+      "Karbi Anglong",
+      "Dima Hasao"
+     ],
+     "themes": [
+      "Livelihoods & Rural Dev"
+     ],
+     "partners": [],
+     "years": "to March 2026",
+     "amount": "NF",
+     "source": "https://v.hdfc.bank.in/content/dam/hdfc-aem-microsites/csr/pdfs/state-report/2025-26/CSR_Booklet_2025-26_Assam.pdf"
+    },
+    {
+     "name": "HRDP (Jammu, Kathua, Rajouri) + FDP Jammu & Kashmir",
+     "districts": [
+      "Baramulla",
+      "Budgam",
+      "Doda",
+      "Ganderbal",
+      "Jammu",
+      "Kathua",
+      "Kishtwar",
+      "Kupwara",
+      "Pulwama",
+      "Rajouri",
+      "Ramban",
+      "Reasi",
+      "Samba",
+      "Srinagar",
+      "Udhampur"
+     ],
+     "themes": [
+      "Livelihoods & Rural Dev",
+      "Education",
+      "Health & Nutrition"
+     ],
+     "partners": [
+      "AROH Foundation",
+      "Ashray Foundation",
+      "CEE",
+      "Citizens Foundation",
+      "Doctors For You",
+      "Gramin Vikas Trust",
+      "Head Held High Foundation",
+      "Indian Cancer Society",
+      "ISAP India Foundation",
+      "PHIA Foundation",
+      "Pratham Education Foundation",
+      "Smile Foundation",
+      "SUVIDHA",
+      "Yuva Unstoppable"
+     ],
+     "years": "to March 2026",
+     "amount": "NF",
+     "source": "https://v.hdfc.bank.in/content/dam/hdfc-aem-microsites/csr/pdfs/state-report/2025-26/CSR_Booklet_2025-26_Jammu_and_Kashmir.pdf"
+    },
+    {
+     "name": "Leh: passive solar greenhouses, rural development",
+     "districts": [
+      "Leh Ladakh"
+     ],
+     "themes": [
+      "Agriculture & Horticulture",
+      "Livelihoods & Rural Dev"
+     ],
+     "partners": [
+      "PHIA Foundation",
+      "Appropriate Technology India",
+      "Himmotthan Society"
+     ],
+     "years": "to March 2025",
+     "amount": "NF",
+     "source": "https://v.hdfcbank.com/content/dam/hdfc-aem-microsites/csr/pdfs/state-report/CSR_Booklet_Ladakh_March2025.pdf"
+    },
+    {
+     "name": "Arunachal: Lower Dibang Valley, Shi Yomi, Lohit, Papum Pare",
+     "districts": [
+      "Lower Dibang Valley",
+      "Shi Yomi",
+      "Lohit",
+      "Papum Pare"
+     ],
+     "themes": [
+      "Livelihoods & Rural Dev",
+      "Education"
+     ],
+     "partners": [
+      "Citizens Foundation",
+      "People to People Health Foundation"
+     ],
+     "years": "to March 2025",
+     "amount": "NF",
+     "source": "https://v.hdfcbank.com/content/dam/hdfc-aem-microsites/csr/pdfs/state-report/CSR_Booklet_ArunachalPradesh_March2025.pdf"
+    },
+    {
+     "name": "Nagaland (Mon, Kohima, Peren) and Manipur (Chandel, Churachandpur, Noney, Pherzawl, Tengnoupal, Ukhrul)",
+     "districts": [
+      "Mon",
+      "Kohima",
+      "Peren",
+      "Chandel",
+      "Churachandpur",
+      "Noney",
+      "Pherzawl",
+      "Tengnoupal",
+      "Ukhrul"
+     ],
+     "themes": [
+      "Livelihoods & Rural Dev"
+     ],
+     "partners": [],
+     "years": "to March 2025",
+     "amount": "NF",
+     "source": "https://v.hdfc.bank.in/content/dam/hdfc-aem-microsites/csr/pdfs/state-report/CSR_Booklet_NagalandManipur_March2025.pdf"
+    },
+    {
+     "name": "Mizoram: Lunglei HRDP, 10 villages",
+     "districts": [
+      "Lunglei"
+     ],
+     "themes": [
+      "Livelihoods & Rural Dev",
+      "Agriculture & Horticulture"
+     ],
+     "partners": [
+      "SACH",
+      "Orion Educational Society"
+     ],
+     "years": "to March 2025",
+     "amount": "NF",
+     "source": "https://v.hdfcbank.com/content/dam/hdfc-aem-microsites/csr/pdfs/state-report/CSR_Booklet_Mizoram_March2025.pdf"
+    },
+    {
+     "name": "Tripura: Dhalai, North Tripura, West Tripura (150 ICDS centres, West Tripura)",
+     "districts": [
+      "Dhalai",
+      "North Tripura",
+      "West Tripura"
+     ],
+     "themes": [
+      "Education",
+      "Livelihoods & Rural Dev"
+     ],
+     "partners": [
+      "SUVIDHA",
+      "Tomorrow's Foundation"
+     ],
+     "years": "to March 2025",
+     "amount": "NF",
+     "source": "https://v.hdfcbank.com/content/dam/hdfc-aem-microsites/csr/pdfs/state-report/CSR_Booklet_Tripura_March2025.pdf"
+    },
+    {
+     "name": "Sikkim: West, South, East Sikkim (old district names; not mapped)",
+     "districts": [],
+     "themes": [
+      "Livelihoods & Rural Dev"
+     ],
+     "partners": [
+      "Gramin Vikas Trust"
+     ],
+     "years": "to March 2025",
+     "amount": "NF",
+     "source": "https://v.hdfcbank.com/content/dam/hdfc-aem-microsites/csr/pdfs/state-report/CSR_Booklet_Sikkim_March2025.pdf"
+    }
+   ],
+   "grantees": [
+    "Himmotthan Society",
+    "Waste Warriors Society",
+    "SUVIDHA",
+    "Mount Valley Development Association",
+    "Sanjeevani Vikas Evam Jan Kalyan Samiti",
+    "Gramin Vikas Trust",
+    "SACH",
+    "PHIA Foundation",
+    "Appropriate Technology India",
+    "The Hans Foundation",
+    "Goonj"
+   ]
+  },
+  {
+   "name": "NHPC Ltd",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir",
+    "Ladakh",
+    "Himachal Pradesh",
+    "Uttarakhand",
+    "Sikkim",
+    "West Bengal",
+    "Manipur",
+    "Assam",
+    "Arunachal Pradesh",
+    "Nagaland",
+    "Tripura"
+   ],
+   "districts": [
+    "Bandipora",
+    "Baramulla",
+    "Reasi",
+    "Jammu",
+    "Kathua",
+    "Kishtwar",
+    "Kullu",
+    "Mandi",
+    "Chamba",
+    "Pithoragarh",
+    "Champawat",
+    "Kargil",
+    "Leh Ladakh",
+    "Gyalshing",
+    "Soreng",
+    "Namchi",
+    "Gangtok",
+    "Dibang Valley",
+    "Lower Dibang Valley",
+    "Kamle",
+    "Lower Siang",
+    "East Siang",
+    "Churachandpur",
+    "Bishnupur"
+   ],
+   "themes": [
+    "Health & Nutrition",
+    "Education",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Faridabad, Haryana",
+   "website": "https://www.nhpcindia.com",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "high",
+   "sources": [
+    "https://www.nhpcindia.com/assests/pzi_public/gallery/17772740950.pdf",
+    "https://thecsrjournal.in/?p=73024"
+   ],
+   "what": "FY 2024-25 CSR spend Rs 10,964.09 lakh; state-wise IHR spend led by J&K (Rs 1,979.78 lakh) and Himachal (Rs 1,933.05 lakh).",
+   "as_of": "2025-03",
+   "status": "active",
+   "last_evidence_year": 2025,
+   "sector": "Central hydropower PSU; CSR around power stations in health, education, rural infrastructure",
+   "programmes": [
+    {
+     "name": "J&K power stations (Salal, Dulhasti, Uri I-II, Kishanganga, RO Jammu)",
+     "districts": [
+      "Reasi",
+      "Kishtwar",
+      "Baramulla",
+      "Bandipora",
+      "Kathua",
+      "Jammu"
+     ],
+     "themes": [
+      "Health & Nutrition",
+      "Education",
+      "Livelihoods & Rural Dev"
+     ],
+     "partners": [],
+     "years": "2024-25",
+     "amount": "J&K Rs 1,979.78 lakh",
+     "source": "https://www.nhpcindia.com/assests/pzi_public/gallery/17772740950.pdf"
+    },
+    {
+     "name": "Ladakh (Chutak, Nimmo-Bazgo): water ATM Kurbathang Kargil, school support Alchi",
+     "districts": [
+      "Kargil",
+      "Leh Ladakh"
+     ],
+     "themes": [
+      "Health & Nutrition",
+      "Education"
+     ],
+     "partners": [],
+     "years": "2024-25",
+     "amount": "Ladakh Rs 197.31 lakh",
+     "source": "https://www.nhpcindia.com/assests/pzi_public/gallery/17772740950.pdf"
+    },
+    {
+     "name": "Himachal (Chamera I-III, Baira Siul, Parbati II-III; palliative care Nerchowk Mandi)",
+     "districts": [
+      "Chamba",
+      "Kullu",
+      "Mandi"
+     ],
+     "themes": [
+      "Health & Nutrition",
+      "Education"
+     ],
+     "partners": [],
+     "years": "2024-25",
+     "amount": "Himachal Rs 1,933.05 lakh",
+     "source": "https://www.nhpcindia.com/assests/pzi_public/gallery/17772740950.pdf"
+    },
+    {
+     "name": "Uttarakhand (Dhauliganga, Tanakpur): schools, pad vending in Pithoragarh and Champawat",
+     "districts": [
+      "Pithoragarh",
+      "Champawat"
+     ],
+     "themes": [
+      "Education",
+      "Health & Nutrition"
+     ],
+     "partners": [],
+     "years": "2024-25",
+     "amount": "Uttarakhand Rs 1,511.78 lakh",
+     "source": "https://www.nhpcindia.com/assests/pzi_public/gallery/17772740950.pdf"
+    },
+    {
+     "name": "Sikkim (Rangit, Teesta-V): Dickchu school (Gangtok), Dentam/Yuksom PHCs (Gyalshing), Namchi, Soreng schools",
+     "districts": [
+      "Gangtok",
+      "Gyalshing",
+      "Namchi",
+      "Soreng"
+     ],
+     "themes": [
+      "Education",
+      "Health & Nutrition"
+     ],
+     "partners": [],
+     "years": "2024-25",
+     "amount": "Sikkim Rs 988.56 lakh",
+     "source": "https://www.nhpcindia.com/assests/pzi_public/gallery/17772740950.pdf"
+    },
+    {
+     "name": "Manipur (Loktak): Churachandpur and Bishnupur health camps, bio-toilets at Champu Khangpok",
+     "districts": [
+      "Churachandpur",
+      "Bishnupur"
+     ],
+     "themes": [
+      "Health & Nutrition",
+      "Livelihoods & Rural Dev"
+     ],
+     "partners": [],
+     "years": "2024-25",
+     "amount": "Manipur Rs 541.69 lakh",
+     "source": "https://www.nhpcindia.com/assests/pzi_public/gallery/17772740950.pdf"
+    },
+    {
+     "name": "Arunachal (Subansiri Lower, Dibang, Siang Basin): ring wells Dollungmukh Kamle, Durpai Lower Siang, Pasighat",
+     "districts": [
+      "Kamle",
+      "Lower Siang",
+      "East Siang",
+      "Dibang Valley",
+      "Lower Dibang Valley"
+     ],
+     "themes": [
+      "Health & Nutrition",
+      "Livelihoods & Rural Dev"
+     ],
+     "partners": [],
+     "years": "2024-25",
+     "amount": "Arunachal Rs 574.38 lakh",
+     "source": "https://www.nhpcindia.com/assests/pzi_public/gallery/17772740950.pdf"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "THDC India Ltd",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "Uttarakhand",
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Bilaspur",
+    "Haridwar",
+    "Pauri Garhwal",
+    "Tehri Garhwal",
+    "Rudra Prayag",
+    "Uttar Kashi",
+    "Dehradun",
+    "Chamoli",
+    "Champawat",
+    "Udam Singh Nagar",
+    "Nainital"
+   ],
+   "themes": [
+    "Education",
+    "Health & Nutrition",
+    "Livelihoods & Rural Dev",
+    "Women & Gender",
+    "Tourism & Culture"
+   ],
+   "hq": "Rishikesh, Uttarakhand",
+   "website": "https://thdc.co.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "high",
+   "sources": [
+    "https://thdc.co.in/sites/default/files/csr/CSR_Activities_For_FY_2025_26.pdf",
+    "https://thdc.co.in/sites/default/files/csr/final_thdc.pdf"
+   ],
+   "what": "FY 2025-26 approved CSR list centred on Tehri Garhwal (TES schools, PHC Deengaon, Pratap Nagar works) plus works across Uttarakhand.",
+   "as_of": "2026-06",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "Hydropower PSU (Tehri complex); CSR in project-affected areas: schools, health, rural works, heritage",
+   "programmes": [
+    {
+     "name": "Tehri project-affected area: TES schools, PHC Deengaon, Pratap Nagar/Jakhnidhar/Bhilangna works, Mission Shakti",
+     "districts": [
+      "Tehri Garhwal"
+     ],
+     "themes": [
+      "Education",
+      "Health & Nutrition",
+      "Livelihoods & Rural Dev",
+      "Women & Gender"
+     ],
+     "partners": [
+      "The Hans Foundation"
+     ],
+     "years": "2025-26",
+     "amount": "NF",
+     "source": "https://thdc.co.in/sites/default/files/csr/CSR_Activities_For_FY_2025_26.pdf"
+    },
+    {
+     "name": "Secondary care hospital at Pipalkoti; Badrinath lakefront; Kedarnath pilgrim blocks",
+     "districts": [
+      "Chamoli",
+      "Rudra Prayag"
+     ],
+     "themes": [
+      "Health & Nutrition",
+      "Tourism & Culture"
+     ],
+     "partners": [
+      "Swami Vivekanand Health Mission Society"
+     ],
+     "years": "2025-26",
+     "amount": "NF",
+     "source": "https://thdc.co.in/sites/default/files/csr/CSR_Activities_For_FY_2025_26.pdf"
+    },
+    {
+     "name": "Schools and labs: Champawat, Pauri Garhwal, Udham Singh Nagar (Devsthali Vidyapeeth), Haridwar; community centre Chiniyalisaur Uttarkashi; Dehradun",
+     "districts": [
+      "Champawat",
+      "Pauri Garhwal",
+      "Udam Singh Nagar",
+      "Haridwar",
+      "Uttar Kashi",
+      "Dehradun",
+      "Nainital"
+     ],
+     "themes": [
+      "Education",
+      "Livelihoods & Rural Dev"
+     ],
+     "partners": [
+      "Devsthali Vidyapeeth"
+     ],
+     "years": "2025-26",
+     "amount": "NF",
+     "source": "https://thdc.co.in/sites/default/files/csr/CSR_Activities_For_FY_2025_26.pdf"
+    },
+    {
+     "name": "Sports and academic programme at Naina Devi ji, Swarghat",
+     "districts": [
+      "Bilaspur"
+     ],
+     "themes": [
+      "Education"
+     ],
+     "partners": [],
+     "years": "2025-26",
+     "amount": "NF",
+     "source": "https://thdc.co.in/sites/default/files/csr/CSR_Activities_For_FY_2025_26.pdf"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "NTPC Ltd",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh",
+    "Uttarakhand",
+    "Ladakh"
+   ],
+   "districts": [
+    "Mandi",
+    "Bilaspur",
+    "Chamoli",
+    "Leh Ladakh"
+   ],
+   "themes": [
+    "Health & Nutrition",
+    "Water & Springs",
+    "Education",
+    "Disaster Risk & Glaciers"
+   ],
+   "hq": "New Delhi",
+   "website": "https://ntpc.co.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "L40101DL1975GOI007966",
+   "cin_src": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "high",
+   "sources": [
+    "https://ntpc.co.in/sites/default/files/inline-files/FY%202025-26%20CSR%20Activties.pdf",
+    "https://www.tribuneindia.com/news/himachal/ntpc-koldam-expands-csr-initiatives-in-himachal-with-focus-on-education-healthcare-and-green-energy/"
+   ],
+   "what": "FY 2025-26 CSR list centred on Koldam (Bilaspur): mobile medical units, water systems, sanitation; plus Chamoli, Mandi and Ladakh border villages.",
+   "as_of": "2026-07",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "Power PSU; Koldam hydro (Bilaspur) CSR in health, water, education; Ladakh border villages",
+   "programmes": [
+    {
+     "name": "Koldam CSR: mobile medical units, piped water, sanitation, Hydro Engineering College Bilaspur",
+     "districts": [
+      "Bilaspur"
+     ],
+     "themes": [
+      "Health & Nutrition",
+      "Water & Springs",
+      "Education"
+     ],
+     "partners": [
+      "Paryas Society, Hamirpur",
+      "Sports Authority of India",
+      "IIT Bombay"
+     ],
+     "years": "2025-26",
+     "amount": "Hydro Engineering College about Rs 70 crore, NTPC about half; Rs 6 crore recently sanctioned",
+     "source": "https://www.tribuneindia.com/news/himachal/ntpc-koldam-expands-csr-initiatives-in-himachal-with-focus-on-education-healthcare-and-green-energy/"
+    },
+    {
+     "name": "Ambulance and medical equipment to District Administration Chamoli",
+     "districts": [
+      "Chamoli"
+     ],
+     "themes": [
+      "Health & Nutrition"
+     ],
+     "partners": [],
+     "years": "2025-26",
+     "amount": "NF",
+     "source": "https://ntpc.co.in/sites/default/files/inline-files/FY%202025-26%20CSR%20Activties.pdf"
+    },
+    {
+     "name": "Flood relief via Indian Red Cross Society Mandi; digital library Balh/Karsog",
+     "districts": [
+      "Mandi"
+     ],
+     "themes": [
+      "Disaster Risk & Glaciers",
+      "Education"
+     ],
+     "partners": [
+      "Indian Red Cross Society Mandi"
+     ],
+     "years": "2025-26",
+     "amount": "NF",
+     "source": "https://ntpc.co.in/sites/default/files/inline-files/FY%202025-26%20CSR%20Activties.pdf"
+    },
+    {
+     "name": "Education and health facilities in Demchok, Koyul, Korjok, Hanle and Chushul",
+     "districts": [
+      "Leh Ladakh"
+     ],
+     "themes": [
+      "Education",
+      "Health & Nutrition"
+     ],
+     "partners": [],
+     "years": "2025-26",
+     "amount": "NF",
+     "source": "https://ntpc.co.in/sites/default/files/inline-files/FY%202025-26%20CSR%20Activties.pdf"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Power Grid Corporation of India Ltd (POWERGRID)",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "Ladakh"
+   ],
+   "districts": [
+    "Kargil"
+   ],
+   "themes": [
+    "Health & Nutrition"
+   ],
+   "hq": "Gurugram, Haryana",
+   "website": "https://www.powergrid.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "high",
+   "sources": [
+    "https://information.ladakh.gov.in/uploads/admin/press-releases/link_f6a29de0b86912faee7536b6fd819466.pdf",
+    "https://indiacsr.in/power-grid-provides-support-to-kargil-ladakh-under-csr/"
+   ],
+   "what": "Handed over an AI-enabled 128-slice CT scanner and supporting infrastructure to CHC Sankoo, Kargil, under CSR (Dec 2025).",
+   "as_of": "2025-12",
+   "status": "active",
+   "last_evidence_year": 2025,
+   "sector": "Transmission PSU; CSR health infrastructure in Ladakh",
+   "programmes": [
+    {
+     "name": "CT scan machine at CHC Sankoo",
+     "districts": [
+      "Kargil"
+     ],
+     "themes": [
+      "Health & Nutrition"
+     ],
+     "partners": [
+      "Health Department, LAHDC Kargil"
+     ],
+     "years": "2025",
+     "amount": "About Rs 9.45 crore",
+     "source": "https://information.ladakh.gov.in/uploads/admin/press-releases/link_f6a29de0b86912faee7536b6fd819466.pdf"
+    },
+    {
+     "name": "Vaccine delivery van, ice-lined refrigerators, deep freezers to Kargil district administration (undated)",
+     "districts": [
+      "Kargil"
+     ],
+     "themes": [
+      "Health & Nutrition"
+     ],
+     "partners": [],
+     "years": "NF",
+     "amount": "Rs 29 lakh",
+     "source": "https://indiacsr.in/power-grid-provides-support-to-kargil-ladakh-under-csr/"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "SJVN Ltd / SJVN Foundation",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Kinnaur"
+   ],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Livelihoods & Rural Dev",
+    "Tourism & Culture"
+   ],
+   "hq": "Shimla, Himachal Pradesh",
+   "website": "https://sjvn.nic.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/1C7S/sjvn-foundation/",
+    "https://www.psuconnect.in/news/SJVN-signs-MoU-with-NABARD-and-HARP/23602",
+    "https://www.indianmandarins.com/news/director-personnel-sjvn-lays-down-foundation-stone-of-prachin-kothi-under-csr/31575"
+   ],
+   "what": "SJVN Foundation co-funds a NABARD/HARP tribal horticulture programme in Nichar block, Kinnaur; inaugurated NJHPS-area works in Oct 2025.",
+   "as_of": "2025-10",
+   "status": "active",
+   "last_evidence_year": 2025,
+   "sector": "Hydropower PSU (Nathpa Jhakri); CSR via SJVN Foundation: health, heritage, tribal livelihoods",
+   "programmes": [
+    {
+     "name": "Integrated Tribal Development Programme, Bari and Tranda panchayats, Nichar block",
+     "districts": [
+      "Kinnaur"
+     ],
+     "themes": [
+      "Agriculture & Horticulture",
+      "Livelihoods & Rural Dev"
+     ],
+     "partners": [
+      "NABARD",
+      "Hill Agriculture & Rural Development Promotion Society (HARP)"
+     ],
+     "years": "2020-2026 (6 years from July 2020)",
+     "amount": "Rs 537.71 lakh total; SJVN Foundation Rs 222.33 lakh",
+     "source": "https://www.psuconnect.in/news/SJVN-signs-MoU-with-NABARD-and-HARP/23602"
+    },
+    {
+     "name": "Kharkag temple kothi renovation and NJHPS-area developmental works (district not named)",
+     "districts": [],
+     "themes": [
+      "Tourism & Culture"
+     ],
+     "partners": [],
+     "years": "2025",
+     "amount": "More than Rs 36 lakh",
+     "source": "https://www.indianmandarins.com/news/director-personnel-sjvn-lays-down-foundation-stone-of-prachin-kothi-under-csr/31575"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Oil India Ltd",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh",
+    "Tripura",
+    "Nagaland"
+   ],
+   "districts": [
+    "Namsai",
+    "Changlang",
+    "Peren"
+   ],
+   "themes": [
+    "Health & Nutrition",
+    "Education",
+    "Biodiversity & Wildlife",
+    "Tourism & Culture",
+    "Skills & Enterprise"
+   ],
+   "hq": "Duliajan, Assam",
+   "website": "https://www.oil-india.com",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "L11101AS1959GOI001148",
+   "cin_src": "https://www.oil-india.com/files/financial_results_documents/OIL_India_Annual_Report_2024_25.pdf",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "high",
+   "sources": [
+    "https://www.oil-india.com/files/financial_results_documents/OIL_India_Annual_Report_2024_25.pdf",
+    "https://www.oil-india.com/files/2025-07/Annual_Action_Plan_for_Website.pdf"
+   ],
+   "what": "FY 2024-25 CSR includes modular OT at Namsai District Hospital (aspirational district), rural sports in Changlang, Tripura livelihood village, Intanki NP eco-tourism.",
+   "as_of": "2025-07",
+   "status": "active",
+   "last_evidence_year": 2025,
+   "sector": "Oil and gas PSU; CSR in operational areas: health, sports, rural infrastructure",
+   "programmes": [
+    {
+     "name": "Aspirational district Namsai: modular OT at District Civil Hospital MCH block",
+     "districts": [
+      "Namsai"
+     ],
+     "themes": [
+      "Health & Nutrition"
+     ],
+     "partners": [
+      "DC Office Namsai"
+     ],
+     "years": "2024-25",
+     "amount": "NF",
+     "source": "https://www.oil-india.com/files/financial_results_documents/OIL_India_Annual_Report_2024_25.pdf"
+    },
+    {
+     "name": "OIL Rural Sports workshops, Changlang",
+     "districts": [
+      "Changlang"
+     ],
+     "themes": [
+      "Education"
+     ],
+     "partners": [],
+     "years": "2024-25",
+     "amount": "NF",
+     "source": "https://www.oil-india.com/files/financial_results_documents/OIL_India_Annual_Report_2024_25.pdf"
+    },
+    {
+     "name": "Intanki National Park sustainable development and eco-tourism",
+     "districts": [
+      "Peren"
+     ],
+     "themes": [
+      "Biodiversity & Wildlife",
+      "Tourism & Culture"
+     ],
+     "partners": [
+      "Intanki Forest Development Agency"
+     ],
+     "years": "2024-25",
+     "amount": "NF",
+     "source": "https://www.oil-india.com/files/financial_results_documents/OIL_India_Annual_Report_2024_25.pdf"
+    },
+    {
+     "name": "Annual Action Plan FY 2025-26: OIL Arogya, Sparsha MMUs, Shakti, Jigyasa, Swabalamban in Arunachal and Tripura (state level)",
+     "districts": [],
+     "themes": [
+      "Health & Nutrition",
+      "Education",
+      "Skills & Enterprise"
+     ],
+     "partners": [],
+     "years": "2025-26",
+     "amount": "NF",
+     "source": "https://www.oil-india.com/files/2025-07/Annual_Action_Plan_for_Website.pdf"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "HCLFoundation (HCLTech)",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir",
+    "Ladakh",
+    "Nagaland",
+    "Sikkim",
+    "Uttarakhand",
+    "Arunachal Pradesh",
+    "Meghalaya",
+    "Mizoram",
+    "Tripura",
+    "Assam"
+   ],
+   "districts": [
+    "Budgam",
+    "Chamoli",
+    "Almora",
+    "Kargil",
+    "Leh Ladakh",
+    "Noklak",
+    "Kiphire",
+    "Tuensang",
+    "Mon",
+    "Longleng",
+    "Mokokchung",
+    "Zunheboto",
+    "Kohima",
+    "Wokha",
+    "Dimapur",
+    "Peren",
+    "Phek"
+   ],
+   "themes": [
+    "Education",
+    "Health & Nutrition",
+    "Forests & Commons",
+    "Water & Springs",
+    "Biodiversity & Wildlife"
+   ],
+   "hq": "Noida, Uttar Pradesh",
+   "website": "https://www.hcltech.com/corporate/list-projects-fy-25-26",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "high",
+   "sources": [
+    "https://www.hcltech.com/sites/default/files/documents/resources/pdf-landing-page/files/2025/04/22/CSR-Projects-2025-26.pdf",
+    "https://indiacsr.in/?p=129039"
+   ],
+   "what": "FY 2025-26 approved projects include peace education in Budgam and Leh, early childhood education in Leh and Kargil, ECHO primary care across Nagaland and Peren health access.",
+   "as_of": "2025-04",
+   "status": "active",
+   "last_evidence_year": 2025,
+   "sector": "IT company foundation; education, health, Harit environment programme",
+   "programmes": [
+    {
+     "name": "Quality education through peace and safe learning environments",
+     "districts": [
+      "Budgam",
+      "Leh Ladakh"
+     ],
+     "themes": [
+      "Education"
+     ],
+     "partners": [],
+     "years": "5 years (FY 2025-26 list)",
+     "amount": "NF",
+     "source": "https://www.hcltech.com/sites/default/files/documents/resources/pdf-landing-page/files/2025/04/22/CSR-Projects-2025-26.pdf"
+    },
+    {
+     "name": "Strengthening Early Childhood Education",
+     "districts": [
+      "Leh Ladakh",
+      "Kargil"
+     ],
+     "themes": [
+      "Education"
+     ],
+     "partners": [],
+     "years": "1 to 4 years",
+     "amount": "NF",
+     "source": "https://www.hcltech.com/sites/default/files/documents/resources/pdf-landing-page/files/2025/04/22/CSR-Projects-2025-26.pdf"
+    },
+    {
+     "name": "ECHO model primary care providers, Nagaland",
+     "districts": [
+      "Dimapur",
+      "Kiphire",
+      "Kohima",
+      "Longleng",
+      "Mokokchung",
+      "Mon",
+      "Noklak",
+      "Peren",
+      "Phek",
+      "Tuensang",
+      "Wokha",
+      "Zunheboto"
+     ],
+     "themes": [
+      "Health & Nutrition"
+     ],
+     "partners": [],
+     "years": "1 year",
+     "amount": "NF",
+     "source": "https://www.hcltech.com/sites/default/files/documents/resources/pdf-landing-page/files/2025/04/22/CSR-Projects-2025-26.pdf"
+    },
+    {
+     "name": "Health care access, Tening block",
+     "districts": [
+      "Peren"
+     ],
+     "themes": [
+      "Health & Nutrition"
+     ],
+     "partners": [],
+     "years": "1 to 4 years",
+     "amount": "NF",
+     "source": "https://www.hcltech.com/sites/default/files/documents/resources/pdf-landing-page/files/2025/04/22/CSR-Projects-2025-26.pdf"
+    },
+    {
+     "name": "Technology-enabled teacher capacity building, Sikkim (old district names)",
+     "districts": [],
+     "themes": [
+      "Education"
+     ],
+     "partners": [],
+     "years": "3 years",
+     "amount": "NF",
+     "source": "https://www.hcltech.com/sites/default/files/documents/resources/pdf-landing-page/files/2025/04/22/CSR-Projects-2025-26.pdf"
+    },
+    {
+     "name": "Harit afforestation and waterbody programmes (states incl. Uttarakhand, Sikkim, Arunachal, Assam, Meghalaya, Mizoram, Nagaland, Tripura)",
+     "districts": [],
+     "themes": [
+      "Forests & Commons",
+      "Water & Springs"
+     ],
+     "partners": [],
+     "years": "4 years",
+     "amount": "NF",
+     "source": "https://www.hcltech.com/sites/default/files/documents/resources/pdf-landing-page/files/2025/04/22/CSR-Projects-2025-26.pdf"
+    },
+    {
+     "name": "Native biodiversity restoration in Chamoli and Almora (2023 report)",
+     "districts": [
+      "Chamoli",
+      "Almora"
+     ],
+     "themes": [
+      "Biodiversity & Wildlife"
+     ],
+     "partners": [
+      "NMCG",
+      "INTACH"
+     ],
+     "years": "to 2026",
+     "amount": "NF",
+     "source": "https://indiacsr.in/?p=129039"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Anandana, The Coca-Cola India Foundation",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Rudra Prayag"
+   ],
+   "themes": [
+    "Waste & Circularity",
+    "Agriculture & Horticulture"
+   ],
+   "hq": "Gurugram, Haryana",
+   "website": "https://give.do/discover/17NK/anandana/",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://thecsruniverse.com/articles/coca-cola-india-foundation-healing-himalayas-set-up-waste-management-facility-in-kedarnath",
+    "https://thecsruniverse.com/articles/coca-cola-india-foundation-marks-7-years-of-project-unnati-apple-in-uttarakhand"
+   ],
+   "what": "Funds a Kedarnath Material Recovery Facility with Healing Himalayas (2026) and Project Unnati Apple with Indo-Dutch Horticulture Technologies since 2018.",
+   "as_of": "2026-05",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "Beverage company foundation; waste, horticulture livelihoods, water",
+   "programmes": [
+    {
+     "name": "Himalayan Harmony Project: Material Recovery Facility, Kedarnath (3 TPD)",
+     "districts": [
+      "Rudra Prayag"
+     ],
+     "themes": [
+      "Waste & Circularity"
+     ],
+     "partners": [
+      "Healing Himalayas Foundation",
+      "Rudraprayag district administration"
+     ],
+     "years": "2026",
+     "amount": "NF",
+     "source": "https://thecsruniverse.com/articles/coca-cola-india-foundation-healing-himalayas-set-up-waste-management-facility-in-kedarnath"
+    },
+    {
+     "name": "Project Unnati Apple (ultra-high-density orchards; Bhimtal facility, Sunali village Purola)",
+     "districts": [],
+     "themes": [
+      "Agriculture & Horticulture"
+     ],
+     "partners": [
+      "Indo-Dutch Horticulture Technologies"
+     ],
+     "years": "2018-2025",
+     "amount": "NF",
+     "source": "https://thecsruniverse.com/articles/coca-cola-india-foundation-marks-7-years-of-project-unnati-apple-in-uttarakhand"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "SBI Foundation / SBI General Insurance",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Chamoli"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Climate Action"
+   ],
+   "hq": "Mumbai, Maharashtra",
+   "website": "NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://thecsruniverse.com/articles/sbi-general-insurance-building-sustainable-livelihood-model-in-chamoli-s-ecologically-fragile-himalayan-villages"
+   ],
+   "what": "Three-year climate-resilient livelihoods project with HESCO for 570 households in Joshimath block, Chamoli (final year as of Dec 2024).",
+   "as_of": "2024-12",
+   "status": "unclear",
+   "last_evidence_year": 2024,
+   "sector": "Bank-group CSR; climate-resilient livelihoods",
+   "programmes": [
+    {
+     "name": "Climate-resilient livelihoods, Joshimath block",
+     "districts": [
+      "Chamoli"
+     ],
+     "themes": [
+      "Livelihoods & Rural Dev",
+      "Climate Action"
+     ],
+     "partners": [
+      "HESCO"
+     ],
+     "years": "3 years to about 2025",
+     "amount": "NF",
+     "source": "https://thecsruniverse.com/articles/sbi-general-insurance-building-sustainable-livelihood-model-in-chamoli-s-ecologically-fragile-himalayan-villages"
+    }
+   ],
+   "grantees": [
+    "HESCO"
+   ]
+  },
+  {
+   "name": "Nestle India Ltd",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh",
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Mandi",
+    "Chamba",
+    "Uttar Kashi",
+    "Udam Singh Nagar"
+   ],
+   "themes": [
+    "Disaster Risk & Glaciers",
+    "Waste & Circularity"
+   ],
+   "hq": "Gurugram, Haryana",
+   "website": "https://www.nestle.in/csv",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "L15202DL1959PLC003786",
+   "cin_src": "https://nsearchives.nseindia.com/corporate/NESTLEIND1_03062025003115_Nestle_India_BRSR.pdf",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "high",
+   "sources": [
+    "https://nsearchives.nseindia.com/corporate/NESTLEIND1_03062025003115_Nestle_India_BRSR.pdf",
+    "https://indiacsr.in/csr-nestle-india-supports-flood-relief-efforts-in-himachal-pradesh/",
+    "https://ae.marketscreener.com/news/nestle-india-nestle-india-extends-its-disaster-relief-support-to-flood-hit-uttarkashi-hands-over-ce7d58d8d98df32c"
+   ],
+   "what": "BRSR FY 2024-25 lists CSR in aspirational districts Chamba and Udham Singh Nagar; Hilldaari waste project; 2025 flood relief in Mandi and Uttarkashi.",
+   "as_of": "2025-09",
+   "status": "active",
+   "last_evidence_year": 2025,
+   "sector": "FMCG; factories at Tahliwal (HP) and Pantnagar (UK); village development, Project Hilldaari waste, disaster relief",
+   "programmes": [
+    {
+     "name": "CSR in aspirational districts FY 2024-25",
+     "districts": [
+      "Chamba",
+      "Udam Singh Nagar"
+     ],
+     "themes": [],
+     "partners": [],
+     "years": "2024-25",
+     "amount": "NF",
+     "source": "https://nsearchives.nseindia.com/corporate/NESTLEIND1_03062025003115_Nestle_India_BRSR.pdf"
+    },
+    {
+     "name": "Flood relief grocery kits, Mandi district (July 2025)",
+     "districts": [
+      "Mandi"
+     ],
+     "themes": [
+      "Disaster Risk & Glaciers"
+     ],
+     "partners": [],
+     "years": "2025",
+     "amount": "NF",
+     "source": "https://indiacsr.in/csr-nestle-india-supports-flood-relief-efforts-in-himachal-pradesh/"
+    },
+    {
+     "name": "Flood relief, 2,000 grocery kits for Uttarkashi (Sept 2025)",
+     "districts": [
+      "Uttar Kashi"
+     ],
+     "themes": [
+      "Disaster Risk & Glaciers"
+     ],
+     "partners": [],
+     "years": "2025",
+     "amount": "NF",
+     "source": "https://ae.marketscreener.com/news/nestle-india-nestle-india-extends-its-disaster-relief-support-to-flood-hit-uttarkashi-hands-over-ce7d58d8d98df32c"
+    },
+    {
+     "name": "Project Hilldaari sustainable waste management (hill stations incl. Palampur, Dalhousie per press)",
+     "districts": [],
+     "themes": [
+      "Waste & Circularity"
+     ],
+     "partners": [],
+     "years": "2024-25",
+     "amount": "NF",
+     "source": "https://nsearchives.nseindia.com/corporate/NESTLEIND1_03062025003115_Nestle_India_BRSR.pdf"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Ambuja Cements Ltd (Adani Group) / Ambuja Foundation",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Solan",
+    "Sirmaur",
+    "Mandi",
+    "Bilaspur",
+    "Hamirpur",
+    "Kangra",
+    "Una"
+   ],
+   "themes": [
+    "Water & Springs",
+    "Agriculture & Horticulture",
+    "Climate Action",
+    "Skills & Enterprise",
+    "Women & Gender",
+    "Health & Nutrition"
+   ],
+   "hq": "Ahmedabad, Gujarat",
+   "website": "https://www.ambujafoundation.org/ngo-himachal-pradesh",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "high",
+   "sources": [
+    "https://thecsruniverse.com/articles/ambuja-foundation-and-nabard-drive-sustainable-development-in-himachal-pradesh-benefiting-9-700-farmers",
+    "https://www.ambujafoundation.org/ngo-himachal-pradesh"
+   ],
+   "what": "Works in 228 villages across Solan, Mandi, Una, Sirmaur, Kangra, Hamirpur, Bilaspur; NABARD watershed partnership since 2012 around Darlaghat and Nalagarh.",
+   "as_of": "2025-08",
+   "status": "active",
+   "last_evidence_year": 2025,
+   "sector": "Cement company foundation; watershed, springshed, agriculture, women's SHGs, skills",
+   "programmes": [
+    {
+     "name": "Watershed and climate proofing with NABARD, Darlaghat and Nalagarh (167 villages, 9,700 farmers)",
+     "districts": [
+      "Solan"
+     ],
+     "themes": [
+      "Water & Springs",
+      "Agriculture & Horticulture",
+      "Climate Action"
+     ],
+     "partners": [
+      "NABARD"
+     ],
+     "years": "2012-2025",
+     "amount": "FPO turnover Rs 376.50 lakh in 2024-25",
+     "source": "https://thecsruniverse.com/articles/ambuja-foundation-and-nabard-drive-sustainable-development-in-himachal-pradesh-benefiting-9-700-farmers"
+    },
+    {
+     "name": "Skill institutes at Darlaghat, Nalagarh, Una, Kangra; SHGs, health, education",
+     "districts": [
+      "Solan",
+      "Mandi",
+      "Una",
+      "Sirmaur",
+      "Kangra",
+      "Hamirpur",
+      "Bilaspur"
+     ],
+     "themes": [
+      "Skills & Enterprise",
+      "Women & Gender",
+      "Health & Nutrition"
+     ],
+     "partners": [
+      "Jal Shakti Vibhag"
+     ],
+     "years": "NF",
+     "amount": "NF",
+     "source": "https://www.ambujafoundation.org/ngo-himachal-pradesh"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "ITC Ltd (Mission Sunehra Kal)",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "Uttarakhand",
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Solan",
+    "Haridwar"
+   ],
+   "themes": [
+    "Waste & Circularity",
+    "Agriculture & Horticulture",
+    "Water & Springs",
+    "Education"
+   ],
+   "hq": "Kolkata, West Bengal",
+   "website": "https://www.itcportal.com/sustainability/impact-studies.aspx",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://itcportal.com/content/dam/itc-corporate/pdfs/sustainability-corporate-social-responsibility/waste-management-gt-report-ia-230726.pdf",
+    "https://itcportal.com/content/dam/itc-corporate/pdfs/sustainability-corporate-social-responsibility/impact-assessment-11-07-2025a.pdf",
+    "https://itcportal.com/content/dam/itc-corporate/pdfs/sustainability-corporate-social-responsibility/impact-assessment-24-07-2025a.pdf"
+   ],
+   "what": "Impact assessments (published 2025-26) cover a waste management programme in Haridwar (FY 2023-24) and climate-smart agriculture in Solan.",
+   "as_of": "2025-07",
+   "status": "unclear",
+   "last_evidence_year": 2025,
+   "sector": "Conglomerate CSR: waste management, climate-smart agriculture, education",
+   "programmes": [
+    {
+     "name": "Waste management programme, Haridwar (assessed for FY 2023-24)",
+     "districts": [
+      "Haridwar"
+     ],
+     "themes": [
+      "Waste & Circularity"
+     ],
+     "partners": [],
+     "years": "2023-24",
+     "amount": "NF",
+     "source": "https://itcportal.com/content/dam/itc-corporate/pdfs/sustainability-corporate-social-responsibility/waste-management-gt-report-ia-230726.pdf"
+    },
+    {
+     "name": "Climate Smart Agriculture and water stewardship, Solan",
+     "districts": [
+      "Solan"
+     ],
+     "themes": [
+      "Agriculture & Horticulture",
+      "Water & Springs"
+     ],
+     "partners": [],
+     "years": "NF",
+     "amount": "NF",
+     "source": "https://itcportal.com/content/dam/itc-corporate/pdfs/sustainability-corporate-social-responsibility/impact-assessment-11-07-2025a.pdf"
+    },
+    {
+     "name": "Human capital development in schools (HP and Uttarakhand, state level)",
+     "districts": [],
+     "themes": [
+      "Education"
+     ],
+     "partners": [],
+     "years": "assessed Feb 2025",
+     "amount": "NF",
+     "source": "https://itcportal.com/content/dam/itc-corporate/pdfs/sustainability-corporate-social-responsibility/impact-assessment-24-07-2025a.pdf"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Power Transmission Corporation of Uttarakhand Ltd (PTCUL)",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Dehradun",
+    "Chamoli",
+    "Pithoragarh",
+    "Champawat",
+    "Udam Singh Nagar"
+   ],
+   "themes": [
+    "Education",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Dehradun, Uttarakhand",
+   "website": "https://ptcul.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "high",
+   "sources": [
+    "https://ptcul.org/document/corporate-social-responsibility-2025-26.pdf"
+   ],
+   "what": "FY 2025-26 approved CSR: digital library at Jaurasi Pithoragarh, Gram Sabha Hatt works Chamoli, smart class Khatima, classrooms Dehradun, Tanakpur community centre.",
+   "as_of": "2025-04",
+   "status": "active",
+   "last_evidence_year": 2025,
+   "sector": "State transmission PSU; small CSR grants in education and rural development",
+   "programmes": [
+    {
+     "name": "CSR projects FY 2025-26",
+     "districts": [
+      "Pithoragarh",
+      "Chamoli",
+      "Udam Singh Nagar",
+      "Dehradun",
+      "Champawat"
+     ],
+     "themes": [
+      "Education",
+      "Livelihoods & Rural Dev"
+     ],
+     "partners": [
+      "Balakdev Foundation",
+      "Mahila Mangal Dal Gram Sabha Hatt",
+      "Jan Sangharsh Morcha",
+      "Doon Library & Research Centre",
+      "N.D. Tiwari Trust & Research Foundation"
+     ],
+     "years": "2025-26",
+     "amount": "NF",
+     "source": "https://ptcul.org/document/corporate-social-responsibility-2025-26.pdf"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "HSBC India",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "Uttarakhand",
+    "Manipur",
+    "Arunachal Pradesh"
+   ],
+   "districts": [],
+   "themes": [
+    "Education",
+    "Health & Nutrition",
+    "Clean Energy"
+   ],
+   "hq": "Mumbai, Maharashtra",
+   "website": "https://www.about.hsbc.bank.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "low",
+   "sources": [
+    "https://www.about.hsbc.bank.in/-/media/india/en/pdf/260622-csr-projects-approved-by-the-board-in-fy-2025-26.pdf"
+   ],
+   "what": "FY 2025-26 board-approved CSR includes Purkal Youth Development Society (Uttarakhand), MSF India (Manipur), United Way of Mumbai solar schools (Arunachal).",
+   "as_of": "2025-04",
+   "status": "active",
+   "last_evidence_year": 2025,
+   "sector": "Bank CSR grants via NGOs",
+   "programmes": [
+    {
+     "name": "CSR projects FY 2025-26 (state level)",
+     "districts": [],
+     "themes": [
+      "Education",
+      "Health & Nutrition",
+      "Clean Energy"
+     ],
+     "partners": [
+      "Purkal Youth Development Society",
+      "Medecins Sans Frontieres India",
+      "United Way of Mumbai"
+     ],
+     "years": "2025-26",
+     "amount": "NF",
+     "source": "https://www.about.hsbc.bank.in/-/media/india/en/pdf/260622-csr-projects-approved-by-the-board-in-fy-2025-26.pdf"
+    }
+   ],
+   "grantees": [
+    "Purkal Youth Development Society"
+   ]
+  },
+  {
+   "name": "General Insurance Corporation of India (GIC Re)",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir",
+    "Nagaland",
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Jammu"
+   ],
+   "themes": [
+    "Health & Nutrition",
+    "Livelihoods & Rural Dev",
+    "Waste & Circularity"
+   ],
+   "hq": "Mumbai, Maharashtra",
+   "website": "https://www.gicre.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://www.gicre.in/images/2026/CSR_Activities_25-26.pdf"
+   ],
+   "what": "FY 2025-26 CSR: district-wide women's cancer prevention mission in Jammu (HOPE), AROH Foundation work in Nagaland, IIT Mandi solar PV recycling.",
+   "as_of": "2026-03",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "Reinsurance PSU; CSR grants in health and research",
+   "programmes": [
+    {
+     "name": "Preventive healthcare mission for women's cancer, Jammu",
+     "districts": [
+      "Jammu"
+     ],
+     "themes": [
+      "Health & Nutrition"
+     ],
+     "partners": [
+      "Human Organisation for Patronisation of Environment (HOPE) Kashmir"
+     ],
+     "years": "2025-26",
+     "amount": "NF",
+     "source": "https://www.gicre.in/images/2026/CSR_Activities_25-26.pdf"
+    },
+    {
+     "name": "AROH Foundation project, Nagaland (state level); IIT Mandi solar PV recycling",
+     "districts": [],
+     "themes": [
+      "Livelihoods & Rural Dev",
+      "Waste & Circularity"
+     ],
+     "partners": [
+      "AROH Foundation",
+      "IIT Mandi"
+     ],
+     "years": "2025-26",
+     "amount": "NF",
+     "source": "https://www.gicre.in/images/2026/CSR_Activities_25-26.pdf"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Kotak Mahindra Bank",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "Uttarakhand",
+    "Mizoram",
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Aizawl"
+   ],
+   "themes": [
+    "Disaster Risk & Glaciers"
+   ],
+   "hq": "Mumbai, Maharashtra",
+   "website": "https://www.kotak.bank.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "low",
+   "sources": [
+    "https://www.kotak.bank.in/content/dam/Kotak/about-us/csr-policy/list-of-projects-fy2026.pdf"
+   ],
+   "what": "FY 2026 project list includes Uttarakhand relief via Sewa International and SEEDS, and badminton academy support including Aizawl.",
+   "as_of": "2026-03",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "Bank CSR",
+   "programmes": [
+    {
+     "name": "Relief and rehabilitation (Uttarakhand, multiple districts); Pullela Gopichand Badminton Foundation (Aizawl)",
+     "districts": [
+      "Aizawl"
+     ],
+     "themes": [
+      "Disaster Risk & Glaciers"
+     ],
+     "partners": [
+      "Sewa International",
+      "SEEDS",
+      "Pullela Gopichand Badminton Foundation"
+     ],
+     "years": "2025-26",
+     "amount": "NF",
+     "source": "https://www.kotak.bank.in/content/dam/Kotak/about-us/csr-policy/list-of-projects-fy2026.pdf"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "North Eastern Development Finance Corporation Ltd (NEDFi)",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "Meghalaya",
+    "Arunachal Pradesh",
+    "Manipur",
+    "Nagaland",
+    "Tripura",
+    "Mizoram"
+   ],
+   "districts": [],
+   "themes": [
+    "Skills & Enterprise",
+    "Health & Nutrition"
+   ],
+   "hq": "Guwahati, Assam",
+   "website": "https://www.nedfi.com/csr-activities",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "low",
+   "sources": [
+    "https://www.nedfi.com/wp-content/uploads/2025/07/CSR-Activity-FY-2024-25.pdf"
+   ],
+   "what": "FY 2024-25 CSR Rs 241.14 lakh: handloom cluster projects at Kulpui and Saipung (Meghalaya), TB nutrition support in six NE states, Mizoram cyclone relief.",
+   "as_of": "2025-03",
+   "status": "active",
+   "last_evidence_year": 2025,
+   "sector": "Development finance PSU; handloom clusters, TB nutrition, awareness",
+   "programmes": [
+    {
+     "name": "Handloom clusters Kulpui and Saipung (Meghalaya); TB patient nutrition; organ donation workshops",
+     "districts": [],
+     "themes": [
+      "Skills & Enterprise",
+      "Health & Nutrition"
+     ],
+     "partners": [
+      "Janakalyan Trust",
+      "NESHILP"
+     ],
+     "years": "2024-25",
+     "amount": "Rs 241.14 lakh total CSR",
+     "source": "https://www.nedfi.com/wp-content/uploads/2025/07/CSR-Activity-FY-2024-25.pdf"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Asahi India Glass Limited",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Haridwar"
+   ],
+   "themes": [],
+   "hq": "NF",
+   "website": "NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "L26102DL1984PLC019542",
+   "cin_src": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://ckan.indiadataportal.com/dataset/corporate-social-responsibility-csr",
+    "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+   ],
+   "what": "MCA CSR project data (2014 to 2020 window) tags CSR spend to Haridwar; total Rs 1.47 crore.",
+   "as_of": "2023-10",
+   "status": "unclear",
+   "last_evidence_year": 2020,
+   "sector": "NF (MCA company-district extract gives no sector per company)",
+   "programmes": [
+    {
+     "name": "CSR spend tagged to district in MCA 'CSR Projects By Companies' extract",
+     "districts": [
+      "Haridwar"
+     ],
+     "themes": [],
+     "partners": [],
+     "years": "2014-2020",
+     "amount": "Indicative, summed over window: Haridwar Rs 1.47 crore",
+     "source": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Bajaj Auto Limited",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Udam Singh Nagar",
+    "Nainital"
+   ],
+   "themes": [],
+   "hq": "NF",
+   "website": "NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "L65993PN2007PLC130076",
+   "cin_src": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://ckan.indiadataportal.com/dataset/corporate-social-responsibility-csr",
+    "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+   ],
+   "what": "MCA CSR project data (2014 to 2020 window) tags CSR spend to Udam Singh Nagar, Nainital; total Rs 8.08 crore.",
+   "as_of": "2023-10",
+   "status": "unclear",
+   "last_evidence_year": 2020,
+   "sector": "NF (MCA company-district extract gives no sector per company)",
+   "programmes": [
+    {
+     "name": "CSR spend tagged to district in MCA 'CSR Projects By Companies' extract",
+     "districts": [
+      "Udam Singh Nagar",
+      "Nainital"
+     ],
+     "themes": [],
+     "partners": [],
+     "years": "2014-2020",
+     "amount": "Indicative, summed over window: Udam Singh Nagar Rs 8.0 crore; Nainital Rs 0.08 crore",
+     "source": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Bajaj Holdings & Investment Limited",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Almora",
+    "Nainital"
+   ],
+   "themes": [],
+   "hq": "NF",
+   "website": "NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "L35911PN1945PLC004656",
+   "cin_src": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://ckan.indiadataportal.com/dataset/corporate-social-responsibility-csr",
+    "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+   ],
+   "what": "MCA CSR project data (2014 to 2020 window) tags CSR spend to Almora, Nainital; total Rs 1.7 crore.",
+   "as_of": "2023-10",
+   "status": "unclear",
+   "last_evidence_year": 2020,
+   "sector": "NF (MCA company-district extract gives no sector per company)",
+   "programmes": [
+    {
+     "name": "CSR spend tagged to district in MCA 'CSR Projects By Companies' extract",
+     "districts": [
+      "Almora",
+      "Nainital"
+     ],
+     "themes": [],
+     "partners": [],
+     "years": "2014-2020",
+     "amount": "Indicative, summed over window: Almora Rs 0.59 crore; Nainital Rs 1.11 crore",
+     "source": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Bharat Electronics Limited",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "Uttarakhand",
+    "Nagaland"
+   ],
+   "districts": [
+    "Dehradun",
+    "Kohima"
+   ],
+   "themes": [],
+   "hq": "NF",
+   "website": "NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "L32309KA1954GOI000787",
+   "cin_src": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://ckan.indiadataportal.com/dataset/corporate-social-responsibility-csr",
+    "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+   ],
+   "what": "MCA CSR project data (2014 to 2020 window) tags CSR spend to Dehradun, Kohima; total Rs 1.07 crore.",
+   "as_of": "2023-10",
+   "status": "unclear",
+   "last_evidence_year": 2020,
+   "sector": "NF (MCA company-district extract gives no sector per company)",
+   "programmes": [
+    {
+     "name": "CSR spend tagged to district in MCA 'CSR Projects By Companies' extract",
+     "districts": [
+      "Dehradun",
+      "Kohima"
+     ],
+     "themes": [],
+     "partners": [],
+     "years": "2014-2020",
+     "amount": "Indicative, summed over window: Dehradun Rs 0.92 crore; Kohima Rs 0.15 crore",
+     "source": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Bharat Heavy Electricals Limited",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Haridwar"
+   ],
+   "themes": [],
+   "hq": "NF",
+   "website": "NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "L74899DL1964GOI004281",
+   "cin_src": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://ckan.indiadataportal.com/dataset/corporate-social-responsibility-csr",
+    "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+   ],
+   "what": "MCA CSR project data (2014 to 2020 window) tags CSR spend to Haridwar; total Rs 22.73 crore.",
+   "as_of": "2023-10",
+   "status": "unclear",
+   "last_evidence_year": 2020,
+   "sector": "NF (MCA company-district extract gives no sector per company)",
+   "programmes": [
+    {
+     "name": "CSR spend tagged to district in MCA 'CSR Projects By Companies' extract",
+     "districts": [
+      "Haridwar"
+     ],
+     "themes": [],
+     "partners": [],
+     "years": "2014-2020",
+     "amount": "Indicative, summed over window: Haridwar Rs 22.73 crore",
+     "source": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Bharat Petroleum Corporation Limited",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Dehradun"
+   ],
+   "themes": [],
+   "hq": "NF",
+   "website": "NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "L23220MH1952GOI008931",
+   "cin_src": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://ckan.indiadataportal.com/dataset/corporate-social-responsibility-csr",
+    "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+   ],
+   "what": "MCA CSR project data (2014 to 2020 window) tags CSR spend to Dehradun; total Rs 1.37 crore.",
+   "as_of": "2023-10",
+   "status": "unclear",
+   "last_evidence_year": 2020,
+   "sector": "NF (MCA company-district extract gives no sector per company)",
+   "programmes": [
+    {
+     "name": "CSR spend tagged to district in MCA 'CSR Projects By Companies' extract",
+     "districts": [
+      "Dehradun"
+     ],
+     "themes": [],
+     "partners": [],
+     "years": "2014-2020",
+     "amount": "Indicative, summed over window: Dehradun Rs 1.37 crore",
+     "source": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Coal India Ltd Govt Of India Undertaking",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "Uttarakhand",
+    "Meghalaya"
+   ],
+   "districts": [
+    "Chamoli",
+    "East Khasi Hills"
+   ],
+   "themes": [],
+   "hq": "NF",
+   "website": "NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "L23109WB1973GOI028844",
+   "cin_src": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://ckan.indiadataportal.com/dataset/corporate-social-responsibility-csr",
+    "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+   ],
+   "what": "MCA CSR project data (2014 to 2020 window) tags CSR spend to Chamoli, East Khasi Hills; total Rs 10.18 crore.",
+   "as_of": "2023-10",
+   "status": "unclear",
+   "last_evidence_year": 2020,
+   "sector": "NF (MCA company-district extract gives no sector per company)",
+   "programmes": [
+    {
+     "name": "CSR spend tagged to district in MCA 'CSR Projects By Companies' extract",
+     "districts": [
+      "Chamoli",
+      "East Khasi Hills"
+     ],
+     "themes": [],
+     "partners": [],
+     "years": "2014-2020",
+     "amount": "Indicative, summed over window: Chamoli Rs 9.5 crore; East Khasi Hills Rs 0.68 crore",
+     "source": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Container Corporation Of India Limited",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh",
+    "Tripura"
+   ],
+   "districts": [
+    "Shimla",
+    "West Tripura"
+   ],
+   "themes": [],
+   "hq": "NF",
+   "website": "NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "L63011DL1988GOI030915",
+   "cin_src": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://ckan.indiadataportal.com/dataset/corporate-social-responsibility-csr",
+    "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+   ],
+   "what": "MCA CSR project data (2014 to 2020 window) tags CSR spend to Shimla, West Tripura; total Rs 1.61 crore.",
+   "as_of": "2023-10",
+   "status": "unclear",
+   "last_evidence_year": 2020,
+   "sector": "NF (MCA company-district extract gives no sector per company)",
+   "programmes": [
+    {
+     "name": "CSR spend tagged to district in MCA 'CSR Projects By Companies' extract",
+     "districts": [
+      "Shimla",
+      "West Tripura"
+     ],
+     "themes": [],
+     "partners": [],
+     "years": "2014-2020",
+     "amount": "Indicative, summed over window: Shimla Rs 1.4 crore; West Tripura Rs 0.21 crore",
+     "source": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Crompton Greaves Consumer Electricals Limited",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Solan"
+   ],
+   "themes": [],
+   "hq": "NF",
+   "website": "NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "L31900MH2015PLC262254",
+   "cin_src": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://ckan.indiadataportal.com/dataset/corporate-social-responsibility-csr",
+    "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+   ],
+   "what": "MCA CSR project data (2014 to 2020 window) tags CSR spend to Solan; total Rs 1.36 crore.",
+   "as_of": "2023-10",
+   "status": "unclear",
+   "last_evidence_year": 2020,
+   "sector": "NF (MCA company-district extract gives no sector per company)",
+   "programmes": [
+    {
+     "name": "CSR spend tagged to district in MCA 'CSR Projects By Companies' extract",
+     "districts": [
+      "Solan"
+     ],
+     "themes": [],
+     "partners": [],
+     "years": "2014-2020",
+     "amount": "Indicative, summed over window: Solan Rs 1.36 crore",
+     "source": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Gabriel India Limited",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Solan"
+   ],
+   "themes": [],
+   "hq": "NF",
+   "website": "NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "L34101PN1961PLC015735",
+   "cin_src": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://ckan.indiadataportal.com/dataset/corporate-social-responsibility-csr",
+    "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+   ],
+   "what": "MCA CSR project data (2014 to 2020 window) tags CSR spend to Solan; total Rs 2.75 crore.",
+   "as_of": "2023-10",
+   "status": "unclear",
+   "last_evidence_year": 2020,
+   "sector": "NF (MCA company-district extract gives no sector per company)",
+   "programmes": [
+    {
+     "name": "CSR spend tagged to district in MCA 'CSR Projects By Companies' extract",
+     "districts": [
+      "Solan"
+     ],
+     "themes": [],
+     "partners": [],
+     "years": "2014-2020",
+     "amount": "Indicative, summed over window: Solan Rs 2.75 crore",
+     "source": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Genus Power Infrastructures Limited",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Haridwar"
+   ],
+   "themes": [],
+   "hq": "NF",
+   "website": "NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "L51909UP1992PLC051997",
+   "cin_src": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://ckan.indiadataportal.com/dataset/corporate-social-responsibility-csr",
+    "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+   ],
+   "what": "MCA CSR project data (2014 to 2020 window) tags CSR spend to Haridwar; total Rs 0.38 crore.",
+   "as_of": "2023-10",
+   "status": "unclear",
+   "last_evidence_year": 2020,
+   "sector": "NF (MCA company-district extract gives no sector per company)",
+   "programmes": [
+    {
+     "name": "CSR spend tagged to district in MCA 'CSR Projects By Companies' extract",
+     "districts": [
+      "Haridwar"
+     ],
+     "themes": [],
+     "partners": [],
+     "years": "2014-2020",
+     "amount": "Indicative, summed over window: Haridwar Rs 0.38 crore",
+     "source": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Greenply Industries Ltd",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "Nagaland"
+   ],
+   "districts": [
+    "Mon"
+   ],
+   "themes": [],
+   "hq": "NF",
+   "website": "NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "L20211AS1990PLC003484",
+   "cin_src": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://ckan.indiadataportal.com/dataset/corporate-social-responsibility-csr",
+    "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+   ],
+   "what": "MCA CSR project data (2014 to 2020 window) tags CSR spend to Mon; total Rs 1.29 crore.",
+   "as_of": "2023-10",
+   "status": "unclear",
+   "last_evidence_year": 2020,
+   "sector": "NF (MCA company-district extract gives no sector per company)",
+   "programmes": [
+    {
+     "name": "CSR spend tagged to district in MCA 'CSR Projects By Companies' extract",
+     "districts": [
+      "Mon"
+     ],
+     "themes": [],
+     "partners": [],
+     "years": "2014-2020",
+     "amount": "Indicative, summed over window: Mon Rs 1.29 crore",
+     "source": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Himachal Futuristic Communications Limited",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Solan"
+   ],
+   "themes": [],
+   "hq": "NF",
+   "website": "NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "L64200HP1987PLC007466",
+   "cin_src": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://ckan.indiadataportal.com/dataset/corporate-social-responsibility-csr",
+    "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+   ],
+   "what": "MCA CSR project data (2014 to 2020 window) tags CSR spend to Solan; total Rs 1.46 crore.",
+   "as_of": "2023-10",
+   "status": "unclear",
+   "last_evidence_year": 2020,
+   "sector": "NF (MCA company-district extract gives no sector per company)",
+   "programmes": [
+    {
+     "name": "CSR spend tagged to district in MCA 'CSR Projects By Companies' extract",
+     "districts": [
+      "Solan"
+     ],
+     "themes": [],
+     "partners": [],
+     "years": "2014-2020",
+     "amount": "Indicative, summed over window: Solan Rs 1.46 crore",
+     "source": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Infosys Limited",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Champawat"
+   ],
+   "themes": [],
+   "hq": "NF",
+   "website": "NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "L85110KA1981PLC013115",
+   "cin_src": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://ckan.indiadataportal.com/dataset/corporate-social-responsibility-csr",
+    "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+   ],
+   "what": "MCA CSR project data (2014 to 2020 window) tags CSR spend to Champawat; total Rs 1.0 crore.",
+   "as_of": "2023-10",
+   "status": "unclear",
+   "last_evidence_year": 2020,
+   "sector": "NF (MCA company-district extract gives no sector per company)",
+   "programmes": [
+    {
+     "name": "CSR spend tagged to district in MCA 'CSR Projects By Companies' extract",
+     "districts": [
+      "Champawat"
+     ],
+     "themes": [],
+     "partners": [],
+     "years": "2014-2020",
+     "amount": "Indicative, summed over window: Champawat Rs 1.0 crore",
+     "source": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Infrastructure Leasing And Financial Services Limited",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Udhampur"
+   ],
+   "themes": [],
+   "hq": "NF",
+   "website": "NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "L65990MH1987PLC044571",
+   "cin_src": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://ckan.indiadataportal.com/dataset/corporate-social-responsibility-csr",
+    "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+   ],
+   "what": "MCA CSR project data (2014 to 2020 window) tags CSR spend to Udhampur; total Rs 0.4 crore.",
+   "as_of": "2023-10",
+   "status": "unclear",
+   "last_evidence_year": 2020,
+   "sector": "NF (MCA company-district extract gives no sector per company)",
+   "programmes": [
+    {
+     "name": "CSR spend tagged to district in MCA 'CSR Projects By Companies' extract",
+     "districts": [
+      "Udhampur"
+     ],
+     "themes": [],
+     "partners": [],
+     "years": "2014-2020",
+     "amount": "Indicative, summed over window: Udhampur Rs 0.4 crore",
+     "source": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Ircon International Limited",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir",
+    "West Bengal",
+    "Tripura"
+   ],
+   "districts": [
+    "Baramulla",
+    "Udhampur",
+    "Reasi",
+    "Kalimpong",
+    "West Tripura"
+   ],
+   "themes": [],
+   "hq": "NF",
+   "website": "NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "L45203DL1976GOI008171",
+   "cin_src": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://ckan.indiadataportal.com/dataset/corporate-social-responsibility-csr",
+    "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+   ],
+   "what": "MCA CSR project data (2014 to 2020 window) tags CSR spend to Baramulla, Udhampur, Reasi, Kalimpong, West Tripura; total Rs 0.68 crore.",
+   "as_of": "2023-10",
+   "status": "unclear",
+   "last_evidence_year": 2020,
+   "sector": "NF (MCA company-district extract gives no sector per company)",
+   "programmes": [
+    {
+     "name": "CSR spend tagged to district in MCA 'CSR Projects By Companies' extract",
+     "districts": [
+      "Baramulla",
+      "Udhampur",
+      "Reasi",
+      "Kalimpong",
+      "West Tripura"
+     ],
+     "themes": [],
+     "partners": [],
+     "years": "2014-2020",
+     "amount": "Indicative, summed over window: Baramulla Rs 0.21 crore; Udhampur Rs 0.01 crore; Reasi Rs 0.01 crore; Kalimpong Rs 0.1 crore; West Tripura Rs 0.35 crore",
+     "source": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Jaiprakash Power Ventures Limited",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Chamoli"
+   ],
+   "themes": [],
+   "hq": "NF",
+   "website": "NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "L40101HP1994PLC015483",
+   "cin_src": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://ckan.indiadataportal.com/dataset/corporate-social-responsibility-csr",
+    "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+   ],
+   "what": "MCA CSR project data (2014 to 2020 window) tags CSR spend to Chamoli; total Rs 4.5 crore.",
+   "as_of": "2023-10",
+   "status": "unclear",
+   "last_evidence_year": 2020,
+   "sector": "NF (MCA company-district extract gives no sector per company)",
+   "programmes": [
+    {
+     "name": "CSR spend tagged to district in MCA 'CSR Projects By Companies' extract",
+     "districts": [
+      "Chamoli"
+     ],
+     "themes": [],
+     "partners": [],
+     "years": "2014-2020",
+     "amount": "Indicative, summed over window: Chamoli Rs 4.5 crore",
+     "source": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Jsw Energy Limited",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Kinnaur",
+    "Chamba"
+   ],
+   "themes": [],
+   "hq": "NF",
+   "website": "NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "L74999MH1994PLC077041",
+   "cin_src": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://ckan.indiadataportal.com/dataset/corporate-social-responsibility-csr",
+    "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+   ],
+   "what": "MCA CSR project data (2014 to 2020 window) tags CSR spend to Kinnaur, Chamba; total Rs 1.76 crore.",
+   "as_of": "2023-10",
+   "status": "unclear",
+   "last_evidence_year": 2020,
+   "sector": "NF (MCA company-district extract gives no sector per company)",
+   "programmes": [
+    {
+     "name": "CSR spend tagged to district in MCA 'CSR Projects By Companies' extract",
+     "districts": [
+      "Kinnaur",
+      "Chamba"
+     ],
+     "themes": [],
+     "partners": [],
+     "years": "2014-2020",
+     "amount": "Indicative, summed over window: Kinnaur Rs 1.18 crore; Chamba Rs 0.58 crore",
+     "source": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Kalpataru Power Transmission Limited",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "Manipur"
+   ],
+   "districts": [
+    "Imphal West"
+   ],
+   "themes": [],
+   "hq": "NF",
+   "website": "NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "L40100GJ1981PLC004281",
+   "cin_src": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://ckan.indiadataportal.com/dataset/corporate-social-responsibility-csr",
+    "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+   ],
+   "what": "MCA CSR project data (2014 to 2020 window) tags CSR spend to Imphal West; total Rs 0.4 crore.",
+   "as_of": "2023-10",
+   "status": "unclear",
+   "last_evidence_year": 2020,
+   "sector": "NF (MCA company-district extract gives no sector per company)",
+   "programmes": [
+    {
+     "name": "CSR spend tagged to district in MCA 'CSR Projects By Companies' extract",
+     "districts": [
+      "Imphal West"
+     ],
+     "themes": [],
+     "partners": [],
+     "years": "2014-2020",
+     "amount": "Indicative, summed over window: Imphal West Rs 0.4 crore",
+     "source": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Lic Housing Finance Ltd",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh",
+    "Nagaland",
+    "Mizoram"
+   ],
+   "districts": [
+    "Una",
+    "Kohima",
+    "Aizawl"
+   ],
+   "themes": [],
+   "hq": "NF",
+   "website": "NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "L65922MH1989PLC052257",
+   "cin_src": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://ckan.indiadataportal.com/dataset/corporate-social-responsibility-csr",
+    "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+   ],
+   "what": "MCA CSR project data (2014 to 2020 window) tags CSR spend to Una, Kohima, Aizawl; total Rs 0.48 crore.",
+   "as_of": "2023-10",
+   "status": "unclear",
+   "last_evidence_year": 2020,
+   "sector": "NF (MCA company-district extract gives no sector per company)",
+   "programmes": [
+    {
+     "name": "CSR spend tagged to district in MCA 'CSR Projects By Companies' extract",
+     "districts": [
+      "Una",
+      "Kohima",
+      "Aizawl"
+     ],
+     "themes": [],
+     "partners": [],
+     "years": "2014-2020",
+     "amount": "Indicative, summed over window: Una Rs 0.08 crore; Kohima Rs 0.25 crore; Aizawl Rs 0.15 crore",
+     "source": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Mahindra Holidays & Resorts India Limited",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "West Bengal"
+   ],
+   "districts": [
+    "Darjeeling"
+   ],
+   "themes": [],
+   "hq": "NF",
+   "website": "NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "L55101TN1996PLC036595",
+   "cin_src": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://ckan.indiadataportal.com/dataset/corporate-social-responsibility-csr",
+    "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+   ],
+   "what": "MCA CSR project data (2014 to 2020 window) tags CSR spend to Darjeeling; total Rs 1.48 crore.",
+   "as_of": "2023-10",
+   "status": "unclear",
+   "last_evidence_year": 2020,
+   "sector": "NF (MCA company-district extract gives no sector per company)",
+   "programmes": [
+    {
+     "name": "CSR spend tagged to district in MCA 'CSR Projects By Companies' extract",
+     "districts": [
+      "Darjeeling"
+     ],
+     "themes": [],
+     "partners": [],
+     "years": "2014-2020",
+     "amount": "Indicative, summed over window: Darjeeling Rs 1.48 crore",
+     "source": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Max India Limited",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Dehradun"
+   ],
+   "themes": [],
+   "hq": "NF",
+   "website": "NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "L85100PB2015PLC039155",
+   "cin_src": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://ckan.indiadataportal.com/dataset/corporate-social-responsibility-csr",
+    "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+   ],
+   "what": "MCA CSR project data (2014 to 2020 window) tags CSR spend to Dehradun; total Rs 0.7 crore.",
+   "as_of": "2023-10",
+   "status": "unclear",
+   "last_evidence_year": 2020,
+   "sector": "NF (MCA company-district extract gives no sector per company)",
+   "programmes": [
+    {
+     "name": "CSR spend tagged to district in MCA 'CSR Projects By Companies' extract",
+     "districts": [
+      "Dehradun"
+     ],
+     "themes": [],
+     "partners": [],
+     "years": "2014-2020",
+     "amount": "Indicative, summed over window: Dehradun Rs 0.7 crore",
+     "source": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Oil And Natural Gas Corporation Limited",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir",
+    "Himachal Pradesh",
+    "Uttarakhand",
+    "Arunachal Pradesh",
+    "Tripura"
+   ],
+   "districts": [
+    "Srinagar",
+    "Kangra",
+    "Dehradun",
+    "Bageshwar",
+    "Papum Pare",
+    "West Tripura"
+   ],
+   "themes": [],
+   "hq": "NF",
+   "website": "NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "L74899DL1993GOI054155",
+   "cin_src": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://ckan.indiadataportal.com/dataset/corporate-social-responsibility-csr",
+    "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+   ],
+   "what": "MCA CSR project data (2014 to 2020 window) tags CSR spend to Srinagar, Kangra, Dehradun, Bageshwar, Papum Pare, West Tripura; total Rs 18.22 crore.",
+   "as_of": "2023-10",
+   "status": "unclear",
+   "last_evidence_year": 2020,
+   "sector": "NF (MCA company-district extract gives no sector per company)",
+   "programmes": [
+    {
+     "name": "CSR spend tagged to district in MCA 'CSR Projects By Companies' extract",
+     "districts": [
+      "Srinagar",
+      "Kangra",
+      "Dehradun",
+      "Bageshwar",
+      "Papum Pare",
+      "West Tripura"
+     ],
+     "themes": [],
+     "partners": [],
+     "years": "2014-2020",
+     "amount": "Indicative, summed over window: Srinagar Rs 0.33 crore; Kangra Rs 4.11 crore; Dehradun Rs 8.11 crore; Bageshwar Rs 1.32 crore; Papum Pare Rs 1.18 crore; West Tripura Rs 3.17 crore",
+     "source": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Petronet Lng Limited",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Srinagar"
+   ],
+   "themes": [],
+   "hq": "NF",
+   "website": "NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "L74899DL1998PLC093073",
+   "cin_src": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://ckan.indiadataportal.com/dataset/corporate-social-responsibility-csr",
+    "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+   ],
+   "what": "MCA CSR project data (2014 to 2020 window) tags CSR spend to Srinagar; total Rs 0.8 crore.",
+   "as_of": "2023-10",
+   "status": "unclear",
+   "last_evidence_year": 2020,
+   "sector": "NF (MCA company-district extract gives no sector per company)",
+   "programmes": [
+    {
+     "name": "CSR spend tagged to district in MCA 'CSR Projects By Companies' extract",
+     "districts": [
+      "Srinagar"
+     ],
+     "themes": [],
+     "partners": [],
+     "years": "2014-2020",
+     "amount": "Indicative, summed over window: Srinagar Rs 0.8 crore",
+     "source": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "S. E. Investments Limited",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh"
+   ],
+   "districts": [
+    "Lower Dibang Valley"
+   ],
+   "themes": [],
+   "hq": "NF",
+   "website": "NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "L65921DL1992PLC120483",
+   "cin_src": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://ckan.indiadataportal.com/dataset/corporate-social-responsibility-csr",
+    "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+   ],
+   "what": "MCA CSR project data (2014 to 2020 window) tags CSR spend to Lower Dibang Valley; total Rs 0.4 crore.",
+   "as_of": "2023-10",
+   "status": "unclear",
+   "last_evidence_year": 2020,
+   "sector": "NF (MCA company-district extract gives no sector per company)",
+   "programmes": [
+    {
+     "name": "CSR spend tagged to district in MCA 'CSR Projects By Companies' extract",
+     "districts": [
+      "Lower Dibang Valley"
+     ],
+     "themes": [],
+     "partners": [],
+     "years": "2014-2020",
+     "amount": "Indicative, summed over window: Lower Dibang Valley Rs 0.4 crore",
+     "source": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Skf India Limited",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Haridwar"
+   ],
+   "themes": [],
+   "hq": "NF",
+   "website": "NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "L29130MH1961PLC011980",
+   "cin_src": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://ckan.indiadataportal.com/dataset/corporate-social-responsibility-csr",
+    "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+   ],
+   "what": "MCA CSR project data (2014 to 2020 window) tags CSR spend to Haridwar; total Rs 3.58 crore.",
+   "as_of": "2023-10",
+   "status": "unclear",
+   "last_evidence_year": 2020,
+   "sector": "NF (MCA company-district extract gives no sector per company)",
+   "programmes": [
+    {
+     "name": "CSR spend tagged to district in MCA 'CSR Projects By Companies' extract",
+     "districts": [
+      "Haridwar"
+     ],
+     "themes": [],
+     "partners": [],
+     "years": "2014-2020",
+     "amount": "Indicative, summed over window: Haridwar Rs 3.58 crore",
+     "source": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Solar Industries India Limited",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Haridwar"
+   ],
+   "themes": [],
+   "hq": "NF",
+   "website": "NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "L74999MH1995PLC085878",
+   "cin_src": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://ckan.indiadataportal.com/dataset/corporate-social-responsibility-csr",
+    "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+   ],
+   "what": "MCA CSR project data (2014 to 2020 window) tags CSR spend to Haridwar; total Rs 1.5 crore.",
+   "as_of": "2023-10",
+   "status": "unclear",
+   "last_evidence_year": 2020,
+   "sector": "NF (MCA company-district extract gives no sector per company)",
+   "programmes": [
+    {
+     "name": "CSR spend tagged to district in MCA 'CSR Projects By Companies' extract",
+     "districts": [
+      "Haridwar"
+     ],
+     "themes": [],
+     "partners": [],
+     "years": "2014-2020",
+     "amount": "Indicative, summed over window: Haridwar Rs 1.5 crore",
+     "source": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Tcns Clothing Co. Limited",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Sirmaur"
+   ],
+   "themes": [],
+   "hq": "NF",
+   "website": "NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "L99999DL1997PLC090978",
+   "cin_src": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://ckan.indiadataportal.com/dataset/corporate-social-responsibility-csr",
+    "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+   ],
+   "what": "MCA CSR project data (2014 to 2020 window) tags CSR spend to Sirmaur; total Rs 0.3 crore.",
+   "as_of": "2023-10",
+   "status": "unclear",
+   "last_evidence_year": 2020,
+   "sector": "NF (MCA company-district extract gives no sector per company)",
+   "programmes": [
+    {
+     "name": "CSR spend tagged to district in MCA 'CSR Projects By Companies' extract",
+     "districts": [
+      "Sirmaur"
+     ],
+     "themes": [],
+     "partners": [],
+     "years": "2014-2020",
+     "amount": "Indicative, summed over window: Sirmaur Rs 0.3 crore",
+     "source": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "The New India Assurance Company Limited",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh"
+   ],
+   "districts": [
+    "Anjaw",
+    "West Siang"
+   ],
+   "themes": [],
+   "hq": "NF",
+   "website": "NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "L66000MH1919GOI000526",
+   "cin_src": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://ckan.indiadataportal.com/dataset/corporate-social-responsibility-csr",
+    "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+   ],
+   "what": "MCA CSR project data (2014 to 2020 window) tags CSR spend to Anjaw, West Siang; total Rs 1.3 crore.",
+   "as_of": "2023-10",
+   "status": "unclear",
+   "last_evidence_year": 2020,
+   "sector": "NF (MCA company-district extract gives no sector per company)",
+   "programmes": [
+    {
+     "name": "CSR spend tagged to district in MCA 'CSR Projects By Companies' extract",
+     "districts": [
+      "Anjaw",
+      "West Siang"
+     ],
+     "themes": [],
+     "partners": [],
+     "years": "2014-2020",
+     "amount": "Indicative, summed over window: Anjaw Rs 0.4 crore; West Siang Rs 0.9 crore",
+     "source": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Titan Company Limited",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Dehradun"
+   ],
+   "themes": [],
+   "hq": "NF",
+   "website": "NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "L74999TZ1984PLC001456",
+   "cin_src": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://ckan.indiadataportal.com/dataset/corporate-social-responsibility-csr",
+    "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+   ],
+   "what": "MCA CSR project data (2014 to 2020 window) tags CSR spend to Dehradun; total Rs 1.76 crore.",
+   "as_of": "2023-10",
+   "status": "unclear",
+   "last_evidence_year": 2020,
+   "sector": "NF (MCA company-district extract gives no sector per company)",
+   "programmes": [
+    {
+     "name": "CSR spend tagged to district in MCA 'CSR Projects By Companies' extract",
+     "districts": [
+      "Dehradun"
+     ],
+     "themes": [],
+     "partners": [],
+     "years": "2014-2020",
+     "amount": "Indicative, summed over window: Dehradun Rs 1.76 crore",
+     "source": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Vardhman Textiles Limited",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Solan"
+   ],
+   "themes": [],
+   "hq": "NF",
+   "website": "NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "L17111PB1973PLC003345",
+   "cin_src": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://ckan.indiadataportal.com/dataset/corporate-social-responsibility-csr",
+    "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+   ],
+   "what": "MCA CSR project data (2014 to 2020 window) tags CSR spend to Solan; total Rs 1.15 crore.",
+   "as_of": "2023-10",
+   "status": "unclear",
+   "last_evidence_year": 2020,
+   "sector": "NF (MCA company-district extract gives no sector per company)",
+   "programmes": [
+    {
+     "name": "CSR spend tagged to district in MCA 'CSR Projects By Companies' extract",
+     "districts": [
+      "Solan"
+     ],
+     "themes": [],
+     "partners": [],
+     "years": "2014-2020",
+     "amount": "Indicative, summed over window: Solan Rs 1.15 crore",
+     "source": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Winsome Textile Industries Limited",
+   "kind": "csr",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Solan",
+    "Kangra"
+   ],
+   "themes": [],
+   "hq": "NF",
+   "website": "NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "L17115HP1980PLC005647",
+   "cin_src": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://ckan.indiadataportal.com/dataset/corporate-social-responsibility-csr",
+    "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+   ],
+   "what": "MCA CSR project data (2014 to 2020 window) tags CSR spend to Solan, Kangra; total Rs 1.99 crore.",
+   "as_of": "2023-10",
+   "status": "unclear",
+   "last_evidence_year": 2020,
+   "sector": "NF (MCA company-district extract gives no sector per company)",
+   "programmes": [
+    {
+     "name": "CSR spend tagged to district in MCA 'CSR Projects By Companies' extract",
+     "districts": [
+      "Solan",
+      "Kangra"
+     ],
+     "themes": [],
+     "partners": [],
+     "years": "2014-2020",
+     "amount": "Indicative, summed over window: Solan Rs 1.98 crore; Kangra Rs 0.01 crore",
+     "source": "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+    }
+   ],
+   "grantees": []
+  }
+ ],
+ "notes": "Kind csr. Company and corporate-foundation CSR in the IHR, verified from company CSR annexures, annual action plans, BRSR, state reports and dated press. Royal Enfield: Eicher CSR annexure FY 2025-26 (total CSR spend Rs 46.61 crore, unspent Rs 36.57 crore moved to unspent account), Sustainability Journal 2024-25, BRSR FY 2025-26 aspirational-district table and board-approved project lists FY 2025-26 and 2026-27 (project names only, no amounts or locations). District mapping by named place: Theog to Shimla, Babeli/Badhai/Palchan to Kullu, Ghoshal/Jispa/Darcha/Sissu/Koksar to Lahul And Spiti, Kharu and Tar to Leh Ladakh, Dzongu to Mangan, Zemithang to Tawang (journal names Tawang district), Shergaon to West Kameng. Not mapped (ambiguous): Jim Corbett villages (Nainital or Pauri), Chongri 'West Sikkim', Hebamlo (Nagaland), Saspotsey, Sumdo/Khera Pullu, Simong, Hima Malai Sohmat; HDFC Sikkim and HCL Sikkim projects use pre-2021 district names (East/West/South/North Sikkim) so left at state level. HDFC district lists combine FDP and HRDP districts from March 2026 state reports (UK, HP, Meghalaya, Assam, J&K) and March 2025 reports (others); 'Roorkee' folded into Haridwar. NHPC West Bengal spend is statewide, not Darjeeling/Kalimpong specific. MCA-derived records (status unclear, as_of = dataset publication 2023-10, last_evidence_year 2020) come from India Data Portal 'CSR Projects By Companies' (2014 to 2020), indicative only and not reconciled with MCA district totals; only companies with at least Rs 0.3 crore tagged to IHR districts kept; ONGC appears only here. Not verified / not included (no reachable district-level source within search budget): Tata Motors, Tata Power, Tata Steel (only Tata Trusts work found, which is philanthropy not company CSR), Mahindra, Hero MotoCorp, Bajaj (beyond MCA extract), Dabur, HUL, Infosys Foundation (beyond MCA extract), Godrej, Reliance Foundation, Adani (beyond Ambuja), JSW (beyond MCA extract), ICICI Foundation, Axis Bank Foundation, IndusInd, Bharti, Vedanta, UltraTech/Aditya Birla, ACC, Maruti, Honda, NEEPCO, GAIL, ONGC Tripura 2024-25 district list, OTPC. POWERGRID Kargil vaccine-van item undated. SJVN Kinnaur programme dated 2020 (6-year term); Kharkag temple district not named. NEDFi Kulpui/Saipung not mapped to districts. No NGO Darpan IDs apply (companies); CINs only where printed in a source opened (Eicher, Oil India, Nestle from BRSR/AR; NTPC and MCA-extract companies from the MCA dataset).",
+ "sources": [
+  "https://eicher.in/content/dam/eicher-motors/investor/corporate-governance/corporate-social-responsibility/corporate-social-resposibility-report-2025-2026.pdf",
+  "https://www.eicher.in/content/dam/eicher-motors/investor/financial-and-reports/annual-reports/royal-enfield-sustainability-journal-2024-25.pdf",
+  "https://nsearchives.nseindia.com/corporate/BRSR_505200_25072026151943.pdf",
+  "https://www.eicher.in/content/dam/eicher-motors/investor/corporate-governance/details-of-csr-projects/csr-projects-approved-by-the-board-for-the-financial-year-2025-26.pdf",
+  "https://www.eicher.in/content/dam/eicher-motors/investor/corporate-governance/details-of-csr-projects/csr-projects-approved-by-the-board-for-the-financial-year-2026-27.pdf",
+  "https://www.eicher.in/content/dam/eicher-motors/investor/corporate-governance/corporate-social-responsibility/himalayan-hub-waste-warriors-impact-assessment-report-egf-sambodhi.pdf",
+  "https://www.autocarpro.in/news/unesco-and-royal-enfield-launch-fourth-great-himalayan-exploration-in-himachal-pradesh-128259?amp=1",
+  "https://indiacsr.in/royal-enfield-pledges-for-snow-leopard-conservation/",
+  "https://v.hdfc.bank.in/content/dam/hdfc-aem-microsites/csr/pdfs/state-report/2025-26/CSR_Booklet_2025-26_Uttarakhand.pdf",
+  "https://v.hdfc.bank.in/content/dam/hdfc-aem-microsites/csr/pdfs/state-report/2025-26/CSR_Booklet_2025-26_Himachal_Pradesh.pdf",
+  "https://v.hdfc.bank.in/content/dam/hdfc-aem-microsites/csr/pdfs/state-report/2025-26/CSR_Booklet_2025-26_Meghalaya.pdf",
+  "https://v.hdfc.bank.in/content/dam/hdfc-aem-microsites/csr/pdfs/state-report/2025-26/CSR_Booklet_2025-26_Assam.pdf",
+  "https://v.hdfc.bank.in/content/dam/hdfc-aem-microsites/csr/pdfs/state-report/2025-26/CSR_Booklet_2025-26_Jammu_and_Kashmir.pdf",
+  "https://v.hdfcbank.com/content/dam/hdfc-aem-microsites/csr/pdfs/state-report/CSR_Booklet_Ladakh_March2025.pdf",
+  "https://v.hdfcbank.com/content/dam/hdfc-aem-microsites/csr/pdfs/state-report/CSR_Booklet_ArunachalPradesh_March2025.pdf",
+  "https://v.hdfc.bank.in/content/dam/hdfc-aem-microsites/csr/pdfs/state-report/CSR_Booklet_NagalandManipur_March2025.pdf",
+  "https://v.hdfcbank.com/content/dam/hdfc-aem-microsites/csr/pdfs/state-report/CSR_Booklet_Mizoram_March2025.pdf",
+  "https://v.hdfcbank.com/content/dam/hdfc-aem-microsites/csr/pdfs/state-report/CSR_Booklet_Tripura_March2025.pdf",
+  "https://v.hdfcbank.com/content/dam/hdfc-aem-microsites/csr/pdfs/state-report/CSR_Booklet_Sikkim_March2025.pdf",
+  "https://www.nhpcindia.com/assests/pzi_public/gallery/17772740950.pdf",
+  "https://thecsrjournal.in/?p=73024",
+  "https://thdc.co.in/sites/default/files/csr/CSR_Activities_For_FY_2025_26.pdf",
+  "https://thdc.co.in/sites/default/files/csr/final_thdc.pdf",
+  "https://ntpc.co.in/sites/default/files/inline-files/FY%202025-26%20CSR%20Activties.pdf",
+  "https://www.tribuneindia.com/news/himachal/ntpc-koldam-expands-csr-initiatives-in-himachal-with-focus-on-education-healthcare-and-green-energy/",
+  "https://information.ladakh.gov.in/uploads/admin/press-releases/link_f6a29de0b86912faee7536b6fd819466.pdf",
+  "https://indiacsr.in/power-grid-provides-support-to-kargil-ladakh-under-csr/",
+  "https://give.do/discover/1C7S/sjvn-foundation/",
+  "https://www.psuconnect.in/news/SJVN-signs-MoU-with-NABARD-and-HARP/23602",
+  "https://www.indianmandarins.com/news/director-personnel-sjvn-lays-down-foundation-stone-of-prachin-kothi-under-csr/31575",
+  "https://www.oil-india.com/files/financial_results_documents/OIL_India_Annual_Report_2024_25.pdf",
+  "https://www.oil-india.com/files/2025-07/Annual_Action_Plan_for_Website.pdf",
+  "https://www.hcltech.com/sites/default/files/documents/resources/pdf-landing-page/files/2025/04/22/CSR-Projects-2025-26.pdf",
+  "https://indiacsr.in/?p=129039",
+  "https://thecsruniverse.com/articles/coca-cola-india-foundation-healing-himalayas-set-up-waste-management-facility-in-kedarnath",
+  "https://thecsruniverse.com/articles/coca-cola-india-foundation-marks-7-years-of-project-unnati-apple-in-uttarakhand",
+  "https://thecsruniverse.com/articles/sbi-general-insurance-building-sustainable-livelihood-model-in-chamoli-s-ecologically-fragile-himalayan-villages",
+  "https://nsearchives.nseindia.com/corporate/NESTLEIND1_03062025003115_Nestle_India_BRSR.pdf",
+  "https://indiacsr.in/csr-nestle-india-supports-flood-relief-efforts-in-himachal-pradesh/",
+  "https://ae.marketscreener.com/news/nestle-india-nestle-india-extends-its-disaster-relief-support-to-flood-hit-uttarkashi-hands-over-ce7d58d8d98df32c",
+  "https://thecsruniverse.com/articles/ambuja-foundation-and-nabard-drive-sustainable-development-in-himachal-pradesh-benefiting-9-700-farmers",
+  "https://www.ambujafoundation.org/ngo-himachal-pradesh",
+  "https://itcportal.com/content/dam/itc-corporate/pdfs/sustainability-corporate-social-responsibility/waste-management-gt-report-ia-230726.pdf",
+  "https://itcportal.com/content/dam/itc-corporate/pdfs/sustainability-corporate-social-responsibility/impact-assessment-11-07-2025a.pdf",
+  "https://itcportal.com/content/dam/itc-corporate/pdfs/sustainability-corporate-social-responsibility/impact-assessment-24-07-2025a.pdf",
+  "https://ptcul.org/document/corporate-social-responsibility-2025-26.pdf",
+  "https://www.about.hsbc.bank.in/-/media/india/en/pdf/260622-csr-projects-approved-by-the-board-in-fy-2025-26.pdf",
+  "https://www.gicre.in/images/2026/CSR_Activities_25-26.pdf",
+  "https://www.kotak.bank.in/content/dam/Kotak/about-us/csr-policy/list-of-projects-fy2026.pdf",
+  "https://www.nedfi.com/wp-content/uploads/2025/07/CSR-Activity-FY-2024-25.pdf",
+  "https://ckan.indiadataportal.com/dataset/corporate-social-responsibility-csr",
+  "https://ckan.indiadataportal.com/dataset/2674413e-58f1-4eea-baa9-34d6627b6ef1/resource/a5abe807-e054-4127-a00a-61a5c3ebbbac/download/csr-projects-by-companies.csv"
+ ]
+}

@@ -64,9 +64,22 @@ def main():
 
     # ---------- actors ----------
     actors, bad = {}, []
-    for f in sorted(glob.glob(os.path.join(R, 'actors_*.json'))):
-        region = os.path.basename(f)[7:-5]
-        for a in json.load(open(f)).get('actors', []):
+    st26 = load('status_2026.json', {}) or {}
+    smap = {(r['name'].strip(), r['file']): r for r in st26.get('records', [])}
+    streams = [(os.path.basename(f)[7:-5], os.path.basename(f), json.load(open(f)).get('actors', []))
+               for f in sorted(glob.glob(os.path.join(R, 'actors_*.json')))]
+    streams.append(('status_2026', 'status_2026.json', st26.get('new_projects', [])))
+    for region, fname, recs in streams:
+        for a in recs:
+            r = smap.get((a['name'].strip(), fname))
+            if r and r.get('status'):
+                for fld in ('status', 'as_of', 'last_evidence_year', 'closing_date'):
+                    if r.get(fld):
+                        a[fld] = r[fld]
+                a.setdefault('sources', []).append(r['source']) if r.get('source') and r['source'] not in a.get('sources', []) else None
+            # programme districts count as the actor's districts
+            for pg in a.get('programmes') or []:
+                a['districts'] = list(a.get('districts', [])) + [d for d in pg.get('districts', []) if isinstance(d, str)]
             ds = []
             for d in a.get('districts', []):
                 c = lower.get(d.strip().lower())
@@ -83,7 +96,13 @@ def main():
                 b = actors[k]
                 for fld in ('districts', 'states', 'themes', 'sources'):
                     b[fld] = sorted(set(b.get(fld, [])) | set(a.get(fld, [])))
-                for fld in ('darpan_id', 'cin', 'csr1', 'fcra', 'darpan_src', 'cin_src', 'website', 'founded', 'hq'):
+                for fld in ('programmes', 'grantees'):
+                    b[fld] = (b.get(fld) or []) + [x for x in (a.get(fld) or []) if x not in (b.get(fld) or [])]
+                if str(a.get('as_of') or '') > str(b.get('as_of') or ''):
+                    for fld in ('as_of', 'status', 'last_evidence_year', 'closing_date'):
+                        if a.get(fld):
+                            b[fld] = a[fld]
+                for fld in ('darpan_id', 'cin', 'csr1', 'fcra', 'darpan_src', 'cin_src', 'website', 'founded', 'hq', 'sector', 'kind'):
                     if (not b.get(fld) or b.get(fld) == 'NF') and a.get(fld) and a.get(fld) != 'NF':
                         b[fld] = a[fld]
                 if a.get('group') == 'rf':
@@ -95,6 +114,14 @@ def main():
             else:
                 a['regions'] = [region]
                 actors[k] = a
+
+    for a in actors.values():
+        if (a.get('what') or '').startswith('Listed in NGO directory'):
+            a['status'] = 'listed'  # registry listing only: presence, not evidence of current work
+        elif a.get('status') not in ('active', 'closed', 'unclear'):
+            a['status'] = 'undated'  # first-pass record, not date-checked
+        for pg in a.get('programmes') or []:
+            pg['districts'] = [lower[d.strip().lower()] for d in pg.get('districts', []) if isinstance(d, str) and d.strip().lower() in lower]
 
     # ---------- Rainmatter partners' own posts (Grove) ----------
     grove = load('rf_grove.json', {'states': {}})
@@ -111,7 +138,7 @@ def main():
                 continue  # plains work, outside the IHR hill districts
             rfwork.append({'partner': it['partner'], 'state': stn, 'districts': sorted(ds), 'strand': it.get('strand', ''),
                            'what': it.get('what', ''), 'quote': it.get('quote', ''), 'url': it.get('url', ''),
-                           'date': it.get('date', ''), 'theme': it.get('theme', '')})
+                           'date': it.get('date', ''), 'theme': it.get('theme', ''), 'with': it.get('with', [])})
     # Rainmatter tag comes ONLY from the rainmatter.org/partners registry (Grove registry.json)
     regn = list(grove.get('registry', {}).get('partners', {}))
     reg = {re.sub(r'[^a-z0-9]', '', r.lower()): r for r in regn}
@@ -122,6 +149,18 @@ def main():
         a['group'] = 'rf' if hit else 'broader'
         if hit:
             a['rfName'] = hit
+
+    # partners named inside Grove posts that have no actor record yet (surfaced, never silently dropped)
+    akeys = {norm(a['name']) for a in actors.values()} | {norm(a.get('rfName', '')) for a in actors.values()}
+    akeys |= {norm(x) for a in actors.values() for x in re.findall(r'\(([A-Z][A-Za-z&-]{2,})\)', a['name'])}
+    named = {}
+    for r in rfwork:
+        for w in r['with']:
+            if (norm(w) and norm(w) not in akeys and not any(len(norm(w)) >= 4 and k.startswith(norm(w)) for k in akeys) and norm(w) != norm(r['partner']) and w[:1].isupper() and '@' not in w
+                    and not re.search(r'(?i)communit|pastoralist|entrepreneurs|partner organi|rainmatter|^nitin das|team$|\(state\)|^chief secretary', w)):
+                e = named.setdefault(norm(w), {'name': w, 'districts': set(), 'states': set(), 'via': set(), 'urls': set()})
+                e['districts'] |= set(r['districts']); e['states'].add(r['state']); e['via'].add(r['partner']); e['urls'].add(r['url'])
+    named = [{k: sorted(v) if isinstance(v, set) else v for k, v in e.items()} for e in sorted(named.values(), key=lambda e: e['name'].lower())]
 
     # ---------- districts ----------
     districts = {d: {'state': dist_state[d], 'actors': [], 'rf': [], 'themes': {}} for d in canon}
@@ -158,6 +197,12 @@ def main():
         f['states'] = [STATE_FIX.get(s, s) for s in f.get('states', [])]
     for s in money.get('schemes', []):
         s['states'] = [STATE_FIX.get(x, x) for x in s.get('states', [])]
+    for part in ('funders', 'schemes'):
+        for x in money.get(part, []):
+            r = smap.get((x.get('name', '').strip(), 'money.json#' + part))
+            if r:
+                x.update({k: r[k] for k in ('status', 'as_of', 'closing_date', 'source') if r.get(k)})
+                x['status_note'] = r.get('note', '')
 
     SHORT = {'landslide_rank': 'Landslide rank', 'forest_cover_pct': 'Forest cover %', 'st_pct': 'ST population %',
              'stunting_pct': 'Child stunting %', 'mpi_headcount_pct': 'MPI poor %', 'population': 'Population 2011',
@@ -176,7 +221,7 @@ def main():
     model = {'themes': THEMES, 'states': list(dict.fromkeys(dist_state[d] for d in geo['districts'])),
              'actors': alist, 'rfwork': rfwork, 'districts': districts, 'indMeta': ind_meta,
              'transnational': ind.get('transnational', {}), 'funders': money.get('funders', []),
-             'schemes': money.get('schemes', []), 'csrState': money.get('csr_state', {}),
+             'schemes': money.get('schemes', []), 'namedOnly': named, 'csrState': money.get('csr_state', {}),
              'csrMeta': {k: v for k, v in csr.items() if k != 'districts'},
              'notes': {k: (load(os.path.basename(k)) or {}).get('notes', '') for k in sorted(glob.glob(os.path.join(R, '*.json')))
                        if not k.endswith('rf_grove.json')}}
