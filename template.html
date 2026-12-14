@@ -56,8 +56,9 @@ h1 small{font-weight:500;color:var(--muted);font-size:15px;margin-left:6px}
 @media (max-width:980px){.hero{grid-template-columns:minmax(0,1fr)}}
 .mapcard{padding:0;overflow:hidden;position:relative}
 .ctrl{display:flex;flex-wrap:wrap;gap:6px;padding:12px 14px 6px;align-items:center}
-.lens{display:flex;flex-direction:column;gap:5px}.lens .lrow{display:flex;gap:5px;align-items:flex-start}.lens .lb{display:flex;flex-wrap:wrap;gap:5px;flex:1;min-width:0}.lens .lg{padding-top:6px}.lens .lg{font-size:10.5px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);width:150px;flex:none}
-@media (max-width:700px){.lens .lrow{flex-direction:column}.lens .lg{width:100%;padding-top:0}}
+.lens{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.lens .cats{display:inline-flex;flex-wrap:wrap;border:1px solid var(--line);border-radius:10px;padding:3px;gap:2px;background:var(--soft)}
+.lens .cats button{border:0;border-radius:7px;background:transparent;padding:6px 12px}
+.lens .pick{display:inline-flex;align-items:center;gap:6px;font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}.lens .pick select{font-size:13px;min-width:230px;text-transform:none;letter-spacing:0}
 .lens button{font:inherit;font-size:12px;border:1px solid var(--line);background:var(--card);color:var(--ink2);border-radius:999px;padding:4px 10px;cursor:pointer}
 .lens button.on{background:var(--accent);color:#fff;border-color:var(--accent);font-weight:600;box-shadow:0 0 0 2px color-mix(in srgb,var(--accent) 30%,transparent)}
 .lens button:hover:not(.on){border-color:var(--accent);color:var(--ink)}
@@ -365,7 +366,7 @@ function paint(){
      br.map((b,i)=>'<span><i style="background:var('+ramp[L.rank?ramp.length-1-i:i]+')"></i>'+(L.money?'₹':'')+'≤'+fmt(b,1)+'</span>').join('')+(br.length&&br.length<ramp.length?'<span><i style="background:var('+ramp[L.rank?ramp.length-1-br.length:br.length]+')"></i>'+(L.money?'₹':'')+'&gt;'+fmt(br[br.length-1],1)+'</span>':''))+
      (L.rank?'':'<span><i style="background:var(--zero);border:1px solid var(--line)"></i>0</span>')+'<span><i style="background:var(--nodata)"></i>No data</span>';}
  $('#legend').innerHTML=legend;$('#lensnote').textContent=L.note+(theme?' Filtered to theme: '+theme+'.':'');
- $$('#lens button').forEach(b=>{const on=b.dataset.k===curLens;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on);});
+ syncLensBar();
  const _o=$('#lensdef details')&&$('#lensdef details').open;
  $('#lensdef').innerHTML='<span class="lq">'+esc(L.label)+': '+esc(lensQ(curLens))+'</span><span class="how">'+esc(lensHow(curLens,L))+'</span>'+(L.note.length>170?'<details'+(_o?' open':'')+'><summary>Definition and source</summary>'+esc(L.note)+'</details>':' '+esc(L.note))+(theme?' <b>Filtered to theme: '+esc(theme)+'.</b>':'')+(activeOnly?' <b>Showing only actors active in 2025-26.</b>':'');
 }
@@ -381,14 +382,20 @@ function lensQ(k){return LQ[k]||(lenses[k]&&lenses[k].label)||'';}
 function lensHow(k,L){if(L.cat)return 'Colours are categories; the legend under the map names them.';
  if(L.div)return 'Violet = loss, blue = gain, pale = little change.';
  if(L.rank)return 'Rank 1 = most exposed; darker violet = higher exposure.';
- if(L.ramp===VIO)return 'Darker violet = worse.';return 'Darker blue = more.';}
+ if(L.ramp===VIO)return /^pressures/.test(L.topic||'')?'Darker violet = more pressure.':'Darker violet = worse.';return 'Darker blue = more.';}
 function lensGroup(k,L){if(['actors','rf','breadth','dominant'].includes(k))return'Who works here';if(['gap','rgap'].includes(k))return'Gaps';
- if(k==='csr'||L.topic==='public')return'Money';if(/^pressures/.test(L.topic||''))return'Pressures and change';if(L.topic==='community')return'Commons and institutions';
- if(['i_forest_cover_pct','i_st_pct'].includes(k))return'Place and people';return'Need and risk';}
-const LGO=['Who works here','Gaps','Need and risk','Pressures and change','Money','Commons and institutions','Place and people'];
-const lensBox=$('#lens');const lgRows={};LGO.forEach(g=>{const r=document.createElement('div');r.className='lrow';r.innerHTML='<span class="lg">'+g+'</span><div class="lb"></div>';lgRows[g]=r;});
-Object.entries(lenses).forEach(([k,L])=>{const b=document.createElement('button');b.textContent=L.label;b.dataset.k=k;b.title=lensQ(k);b.onclick=()=>{curLens=k;paint();history.replaceState(null,'','#lens='+k);};lgRows[lensGroup(k,L)].querySelector('.lb').appendChild(b);});
-LGO.forEach(g=>{if(lgRows[g].querySelector('button'))lensBox.appendChild(lgRows[g]);});
+ if(k==='csr'||L.topic==='public')return'Money';if(/^pressures/.test(L.topic||''))return'Pressures and change';if(L.topic==='community')return'Commons and institutions';return'Need and risk';}
+const LGO=['Who works here','Gaps','Need and risk','Pressures and change','Money','Commons and institutions'];
+const LGS={'Who works here':'Who works here','Gaps':'Gaps','Need and risk':'Need and risk','Pressures and change':'Pressures','Money':'Money','Commons and institutions':'Commons'};
+const lensBox=$('#lens');const lgLast={};
+lensBox.innerHTML='<div class="cats" role="tablist" aria-label="Lens category"></div><label class="pick"><span>Measure</span><select id="lensPick" aria-label="Measure"></select></label>';
+LGO.forEach(g=>{if(!Object.entries(lenses).some(([k,L])=>lensGroup(k,L)===g))return;const b=document.createElement('button');b.textContent=LGS[g];b.dataset.g=g;b.setAttribute('role','tab');
+ b.onclick=()=>{const ks=Object.keys(lenses).filter(k=>lensGroup(k,lenses[k])===g);curLens=lgLast[g]&&ks.includes(lgLast[g])?lgLast[g]:ks[0];paint();history.replaceState(null,'','#lens='+curLens);};$('#lens .cats').appendChild(b);});
+$('#lensPick').onchange=e=>{curLens=e.target.value;paint();history.replaceState(null,'','#lens='+curLens);};
+function syncLensBar(){const g=lensGroup(curLens,lenses[curLens]);lgLast[g]=curLens;
+ $$('#lens .cats button').forEach(b=>{const on=b.dataset.g===g;b.classList.toggle('on',on);b.setAttribute('aria-selected',on);});
+ const ks=Object.keys(lenses).filter(k=>lensGroup(k,lenses[k])===g);const sel=$('#lensPick');
+ sel.innerHTML=ks.map(k=>'<option value="'+k+'"'+(k===curLens?' selected':'')+'>'+esc(lenses[k].label)+'</option>').join('');sel.disabled=ks.length<2;sel.parentNode.style.opacity=ks.length<2?.6:1;}
 
 /* zoom to state */
 M.states.forEach(s=>{const o=new Option(s,s);$('#stateSel').add(o);$('#fState').add(new Option(s,s));});
