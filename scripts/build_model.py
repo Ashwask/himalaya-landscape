@@ -233,7 +233,7 @@ def main():
             # pass-3 topic lenses (shown only if the indicator exists with values)
             'forest_change_km2_2021_23', 'hydro_mw_operational', 'hydro_mw_pipeline', 'disaster_deaths_2013_26',
             'disaster_events_2013_26', 'uk_ghost_villages', 'uk_migrants_permanent', 'tourist_arrivals_latest',
-            'mgnrega_exp_cr', 'mgnrega_persondays_lakh', 'jjm_tap_pct', 'pmgsy_km', 'dmf_collection_cr', 'vvp_villages',
+            'mgnrega_exp_cr', 'mgnrega_persondays_lakh', 'jjm_tap_pct', 'pmgsy_km', 'dmf_collection_cr', 'vvp_villages', 'abp_blocks',
             'van_panchayats', 'van_panchayat_area_km2', 'fra_cfr_titles', 'fra_community_titles', 'bmc_count',
             'village_councils', 'cca_count', 'sixth_schedule_adc']
     DIVERGING = {'forest_change_km2_2021_23'}

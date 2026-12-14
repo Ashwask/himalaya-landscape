@@ -219,6 +219,10 @@ footer{color:var(--muted);font-size:12px;padding-top:10px;overflow-wrap:anywhere
     <div class="card"><h2>Top 15 districts by CSR</h2><p class="hint">₹ Cr, FY2014-15 to FY2024-25. Blue = private companies, dark = PSUs.</p><div class="bars" id="csrTop"></div></div>
     <div class="card"><h2>CSR by state (IHR districts only)</h2><p class="hint">₹ Cr, district-attributed, plus state-level unallocated spend where the state is wholly Himalayan.</p><div class="bars" id="csrState"></div></div>
   </div>
+  <div class="card" id="pubCard"><h2>Public money in IHR districts</h2><p class="hint" id="pubHint"></p>
+   <div class="grid2"><div><h4 class="mg">MGNREGA spend by state, ₹ Cr (sum of IHR districts)</h4><div class="bars" id="pubMg"></div></div>
+   <div><h4 class="mg">PMGSY rural roads built, km (cumulative)</h4><div class="bars" id="pubPm"></div></div></div>
+   <h4 class="mg" style="margin-top:10px">State totals (not published by district)</h4><div style="overflow:auto"><table id="pubSt"></table></div></div>
   <div class="card"><h2>Public schemes and programmes</h2><p class="hint">Amounts exactly as reported in the cited source. NF = not found.</p><div class="capped"><table id="schemes"></table></div></div>
   <div class="card"><h2>Funders</h2><p class="hint">Who funds whom in the IHR. Amounts as reported; most are not IHR-specific and are marked so.</p><div class="capped"><table id="funders"></table></div></div>
 </section>
@@ -378,7 +382,7 @@ const TSHORT={'Education':'Educ.','Health & Nutrition':'Health','Women & Gender'
 const thV=t=>'<th class="v" title="'+esc(t)+'" scope="col">'+esc(TSHORT[t]||t)+'</th>';
 const LQ={i_forest_change_km2_2021_23:'Where has forest cover been lost or gained since 2021?',i_hydro_mw_operational:'How much hydropower already runs in each district?',i_hydro_mw_pipeline:'How much more hydropower is being built or planned?',
  i_disaster_deaths_2013_26:'Where have disasters killed people since 2013? (floor: district-level figures only)',i_uk_migrants_permanent:'How many people left permanently?',i_disaster_events_2013_26:'How many major disasters has each district had since 2013?',i_uk_ghost_villages:'How many villages have emptied out?',i_tourist_arrivals_latest:'How many tourists and pilgrims come?',
- i_mgnrega_exp_cr:'How much MGNREGA money is spent here?',i_mgnrega_persondays_lakh:'How much MGNREGA work is generated?',i_jjm_tap_pct:'What share of rural homes have a tap connection?',i_pmgsy_km:'How many km of rural roads has PMGSY built?',i_dmf_collection_cr:'How much District Mineral Foundation money is there?',i_vvp_villages:'How many villages are in the Vibrant Villages Programme?',
+ i_mgnrega_exp_cr:'How much MGNREGA money is spent here? (FY2025-26)',i_abp_blocks:'How many Aspirational Blocks are in each district?',i_mgnrega_persondays_lakh:'How much MGNREGA work is generated?',i_jjm_tap_pct:'What share of rural homes have a tap connection?',i_pmgsy_km:'How many km of rural roads has PMGSY built?',i_dmf_collection_cr:'How much District Mineral Foundation money is there?',i_vvp_villages:'How many villages are in the Vibrant Villages Programme?',
  i_van_panchayats:'How many Van Panchayats govern forests here?',i_van_panchayat_area_km2:'How much forest do Van Panchayats govern?',i_fra_cfr_titles:'How many community forest resource rights have been titled?',i_fra_community_titles:'How many community forest rights titles exist?',i_bmc_count:'How many Biodiversity Management Committees exist?',i_village_councils:'How many village councils govern here?',i_cca_count:'How many community conserved areas are there?',i_sixth_schedule_adc:'Which districts fall under a Sixth Schedule Autonomous District Council?',
  actors:'How many organisations work in each district?',rf:'Where do Rainmatter partners work?',breadth:'How many different areas of work are covered in each district?',
  dominant:'What do most organisations here work on?',gap:'Where is need high but few organisations are present?',csr:'How much company CSR money reached each district?',
@@ -387,8 +391,8 @@ const LQ={i_forest_change_km2_2021_23:'Where has forest cover been lost or gaine
 function lensQ(k){return LQ[k]||(lenses[k]&&lenses[k].label)||'';}
 function lensHow(k,L){if(L.cat)return 'Colours are categories; the legend under the map names them.';
  if(L.div)return 'Violet = loss, blue = gain, pale = little change.';
- if(L.rank)return 'Rank 1 = most exposed; darker violet = higher exposure.';
- if(L.ramp===VIO)return /^pressures/.test(L.topic||'')?'Darker violet = more pressure.':'Darker violet = worse.';return 'Darker blue = more.';}
+ if(L.rank)return 'Rank 1 = most exposed; stronger violet = higher exposure.';
+ if(L.ramp===VIO)return /^pressures/.test(L.topic||'')?'Stronger violet = more pressure.':'Stronger violet = worse.';return 'Stronger blue = more.';}
 function lensGroup(k,L){if(['actors','rf','breadth','dominant'].includes(k))return'Who works here';if(['gap','rgap'].includes(k))return'Gaps';
  if(k==='csr'||L.topic==='public')return'Money';if(/^pressures/.test(L.topic||''))return'Pressures and change';if(L.topic==='community')return'Commons and institutions';return'Need and risk';}
 const LGO=['Who works here','Gaps','Need and risk','Pressures and change','Money','Commons and institutions'];
@@ -613,7 +617,16 @@ function renderDtab(){const cols=[['name','District'],['state','State'],['actors
  $$('#dtab tr[data-n]').forEach(t=>t.onclick=()=>{select(t.dataset.n);$('#map').scrollIntoView({behavior:'smooth'});});}
 
 /* ---------- money ---------- */
-LAZY.money=()=>{const yrs=M.csrMeta.years||[];const tot=yrs.map(y=>nd.reduce((s,n)=>s+((D[n].csr&&D[n].csr.byYear&&D[n].csr.byYear[y])||0),0));const mx=Math.max(...tot,1);
+LAZY.money=()=>{(()=>{const ks=Object.keys(IND).filter(k=>IND[k].topic==='public');if(!ks.length){$('#pubCard').style.display='none';return;}
+ const up=s=>s.replace(' (hills)','').toUpperCase().replace(' AND ',' & ');const sum=(k,f)=>DN.filter(f).reduce((a,n)=>a+(ind(n,k)||0),0);
+ const mg=ind?sum('mgnrega_exp_cr',()=>true):0,mg0=sum('mgnrega_exp_cr_2425',()=>true),csr24=nd.reduce((a,n)=>a+((D[n].csr&&D[n].csr.byYear&&D[n].csr.byYear['2024-25'])||0),0);
+ $('#pubHint').innerHTML='MGNREGA alone spent <b>₹'+fmt(mg,0)+' Cr</b> in IHR districts in FY2025-26 (₹'+fmt(mg0,0)+' Cr in FY2024-25), against <b>₹'+fmt(csr24,0)+' Cr</b> of district-attributed CSR in FY2024-25. Sources: NREGA MIS via data.gov.in, PMGSY OMMS via data.gov.in, JJM dashboard, NITI ABP portal.';
+ bars($('#pubMg'),M.states.map(s=>({l:s,v:[sum('mgnrega_exp_cr',n=>D[n].state===s)]})).filter(r=>r.v[0]>0).sort((a,b)=>b.v[0]-a.v[0]),{fmt:r=>'₹'+fmt(r.v[0],0)});
+ bars($('#pubPm'),M.states.map(s=>({l:s,v:[sum('pmgsy_km',n=>D[n].state===s)]})).filter(r=>r.v[0]>0).sort((a,b)=>b.v[0]-a.v[0]),{fmt:r=>fmt(r.v[0],0)+' km'});
+ const sk=ks.filter(k=>IND[k].state_values&&Object.keys(IND[k].state_values).length);
+ $('#pubSt').innerHTML='<thead><tr><th>State</th>'+sk.map(k=>'<th class="num" title="'+esc(IND[k].label)+'">'+esc(IND[k].short)+(IND[k].unit?' ('+esc(IND[k].unit.replace('Rs ','₹ '))+')':'')+'</th>').join('')+'</tr></thead><tbody>'+
+  M.states.map(s=>'<tr><td>'+esc(s)+'</td>'+sk.map(k=>{const v=IND[k].state_values[up(s)];return '<td class="num">'+(v==null?'NF':fmt(v,0))+'</td>';}).join('')+'</tr>').join('')+'</tbody><tfoot><tr><td colspan="'+(sk.length+1)+'" class="note">'+sk.map(k=>esc(IND[k].short)+': '+esc(IND[k].source)+' ('+esc(IND[k].year)+')'+(IND[k].note&&/unit/i.test(IND[k].note)?' Unit not printed in the source table; ₹ Cr assumed.':'')).join('<br>')+'<br>Assam and West Bengal figures are whole-state.</td></tr></tfoot>';})();
+const yrs=M.csrMeta.years||[];const tot=yrs.map(y=>nd.reduce((s,n)=>s+((D[n].csr&&D[n].csr.byYear&&D[n].csr.byYear[y])||0),0));const mx=Math.max(...tot,1);
  $('#csrYear').innerHTML=tot.map((v,i)=>'<div class="c" title="'+yrs[i]+': ₹'+fmt(v,1)+' Cr"><span style="color:var(--ink)">'+fmt(v)+'</span><i style="height:'+(v/mx*120)+'px"></i><span>'+yrs[i].slice(2)+'</span></div>').join('');
  const sec={};nd.forEach(n=>Object.entries((D[n].csr||{}).bySector||{}).forEach(([k,v])=>sec[k]=(sec[k]||0)+v));
  bars($('#csrSector'),Object.entries(sec).sort((a,b)=>b[1]-a[1]).slice(0,12).map(([k,v])=>({l:k,v:[v]})));
