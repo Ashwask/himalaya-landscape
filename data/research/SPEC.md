@@ -48,3 +48,18 @@ Rules: prefer the org's own 2025-26 annual report, CSR report (CSR-2 / annual ac
 programme page. A programme only counts for a district if a source names the district or a place you can map
 unambiguously (give the place in the programme name). Mark status honestly; do not drop older work, flag it unclear.
 Web search budget is shared and limited: use at most ~20 WebSearch calls, then WebFetch known URLs directly.
+
+## Addendum, pass 3 (2026-12-14): landscape lenses
+District indicator files are named `indicators_<topic>.json` and use the SAME shape as indicators.json:
+{"indicators": {"<key>": {"label":"full label", "short":"short label (<=28 chars)", "unit":"%|Rs Cr|count|...",
+  "year":"YYYY or YYYY-YY", "source":"publisher, document, table", "source_url":"https://...",
+  "higher_is":"worse|better|neutral", "values":{"<exact LGD district>": number}, "state_values":{"STATE NAME UPPER": number},
+  "coverage":"n/149", "nf_districts":[...], "note":"caveats"}}, "events":[...], "notes":"...", "sources":[...]}
+Values are numbers only, keyed by exact district names from data/ihr_districts.json. If a source uses an older
+parent district, put the value on the parent and list child districts in the note; never split a number yourself.
+Point items (projects, events, institutions with a location) go in "events" or "points" arrays:
+{"name","type","district","state","lat","lon","date":"YYYY-MM-DD or YYYY","value":"as reported","source"}; lat/lon only
+if the source gives them or they are an unambiguous named place you geocode from OpenStreetMap Nominatim
+(note "geocoded: OSM"). Web search is nearly exhausted: use at most 5 WebSearch calls; prefer WebFetch / curl of
+official dashboards, open data portals (data.gov.in CSV, India-WRIS, state portals) and published PDFs.
+Raw downloads go under data/raw/<topic>/ (gitignored). Never fabricate; NF for gaps.

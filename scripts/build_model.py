@@ -55,6 +55,11 @@ def load(name, default=None):
     return json.load(open(p)) if os.path.exists(p) else default
 
 
+def load_root(name):
+    p = os.path.join(ROOT, 'data', name)
+    return json.load(open(p)) if os.path.exists(p) else None
+
+
 def main():
     ihr = json.load(open(os.path.join(ROOT, 'data', 'ihr_districts.json')))
     geo = json.load(open(os.path.join(ROOT, 'data', 'geo.json')))
@@ -182,6 +187,17 @@ def main():
 
     # ---------- indicators / csr / money ----------
     ind = load('indicators.json', {}) or {}
+    ind.setdefault('indicators', {})
+    extra = {'events': [], 'points': [], 'institutions': [], 'series': []}
+    for f in sorted(glob.glob(os.path.join(R, 'indicators_*.json'))):  # pass-3 topic files
+        x = json.load(open(f)); topic = os.path.basename(f)[11:-5]
+        for k, v in (x.get('indicators') or {}).items():
+            v['topic'] = topic
+            ind['indicators'][k] = v
+        for part in extra:
+            for it in x.get(part) or []:
+                it['topic'] = topic
+                extra[part].append(it)
     csr = load('csr_district.json', {}) or {}
     money = load('money.json', {}) or {}
     for k, spec in (ind.get('indicators') or {}).items():
@@ -213,19 +229,29 @@ def main():
              'stunting_pct': 'Child stunting %', 'mpi_headcount_pct': 'MPI poor %', 'population': 'Population 2011',
              'glof_highrisk_lakes': 'High-risk glacial lakes', 'glof_catA_lakes_sikkim': 'Cat A glacial lakes (Sikkim)',
              'landslide_inventory_state': 'Landslides mapped (NRSC)', 'glacial_lake_inventory_state': 'Glacial lakes in inventory'}
-    LENS = ['landslide_rank', 'mpi_headcount_pct', 'stunting_pct', 'forest_cover_pct', 'st_pct']
+    LENS = ['landslide_rank', 'mpi_headcount_pct', 'stunting_pct', 'forest_cover_pct', 'st_pct',
+            # pass-3 topic lenses (shown only if the indicator exists with values)
+            'forest_change_km2_2021_23', 'hydro_mw_operational', 'hydro_mw_pipeline', 'disaster_deaths_2013_26',
+            'disaster_events_2013_26', 'uk_ghost_villages', 'uk_migrants_permanent', 'tourist_arrivals_latest',
+            'mgnrega_exp_cr', 'mgnrega_persondays_lakh', 'jjm_tap_pct', 'pmgsy_km', 'dmf_collection_cr', 'vvp_villages',
+            'van_panchayats', 'van_panchayat_area_km2', 'fra_cfr_titles', 'fra_community_titles', 'bmc_count',
+            'village_councils', 'cca_count', 'sixth_schedule_adc']
+    DIVERGING = {'forest_change_km2_2021_23'}
     ind_meta = {}
     for k, v in (ind.get('indicators') or {}).items():
         if not v.get('values') and not v.get('state_values'):
             continue
         mm = {kk: vv for kk, vv in v.items() if kk not in ('values', 'nf_districts', 'unmatched_source_units', 'st_population')}
-        mm['short'] = SHORT.get(k, v.get('label'))
-        mm['lens'] = k in LENS
+        mm['short'] = SHORT.get(k, v.get('short') or v.get('label'))
+        mm['lens'] = k in LENS and bool(v.get('values'))
+        mm['div'] = k in DIVERGING
+        mm['order'] = LENS.index(k) if k in LENS else 99
         mm['n'] = len(v.get('values') or {})
         ind_meta[k] = mm
     model = {'themes': THEMES, 'states': list(dict.fromkeys(dist_state[d] for d in geo['districts'])),
              'actors': alist, 'rfwork': rfwork, 'districts': districts, 'indMeta': ind_meta,
-             'transnational': ind.get('transnational', {}), 'funders': money.get('funders', []),
+             'transnational': ind.get('transnational', {}), 'extra': extra,
+             'landscape': load_root('landscape.json'), 'funders': money.get('funders', []),
              'schemes': money.get('schemes', []), 'namedOnly': named, 'csrState': money.get('csr_state', {}),
              'csrMeta': {k: v for k, v in csr.items() if k != 'districts'},
              'notes': {k: (load(os.path.basename(k)) or {}).get('notes', '') for k in sorted(glob.glob(os.path.join(R, '*.json')))
