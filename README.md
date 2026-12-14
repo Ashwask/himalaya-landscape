@@ -1,0 +1,47 @@
+# Himalaya Landscape: who does what where
+
+A district-level map of the Indian Himalayan Region (IHR), from Ladakh to Mizoram, with Nepal, Bhutan, Tibet and northern Pakistan shown as the wider Himalayan arc.
+
+**Live:** https://ashwask.github.io/himalaya-landscape/
+
+It answers four questions, district by district:
+
+1. **Who works here?** 329 researched actors (NGOs, social enterprises, research bodies, government programmes), each with a confidence level and source links.
+2. **Where are Rainmatter partners?** Partners listed on rainmatter.org/partners, with their own words from The Grove.
+3. **Where does money land?** MCA CSR spend for 122 districts, FY2014-15 to FY2024-25, by year and sector; public schemes, multilateral loans and funders.
+4. **Where is need high and presence thin?** NITI aspirational districts, ISRO landslide exposure rank, NDMA high-risk glacial lakes, NITI MPI, NFHS-5 stunting, forest cover.
+
+Every actor row shows its **NGO Darpan ID**, **MCA CIN** and **CSR-1** number where a public source reports one, or `NF` (not found).
+
+## Using it
+
+- **Map lenses:** actors, Rainmatter partners, theme breadth, dominant theme, need vs presence, CSR, aspirational, landslide rank, forest cover, ST population, child stunting, MPI.
+- **Filters:** zoom to a state; filter every lens by one of 15 themes.
+- **Click a district** for its actors, IDs, Grove posts, CSR by year and sector, funders and need flags.
+- **Deep links:** `#d=Pithoragarh`, `#lens=gap`, `#state=Sikkim`, `#money`, `#arc`, `#src`.
+- **Tabs:** Landscape, Money, Himalayan arc, Sources & method (every source URL, plus each dataset's caveats).
+
+## Data and honesty rules
+
+- Sourced figures only. Gaps are marked `NF`, never filled in.
+- **Confidence:** `high` means the actor's own site or report names the district; `med` means a credible third party does; `low` means a state-level source only.
+- **Darpan IDs:** ngodarpan.gov.in sits behind a captcha, so most Darpan IDs come from the NGO's self-filed give.do profile. Check them on the portal before relying on one.
+- **CSR:** csr.gov.in blocks automated access, so CSR comes from the India Data Portal's open CKAN mirror of MCA data. District figures are a floor: spend reported only at state or national level is not attributed to a district.
+- **Need vs presence** is our own analysis and is labelled as such on the page.
+- **Boundaries:** LGD 2024 district layer via Bharatlas (Survey of India depiction). Mirpur and Muzaffarabad appear as on the official map but carry no data. Neighbours come from geoBoundaries and are context only.
+
+## Build
+
+```
+python3 scripts/make_geo.py   # only if geo/ boundary downloads change (geo/ is gitignored)
+python3 scripts/fetch_csr.py  # refresh district CSR from the India Data Portal
+python3 build.py              # merge data/research/*.json -> index.html (single file, no external requests)
+```
+
+- `data/research/*.json` holds the researched data. `SPEC.md` gives the record format and sourcing rules.
+- `rf_grove.json` is an extract of the public grove-landscape data.
+- `index.html` is self-contained (about 650 KB) and makes no network requests.
+
+## Licence
+
+MIT for code. Data belongs to the cited sources; check each source's terms before reuse.

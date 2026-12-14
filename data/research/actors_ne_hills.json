@@ -1,0 +1,2061 @@
+{
+ "actors": [
+  {
+   "name": "Sauramandala Foundation",
+   "kind": "ngo",
+   "group": "rf",
+   "states": [
+    "Meghalaya"
+   ],
+   "districts": [
+    "East Khasi Hills",
+    "South West Khasi Hills",
+    "East Garo Hills",
+    "West Garo Hills"
+   ],
+   "themes": [
+    "Education",
+    "Health & Nutrition",
+    "Clean Energy",
+    "Skills & Enterprise",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "East Khasi Hills",
+   "website": "https://sauramandala.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2018",
+   "confidence": "med",
+   "sources": [
+    "https://www.sauramandala.org/projects"
+   ],
+   "what": "Anchor accelerator: CM Youth Centres, solar-health clinics, rural entrepreneurship (CFAD)"
+  },
+  {
+   "name": "TRIF",
+   "kind": "ngo",
+   "group": "rf",
+   "states": [
+    "Manipur",
+    "Tripura"
+   ],
+   "districts": [],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Agriculture & Horticulture",
+    "Governance & Rights"
+   ],
+   "hq": "",
+   "website": "https://www.trif.in",
+   "darpan_id": "DL/2017/0174874",
+   "darpan_src": "https://www.trif.in/wp-content/uploads/2026/06/TRIF-FC-4-Filed-2024-25.pdf",
+   "cin": "U74900DL2016NPL289589",
+   "cin_src": "https://www.trif.in/wp-content/uploads/2024/02/FINAL-FUND-RAISING-DOCUMENT_TRIF.pdf",
+   "csr1": "NF",
+   "fcra": "231661849",
+   "founded": "2016",
+   "confidence": "low",
+   "sources": [
+    "https://www.trif.in/about/"
+   ],
+   "what": "Systems-change rural revival with govt; Assam, Tripura, Manipur (districts unpublished)"
+  },
+  {
+   "name": "WRI India",
+   "kind": "ngo",
+   "group": "rf",
+   "states": [
+    "Mizoram",
+    "Nagaland"
+   ],
+   "districts": [],
+   "themes": [
+    "Governance & Rights",
+    "Clean Energy",
+    "Climate Action"
+   ],
+   "hq": "Kamrup Metropolitan",
+   "website": "https://wri-india.org",
+   "darpan_id": "DL/2017/0167357",
+   "darpan_src": "https://india.wri.org/sites/default/files/2025-06/F.Y.-2022-23-IRTs-Audited-FCRA-Accounts.pdf",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "231661724",
+   "founded": "2011",
+   "confidence": "low",
+   "sources": [
+    "https://wri-india.org/events/northeast-electric-mobility-conclave"
+   ],
+   "what": "EV / electric-mobility policy & geospatial work anchored in Guwahati; energy-access to NL, MZ"
+  },
+  {
+   "name": "Praja Foundation",
+   "kind": "ngo",
+   "group": "rf",
+   "states": [
+    "Meghalaya"
+   ],
+   "districts": [
+    "East Khasi Hills"
+   ],
+   "themes": [
+    "Governance & Rights"
+   ],
+   "hq": "Kamrup Metropolitan",
+   "website": "https://www.praja.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "083781220",
+   "founded": "1997",
+   "confidence": "high",
+   "sources": [
+    "https://www.praja.org/"
+   ],
+   "what": "Knowledge partner to Guwahati & Dibrugarh Municipal Corporations on elected-rep training & municipal finance; urban-governance studies for Assam & Meghalaya"
+  },
+  {
+   "name": "Common Ground",
+   "kind": "ngo",
+   "group": "rf",
+   "states": [
+    "Meghalaya",
+    "Nagaland"
+   ],
+   "districts": [],
+   "themes": [
+    "Forests & Commons",
+    "Biodiversity & Wildlife",
+    "Governance & Rights"
+   ],
+   "hq": "",
+   "website": "https://commongroundinitiative.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "low",
+   "sources": [
+    "https://commongroundinitiative.in/who-we-are/"
+   ],
+   "what": "Commons / decentralised-governance collaborative; MG & NL named by funders, unverified on-site"
+  },
+  {
+   "name": "Shakti Sustainable Energy Foundation",
+   "kind": "ngo",
+   "group": "rf",
+   "states": [
+    "Meghalaya"
+   ],
+   "districts": [],
+   "themes": [
+    "Clean Energy",
+    "Governance & Rights",
+    "Climate Action"
+   ],
+   "hq": "",
+   "website": "https://shaktifoundation.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "U93030DL2009NPL194891",
+   "cin_src": "https://www.tofler.in/shakti-sustainable-energy-foundation/company/U93030DL2009NPL194891",
+   "csr1": "NF",
+   "fcra": "231661549",
+   "founded": "2009",
+   "confidence": "low",
+   "sources": [
+    "https://shaktifoundation.in/"
+   ],
+   "what": "Clean-energy policy enabler; DRE roadmaps for Assam & Meghalaya (state-level)"
+  },
+  {
+   "name": "YouthNet",
+   "kind": "ngo",
+   "group": "rf",
+   "states": [
+    "Nagaland"
+   ],
+   "districts": [
+    "Kohima",
+    "Zunheboto",
+    "Dimapur"
+   ],
+   "themes": [
+    "Education",
+    "Livelihoods & Rural Dev",
+    "Skills & Enterprise"
+   ],
+   "hq": "Kohima",
+   "website": "http://www.youthnet.org.in/",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2006",
+   "confidence": "high",
+   "sources": [
+    "https://www.youthnet.org.in/"
+   ],
+   "what": "Youth entrepreneurship, careers & skilling statewide; Made-in-Nagaland centre, ELEMENT PFA"
+  },
+  {
+   "name": "Project DEFY",
+   "kind": "ngo",
+   "group": "rf",
+   "states": [
+    "Meghalaya"
+   ],
+   "districts": [
+    "East Khasi Hills",
+    "South West Khasi Hills",
+    "West Garo Hills",
+    "East Garo Hills"
+   ],
+   "themes": [
+    "Education"
+   ],
+   "hq": "East Khasi Hills",
+   "website": "http://www.projectdefy.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "U80902KA2016NPL097014",
+   "cin_src": "https://qorpiq.com/company/defy-educational-organisation/U80902KA2016NPL097014",
+   "csr1": "NF",
+   "fcra": "94421833",
+   "founded": "2014",
+   "confidence": "med",
+   "sources": [
+    "https://www.projectdefy.org/"
+   ],
+   "what": "Self-designed learning 'Nooks'; co-ran CM Youth Centres with Sauramandala"
+  },
+  {
+   "name": "PRIME Meghalaya",
+   "kind": "govt",
+   "group": "rf",
+   "states": [
+    "Meghalaya"
+   ],
+   "districts": [
+    "East Khasi Hills",
+    "West Khasi Hills",
+    "West Garo Hills"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Education",
+    "Skills & Enterprise"
+   ],
+   "hq": "East Khasi Hills",
+   "website": "https://mymeg.meghalaya.gov.in/scheme/5",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2020",
+   "confidence": "med",
+   "sources": [
+    "https://www.primemeghalaya.com/"
+   ],
+   "what": "Govt market-driven enterprise incubation via PRIME Hubs in every block (statewide)"
+  },
+  {
+   "name": "The Nudge Institute",
+   "kind": "ngo",
+   "group": "rf",
+   "states": [
+    "Meghalaya"
+   ],
+   "districts": [],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Governance & Rights"
+   ],
+   "hq": "East Khasi Hills",
+   "website": "https://www.thenudge.org",
+   "darpan_id": "HR/2017/0158981",
+   "darpan_src": "https://ngofeed.com/discover/nudge-foundation",
+   "cin": "U74999HR2015NPL056756",
+   "cin_src": "https://www.tofler.in/nudge-lifeskills-foundation/company/U74999HR2015NPL056756",
+   "csr1": "CSR00000180",
+   "fcra": "172350015",
+   "founded": "2015",
+   "confidence": "low",
+   "sources": [
+    "https://www.thenudge.org/"
+   ],
+   "what": "Graduation-approach economic inclusion with State Rural Livelihoods Missions (statewide)"
+  },
+  {
+   "name": "MBMA",
+   "kind": "govt",
+   "group": "rf",
+   "states": [
+    "Meghalaya"
+   ],
+   "districts": [
+    "East Khasi Hills"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Forests & Commons",
+    "Water & Springs"
+   ],
+   "hq": "East Khasi Hills",
+   "website": "https://mbda.gov.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.mbma.org.in/about1/"
+   ],
+   "what": "State agency implementing Megha-LAMP (IFAD) & CLLMP (World Bank) statewide"
+  },
+  {
+   "name": "Sunbird Trust",
+   "kind": "ngo",
+   "group": "rf",
+   "states": [
+    "Manipur"
+   ],
+   "districts": [
+    "Tamenglong",
+    "Churachandpur"
+   ],
+   "themes": [
+    "Education"
+   ],
+   "hq": "Tamenglong",
+   "website": "https://sunbirdtrust.com/",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2014",
+   "confidence": "med",
+   "sources": [
+    "https://sunbirdtrust.com/about/"
+   ],
+   "what": "'Peace through Education' , schools & friendship hostels in conflict-affected NE"
+  },
+  {
+   "name": "Barefoot College",
+   "kind": "ngo",
+   "group": "rf",
+   "states": [
+    "Manipur"
+   ],
+   "districts": [
+    "Churachandpur",
+    "Pherzawl",
+    "Noney",
+    "Tamenglong",
+    "Tengnoupal",
+    "Ukhrul"
+   ],
+   "themes": [
+    "Clean Energy",
+    "Livelihoods & Rural Dev",
+    "Education",
+    "Women & Gender"
+   ],
+   "hq": "Churachandpur",
+   "website": "https://www.barefootcollegetilonia.org/",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "125410009",
+   "founded": "1972",
+   "confidence": "med",
+   "sources": [
+    "https://barefoot.college/"
+   ],
+   "what": "Solar Mama training for rural women; NE cohort via NEST Lamka & MaolKeki"
+  },
+  {
+   "name": "NEIDA (Tata Trusts)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Mizoram",
+    "Nagaland"
+   ],
+   "districts": [
+    "Kiphire",
+    "Phek",
+    "Tuensang",
+    "Serchhip",
+    "Champhai",
+    "Khawzawl"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Agriculture & Horticulture",
+    "Water & Springs"
+   ],
+   "hq": "Kohima",
+   "website": "http://neida.org.in/",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2012",
+   "confidence": "med",
+   "sources": [
+    "https://neida.org.in/who-we-are/"
+   ],
+   "what": "Tata Trusts agency: rural/forest livelihoods, water & sanitation, sports across NE hills"
+  },
+  {
+   "name": "PRADAN",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Meghalaya"
+   ],
+   "districts": [],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Agriculture & Horticulture",
+    "Governance & Rights"
+   ],
+   "hq": "West Khasi Hills",
+   "website": "https://www.pradan.net",
+   "darpan_id": "DL/2017/0152350",
+   "darpan_src": "https://www.pradan.net/wp-content/uploads/2026/01/Foreign-Contribution-Report-for-the-Year-2024-25.pdf",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "CSR00000973",
+   "fcra": "231650101",
+   "founded": "1983",
+   "confidence": "low",
+   "sources": [
+    "https://www.pradan.net/"
+   ],
+   "what": "SHG-based rural livelihoods, NRM & women's collectives; NE districts unverified"
+  },
+  {
+   "name": "North East Network",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Meghalaya",
+    "Nagaland"
+   ],
+   "districts": [
+    "West Jaintia Hills",
+    "Phek"
+   ],
+   "themes": [
+    "Governance & Rights",
+    "Livelihoods & Rural Dev",
+    "Biodiversity & Wildlife",
+    "Women & Gender"
+   ],
+   "hq": "Kamrup Metropolitan",
+   "website": "http://www.northeastnetwork.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "CSR00008469",
+   "fcra": "020840010",
+   "founded": "1995",
+   "confidence": "med",
+   "sources": [
+    "https://northeastnetwork.org/about-us/"
+   ],
+   "what": "Women's rights: gender-violence, governance, livelihoods & NRM (Chizami/Phek, Shillong)"
+  },
+  {
+   "name": "Bosco Reach Out",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Meghalaya"
+   ],
+   "districts": [
+    "East Khasi Hills"
+   ],
+   "themes": [
+    "Education",
+    "Health & Nutrition"
+   ],
+   "hq": "East Khasi Hills",
+   "website": "http://boscoreachout.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "214250027",
+   "founded": "1983",
+   "confidence": "med",
+   "sources": [
+    "https://bidsshillong.net/about"
+   ],
+   "what": "Salesian integral development: childline, counselling, community & sustainable development"
+  },
+  {
+   "name": "Impulse NGO Network",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Manipur",
+    "Meghalaya",
+    "Mizoram",
+    "Nagaland",
+    "Tripura"
+   ],
+   "districts": [
+    "East Khasi Hills"
+   ],
+   "themes": [
+    "Governance & Rights",
+    "Education",
+    "Livelihoods & Rural Dev",
+    "Women & Gender"
+   ],
+   "hq": "East Khasi Hills",
+   "website": "",
+   "darpan_id": "ML/2017/0165529",
+   "darpan_src": "https://discover.give.do/XCP/impulse-ngo-network (search snippet; page now 404)",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "214250081",
+   "founded": "1999",
+   "confidence": "med",
+   "sources": [
+    "https://impulsengonetwork.org/"
+   ],
+   "what": "Anti-human-trafficking (Impulse Model) + artisan livelihoods across all 8 NE states"
+  },
+  {
+   "name": "Entrepreneurs Associates",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Nagaland"
+   ],
+   "districts": [
+    "Kohima",
+    "Dimapur",
+    "Mokokchung"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Education",
+    "Skills & Enterprise"
+   ],
+   "hq": "Kohima",
+   "website": "https://eanagaland.org",
+   "darpan_id": "NL/2016/0107907",
+   "darpan_src": "https://discover.give.do/5FS/entrepreneurs-associates (search snippet only; page now 404; ID shown unlabelled)",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2001",
+   "confidence": "med",
+   "sources": [
+    "https://www.eanagaland.org/"
+   ],
+   "what": "First-gen entrepreneurship & microfinance (NBFC) for youth self-employment"
+  },
+  {
+   "name": "Prodigals' Home",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Nagaland"
+   ],
+   "districts": [
+    "Dimapur"
+   ],
+   "themes": [
+    "Health & Nutrition",
+    "Education"
+   ],
+   "hq": "Dimapur",
+   "website": "https://NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1991",
+   "confidence": "high",
+   "sources": [
+    "https://prodigalshome.in/"
+   ],
+   "what": "Drug/alcohol de-addiction, HIV/AIDS harm reduction, care for vulnerable children"
+  },
+  {
+   "name": "Bethany Society",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Meghalaya"
+   ],
+   "districts": [
+    "East Khasi Hills",
+    "East Garo Hills"
+   ],
+   "themes": [
+    "Education",
+    "Health & Nutrition",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "East Khasi Hills",
+   "website": "http://bethanysociety.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "214250065",
+   "founded": "1981",
+   "confidence": "med",
+   "sources": [
+    "https://bethanysociety.org/"
+   ],
+   "what": "Disability inclusion, community rehabilitation, inclusive education & livelihoods"
+  },
+  {
+   "name": "BAKDIL",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Meghalaya"
+   ],
+   "districts": [
+    "West Garo Hills",
+    "East Garo Hills",
+    "North Garo Hills",
+    "South Garo Hills",
+    "South West Garo Hills"
+   ],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Livelihoods & Rural Dev",
+    "Education"
+   ],
+   "hq": "West Garo Hills",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "214260024",
+   "founded": "1987",
+   "confidence": "high",
+   "sources": [
+    "https://www.bakdil.org/"
+   ],
+   "what": "Diocese of Tura social wing: farmer/tribal development & early childhood across Garo Hills"
+  },
+  {
+   "name": "FES",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Nagaland"
+   ],
+   "districts": [
+    "Phek"
+   ],
+   "themes": [
+    "Biodiversity & Wildlife",
+    "Forests & Commons",
+    "Governance & Rights"
+   ],
+   "hq": "Phek",
+   "website": "http://fes.org.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "CSR00000637",
+   "fcra": "231660521",
+   "founded": "2001",
+   "confidence": "low",
+   "sources": [
+    "https://fes.org.in/"
+   ],
+   "what": "Governance of commons & collective NRM; village institutions restoring forest/grazing lands"
+  },
+  {
+   "name": "NESFAS",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Meghalaya"
+   ],
+   "districts": [
+    "East Khasi Hills",
+    "West Khasi Hills"
+   ],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Biodiversity & Wildlife",
+    "Education",
+    "Health & Nutrition"
+   ],
+   "hq": "East Khasi Hills",
+   "website": "https://nesfas.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2012",
+   "confidence": "med",
+   "sources": [
+    "https://nesfas.in/"
+   ],
+   "what": "Revitalising Indigenous food systems & agroecology with custodian farmers"
+  },
+  {
+   "name": "Grassroots (Hills)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Meghalaya"
+   ],
+   "districts": [
+    "East Khasi Hills"
+   ],
+   "themes": [
+    "Governance & Rights",
+    "Livelihoods & Rural Dev",
+    "Education",
+    "Women & Gender"
+   ],
+   "hq": "East Khasi Hills",
+   "website": "https://grassrootshillong.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2007",
+   "confidence": "med",
+   "sources": [
+    "https://grassrootshillong.org/about/"
+   ],
+   "what": "Indigenous rights & gender: capacity building, sustainable livelihoods, women & youth"
+  },
+  {
+   "name": "WWF India (NE)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Assam"
+   ],
+   "districts": [
+    "Karbi Anglong",
+    "West Karbi Anglong"
+   ],
+   "themes": [
+    "Biodiversity & Wildlife",
+    "Forests & Commons",
+    "Water & Springs"
+   ],
+   "hq": "Kamrup Metropolitan",
+   "website": "https://www.wwfindia.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1969",
+   "confidence": "med",
+   "sources": [
+    "https://www.wwfindia.org/"
+   ],
+   "what": "Landscape conservation across the Brahmaputra, anti-depredation squads, wildlife connectivity"
+  },
+  {
+   "name": "Caritas India (NE)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Manipur",
+    "Meghalaya",
+    "Mizoram",
+    "Nagaland",
+    "Tripura"
+   ],
+   "districts": [],
+   "themes": [
+    "Health & Nutrition",
+    "Livelihoods & Rural Dev",
+    "Governance & Rights"
+   ],
+   "hq": "Kamrup Metropolitan",
+   "website": "https://caritasindia.org/",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "231650203",
+   "founded": "1962",
+   "confidence": "low",
+   "sources": [
+    "https://caritasindia.org/"
+   ],
+   "what": "Catholic development network via DSSS: health, nutrition, livelihoods (all 8 NE states)"
+  },
+  {
+   "name": "Arghyam",
+   "kind": "network",
+   "group": "broader",
+   "states": [
+    "Meghalaya"
+   ],
+   "districts": [],
+   "themes": [
+    "Water & Springs",
+    "Governance & Rights"
+   ],
+   "hq": "Bengaluru",
+   "website": "https://arghyam.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Arghyam"
+   ],
+   "what": "Water-DPI partnership with Assam PHED; supported Meghalaya MCLLMP & the NRM Scale programme"
+  },
+  {
+   "name": "ICLEI South Asia",
+   "kind": "network",
+   "group": "broader",
+   "states": [
+    "Meghalaya"
+   ],
+   "districts": [
+    "East Khasi Hills"
+   ],
+   "themes": [
+    "Climate Action",
+    "Governance & Rights"
+   ],
+   "hq": "New Delhi",
+   "website": "https://southasia.iclei.org",
+   "darpan_id": "DL/2017/0115469",
+   "darpan_src": "https://discover.give.do/3SK/iclei-south-asia",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2005",
+   "confidence": "med",
+   "sources": [
+    "https://southasia.iclei.org/projects/asian-cities-climate-change-resilience-network/"
+   ],
+   "what": "Urban climate resilience , Gangtok & Shillong in the ACCCRN network; Gangtok SECAP review"
+  },
+  {
+   "name": "NIUA",
+   "kind": "network",
+   "group": "broader",
+   "states": [
+    "Manipur",
+    "Meghalaya",
+    "Tripura"
+   ],
+   "districts": [
+    "East Khasi Hills",
+    "Imphal West",
+    "West Tripura"
+   ],
+   "themes": [
+    "Governance & Rights"
+   ],
+   "hq": "New Delhi",
+   "website": "https://niua.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1976",
+   "confidence": "med",
+   "sources": [
+    "https://niua.org/pearl/workshops"
+   ],
+   "what": "Urban capacity-building & knowledge (PEARL/Smart Cities) with NE capitals"
+  },
+  {
+   "name": "Zizira",
+   "kind": "se",
+   "group": "broader",
+   "states": [
+    "Meghalaya"
+   ],
+   "districts": [
+    "West Jaintia Hills",
+    "East Khasi Hills"
+   ],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Livelihoods & Rural Dev",
+    "Skills & Enterprise"
+   ],
+   "hq": "East Khasi Hills",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "high",
+   "sources": [
+    "https://thebetterindia.com/256143/"
+   ],
+   "what": "D2C agri social enterprise sourcing organic Lakadong turmeric, ginger & spices from Meghalaya farmers"
+  },
+  {
+   "name": "RGVN",
+   "kind": "network",
+   "group": "broader",
+   "states": [
+    "Manipur",
+    "Meghalaya",
+    "Mizoram",
+    "Nagaland",
+    "Tripura"
+   ],
+   "districts": [],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Governance & Rights"
+   ],
+   "hq": "Kamrup Metropolitan",
+   "website": "https://www.rgvn.org/",
+   "darpan_id": "AS/2017/0157010",
+   "darpan_src": "give.do RGVN profile (search snippet only; not visible on fetched https://discover.give.do/19IQ/rashtriya-gramin-vikas-nidhi-rgvn/)",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "020780033",
+   "founded": "1990",
+   "confidence": "low",
+   "sources": [
+    "https://www.rgvn.org/about/"
+   ],
+   "what": "Guwahati-HQ multi-state support org financing & building SHGs, cooperatives & farmers' clubs across all 8 NE states"
+  },
+  {
+   "name": "Zubaan",
+   "kind": "network",
+   "group": "broader",
+   "states": [
+    "Manipur",
+    "Meghalaya",
+    "Mizoram",
+    "Nagaland",
+    "Tripura"
+   ],
+   "districts": [],
+   "themes": [
+    "Education",
+    "Governance & Rights"
+   ],
+   "hq": "New Delhi",
+   "website": "https://zubaanprojects.org/",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "231660801",
+   "founded": "2003",
+   "confidence": "low",
+   "sources": [
+    "https://zubaanbooks.com/spf-zubaan-research-grants-2019/"
+   ],
+   "what": "Zubaan-Sasakawa research/writing grants & publishing for young women researchers across all 8 NE states"
+  },
+  {
+   "name": "IIM Shillong Incubator (IIMSFIE)",
+   "kind": "academic",
+   "group": "broader",
+   "states": [
+    "Meghalaya"
+   ],
+   "districts": [
+    "East Khasi Hills",
+    "Ri Bhoi"
+   ],
+   "themes": [
+    "Education",
+    "Livelihoods & Rural Dev",
+    "Governance & Rights",
+    "Skills & Enterprise"
+   ],
+   "hq": "East Khasi Hills",
+   "website": "https://iimshillong.ac.in/iimsfie",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2023",
+   "confidence": "med",
+   "sources": [
+    "https://www.iimshillong.ac.in/iimsfie"
+   ],
+   "what": "Sec-8 startup incubator supporting early-stage NE ventures; MSDE NE skilling & entrepreneurship anchor"
+  },
+  {
+   "name": "IIT Guwahati (RuTAG)",
+   "kind": "academic",
+   "group": "broader",
+   "states": [
+    "Meghalaya"
+   ],
+   "districts": [
+    "Ri Bhoi"
+   ],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Livelihoods & Rural Dev",
+    "Clean Energy"
+   ],
+   "hq": "Kamrup",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "high",
+   "sources": [
+    "https://aninews.in/news/national/general-news/iit-guwahati-hdfc-parivartan-launch-tech-based-rural-development-initiatives-in-assam-meghalaya20250417145501/"
+   ],
+   "what": "Rural technology (RuTAG) & HDFC-Parivartan agri/energy , biomass, freeze-drying, herbal processing for farmer enterprises"
+  },
+  {
+   "name": "Martin Luther Christian University",
+   "kind": "academic",
+   "group": "broader",
+   "states": [
+    "Meghalaya"
+   ],
+   "districts": [
+    "East Khasi Hills"
+   ],
+   "themes": [
+    "Education",
+    "Health & Nutrition",
+    "Governance & Rights"
+   ],
+   "hq": "East Khasi Hills",
+   "website": "https://mlcuniv.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2005",
+   "confidence": "med",
+   "sources": [
+    "https://www.mlcuniv.in/"
+   ],
+   "what": "Shillong university , social work & public-health research; research partner to NESFAS"
+  },
+  {
+   "name": "Assam SRLM (ASRLM)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Assam"
+   ],
+   "districts": [
+    "Dima Hasao",
+    "Karbi Anglong",
+    "West Karbi Anglong"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Women & Gender"
+   ],
+   "hq": "Kamrup Metropolitan",
+   "website": "https://NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "high",
+   "sources": [
+    "https://asrlms.assam.gov.in/"
+   ],
+   "what": "State NRLM mission , rural women into SHGs & producer groups across all 33 districts / 219 blocks"
+  },
+  {
+   "name": "Meghalaya SRLS (MSRLS)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Meghalaya"
+   ],
+   "districts": [
+    "West Khasi Hills",
+    "South West Khasi Hills",
+    "West Garo Hills"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Women & Gender"
+   ],
+   "hq": "East Khasi Hills",
+   "website": "https://msrls.nic.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2011",
+   "confidence": "high",
+   "sources": [
+    "https://megcnrd.gov.in/agency_msrls.htm"
+   ],
+   "what": "State NRLM nodal agency building SHGs & federations; intensive in 3 resource districts, expanding statewide"
+  },
+  {
+   "name": "Mizoram SRLM (MzSRLM)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Mizoram"
+   ],
+   "districts": [
+    "Serchhip",
+    "Kolasib",
+    "Mamit",
+    "Champhai",
+    "Lawngtlai",
+    "Saiha",
+    "Aizawl",
+    "Khawzawl",
+    "Hnahthial",
+    "Lunglei"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Women & Gender"
+   ],
+   "hq": "Aizawl",
+   "website": "https://NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "high",
+   "sources": [
+    "https://srlm.mizoram.gov.in/"
+   ],
+   "what": "State NRLM mission , rural women into SHGs across all districts / 22 intensive blocks"
+  },
+  {
+   "name": "Nagaland SRLM (NSRLM)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Nagaland"
+   ],
+   "districts": [
+    "Dimapur",
+    "Kiphire",
+    "Kohima",
+    "Longleng",
+    "Mokokchung",
+    "Mon",
+    "Peren",
+    "Phek",
+    "Tuensang",
+    "Wokha",
+    "Zunheboto"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Women & Gender"
+   ],
+   "hq": "Kohima",
+   "website": "https://nsrlm.nagaland.gov.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2012",
+   "confidence": "high",
+   "sources": [
+    "https://nsrlm.nagaland.gov.in/about-us/"
+   ],
+   "what": "State DAY-NRLM mission across all districts / 74 blocks; ~1.11 lakh households into SHGs"
+  },
+  {
+   "name": "Imphal Smart City Ltd",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Manipur"
+   ],
+   "districts": [
+    "Imphal West",
+    "Imphal East"
+   ],
+   "themes": [
+    "Governance & Rights"
+   ],
+   "hq": "Imphal West",
+   "website": "https://imphalsmartcitylimited.com/",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "U45309MN2016SGC013502",
+   "cin_src": "https://tofler.in/imphal-smart-city-limited/company/U45309MN2016SGC013502",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2016",
+   "confidence": "high",
+   "sources": [
+    "https://imphalsmartcitylimited.com/"
+   ],
+   "what": "₹550 Cr SPV , smart roads, market redevelopment, lake beautification & drainage"
+  },
+  {
+   "name": "Agartala Smart City Ltd",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Tripura"
+   ],
+   "districts": [
+    "West Tripura"
+   ],
+   "themes": [
+    "Governance & Rights"
+   ],
+   "hq": "West Tripura",
+   "website": "https://agartalasmartcity.tripura.gov.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "U74999TR2016SGC013499",
+   "cin_src": "https://www.tofler.in/agartala-smart-city-limited/company/U74999TR2016SGC013499",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2016",
+   "confidence": "high",
+   "sources": [
+    "https://agartalasmartcity.tripura.gov.in/"
+   ],
+   "what": "₹541 Cr SPV , smart metering, mobility, restoration of 25 water bodies, LED lighting"
+  },
+  {
+   "name": "Shillong Smart City Ltd",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Meghalaya"
+   ],
+   "districts": [
+    "East Khasi Hills"
+   ],
+   "themes": [
+    "Governance & Rights"
+   ],
+   "hq": "East Khasi Hills",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "U93000ML2019SGC013677",
+   "cin_src": "https://www.tofler.in/shillong-smart-city-limited/company/U93000ML2019SGC013677",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2019",
+   "confidence": "high",
+   "sources": [
+    "http://sscl.meghalaya.gov.in/"
+   ],
+   "what": "SPV , culture/tourism-led livable, green, well-governed city transformation"
+  },
+  {
+   "name": "NERCORMP (North Eastern Region Community Resource Management Project, IFAD/NEC)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Assam",
+    "Manipur",
+    "Meghalaya"
+   ],
+   "districts": [
+    "Karbi Anglong",
+    "Dima Hasao",
+    "Ukhrul",
+    "Senapati",
+    "Churachandpur",
+    "Chandel",
+    "West Garo Hills",
+    "West Khasi Hills"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Forests & Commons",
+    "Governance & Rights"
+   ],
+   "hq": "East Khasi Hills",
+   "website": "https://nercorms.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1997",
+   "confidence": "med",
+   "sources": [
+    "https://www.indiafilings.com/learn/north-eastern-region-community-resource-management-project-nercormp",
+    "https://landportal.info/node/90989"
+   ],
+   "what": "IFAD and NEC upland project building NRM groups and SHGs for community resource management in hill districts"
+  },
+  {
+   "name": "Karbi Anglong Community Resource Management Society",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Assam"
+   ],
+   "districts": [
+    "Karbi Anglong"
+   ],
+   "themes": [
+    "Forests & Commons",
+    "Biodiversity & Wildlife",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Karbi Anglong",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://kalpavriksh.org/khawrakrai-village/"
+   ],
+   "what": "NERCORMP district society facilitating village community conservation rules (e.g. Khawrakrai)"
+  },
+  {
+   "name": "North Cachar Hills Community Resource Management Society",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Assam"
+   ],
+   "districts": [
+    "Dima Hasao"
+   ],
+   "themes": [
+    "Forests & Commons",
+    "Biodiversity & Wildlife",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Dima Hasao",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://kalpavriksh.org/?p=10218"
+   ],
+   "what": "NERCORMP district society (Haflong) supporting community conserved forests such as New Kubing village"
+  },
+  {
+   "name": "Tripura Rural Livelihood Mission (TRLM)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Tripura"
+   ],
+   "districts": [
+    "Dhalai",
+    "Gomati",
+    "South Tripura",
+    "North Tripura",
+    "Unakoti",
+    "Khowai",
+    "West Tripura",
+    "Sepahijala"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Women & Gender",
+    "Skills & Enterprise"
+   ],
+   "hq": "West Tripura",
+   "website": "https://trlm.tripura.gov.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2014",
+   "confidence": "high",
+   "sources": [
+    "https://trlm.tripura.gov.in/sites/default/files/2023-08/TRLM__Coffee_table_book_0.pdf",
+    "https://trlm.tripura.gov.in"
+   ],
+   "what": "State DAY-NRLM mission; SHG-based livelihoods across all 8 districts and 58 blocks"
+  },
+  {
+   "name": "Manipur State Rural Livelihoods Mission (MSRLM)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Manipur"
+   ],
+   "districts": [],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Women & Gender"
+   ],
+   "hq": "Imphal West",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "low",
+   "sources": [
+    "https://cmdashboard.mn.gov.in/mt/departments/rural-development-department/national-rural-livelihood-mission-nrlm-aajeevika"
+   ],
+   "what": "State DAY-NRLM mission set up by RD&PR Department, Manipur, phased coverage of rural poor households"
+  },
+  {
+   "name": "Project for Sustainable Catchment Forest Management in Tripura (SCATFORM, JICA)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Tripura"
+   ],
+   "districts": [
+    "North Tripura",
+    "Unakoti",
+    "Khowai",
+    "West Tripura",
+    "Sepahijala",
+    "Gomati",
+    "South Tripura"
+   ],
+   "themes": [
+    "Forests & Commons",
+    "Water & Springs",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "West Tripura",
+   "website": "https://jica.tripura.gov.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2018",
+   "confidence": "high",
+   "sources": [
+    "https://jica.tripura.gov.in/node/1",
+    "https://www.jica.go.jp/english/our_work/social_environmental/id/asia/south/india/c8h0vm0000bchoo1.html"
+   ],
+   "what": "JICA loan project of Tripura Forest Dept: catchment forest management, soil and moisture conservation, livelihoods; plus Gumti WLS"
+  },
+  {
+   "name": "Nagaland Forest Management Project (NFMP, JICA)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Nagaland"
+   ],
+   "districts": [],
+   "themes": [
+    "Forests & Commons",
+    "Livelihoods & Rural Dev",
+    "Agriculture & Horticulture"
+   ],
+   "hq": "Kohima",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2017",
+   "confidence": "low",
+   "sources": [
+    "https://ipr.nagaland.gov.in/node/16788",
+    "https://www.jica.go.jp/english/our_work/social_environmental/id/asia/south/india/c8h0vm000092pqh5.html"
+   ],
+   "what": "DEFCC Nagaland and JICA project (2017 to 2027) restoring jhum-degraded forests in 185 villages, 11 districts"
+  },
+  {
+   "name": "NEPED (Nagaland Empowerment of People through Economic Development)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Nagaland"
+   ],
+   "districts": [],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Forests & Commons",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Kohima",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1995",
+   "confidence": "low",
+   "sources": [
+    "https://www.morungexpress.com/nagalands-neped-goes-digital-after-30-years-of-community-based-work",
+    "https://nlsic.nagaland.gov.in/wp-content/uploads/2019/09/NEPEDori.pdf"
+   ],
+   "what": "Government of Nagaland agency promoting agroforestry in jhum fields with village-council revolving funds"
+  },
+  {
+   "name": "Mizoram Biodiversity Conservation and Forest Enrichment Project (JICA)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Mizoram"
+   ],
+   "districts": [],
+   "themes": [
+    "Forests & Commons",
+    "Biodiversity & Wildlife",
+    "Livelihoods & Rural Dev",
+    "Climate Action"
+   ],
+   "hq": "Aizawl",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "low",
+   "sources": [
+    "https://www.jica.go.jp/english/our_work/social_environmental/id/asia/south/india/tn44q1000000zz8f.html"
+   ],
+   "what": "JICA project with Mizoram EF&CC Dept to enrich degraded forest, conserve biodiversity and improve livelihoods"
+  },
+  {
+   "name": "Meghalaya Basin Development Authority (MBDA)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Meghalaya"
+   ],
+   "districts": [
+    "East Khasi Hills"
+   ],
+   "themes": [
+    "Water & Springs",
+    "Livelihoods & Rural Dev",
+    "Forests & Commons"
+   ],
+   "hq": "East Khasi Hills",
+   "website": "https://mbda.gov.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2012",
+   "confidence": "high",
+   "sources": [
+    "https://mbda.gov.in/about",
+    "https://mbda.gov.in/springshed-initiative-wahshari-khliehshnong-village-east-khasi-hills-district"
+   ],
+   "what": "State authority running IBDLP and springshed protection (e.g. Wah Shari, Khliehshnong village)"
+  },
+  {
+   "name": "Khasi Hills Community REDD+ Project (Ka Synjuk Ki Hima Arliang Wah Umiam Mawphlang Welfare Society)",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Meghalaya"
+   ],
+   "districts": [
+    "East Khasi Hills"
+   ],
+   "themes": [
+    "Forests & Commons",
+    "Climate Action",
+    "Biodiversity & Wildlife"
+   ],
+   "hq": "East Khasi Hills",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.planvivo.org/Blog/khasi-hills-reclaiming-cultural-heritage-through-community-redd",
+    "https://thebetterindia.com/179346/meghalaya-tribes-mawphlang-project-first-redd-india-un/"
+   ],
+   "what": "Federation of 10 Khasi himas protecting and restoring Umiam watershed forests; Plan Vivo certified REDD+"
+  },
+  {
+   "name": "Aaranyak",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Assam"
+   ],
+   "districts": [
+    "Karbi Anglong",
+    "Dima Hasao"
+   ],
+   "themes": [
+    "Biodiversity & Wildlife",
+    "Forests & Commons",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Guwahati",
+   "website": "https://aaranyak.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://aaranyak.org/wp-content/uploads/2025/11/PRESS-RELEASE-11-3.pdf",
+    "https://www.nezine.com/contents_byline/TXpRdw==/dima-hasao-forest-department-receives-equipment-support-from-aaranyak"
+   ],
+   "what": "Biodiversity NGO running CBNRM in Kaziranga-Karbi Anglong landscape; equipment support to Dima Hasao Forest Dept"
+  },
+  {
+   "name": "Wildlife Trust of India (WTI)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Meghalaya",
+    "Assam"
+   ],
+   "districts": [
+    "West Garo Hills",
+    "Karbi Anglong"
+   ],
+   "themes": [
+    "Biodiversity & Wildlife",
+    "Forests & Commons"
+   ],
+   "hq": "Noida",
+   "website": "https://www.wti.org.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.wti.org.in/projects/garo-green-spine-conservation-project/",
+    "https://www.wti.org.in/?p=9771"
+   ],
+   "what": "Garo Green Spine village reserve forests and elephant corridors; reforestation at Marat Longri WLS, Karbi Anglong"
+  },
+  {
+   "name": "Grameen Sahara",
+   "kind": "se",
+   "group": "broader",
+   "states": [
+    "Assam"
+   ],
+   "districts": [
+    "Dima Hasao"
+   ],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Livelihoods & Rural Dev",
+    "Water & Springs"
+   ],
+   "hq": "Kamrup",
+   "website": "https://grameensahara.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.sentinelassam.com/north-east-india-news/assam-news/haflong-nabard-supported-fspf-project-launched-in-retzawl-dima-hasao"
+   ],
+   "what": "Organised NABARD-funded climate-resilient livelihoods project for 100 hill farming households, Retzawl, Dima Hasao"
+  },
+  {
+   "name": "Hills Development Society (HDS), Haflong",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Assam"
+   ],
+   "districts": [
+    "Dima Hasao"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Health & Nutrition",
+    "Women & Gender"
+   ],
+   "hq": "Dima Hasao",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2000",
+   "confidence": "med",
+   "sources": [
+    "https://thecsruniverse.com/organisation/hasao-development-society",
+    "https://www.globalhand.org/system/assets/04828adf4b217217cf402a75e4de88a3b782875f/original/New%20HDS%20Upto%20Date.docx"
+   ],
+   "what": "Haflong NGO on livelihoods, health, women and child development, dairy and poultry in Dima Hasao"
+  },
+  {
+   "name": "A Ray of Hope (AROH)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Assam"
+   ],
+   "districts": [
+    "Dima Hasao"
+   ],
+   "themes": [
+    "Education",
+    "Health & Nutrition",
+    "Women & Gender"
+   ],
+   "hq": "Dima Hasao",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2015",
+   "confidence": "med",
+   "sources": [
+    "https://eastmojo.com/assam/2026/08/10/a-ray-of-hope-the-hope-dealers-of-dima-hasao/"
+   ],
+   "what": "Haflong society running a free computer centre for girls, village health camps and disaster relief"
+  },
+  {
+   "name": "Conservation Mizoram",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Mizoram"
+   ],
+   "districts": [
+    "Aizawl",
+    "Kolasib",
+    "Lawngtlai",
+    "Lunglei",
+    "Champhai"
+   ],
+   "themes": [
+    "Biodiversity & Wildlife"
+   ],
+   "hq": "Aizawl",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://idronline.org/kn-in/ground-up-stories/a-birdwatching-festival-in-mizoram-challenges-hunting-rituals/"
+   ],
+   "what": "Self-funded nonprofit running the annual Chapchar Awllen citizen bird census as an alternative to hunting"
+  },
+  {
+   "name": "Natural Nagas",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Nagaland"
+   ],
+   "districts": [
+    "Wokha"
+   ],
+   "themes": [
+    "Biodiversity & Wildlife",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Wokha",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://thebetterindia.com/68915/bano-haralu-doyang-nagaland-amur-falcon/amp",
+    "https://morungexpress.com/pangti-from-notoriety-to-becoming-amur-falcon-sanctuary"
+   ],
+   "what": "Wokha conservation group; MoU with Pangti, Ashaa, Sungro villages and WTI to end Amur falcon hunting at Doyang"
+  },
+  {
+   "name": "Loktak Development Authority",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Manipur"
+   ],
+   "districts": [],
+   "themes": [
+    "Water & Springs",
+    "Biodiversity & Wildlife",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Imphal West",
+   "website": "https://loktaklake.mn.gov.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1986",
+   "confidence": "low",
+   "sources": [
+    "https://loktaklake.mn.gov.in/projects/",
+    "https://assembly.mn.gov.in/user/pages/files/administrative-reports/AA%20Report%20LDA%202025-26.pdf"
+   ],
+   "what": "Statutory body under the Manipur Loktak Lake (Protection) Act 2006 managing phumdi, catchment and lake livelihoods"
+  },
+  {
+   "name": "ICAR Research Complex for NEH Region",
+   "kind": "research",
+   "group": "broader",
+   "states": [
+    "Meghalaya",
+    "Manipur",
+    "Mizoram",
+    "Nagaland",
+    "Tripura"
+   ],
+   "districts": [],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Climate Action"
+   ],
+   "hq": "Umiam, Meghalaya",
+   "website": "https://kiran.nic.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1975",
+   "confidence": "low",
+   "sources": [
+    "https://epubs.icar.org.in/index.php/IndFarm/article/view/174000",
+    "https://krishi.icar.gov.in/jspui/bitstream/123456789/22425/1/NICRA%20equipments%20%28published%29.pdf"
+   ],
+   "what": "ICAR hill agriculture research institute at Umiam with regional centres incl. Lamphelpat, Kolasib, Jharnapani, Lembucherra"
+  }
+ ],
+ "notes": "Scope: Meghalaya, Nagaland, Manipur, Mizoram, Tripura and Assam hill districts (Karbi Anglong, West Karbi Anglong, Dima Hasao). 43 actors converted from North East/ne_orgs.json (Assam-plains-only actors and Socratus, which has no footprint, skipped; non-IHR districts dropped; Ribhoi respelled Ri Bhoi). 20 actors added from fresh sourced research. Themes mapped from the old vocabulary (Livelihoods, Policy/Urban to Governance & Rights, Ecology to Biodiversity & Wildlife, Landscape to Forests & Commons, Youth/Early Education to Education, Climate/Health split per focus line). Old confidence \"medium\" written as \"med\"; actors with no in-scope district set to \"low\". State-only records (TRIF, WRI India, Common Ground, Shakti, Nudge, PRADAN, Caritas, Impulse, RGVN, Zubaan, Arghyam) list states named in the source focus line; Common Ground footprint was funder-named and unverified on its own site. group \"rf\" carried over from the earlier dataset, not re-checked against rainmatter.org/partners in this pass.\nRegistration IDs: most from give.do profiles or search snippets, not ngodarpan.gov.in (Darpan public search shows state registration numbers, not unique IDs). Snippet-only Darpan IDs, verify before publishing: Impulse NGO Network ML/2017/0165529, Entrepreneurs Associates NL/2016/0107907 (unlabelled in snippet), RGVN AS/2017/0157010, ICLEI South Asia DL/2017/0115469. Strong sources: TRIF and WRI India Darpan IDs from their own FCRA filings; PRADAN from its FCRA return snippets. CINs from tofler/qorpiq. Zizira CIN left NF: the only CIN seen belongs to \"Uniquely Zizira Private Limited\" (2024), entity match unverified. Zubaan Publishers Pvt Ltd CIN not attributed to the Zubaan trust. Common Ground Foundation (Delhi) CIN not attributed (address mismatch). Bosco Reach Out: Darpan ML/2014/0083404 belongs to a different entity (BIDS) and is not used. FCRA numbers mostly from give.do (Caritas confirmed on its own FCRA statement; Barefoot College FCRA may be an aggregator duplicate). WWF India FCRA conflicting across give.do pages.\nGaps: no Darpan/CIN for govt missions, JICA/IFAD projects, community societies (Karbi Anglong and NC Hills CRMS, Ka Synjuk), most Meghalaya NGOs (Sauramandala, NESFAS, Bethany, BAKDIL, Grassroot), YouthNet, NEN, NEIDA, Praja, Shakti Darpan, FES Darpan, Arghyam, NIUA. Web search quota exhausted before Darpan follow-up via FCRA returns (best next source). District coverage gaps: Manipur SRLM, NEPED, NFMP (11 districts unnamed), Mizoram JICA project, Loktak DA and ICAR NEH are state-level only. Mizoram, Tripura and Manipur civil-society depth is thin; Samrakshan Trust (South Garo Hills) excluded as reportedly inactive since 2015. NERCORMP district list from secondary sources and reflects earlier phases.",
+ "sources": [
+  "http://sscl.meghalaya.gov.in/",
+  "https://aaranyak.org/wp-content/uploads/2025/11/PRESS-RELEASE-11-3.pdf",
+  "https://agartalasmartcity.tripura.gov.in/",
+  "https://aninews.in/news/national/general-news/iit-guwahati-hdfc-parivartan-launch-tech-based-rural-development-initiatives-in-assam-meghalaya20250417145501/",
+  "https://asrlms.assam.gov.in/",
+  "https://assembly.mn.gov.in/user/pages/files/administrative-reports/AA%20Report%20LDA%202025-26.pdf",
+  "https://barefoot.college/",
+  "https://bethanysociety.org/",
+  "https://bidsshillong.net/about",
+  "https://caritasindia.org/",
+  "https://cmdashboard.mn.gov.in/mt/departments/rural-development-department/national-rural-livelihood-mission-nrlm-aajeevika",
+  "https://commongroundinitiative.in/who-we-are/",
+  "https://discover.give.do/3SK/iclei-south-asia",
+  "https://discover.give.do/5FS/entrepreneurs-associates (search snippet only; page now 404; ID shown unlabelled)",
+  "https://discover.give.do/XCP/impulse-ngo-network (search snippet; page now 404)",
+  "https://eastmojo.com/assam/2026/08/10/a-ray-of-hope-the-hope-dealers-of-dima-hasao/",
+  "https://en.wikipedia.org/wiki/Arghyam",
+  "https://epubs.icar.org.in/index.php/IndFarm/article/view/174000",
+  "https://fes.org.in/",
+  "https://grassrootshillong.org/about/",
+  "https://idronline.org/kn-in/ground-up-stories/a-birdwatching-festival-in-mizoram-challenges-hunting-rituals/",
+  "https://imphalsmartcitylimited.com/",
+  "https://impulsengonetwork.org/",
+  "https://india.wri.org/sites/default/files/2025-06/F.Y.-2022-23-IRTs-Audited-FCRA-Accounts.pdf",
+  "https://ipr.nagaland.gov.in/node/16788",
+  "https://jica.tripura.gov.in/node/1",
+  "https://kalpavriksh.org/?p=10218",
+  "https://kalpavriksh.org/khawrakrai-village/",
+  "https://krishi.icar.gov.in/jspui/bitstream/123456789/22425/1/NICRA%20equipments%20%28published%29.pdf",
+  "https://landportal.info/node/90989",
+  "https://loktaklake.mn.gov.in/projects/",
+  "https://mbda.gov.in/about",
+  "https://mbda.gov.in/springshed-initiative-wahshari-khliehshnong-village-east-khasi-hills-district",
+  "https://megcnrd.gov.in/agency_msrls.htm",
+  "https://morungexpress.com/pangti-from-notoriety-to-becoming-amur-falcon-sanctuary",
+  "https://neida.org.in/who-we-are/",
+  "https://nesfas.in/",
+  "https://ngofeed.com/discover/nudge-foundation",
+  "https://niua.org/pearl/workshops",
+  "https://nlsic.nagaland.gov.in/wp-content/uploads/2019/09/NEPEDori.pdf",
+  "https://northeastnetwork.org/about-us/",
+  "https://nsrlm.nagaland.gov.in/about-us/",
+  "https://prodigalshome.in/",
+  "https://qorpiq.com/company/defy-educational-organisation/U80902KA2016NPL097014",
+  "https://shaktifoundation.in/",
+  "https://southasia.iclei.org/projects/asian-cities-climate-change-resilience-network/",
+  "https://srlm.mizoram.gov.in/",
+  "https://sunbirdtrust.com/about/",
+  "https://thebetterindia.com/179346/meghalaya-tribes-mawphlang-project-first-redd-india-un/",
+  "https://thebetterindia.com/256143/",
+  "https://thebetterindia.com/68915/bano-haralu-doyang-nagaland-amur-falcon/amp",
+  "https://thecsruniverse.com/organisation/hasao-development-society",
+  "https://tofler.in/imphal-smart-city-limited/company/U45309MN2016SGC013502",
+  "https://trlm.tripura.gov.in",
+  "https://trlm.tripura.gov.in/sites/default/files/2023-08/TRLM__Coffee_table_book_0.pdf",
+  "https://wri-india.org/events/northeast-electric-mobility-conclave",
+  "https://www.bakdil.org/",
+  "https://www.eanagaland.org/",
+  "https://www.globalhand.org/system/assets/04828adf4b217217cf402a75e4de88a3b782875f/original/New%20HDS%20Upto%20Date.docx",
+  "https://www.iimshillong.ac.in/iimsfie",
+  "https://www.indiafilings.com/learn/north-eastern-region-community-resource-management-project-nercormp",
+  "https://www.jica.go.jp/english/our_work/social_environmental/id/asia/south/india/c8h0vm000092pqh5.html",
+  "https://www.jica.go.jp/english/our_work/social_environmental/id/asia/south/india/c8h0vm0000bchoo1.html",
+  "https://www.jica.go.jp/english/our_work/social_environmental/id/asia/south/india/tn44q1000000zz8f.html",
+  "https://www.mbma.org.in/about1/",
+  "https://www.mlcuniv.in/",
+  "https://www.morungexpress.com/nagalands-neped-goes-digital-after-30-years-of-community-based-work",
+  "https://www.nezine.com/contents_byline/TXpRdw==/dima-hasao-forest-department-receives-equipment-support-from-aaranyak",
+  "https://www.planvivo.org/Blog/khasi-hills-reclaiming-cultural-heritage-through-community-redd",
+  "https://www.pradan.net/",
+  "https://www.pradan.net/wp-content/uploads/2026/01/Foreign-Contribution-Report-for-the-Year-2024-25.pdf",
+  "https://www.praja.org/",
+  "https://www.primemeghalaya.com/",
+  "https://www.projectdefy.org/",
+  "https://www.rgvn.org/about/",
+  "https://www.sauramandala.org/projects",
+  "https://www.sentinelassam.com/north-east-india-news/assam-news/haflong-nabard-supported-fspf-project-launched-in-retzawl-dima-hasao",
+  "https://www.thenudge.org/",
+  "https://www.tofler.in/agartala-smart-city-limited/company/U74999TR2016SGC013499",
+  "https://www.tofler.in/nudge-lifeskills-foundation/company/U74999HR2015NPL056756",
+  "https://www.tofler.in/shakti-sustainable-energy-foundation/company/U93030DL2009NPL194891",
+  "https://www.tofler.in/shillong-smart-city-limited/company/U93000ML2019SGC013677",
+  "https://www.trif.in/about/",
+  "https://www.trif.in/wp-content/uploads/2024/02/FINAL-FUND-RAISING-DOCUMENT_TRIF.pdf",
+  "https://www.trif.in/wp-content/uploads/2026/06/TRIF-FC-4-Filed-2024-25.pdf",
+  "https://www.wti.org.in/?p=9771",
+  "https://www.wti.org.in/projects/garo-green-spine-conservation-project/",
+  "https://www.wwfindia.org/",
+  "https://www.youthnet.org.in/",
+  "https://zubaanbooks.com/spf-zubaan-research-grants-2019/"
+ ]
+}

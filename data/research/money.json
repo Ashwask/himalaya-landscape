@@ -1,0 +1,1296 @@
+{
+ "funders": [
+  {
+   "name": "Tata Trusts (via Himmotthan Society)",
+   "type": "foundation",
+   "states": [
+    "Uttarakhand",
+    "Himachal Pradesh",
+    "Ladakh"
+   ],
+   "districts": [],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Water & Springs",
+    "Agriculture & Horticulture"
+   ],
+   "supports": [
+    "Himmotthan Society"
+   ],
+   "amount": "NF for IHR. Tata Trusts total disbursals FY2024-25: Rs 902.32 crore (all India, not IHR-specific)",
+   "amount_inr_cr": null,
+   "cin": "NF",
+   "sources": [
+    "https://horizons.tatatrusts.org/2018/july/himmotthan-pariyojana-rural-households-uttarakhand.html",
+    "https://www.tatatrusts.org/ebook/tata-trusts-annual-report-2024-25/assest/Tata%20Trusts_inside_26.09.2025_compressed.pdf"
+   ],
+   "note": "Himmothan Pariyojana started 2001, registered as Himmothan Society Dec 2007; reported reach 50,000+ households in 600 villages of Uttarakhand"
+  },
+  {
+   "name": "Azim Premji Foundation",
+   "type": "foundation",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Uttar Kashi",
+    "Udam Singh Nagar"
+   ],
+   "themes": [
+    "Education"
+   ],
+   "supports": [],
+   "amount": "NF",
+   "amount_inr_cr": null,
+   "cin": "NF",
+   "sources": [
+    "https://azimpremjifoundation.org/node/377"
+   ],
+   "note": "Foundation states presence in all 13 Uttarakhand districts; work began 2005 in Uttarkashi and Udham Singh Nagar (district institutes and demonstration schools)"
+  },
+  {
+   "name": "HDFC Bank Parivartan (Holistic Rural Development Programme)",
+   "type": "corporate-csr",
+   "states": [
+    "Uttarakhand",
+    "Himachal Pradesh",
+    "Jammu and Kashmir",
+    "Ladakh",
+    "Sikkim",
+    "Arunachal Pradesh",
+    "Assam"
+   ],
+   "districts": [
+    "Chamoli",
+    "Almora",
+    "Bilaspur",
+    "Kangra",
+    "Kullu",
+    "Mandi",
+    "Sirmaur"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Water & Springs",
+    "Clean Energy",
+    "Education"
+   ],
+   "supports": [
+    "Himmotthan Society",
+    "SUVIDHA"
+   ],
+   "amount": "NF",
+   "amount_inr_cr": null,
+   "cin": "NF",
+   "sources": [
+    "https://www.hdfcbank.com/personal/about-us/news-room/press-release/2025/q2/hdfc-bank-parivartan-covers-298-border-villages-under-rural-development-initiatives",
+    "https://v.hdfc.bank.in/content/dam/hdfc-aem-microsites/csr/pdfs/state-report/2025-26/CSR_Booklet_2025-26_Uttarakhand.pdf",
+    "https://v.hdfcbank.com/content/dam/hdfc-aem-microsites/csr/pdfs/state-report/CSR_Booklet_HimachalPradesh_March2025.pdf",
+    "https://v.hdfcbank.com/content/dam/hdfc-aem-microsites/csr/pdfs/state-report/CSR_Booklet_Uttarakhand_September24.pdf"
+   ],
+   "note": "2025 release: 298 border villages covered; HRDP clusters of 15-20 villages over 36-48 months; Himmotthan border-village work spans Ladakh, HP, Uttarakhand (1,200 families); HP HRDP with Himmotthan covers 21 villages, 7,000+ households"
+  },
+  {
+   "name": "SBI Foundation / SBI General Insurance CSR",
+   "type": "corporate-csr",
+   "states": [
+    "Uttarakhand",
+    "Sikkim",
+    "Ladakh"
+   ],
+   "districts": [
+    "Chamoli",
+    "Soreng",
+    "Leh Ladakh",
+    "Kargil"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Disaster Risk & Glaciers",
+    "Water & Springs",
+    "Health & Nutrition"
+   ],
+   "supports": [
+    "HESCO (Himalayan Environmental Studies and Conservation Organization)",
+    "AROH Foundation"
+   ],
+   "amount": "NF",
+   "amount_inr_cr": null,
+   "cin": "NF",
+   "sources": [
+    "https://indiacsr.in/sbi-general-sbi-foundation-boost-climate-resilient-livelihoods-in-chamoli",
+    "https://www.lokmattimes.com/business/uttarakhand-cm-launches-sbi-foundation-and-hescos-project-helping-chamolis-villages-fight-climate/amp",
+    "https://thecsruniverse.com/articles/sbi-foundation-and-aroh-foundation-expand-water-conservation-and-afforestation-efforts-across-three-states",
+    "https://indiacsr.in/csr-sbi-sanjeevani-to-reach-bandipore-and-kargil",
+    "https://www.devdiscourse.com/article/education/3632053-sbi-donates-school-bus-to-nisr-leh-strengthening-csr-outreach-in-ladakh"
+   ],
+   "note": "Chamoli climate-resilient livelihoods project with HESCO reached 570 households (3-year project); SBI Gram Seva with AROH in Soreng district, Sikkim; SBI Sanjeevani MMU to Kargil (2022); school bus to NISR Leh (Sep 2025)"
+  },
+  {
+   "name": "The Hans Foundation",
+   "type": "foundation",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Pauri Garhwal",
+    "Tehri Garhwal",
+    "Chamoli",
+    "Almora",
+    "Bageshwar",
+    "Uttar Kashi"
+   ],
+   "themes": [
+    "Health & Nutrition",
+    "Water & Springs",
+    "Agriculture & Horticulture",
+    "Education"
+   ],
+   "supports": [],
+   "amount": "Uttarakhand 2020 programme announced as Rs 500 crore pledge (announcement, spend NF)",
+   "amount_inr_cr": 500,
+   "cin": "NF",
+   "sources": [
+    "https://indiacsr.in/the-hans-foundation-unveils-uttarakhand-2020-rs-500-cr-village-development-project/",
+    "https://thehansfoundation.org/our-work/",
+    "https://www.csrbox.org/India_organization_project_Uttarakhand-Climate-Smart-Agriculture_7487",
+    "https://thehansfoundation.org/wp-content/uploads/2026/03/THF_Annual-Report-2024-2025-Digital.pdf"
+   ],
+   "note": "Jal Dhara (2019) in Pauri, Tehri, Chamoli, Almora, Bageshwar; climate smart agriculture with 3,000 farmers in 60 villages of Uttarkashi and Chamoli; General Hospital Satpuli (Pauri Garhwal); also an implementing partner of THDC CSR in Tehri"
+  },
+  {
+   "name": "Rainmatter Foundation",
+   "type": "foundation",
+   "states": [
+    "Jammu and Kashmir",
+    "Ladakh",
+    "Himachal Pradesh",
+    "Uttarakhand",
+    "Sikkim",
+    "West Bengal",
+    "Arunachal Pradesh",
+    "Assam",
+    "Meghalaya",
+    "Nagaland"
+   ],
+   "districts": [
+    "Srinagar",
+    "Jammu",
+    "Baramulla",
+    "Leh Ladakh",
+    "Lahul And Spiti",
+    "Shimla",
+    "Kangra",
+    "Kullu",
+    "Solan",
+    "Dehradun",
+    "Pauri Garhwal",
+    "Rudra Prayag",
+    "Darjeeling",
+    "Kalimpong",
+    "Pakke Kessang",
+    "Karbi Anglong",
+    "East Khasi Hills",
+    "Kohima"
+   ],
+   "themes": [
+    "Biodiversity & Wildlife",
+    "Waste & Circularity",
+    "Forests & Commons",
+    "Climate Action",
+    "Governance & Rights"
+   ],
+   "supports": [
+    "Nature Conservation Foundation",
+    "Waste Warriors",
+    "WCS India",
+    "Himalaya Unnati Mission",
+    "Kalpavriksh",
+    "Ecological Restoration Alliance (ERA-India)",
+    "CSTEP",
+    "ATREE",
+    "ComMutiny",
+    "WRI India",
+    "Sustainable Futures Collective",
+    "Wild Shaale @ Centre for Wildlife Studies",
+    "IndusTree",
+    "Elephant Acoustics Project",
+    "Sauramandala Foundation",
+    "ALT EFF"
+   ],
+   "amount": "NF",
+   "amount_inr_cr": null,
+   "cin": "NF",
+   "sources": [
+    "https://rainmatter.org/partners",
+    "https://grove.rainmatter.org/t/nature-conservation-foundation-ncf-updates/4549/9",
+    "https://grove.rainmatter.org/t/summit-25-the-mountain-cleaners/3905/1",
+    "https://grove.rainmatter.org/t/collaborations-for-conservation/3923/14",
+    "https://grove.rainmatter.org/t/hum-soth-update-2024-25/4569/1",
+    "https://grove.rainmatter.org/t/wri-india-thriving-eco-city-regions/1218/47",
+    "https://grove.rainmatter.org/t/commutiny-the-youth-collective/2939/3",
+    "https://grove.rainmatter.org/t/site-specific-chatbots-for-community-led-biodiversity-conservation-and-agroecosystem-management-in-the-western-ghats-and-the-eastern-himalayas/5207/1",
+    "https://grove.rainmatter.org/t/elephant-acoustics-project-updates/3085/5",
+    "https://grove.rainmatter.org/t/exploring-bamboo-innovation-in-the-north-east-to-strengthen-value-chain-through-science-and-sustainability/4609/1",
+    "https://grove.rainmatter.org/t/sauramandala-foundation-centre-for-accelerated-developement/843/13"
+   ],
+   "note": "Partner list and places from partners' own Grove posts (data/research/rf_grove.json); grant sizes not published"
+  },
+  {
+   "name": "Titan Company CSR",
+   "type": "corporate-csr",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Water & Springs"
+   ],
+   "supports": [
+    "Himmotthan Society"
+   ],
+   "amount": "NF",
+   "amount_inr_cr": null,
+   "cin": "NF",
+   "sources": [
+    "https://www.titancompany.in/sites/default/files/2026-04/IVDP_Uttarakhand.pdf",
+    "https://www.titancompany.in/sites/default/files/2023-08/WASH-Program-Himmotthan-Society.pdf"
+   ],
+   "note": "Integrated Village Development Programme and WASH programme in Uttarakhand implemented by Himmotthan (impact assessments published)"
+  },
+  {
+   "name": "SJVN Limited CSR",
+   "type": "psu-csr",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Kinnaur"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Agriculture & Horticulture",
+    "Skills & Enterprise",
+    "Waste & Circularity"
+   ],
+   "supports": [],
+   "amount": "Himachal Pradesh CSR: Rs 37.89 cr (2021-22), Rs 42.87 cr (2022-23), Rs 31.84 cr (2023-24); Rs 112.60 cr over 3 years. Company-wide CSR FY2023-24 Rs 45.96 cr",
+   "amount_inr_cr": 31.84,
+   "cin": "NF",
+   "sources": [
+    "https://rsdebate.nic.in/bitstream/123456789/749901/1/PQ_265_29072024_S72_p100_p106.pdf",
+    "https://psuconnect.in/news/sjvn-limited-holds-36th-annual-general-meeting/44315",
+    "https://discover.give.do/1BTZ/sjvn-limited"
+   ],
+   "note": "Horticulture livelihood project for NJHPS project-affected communities in Kinnaur"
+  },
+  {
+   "name": "Hydel CPSUs in Himachal Pradesh (combined)",
+   "type": "psu-csr",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [],
+   "themes": [
+    "Livelihoods & Rural Dev"
+   ],
+   "supports": [],
+   "amount": "Rs 178 crore CSR in HP over 2021-22 to 2023-24 by CPSUs developing hydel projects (Rajya Sabha, 29 Jul 2024)",
+   "amount_inr_cr": 178,
+   "cin": "NF",
+   "sources": [
+    "https://rsdebate.nic.in/bitstream/123456789/749901/1/PQ_265_29072024_S72_p100_p106.pdf"
+   ]
+  },
+  {
+   "name": "NHPC Limited CSR",
+   "type": "psu-csr",
+   "states": [
+    "Arunachal Pradesh",
+    "Sikkim",
+    "Manipur",
+    "Himachal Pradesh",
+    "Jammu and Kashmir",
+    "Assam"
+   ],
+   "districts": [],
+   "themes": [
+    "Health & Nutrition",
+    "Education",
+    "Livelihoods & Rural Dev"
+   ],
+   "supports": [],
+   "amount": "Total CSR FY2023-24 Rs 85.73 cr (all India); Rs 781.25 cr cumulative FY2014-15 to FY2023-24 (all India); state split NF",
+   "amount_inr_cr": null,
+   "cin": "NF",
+   "sources": [
+    "https://www.outlookindia.com/csr/csr-2024/nhpc",
+    "https://www.nhpcindia.com/assests/pzi_public/gallery/1747637897.pdf"
+   ]
+  },
+  {
+   "name": "THDC India Limited CSR",
+   "type": "psu-csr",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Tehri Garhwal"
+   ],
+   "themes": [
+    "Health & Nutrition",
+    "Education"
+   ],
+   "supports": [
+    "The Hans Foundation",
+    "THDC Education Society"
+   ],
+   "amount": "Rs 29.53 cr CSR spent in Uttarakhand FY2023-24 (ranked first in state); PHC Deengaon, Pratap Nagar, Tehri outlay Rs 56.65 lakh (multi-year)",
+   "amount_inr_cr": 29.53,
+   "cin": "NF",
+   "sources": [
+    "https://thecsrjournal.in/top-csr-projects-in-uttarakhand-2",
+    "https://thdc.co.in/sites/default/files/csr/CSR_Approved_Project_2023-24.pdf",
+    "https://thdc.co.in/sites/default/files/csr/Approved_Project_FY_2024_25.pdf"
+   ]
+  },
+  {
+   "name": "Power Grid Corporation of India CSR",
+   "type": "psu-csr",
+   "states": [
+    "Ladakh",
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Kargil"
+   ],
+   "themes": [
+    "Health & Nutrition",
+    "Education",
+    "Clean Energy"
+   ],
+   "supports": [],
+   "amount": "Approx Rs 11.5 cr CSR projects implemented in Ladakh (UT administration release; date NF); Kargil vaccine van Rs 29 lakh",
+   "amount_inr_cr": 11.5,
+   "cin": "NF",
+   "sources": [
+    "https://ladakh.gov.in/?p=36894",
+    "https://www.powergrid.in/sites/default/files/press_document/Press_Release_Kargil.pdf",
+    "https://psuwatch.com/amp/story/csrwatch/csr-watch-power-grid-provides-medical-infrastructure-district-administration-ladakh"
+   ],
+   "note": "Earlier reports cite Rs 3 cr and Rs 1.72 cr for Ladakh; figures differ by date"
+  },
+  {
+   "name": "GAIL (India) Limited CSR",
+   "type": "psu-csr",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Rudra Prayag",
+    "Nainital",
+    "Pauri Garhwal",
+    "Almora",
+    "Udam Singh Nagar"
+   ],
+   "themes": [
+    "Education",
+    "Health & Nutrition",
+    "Disaster Risk & Glaciers"
+   ],
+   "supports": [],
+   "amount": "NF for state; GAIL company-wide CSR FY2025-26 Rs 179.59 cr",
+   "amount_inr_cr": null,
+   "cin": "NF",
+   "sources": [
+    "https://www.outlookindia.com/csr/csr-2019/gail",
+    "https://gailonline.com/pdf/CSR/Project%202_GAIL%20Utkarsh%20Super%20100%20-%20Support%20for%20specialised%20residential%20coaching%20for%20Engineering%20entrance%20at%20(i)Haldwani,%20Uttarakhand%20(50%20nos.)%20(ii)Srinagar,%20Uttarakhand%20(50%20nos.)(FY%2021-22).pdf",
+    "https://www.gailonline.com/pdf/CSR/Project%202.1-%20Support%20for%20operation%20of%202%20MMU%20along%20pipeline%20route%20in%20Udhamsingh%20Nagar%20Uttarakhand%20and%202%20MMU%20in%20Kharupetia%20%20Dalgaon%20Assam%20(FY%2019-20%20&%2020-21).pdf"
+   ],
+   "note": "Post-2013 rehabilitation of 10 villages in Rudraprayag (Project Srijan); Utkarsh Super 100 at Haldwani and Srinagar (Garhwal); Arogya at Dwarahat; MMUs in Udham Singh Nagar"
+  },
+  {
+   "name": "ONGC CSR",
+   "type": "psu-csr",
+   "states": [
+    "Tripura"
+   ],
+   "districts": [],
+   "themes": [
+    "Health & Nutrition",
+    "Education"
+   ],
+   "supports": [],
+   "amount": "Rs 5.51 cr in Tripura (year NF); ONGC company-wide CSR FY2023-24 Rs 634.57 cr",
+   "amount_inr_cr": 5.51,
+   "cin": "NF",
+   "sources": [
+    "https://thecsrjournal.in/top-csr-projects-tripura-corporate-social-responsibility/",
+    "https://indiacsr.in/ongc-ltd-csr-spending-report-of-rs-634-cr-for-fy-2023-24"
+   ],
+   "note": "Same source lists IOC Rs 5.28 cr and ONGC Tripura Power Company Rs 1.85 cr in Tripura (year NF)"
+  },
+  {
+   "name": "World Bank",
+   "type": "multilateral",
+   "states": [
+    "Uttarakhand",
+    "Himachal Pradesh",
+    "Meghalaya"
+   ],
+   "districts": [],
+   "themes": [
+    "Water & Springs",
+    "Agriculture & Horticulture",
+    "Disaster Risk & Glaciers",
+    "Forests & Commons",
+    "Health & Nutrition"
+   ],
+   "supports": [
+    "Watershed Management Directorate Uttarakhand",
+    "Shimla Jal Prabandhan Nigam Ltd",
+    "Uttarakhand Disaster Recovery Project PIU"
+   ],
+   "amount": "Uttarakhand: Gramya-II US$121.2m (2014); Disaster Recovery US$250m (2013) plus US$120m AF (2018); Water supply US$120m (2018); Health systems US$100m (2017); Disaster Preparedness and Resilience US$135m IBRD of US$200m (2023). HP: Horticulture Development US$135m of US$171.5m (2016); Shimla water US$40m DPL (2019) + US$160m (2021); Source Sustainability US$80m (2020); READY-HP US$245m (Feb 2026); Mid-Himalayan Watershed AF US$37m (2012)",
+   "amount_inr_cr": null,
+   "cin": "NF",
+   "sources": [
+    "https://www.worldbank.org/en/news/press-release/2014/05/30/agreement-enhance-agriculture-rainfed-areas-uttarakhand",
+    "https://www.worldbank.org/en/news/press-release/2013/10/25/world-bank-board-250-million-uttarakhand-disaster-recovery-project",
+    "https://dailypioneer.com/2018/state-editions/world-bank-grants---120-million-additional-finance-approval-for-disaster-recovery.html",
+    "https://www.worldbank.org/en/news/press-release/2018/01/04/world-bank-approves-usd120-million-improve-access-water-supply-services-hilly-state-uttarakhand-india",
+    "https://www.worldbank.org/en/news/press-release/2017/03/23/project-signing-government-world-bank-sign-usd100-million-agreement-better-healthcare-uttarakhand",
+    "https://projects.worldbank.org/en/projects-operations/project-detail/P179749",
+    "https://www.worldbank.org/en/news/press-release/2016/05/27/world-bank-approves-us-135-million-for-horticulture-development-in-himachal-pradesh-india",
+    "https://www.worldbank.org/en/news/press-release/2019/01/16/world-bank-to-help-himachal-pradesh-end-water-shortages-in-shimla",
+    "https://www.worldbank.org/en/news/press-release/2021/11/05/world-bank-to-support-shimla-water-supply-and-sewerage-services-with-another-160-million",
+    "https://www.worldbank.org/en/news/press-release/2020/02/18/a-new-world-bank-project-to-benefit-over-400000-farming-households-in-himachal-pradesh-india",
+    "https://www.worldbank.org/en/news/press-release/2026/02/11/india-world-bank-approves-support-to-help-himachal-pradesh-manage-extreme-weather-events-benefiting-2-3-million-people",
+    "https://www.worldbank.org/en/news/loans-credits/2012/09/27/india-himachal-pradesh-mid-himalayan-watershed-development-project-additional-financing",
+    "https://www.worldbank.org/en/news/press-release/2018/04/16/government-india-world-bank-sign-new-project-revitalize-natural-resources-meghalaya"
+   ],
+   "note": "Districts listed are not WB-specific; leave districts empty for WB except where named. Meghalaya natural resources project signed Apr 2018, amount NF"
+  },
+  {
+   "name": "Asian Development Bank (ADB)",
+   "type": "multilateral",
+   "states": [
+    "Uttarakhand",
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Mandi",
+    "Hamirpur",
+    "Kullu"
+   ],
+   "themes": [
+    "Disaster Risk & Glaciers",
+    "Tourism & Culture",
+    "Agriculture & Horticulture",
+    "Water & Springs"
+   ],
+   "supports": [
+    "Uttarakhand State Disaster Management Authority",
+    "HP Tourism Development Board"
+   ],
+   "amount": "Uttarakhand Emergency Assistance US$200m (Oct 2013); HP Subtropical Horticulture, Irrigation and Value Addition US$130m (Feb 2023); HP rural drinking water US$96.3m (Jul 2022); HP sustainable and inclusive tourism US$162m (Oct 2024)",
+   "amount_inr_cr": null,
+   "cin": "NF",
+   "sources": [
+    "https://www.adb.org/news/200-million-adb-loan-help-uttarakhand-recover-unprecedented-disaster",
+    "https://www.adb.org/sites/default/files/project-documents/47229/47229-001-pcr-en.pdf",
+    "https://www.adb.org/news/adb-approves-130-million-loan-horticulture-india",
+    "https://www.adb.org/news/adb-approves-loan-safe-drinking-water-himachal-pradesh",
+    "https://www.adb.org/news/adb-approves-project-enhance-tourism-india"
+   ]
+  },
+  {
+   "name": "JICA (Japan International Cooperation Agency)",
+   "type": "bilateral",
+   "states": [
+    "Himachal Pradesh",
+    "Uttarakhand",
+    "Sikkim",
+    "Tripura",
+    "Meghalaya",
+    "Nagaland"
+   ],
+   "districts": [
+    "Kinnaur",
+    "Shimla",
+    "Bilaspur",
+    "Mandi",
+    "Kullu",
+    "Lahul And Spiti"
+   ],
+   "themes": [
+    "Forests & Commons",
+    "Biodiversity & Wildlife",
+    "Livelihoods & Rural Dev",
+    "Agriculture & Horticulture"
+   ],
+   "supports": [
+    "HP Forest Department",
+    "Uttarakhand Forest Department",
+    "Sikkim Forest Department",
+    "Tripura Forest Department",
+    "Meghalaya Basin Development Authority",
+    "Nagaland Dept of Environment, Forest and Climate Change"
+   ],
+   "amount": "HP Forest Ecosystems Mgmt and Livelihoods JPY 11.136 bn (Mar 2018); Uttarakhand Forest Resource Mgmt JPY 11.39 bn (Apr 2014); Uttarakhand Integrated Horticulture approx Rs 413 cr (Mar 2022); Sikkim Biodiversity and Forest Mgmt JPY 5.384 bn (Mar 2010; project cost Rs 330.57 cr); Tripura SCATFORM JPY 12.287 bn approx Rs 750 cr (Oct 2018) and earlier JPY 7.725 bn (2007); Meghalaya MegLIFE JPY 10.397 bn approx Rs 660 cr (Mar 2020); Nagaland Forest Mgmt JPY 6.224 bn approx Rs 400 cr (Mar 2017)",
+   "amount_inr_cr": null,
+   "cin": "NF",
+   "sources": [
+    "https://www2.jica.go.jp/yen_loan/pdf/en/6930/20180330_01.pdf",
+    "https://www.jica.go.jp/english/our_work/social_environmental/id/asia/south/india/c8h0vm0000bchqnb.html",
+    "https://www2.jica.go.jp/yen_loan/pdf/en/6424/20140411.pdf",
+    "https://www.jica.go.jp/english/overseas/india/information/press/2021/press220331_06.html",
+    "https://www2.jica.go.jp/yen_loan/pdf/en/6009/20100331_01.pdf",
+    "https://sikkim.gov.in/uploads//tenders/SBFP-JICA-EOI-ToR_29_20240415.pdf",
+    "https://www2.jica.go.jp/yen_loan/pdf/en/6983/20181030_01.pdf",
+    "https://www.jica.go.jp/india/english/office/topics/press200327_05.html",
+    "https://www2.jica.go.jp/yen_loan/pdf/en/6844/20170403_01.pdf",
+    "https://morungexpress.com/400-cr-loan-agreement-signed-nagaland-forest-management-project"
+   ],
+   "note": "Districts listed are for the HP forest project only (61 ranges, 7 circles)"
+  },
+  {
+   "name": "KfW Development Bank",
+   "type": "bilateral",
+   "states": [
+    "Himachal Pradesh",
+    "Manipur"
+   ],
+   "districts": [],
+   "themes": [
+    "Forests & Commons",
+    "Climate Action"
+   ],
+   "supports": [
+    "HP Forest Department"
+   ],
+   "amount": "HP Forest Ecosystems Climate Proofing Phase-II: KfW loan Rs 246 cr of Rs 307 cr total; plus EUR 2m TA grant; Manipur sustainable forest mgmt EUR 15m",
+   "amount_inr_cr": 246,
+   "cin": "NF",
+   "sources": [
+    "https://theprint.in/india/hp-govt-signs-rs-246-crore-loan-agreement-with-german-bank-for-climate-proofing-project/3121197/",
+    "https://www.kfw-entwicklungsbank.de/About-us/News/News-Details_740224.html",
+    "https://www.developmentaid.org/tenders/view/343157/klimaanpassung-in-waldoekosystemen-in-himachal-pradesh-climate-adaptation-in-forest-ecosystems-in-hi"
+   ]
+  },
+  {
+   "name": "GIZ (BMZ-commissioned)",
+   "type": "bilateral",
+   "states": [
+    "Himachal Pradesh",
+    "Uttarakhand",
+    "Meghalaya",
+    "Nagaland",
+    "Sikkim"
+   ],
+   "districts": [],
+   "themes": [
+    "Climate Action",
+    "Forests & Commons",
+    "Water & Springs"
+   ],
+   "supports": [
+    "HP Department of Environment, Science and Technology",
+    "NABARD"
+   ],
+   "amount": "NF",
+   "amount_inr_cr": null,
+   "cin": "NF",
+   "sources": [
+    "https://www.giz.de/en/projects/climate-adaptation-and-financing-rural-india",
+    "https://giz.de/en/downloads/giz2024-en-climate-adaptation-resilience-and-climate-finance-in-rural-india.pdf",
+    "https://giz.de/en/worldwide/16041.html",
+    "https://www.giz.de/en/worldwide/97853.html"
+   ],
+   "note": "CAFRI (HP, Jan 2020 to Dec 2022); CAFRI II includes HP and Uttarakhand; CCA-NER covers Meghalaya, Nagaland, Sikkim; forest ecosystem services project in Western Himalayas (HP, Uttarakhand) 2021-2023"
+  },
+  {
+   "name": "German International Climate Initiative (IKI, BMUV)",
+   "type": "bilateral",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [],
+   "themes": [
+    "Forests & Commons"
+   ],
+   "supports": [],
+   "amount": "EUR 17.5m forest restoration across four states including Uttarakhand",
+   "amount_inr_cr": null,
+   "cin": "NF",
+   "sources": [
+    "https://www.z-u-g.org/en/news/federal-environment-minister-steffi-lemke-strengthens-german-indian-cooperation-on-forest-conservation/"
+   ]
+  },
+  {
+   "name": "Swiss Agency for Development and Cooperation (SDC)",
+   "type": "bilateral",
+   "states": [
+    "Uttarakhand",
+    "Sikkim",
+    "Himachal Pradesh",
+    "Manipur"
+   ],
+   "districts": [],
+   "themes": [
+    "Climate Action",
+    "Disaster Risk & Glaciers"
+   ],
+   "supports": [
+    "DST (NMSHE)"
+   ],
+   "amount": "IHCAP CHF 3.5m (2012 to 2015 period per one listing); SCA-Himalayas Phase 2 CHF 5.8m (Feb 2020 to Dec 2023/2024)",
+   "amount_inr_cr": null,
+   "cin": "NF",
+   "sources": [
+    "https://www.eda.admin.ch/content/dam/countries/countries-content/india/en/ressources/resource_en_222538.pdf",
+    "https://www.bundesreisezentrale.admin.ch/content/dam/countries/countries-content/india/en/Strengthening_Climate_Change_Adaptation_in_the_Hinalayas.pdf",
+    "https://www.newsd.admin.ch/newsd/message/attachments/63652.pdf"
+   ],
+   "note": "SCA-Himalayas includes a GLOF early warning pilot in Sikkim"
+  },
+  {
+   "name": "IFAD",
+   "type": "multilateral",
+   "states": [
+    "Uttarakhand",
+    "Assam",
+    "Manipur",
+    "Meghalaya"
+   ],
+   "districts": [
+    "Dima Hasao",
+    "Karbi Anglong",
+    "Senapati",
+    "Ukhrul",
+    "West Garo Hills",
+    "West Khasi Hills"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Skills & Enterprise",
+    "Forests & Commons"
+   ],
+   "supports": [
+    "Uttarakhand Gramya Vikas Samiti / ILSP",
+    "NERCORMP Society"
+   ],
+   "amount": "Uttarakhand ILSP: IFAD loan US$89.91m of US$258.81m total (2011); REAP Uttarakhand: IFAD loan US$105m of US$378.05m (2021/22); NERCORMP II: IFAD US$42.9m of US$73.42m",
+   "amount_inr_cr": null,
+   "cin": "NF",
+   "sources": [
+    "https://webapps.ifad.org/members/eb/104/docs/EB-2011-104-R-22-Rev-1.pdf?attach=1",
+    "https://www.ifad.org/documents/48415603/49457717/India+1100001617+ILSP+Project+Completion+Report.pdf/62058592-63f1-d910-4b9d-880c2764646e?t=1794847909339",
+    "https://webapps.ifad.org/members/eb/134/docs/EB-2021-134-R-39-Rev-1.pdf?attach=1",
+    "https://www.ifad.org/en/web/operations/-/project/1100001040",
+    "https://webapps.ifad.org/members/eb/98/docs/EB-2009-98-R-32-Rev-1.pdf?attach=1"
+   ],
+   "note": "Districts listed are NERCORMP II's six districts; ILSP/REAP districts NF here"
+  },
+  {
+   "name": "GEF / UNDP (SECURE Himalaya)",
+   "type": "multilateral",
+   "states": [
+    "Himachal Pradesh",
+    "Uttarakhand",
+    "Sikkim",
+    "Ladakh"
+   ],
+   "districts": [
+    "Kinnaur",
+    "Lahul And Spiti"
+   ],
+   "themes": [
+    "Biodiversity & Wildlife",
+    "Livelihoods & Rural Dev"
+   ],
+   "supports": [
+    "MoEFCC",
+    "Forest departments of HP, Uttarakhand, Sikkim, Ladakh UT"
+   ],
+   "amount": "GEF grant US$11,544,192; govt co-financing approx US$59.8m to 60.8m in kind; UNDP US$1m (launched Oct 2017)",
+   "amount_inr_cr": null,
+   "cin": "NF",
+   "sources": [
+    "https://www.thegef.org/newsroom/press-releases/protecting-wildlife-himalayas-new-project-launched-india",
+    "https://erc.undp.org/evaluation/documents/download/21943",
+    "https://globalsnowleopard.org/gef-undp-projects/india-secure-himalayas/"
+   ],
+   "note": "Landscapes: Changthang (Ladakh), Lahaul-Pangi and Kinnaur (HP), Gangotri-Govind and Darma-Byans (Uttarakhand), Kanchenjunga-Upper Teesta (Sikkim)"
+  },
+  {
+   "name": "New Development Bank (NDB)",
+   "type": "multilateral",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [],
+   "themes": [
+    "Water & Springs"
+   ],
+   "supports": [],
+   "amount": "HP rural water supply: NDB loan US$80m of US$100m",
+   "amount_inr_cr": null,
+   "cin": "NF",
+   "sources": [
+    "https://www.ndb.int/?p=20788"
+   ]
+  }
+ ],
+ "schemes": [
+  {
+   "name": "Vibrant Villages Programme (VVP-I)",
+   "level": "central",
+   "states": [
+    "Arunachal Pradesh",
+    "Himachal Pradesh",
+    "Sikkim",
+    "Uttarakhand",
+    "Ladakh"
+   ],
+   "amount": "Rs 4,800 crore (of which Rs 2,500 crore for roads)",
+   "amount_inr_cr": 4800,
+   "year": "FY2022-23 to 2025-26 (approved 15 Feb 2023)",
+   "what": "Border villages in 46 blocks of 19 districts on the northern border; 663 villages in first phase",
+   "sources": [
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=1899447",
+    "https://rsdebate.nic.in/bitstream/123456789/744642/1/PQ_262_13122023_U1175_p228_p229.pdf",
+    "https://www.deccanherald.com/india/government-gives-nod-to-rs-4800-cr-vibrant-villages-programme-1191466.html"
+   ]
+  },
+  {
+   "name": "Vibrant Villages Programme-II (VVP-II)",
+   "level": "central",
+   "states": [],
+   "amount": "Rs 6,839 crore",
+   "amount_inr_cr": 6839,
+   "year": "FY2024-25 to 2028-29 (approved 4 Apr 2025)",
+   "what": "100% central scheme for villages on international land borders other than the northern border, 17 states/UTs",
+   "sources": [
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2118730",
+    "https://www.tribuneindia.com/news/business/vibrant-border-villages-programme-2-0-approved-with-total-outlay-of-rs-6839-crore"
+   ]
+  },
+  {
+   "name": "PM-DevINE (Prime Minister's Development Initiative for North East Region)",
+   "level": "central",
+   "states": [
+    "Arunachal Pradesh",
+    "Assam",
+    "Manipur",
+    "Meghalaya",
+    "Mizoram",
+    "Nagaland",
+    "Sikkim",
+    "Tripura"
+   ],
+   "amount": "Rs 6,600 crore; 35 projects worth approx Rs 4,857 crore sanctioned (Dec 2024)",
+   "amount_inr_cr": 6600,
+   "year": "FY2022-23 to 2025-26 (approved 12 Oct 2022)",
+   "what": "100% central sector scheme run by DoNER/NEC for infrastructure and social development gaps in the NE",
+   "sources": [
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=1867079",
+    "https://www.drishtiias.com/daily-updates/daily-news-analysis/pm-s-development-initiative-for-north-east-region-pm-devine/print_manually"
+   ]
+  },
+  {
+   "name": "National Mission for Sustaining the Himalayan Ecosystem (NMSHE)",
+   "level": "central",
+   "states": [],
+   "amount": "Over Rs 111 crore sanctioned by DST since 2018; 12th Plan outlay approx Rs 550 crore (IMPRI, unverified against official document)",
+   "amount_inr_cr": 111,
+   "year": "2018 onward (sanctions)",
+   "what": "DST-led NAPCC mission on Himalayan glaciology, state climate cells and research",
+   "sources": [
+    "https://kashmirlife.net/rs-111-crore-allocated-for-himalayan-climate-studies-since-2018-401872/",
+    "https://dst.gov.in/sites/default/files/NMSHE_Mission_document.pdf",
+    "https://www.impriindia.com/insights/national-mission-for-sustaining-the-himalayan-ecosystem-nm-she/"
+   ]
+  },
+  {
+   "name": "National Mission on Himalayan Studies (NMHS)",
+   "level": "central",
+   "states": [],
+   "amount": "NF (grant bands: Category I under Rs 5 crore, Category II Rs 5 to 15 crore)",
+   "amount_inr_cr": null,
+   "year": "Since 2015-16; calls 2025-26 and 2026-27",
+   "what": "MoEFCC research and action grants with GBPNIHE as nodal hub",
+   "sources": [
+    "https://nmhs.org.in/",
+    "https://www.gbpihed.gov.in/PDF/spotlight/notice_1746523713_First_call_Project_Proposals_NMHS_2025_26.pdf"
+   ]
+  },
+  {
+   "name": "SECURE Himalaya (GEF-UNDP-MoEFCC)",
+   "level": "multilateral",
+   "states": [
+    "Himachal Pradesh",
+    "Uttarakhand",
+    "Sikkim",
+    "Ladakh"
+   ],
+   "amount": "GEF US$11.54m plus approx US$60m govt co-finance",
+   "amount_inr_cr": null,
+   "year": "2017 to 2023",
+   "what": "High-range Himalayan ecosystem conservation and livelihoods in six landscapes",
+   "sources": [
+    "https://www.thegef.org/newsroom/press-releases/protecting-wildlife-himalayas-new-project-launched-india",
+    "https://erc.undp.org/evaluation/documents/download/21943"
+   ]
+  },
+  {
+   "name": "Char Dham Pariyojana (all-weather road)",
+   "level": "central",
+   "states": [
+    "Uttarakhand"
+   ],
+   "amount": "Rs 11,700 crore (2018 Lok Sabha) revised to Rs 12,100 crore (2019) for 889 km; Rs 12,500 crore cited by Union Minister Feb 2022",
+   "amount_inr_cr": 12100,
+   "year": "2016 onward",
+   "what": "MoRTH widening of 889 km of national highways to the four Char Dham shrines",
+   "sources": [
+    "https://eparlib.nic.in/bitstream/123456789/771126/1/AU3376.pdf",
+    "https://cms.neva.gov.in/NeVA/LS/FileStructure/AssemblyFiles/17/1/20190711/Starred/269.pdf",
+    "https://www.drishtiias.com/state-pcs-current-affairs/chardham-project-2"
+   ]
+  },
+  {
+   "name": "CAMPA funds transferred to states (Aug 2019)",
+   "level": "central",
+   "states": [
+    "Uttarakhand",
+    "Himachal Pradesh",
+    "Arunachal Pradesh",
+    "Assam",
+    "Sikkim",
+    "Manipur",
+    "West Bengal",
+    "Mizoram",
+    "Tripura",
+    "Meghalaya"
+   ],
+   "amount": "Uttarakhand Rs 2,675.09 cr; HP Rs 1,660.72 cr; Arunachal Rs 1,588.72 cr; Assam Rs 560.81 cr; Sikkim Rs 392.36 cr; Manipur Rs 309.76 cr; West Bengal Rs 236.48 cr; Mizoram Rs 212.98 cr; Tripura Rs 183.65 cr; Meghalaya Rs 163.31 cr (national total Rs 47,436.18 cr to 27 states)",
+   "amount_inr_cr": null,
+   "year": "2019",
+   "what": "One-time transfer of accumulated compensatory afforestation funds to State CAMPAs",
+   "sources": [
+    "https://static.pib.gov.in/WriteReadData/userfiles/CAMPA%20FUND.pdf",
+    "https://www.business-standard.com/article/pti-stories/uttarkhand-gets-over-2-000-crores-under-campa-fund-119083000412_1.html"
+   ],
+   "by_state": {
+    "Uttarakhand": 2675.09,
+    "Himachal Pradesh": 1660.72,
+    "Arunachal Pradesh": 1588.72,
+    "Assam": 560.81,
+    "Sikkim": 392.36,
+    "Manipur": 309.76,
+    "West Bengal": 236.48,
+    "Mizoram": 212.98,
+    "Tripura": 183.65,
+    "Meghalaya": 163.31
+   },
+   "caveat": "J&K, Nagaland not in the 2019 list; Assam and West Bengal figures are whole-state, not IHR districts only"
+  },
+  {
+   "name": "Jal Jeevan Mission (Uttarakhand state budget line)",
+   "level": "state",
+   "states": [
+    "Uttarakhand"
+   ],
+   "amount": "Rs 1,352 crore",
+   "amount_inr_cr": 1352,
+   "year": "2026-27 BE",
+   "what": "State budget allocation for JJM in Uttarakhand",
+   "sources": [
+    "https://prsindia.org/budgets/states/uttarakhand-budget-analysis-2026-27"
+   ]
+  },
+  {
+   "name": "Uttarakhand state budget 2025-26",
+   "level": "state",
+   "states": [
+    "Uttarakhand"
+   ],
+   "amount": "Rs 1,01,175.33 crore (revenue Rs 59,954.65 cr, capital Rs 41,220.68 cr); RE Rs 1,01,611 crore",
+   "amount_inr_cr": 101175.33,
+   "year": "2025-26",
+   "what": "First Uttarakhand budget above Rs 1 lakh crore, presented 20 Feb 2025",
+   "sources": [
+    "https://www.tribuneindia.com/news/business/with-infra-focus-uttarakhand-government-presents-budget-of-rs-101175-crore-for-fy26",
+    "https://prsindia.org/budgets/states/uttarakhand-budget-analysis-2025-26"
+   ]
+  },
+  {
+   "name": "Uttarakhand state budget 2026-27",
+   "level": "state",
+   "states": [
+    "Uttarakhand"
+   ],
+   "amount": "Rs 1,11,703 crore incl. debt repayment (Rs 83,543 cr excl.); supplementary raises to Rs 1,19,547.39 crore",
+   "amount_inr_cr": 111703,
+   "year": "2026-27",
+   "what": "Presented 9 Mar 2026; fiscal deficit 3.7% of GSDP",
+   "sources": [
+    "https://prsindia.org/budgets/states/uttarakhand-budget-analysis-2026-27",
+    "https://www.devdiscourse.com/article/headlines/3998049-uttarakhand-state-budget-expands-to-rs-119-lakh-crore-major-boost-for-farmers-infrastructurelocal-bodies"
+   ]
+  },
+  {
+   "name": "Himachal Pradesh state budget 2025-26",
+   "level": "state",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "amount": "Rs 58,514 crore",
+   "amount_inr_cr": 58514,
+   "year": "2025-26",
+   "what": "Presented 17 Mar 2025; PRS total expenditure excl. debt repayment Rs 52,709 cr",
+   "sources": [
+    "https://newsonair.gov.in/himachal-pradesh-cm-sukhvinder-singh-sukhu-presents-budget-of-₹58514-crore",
+    "https://prsindia.org/budgets/states/himachal-pradesh-budget-analysis-2025-26"
+   ]
+  },
+  {
+   "name": "Himachal Pradesh state budget 2026-27",
+   "level": "state",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "amount": "Rs 54,928 crore (appropriation passed Rs 58,830.30 crore)",
+   "amount_inr_cr": 54928,
+   "year": "2026-27",
+   "what": "Presented 21 Mar 2026; revenue deficit Rs 6,577 cr, fiscal deficit Rs 9,698 cr",
+   "sources": [
+    "https://www.newsonair.gov.in/himachal-pradesh-government-presents-%E2%82%B954928-crore-budget-for-2026-27-sparks-political-debate/",
+    "https://www.outlookbusiness.com/economy-and-policy/himachal-assembly-passes-state-budget-of-5883030-crore-for-2026-27",
+    "https://prsindia.org/budgets/states/himachal-pradesh-budget-analysis-2026-27"
+   ]
+  },
+  {
+   "name": "Jammu and Kashmir UT budget 2025-26",
+   "level": "state",
+   "states": [
+    "Jammu and Kashmir"
+   ],
+   "amount": "Rs 1,12,310 crore net (revenue Rs 79,703 cr, capital Rs 32,607 cr); central assistance approx Rs 41,000 cr plus Rs 13,522 cr CSS and PMDP",
+   "amount_inr_cr": 112310,
+   "year": "2025-26",
+   "what": "First J&K budget in 7 years, presented 7 Mar 2025",
+   "sources": [
+    "https://www.outlookindia.com/national/jk-cm-omar-abdullah-presents-first-budget-in-7-years-1-12-lakh-crore-allocated-for-growth",
+    "https://www.tribuneindia.com/news/j-k/cm-presents-jks-first-budget-in-7-years-proposes-series-of-welfare-measures"
+   ]
+  },
+  {
+   "name": "Jammu and Kashmir UT budget 2026-27",
+   "level": "state",
+   "states": [
+    "Jammu and Kashmir"
+   ],
+   "amount": "Rs 1,13,767 crore net; Rs 1,27,767 crore gross",
+   "amount_inr_cr": 113767,
+   "year": "2026-27",
+   "what": "Presented 6 Feb 2026; revenue Rs 80,640 cr, capital Rs 33,127 cr",
+   "sources": [
+    "https://www.deccanherald.com/india/jammu-and-kashmir/omar-abdullah-tables-rs-113-lakh-crore-budget-in-jammu-and-kashmir-assembly-3888747",
+    "https://prsindia.org/budgets/states/jammu-and-kashmir-budget-analysis-2026-27"
+   ]
+  },
+  {
+   "name": "Ladakh UT allocation in Union Budget 2025-26",
+   "level": "central",
+   "states": [
+    "Ladakh"
+   ],
+   "amount": "Rs 4,692.15 crore BE (revenue Rs 2,450 cr, capital Rs 2,242.15 cr); RE approx Rs 7,377 crore",
+   "amount_inr_cr": 4692.15,
+   "year": "2025-26",
+   "what": "MHA Demand No. 55 for UT of Ladakh",
+   "sources": [
+    "https://kashmirlife.net/ladakh-receives-rs-4692-15-crore-for-2025-26-381510/",
+    "https://www.indiabudget.gov.in/doc/eb/sbe55.pdf",
+    "https://www.dailyexcelsior.com/?p=2150281"
+   ]
+  },
+  {
+   "name": "Ladakh UT allocation in Union Budget 2026-27",
+   "level": "central",
+   "states": [
+    "Ladakh"
+   ],
+   "amount": "Rs 4,869.31 crore (revenue Rs 2,542.26 cr, capital Rs 2,327.05 cr)",
+   "amount_inr_cr": 4869.31,
+   "year": "2026-27",
+   "what": "MHA Demand No. 55; down from RE 2025-26",
+   "sources": [
+    "https://kashmirlife.net/union-budget-centre-allocates-rs-4869-31-crore-for-ladakh-423238/",
+    "https://www.dailyexcelsior.com/?p=2149838"
+   ]
+  },
+  {
+   "name": "Sikkim state budget 2025-26",
+   "level": "state",
+   "states": [
+    "Sikkim"
+   ],
+   "amount": "Rs 16,196 crore (revenue Rs 11,028 cr, capital Rs 5,168 cr)",
+   "amount_inr_cr": 16196,
+   "year": "2025-26",
+   "what": "Presented 26 Mar 2025; passed 28 Mar 2025",
+   "sources": [
+    "https://eastmojo.com/free-digest/2025/03/26/sikkim-cm-presents-rs-16196-cr-budget-for-fy-2025-26/",
+    "https://prsindia.org/budgets/states/sikkim-budget-analysis-2025-26"
+   ]
+  },
+  {
+   "name": "Sikkim state budget 2026-27",
+   "level": "state",
+   "states": [
+    "Sikkim"
+   ],
+   "amount": "Rs 19,215 crore gross; Rs 18,455 crore net",
+   "amount_inr_cr": 19215,
+   "year": "2026-27",
+   "what": "Presented 20 Jul 2026; Rs 2,460 cr under CSS",
+   "sources": [
+    "https://eastmojo.com/sikkim/2026/07/20/sikkim-assembly-tables-rs-19215-crore-budget/",
+    "https://prsindia.org/budgets/states/sikkim-budget-analysis-2026-27"
+   ]
+  },
+  {
+   "name": "Arunachal Pradesh state budget 2025-26",
+   "level": "state",
+   "states": [
+    "Arunachal Pradesh"
+   ],
+   "amount": "Rs 39,842.23 crore",
+   "amount_inr_cr": 39842.23,
+   "year": "2025-26",
+   "what": "Presented 10 Mar 2025; 'Year of Human Capital'",
+   "sources": [
+    "https://assamtribune.com/north-east/education-health-economy-get-major-boost-in-rs-39842-cr-arunachal-budget-1570803",
+    "https://prsindia.org/budgets/states/arunachal-pradesh-budget-analysis-2025-26"
+   ]
+  },
+  {
+   "name": "Arunachal Pradesh state budget 2026-27",
+   "level": "state",
+   "states": [
+    "Arunachal Pradesh"
+   ],
+   "amount": "Rs 36,607 crore (deficit Rs 701.43 cr)",
+   "amount_inr_cr": 36607,
+   "year": "2026-27",
+   "what": "Presented 10 Mar 2026; about 8% lower than 2025-26, attributed to reduced central allocations",
+   "sources": [
+    "https://assamtribune.com/north-east/arunachal-govt-tables-rs-36607-cr-budget-with-rs-701-cr-deficit-for-202627-1609280",
+    "https://prsindia.org/budgets/states/arunachal-pradesh-budget-analysis-2026-27"
+   ]
+  },
+  {
+   "name": "Revenue Deficit Grant withdrawal (16th Finance Commission period), Himachal Pradesh",
+   "level": "central",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "amount": "HP CM states loss of Rs 8,000 crore per year from withdrawal of RDG",
+   "amount_inr_cr": 8000,
+   "year": "2026-27",
+   "what": "State claim in budget speech; FC report figures NF",
+   "sources": [
+    "https://www.dailyexcelsior.com/?p=2179488"
+   ]
+  }
+ ],
+ "csr_state": {
+  "_note": "csr.gov.in (MCA) returned Access Denied/403 to automated fetches and parliamentary reply PDFs (eparlib/rsdebate) were unreachable, so the full FY2014-15 to latest series could not be built. Only figures seen in sources are listed.",
+  "Uttarakhand": [
+   {
+    "fy": "2023-24",
+    "csr_inr_cr": 360.76,
+    "companies": 573,
+    "source": "https://thecsrjournal.in/top-csr-projects-in-uttarakhand-2",
+    "basis": "CSR Journal citing MCA data; seen in search result text, page body not extractable"
+   }
+  ],
+  "Himachal Pradesh": [
+   {
+    "fy": "2020-21",
+    "csr_inr_cr": 106.31
+   },
+   {
+    "fy": "2021-22",
+    "csr_inr_cr": 140.22
+   },
+   {
+    "fy": "2022-23",
+    "csr_inr_cr": 138.63
+   },
+   {
+    "source": "https://rsdebate.nic.in/bitstream/123456789/749994/1/PQ_265_30072024_U849_p289_p290.pdf",
+    "basis": "Rajya Sabha reply (Jul 2024) as summarised in search results; PDF could not be opened to confirm; VERIFY before publishing"
+   }
+  ],
+  "Jammu and Kashmir": "NF",
+  "Ladakh": "NF",
+  "Sikkim": "NF",
+  "Arunachal Pradesh": "NF",
+  "Meghalaya": "NF",
+  "Nagaland": "NF",
+  "Manipur": "NF",
+  "Mizoram": "NF",
+  "Tripura": "NF",
+  "Assam": "NF",
+  "West Bengal": "NF",
+  "sources": [
+   "https://www.csr.gov.in/"
+  ]
+ },
+ "notes": "Search budget for the session ran out partway through; many official portals (csr.gov.in, data.gov.in, PIB release pages, eparlib, IFAD, HDFC, APF) returned 403 or refused connection to automated fetches. Not covered (NF, no verified source collected): Bajaj, HCL Foundation, Infosys Foundation, EdelGive, Rohini Nilekani Philanthropies, Ford, MacArthur, Arghyam, Gates, ICIMOD, USAID, UNICEF, WFP, NTPC and NEEPCO hill-state CSR. Schemes NF: Namami Gange Uttarakhand spend, Jal Jeevan Mission IHR totals (except UK budget line), NITI Aayog springshed report figures, MGNREGA IHR spend, Mukhyamantri schemes, Green Bonus demand amounts, 15th/16th FC hill-state grants, SDRF/NDRF IHR allocations, DMF collections (PMKKKY dashboard host not resolvable). Multilateral and bilateral loan amounts are commitments in USD/JPY/EUR/CHF as reported; amount_inr_cr left null where only foreign-currency figures exist. State budget figures use headline totals; PRS 'total expenditure excluding debt repayment' differs and is noted. Assam and West Bengal amounts are whole-state; only Karbi Anglong, West Karbi Anglong, Dima Hasao (Assam) and Darjeeling, Kalimpong (WB) are IHR. Districts in multi-project funder records come only from named sources; SECURE Himalaya landscape names were not converted to districts except Kinnaur and Lahaul. Rainmatter partner geography from partners' own Grove posts; grant amounts unpublished.",
+ "sources": [
+  "https://assamtribune.com/north-east/arunachal-govt-tables-rs-36607-cr-budget-with-rs-701-cr-deficit-for-202627-1609280",
+  "https://assamtribune.com/north-east/education-health-economy-get-major-boost-in-rs-39842-cr-arunachal-budget-1570803",
+  "https://azimpremjifoundation.org/node/377",
+  "https://cms.neva.gov.in/NeVA/LS/FileStructure/AssemblyFiles/17/1/20190711/Starred/269.pdf",
+  "https://dailypioneer.com/2018/state-editions/world-bank-grants---120-million-additional-finance-approval-for-disaster-recovery.html",
+  "https://discover.give.do/1BTZ/sjvn-limited",
+  "https://dst.gov.in/sites/default/files/NMSHE_Mission_document.pdf",
+  "https://eastmojo.com/free-digest/2025/03/26/sikkim-cm-presents-rs-16196-cr-budget-for-fy-2025-26/",
+  "https://eastmojo.com/sikkim/2026/07/20/sikkim-assembly-tables-rs-19215-crore-budget/",
+  "https://eparlib.nic.in/bitstream/123456789/771126/1/AU3376.pdf",
+  "https://erc.undp.org/evaluation/documents/download/21943",
+  "https://gailonline.com/pdf/CSR/Project%202_GAIL%20Utkarsh%20Super%20100%20-%20Support%20for%20specialised%20residential%20coaching%20for%20Engineering%20entrance%20at%20(i)Haldwani,%20Uttarakhand%20(50%20nos.)%20(ii)Srinagar,%20Uttarakhand%20(50%20nos.)(FY%2021-22).pdf",
+  "https://giz.de/en/downloads/giz2024-en-climate-adaptation-resilience-and-climate-finance-in-rural-india.pdf",
+  "https://giz.de/en/worldwide/16041.html",
+  "https://globalsnowleopard.org/gef-undp-projects/india-secure-himalayas/",
+  "https://grove.rainmatter.org/t/collaborations-for-conservation/3923/14",
+  "https://grove.rainmatter.org/t/commutiny-the-youth-collective/2939/3",
+  "https://grove.rainmatter.org/t/elephant-acoustics-project-updates/3085/5",
+  "https://grove.rainmatter.org/t/exploring-bamboo-innovation-in-the-north-east-to-strengthen-value-chain-through-science-and-sustainability/4609/1",
+  "https://grove.rainmatter.org/t/hum-soth-update-2024-25/4569/1",
+  "https://grove.rainmatter.org/t/nature-conservation-foundation-ncf-updates/4549/9",
+  "https://grove.rainmatter.org/t/sauramandala-foundation-centre-for-accelerated-developement/843/13",
+  "https://grove.rainmatter.org/t/site-specific-chatbots-for-community-led-biodiversity-conservation-and-agroecosystem-management-in-the-western-ghats-and-the-eastern-himalayas/5207/1",
+  "https://grove.rainmatter.org/t/summit-25-the-mountain-cleaners/3905/1",
+  "https://grove.rainmatter.org/t/wri-india-thriving-eco-city-regions/1218/47",
+  "https://horizons.tatatrusts.org/2018/july/himmotthan-pariyojana-rural-households-uttarakhand.html",
+  "https://indiacsr.in/csr-sbi-sanjeevani-to-reach-bandipore-and-kargil",
+  "https://indiacsr.in/ongc-ltd-csr-spending-report-of-rs-634-cr-for-fy-2023-24",
+  "https://indiacsr.in/sbi-general-sbi-foundation-boost-climate-resilient-livelihoods-in-chamoli",
+  "https://indiacsr.in/the-hans-foundation-unveils-uttarakhand-2020-rs-500-cr-village-development-project/",
+  "https://kashmirlife.net/ladakh-receives-rs-4692-15-crore-for-2025-26-381510/",
+  "https://kashmirlife.net/rs-111-crore-allocated-for-himalayan-climate-studies-since-2018-401872/",
+  "https://kashmirlife.net/union-budget-centre-allocates-rs-4869-31-crore-for-ladakh-423238/",
+  "https://ladakh.gov.in/?p=36894",
+  "https://morungexpress.com/400-cr-loan-agreement-signed-nagaland-forest-management-project",
+  "https://newsonair.gov.in/himachal-pradesh-cm-sukhvinder-singh-sukhu-presents-budget-of-₹58514-crore",
+  "https://nmhs.org.in/",
+  "https://pib.gov.in/PressReleasePage.aspx?PRID=1867079",
+  "https://pib.gov.in/PressReleasePage.aspx?PRID=1899447",
+  "https://pib.gov.in/PressReleasePage.aspx?PRID=2118730",
+  "https://projects.worldbank.org/en/projects-operations/project-detail/P179749",
+  "https://prsindia.org/budgets/states/arunachal-pradesh-budget-analysis-2025-26",
+  "https://prsindia.org/budgets/states/arunachal-pradesh-budget-analysis-2026-27",
+  "https://prsindia.org/budgets/states/himachal-pradesh-budget-analysis-2025-26",
+  "https://prsindia.org/budgets/states/himachal-pradesh-budget-analysis-2026-27",
+  "https://prsindia.org/budgets/states/jammu-and-kashmir-budget-analysis-2026-27",
+  "https://prsindia.org/budgets/states/sikkim-budget-analysis-2025-26",
+  "https://prsindia.org/budgets/states/sikkim-budget-analysis-2026-27",
+  "https://prsindia.org/budgets/states/uttarakhand-budget-analysis-2025-26",
+  "https://prsindia.org/budgets/states/uttarakhand-budget-analysis-2026-27",
+  "https://psuconnect.in/news/sjvn-limited-holds-36th-annual-general-meeting/44315",
+  "https://psuwatch.com/amp/story/csrwatch/csr-watch-power-grid-provides-medical-infrastructure-district-administration-ladakh",
+  "https://rainmatter.org/partners",
+  "https://rsdebate.nic.in/bitstream/123456789/744642/1/PQ_262_13122023_U1175_p228_p229.pdf",
+  "https://rsdebate.nic.in/bitstream/123456789/749901/1/PQ_265_29072024_S72_p100_p106.pdf",
+  "https://rsdebate.nic.in/bitstream/123456789/749994/1/PQ_265_30072024_U849_p289_p290.pdf",
+  "https://sikkim.gov.in/uploads//tenders/SBFP-JICA-EOI-ToR_29_20240415.pdf",
+  "https://static.pib.gov.in/WriteReadData/userfiles/CAMPA%20FUND.pdf",
+  "https://thdc.co.in/sites/default/files/csr/Approved_Project_FY_2024_25.pdf",
+  "https://thdc.co.in/sites/default/files/csr/CSR_Approved_Project_2023-24.pdf",
+  "https://thecsrjournal.in/top-csr-projects-in-uttarakhand-2",
+  "https://thecsrjournal.in/top-csr-projects-tripura-corporate-social-responsibility/",
+  "https://thecsruniverse.com/articles/sbi-foundation-and-aroh-foundation-expand-water-conservation-and-afforestation-efforts-across-three-states",
+  "https://thehansfoundation.org/our-work/",
+  "https://thehansfoundation.org/wp-content/uploads/2026/03/THF_Annual-Report-2024-2025-Digital.pdf",
+  "https://theprint.in/india/hp-govt-signs-rs-246-crore-loan-agreement-with-german-bank-for-climate-proofing-project/3121197/",
+  "https://v.hdfc.bank.in/content/dam/hdfc-aem-microsites/csr/pdfs/state-report/2025-26/CSR_Booklet_2025-26_Uttarakhand.pdf",
+  "https://v.hdfcbank.com/content/dam/hdfc-aem-microsites/csr/pdfs/state-report/CSR_Booklet_HimachalPradesh_March2025.pdf",
+  "https://v.hdfcbank.com/content/dam/hdfc-aem-microsites/csr/pdfs/state-report/CSR_Booklet_Uttarakhand_September24.pdf",
+  "https://webapps.ifad.org/members/eb/104/docs/EB-2011-104-R-22-Rev-1.pdf?attach=1",
+  "https://webapps.ifad.org/members/eb/134/docs/EB-2021-134-R-39-Rev-1.pdf?attach=1",
+  "https://webapps.ifad.org/members/eb/98/docs/EB-2009-98-R-32-Rev-1.pdf?attach=1",
+  "https://www.adb.org/news/200-million-adb-loan-help-uttarakhand-recover-unprecedented-disaster",
+  "https://www.adb.org/news/adb-approves-130-million-loan-horticulture-india",
+  "https://www.adb.org/news/adb-approves-loan-safe-drinking-water-himachal-pradesh",
+  "https://www.adb.org/news/adb-approves-project-enhance-tourism-india",
+  "https://www.adb.org/sites/default/files/project-documents/47229/47229-001-pcr-en.pdf",
+  "https://www.bundesreisezentrale.admin.ch/content/dam/countries/countries-content/india/en/Strengthening_Climate_Change_Adaptation_in_the_Hinalayas.pdf",
+  "https://www.business-standard.com/article/pti-stories/uttarkhand-gets-over-2-000-crores-under-campa-fund-119083000412_1.html",
+  "https://www.csrbox.org/India_organization_project_Uttarakhand-Climate-Smart-Agriculture_7487",
+  "https://www.dailyexcelsior.com/?p=2149838",
+  "https://www.dailyexcelsior.com/?p=2150281",
+  "https://www.dailyexcelsior.com/?p=2179488",
+  "https://www.deccanherald.com/india/government-gives-nod-to-rs-4800-cr-vibrant-villages-programme-1191466.html",
+  "https://www.deccanherald.com/india/jammu-and-kashmir/omar-abdullah-tables-rs-113-lakh-crore-budget-in-jammu-and-kashmir-assembly-3888747",
+  "https://www.devdiscourse.com/article/education/3632053-sbi-donates-school-bus-to-nisr-leh-strengthening-csr-outreach-in-ladakh",
+  "https://www.devdiscourse.com/article/headlines/3998049-uttarakhand-state-budget-expands-to-rs-119-lakh-crore-major-boost-for-farmers-infrastructurelocal-bodies",
+  "https://www.developmentaid.org/tenders/view/343157/klimaanpassung-in-waldoekosystemen-in-himachal-pradesh-climate-adaptation-in-forest-ecosystems-in-hi",
+  "https://www.drishtiias.com/daily-updates/daily-news-analysis/pm-s-development-initiative-for-north-east-region-pm-devine/print_manually",
+  "https://www.drishtiias.com/state-pcs-current-affairs/chardham-project-2",
+  "https://www.eda.admin.ch/content/dam/countries/countries-content/india/en/ressources/resource_en_222538.pdf",
+  "https://www.gailonline.com/pdf/CSR/Project%202.1-%20Support%20for%20operation%20of%202%20MMU%20along%20pipeline%20route%20in%20Udhamsingh%20Nagar%20Uttarakhand%20and%202%20MMU%20in%20Kharupetia%20%20Dalgaon%20Assam%20(FY%2019-20%20&%2020-21).pdf",
+  "https://www.gbpihed.gov.in/PDF/spotlight/notice_1746523713_First_call_Project_Proposals_NMHS_2025_26.pdf",
+  "https://www.giz.de/en/projects/climate-adaptation-and-financing-rural-india",
+  "https://www.giz.de/en/worldwide/97853.html",
+  "https://www.hdfcbank.com/personal/about-us/news-room/press-release/2025/q2/hdfc-bank-parivartan-covers-298-border-villages-under-rural-development-initiatives",
+  "https://www.ifad.org/documents/48415603/49457717/India+1100001617+ILSP+Project+Completion+Report.pdf/62058592-63f1-d910-4b9d-880c2764646e?t=1794847909339",
+  "https://www.ifad.org/en/web/operations/-/project/1100001040",
+  "https://www.impriindia.com/insights/national-mission-for-sustaining-the-himalayan-ecosystem-nm-she/",
+  "https://www.indiabudget.gov.in/doc/eb/sbe55.pdf",
+  "https://www.jica.go.jp/english/our_work/social_environmental/id/asia/south/india/c8h0vm0000bchqnb.html",
+  "https://www.jica.go.jp/english/overseas/india/information/press/2021/press220331_06.html",
+  "https://www.jica.go.jp/india/english/office/topics/press200327_05.html",
+  "https://www.kfw-entwicklungsbank.de/About-us/News/News-Details_740224.html",
+  "https://www.lokmattimes.com/business/uttarakhand-cm-launches-sbi-foundation-and-hescos-project-helping-chamolis-villages-fight-climate/amp",
+  "https://www.ndb.int/?p=20788",
+  "https://www.newsd.admin.ch/newsd/message/attachments/63652.pdf",
+  "https://www.newsonair.gov.in/himachal-pradesh-government-presents-%E2%82%B954928-crore-budget-for-2026-27-sparks-political-debate/",
+  "https://www.nhpcindia.com/assests/pzi_public/gallery/1747637897.pdf",
+  "https://www.outlookbusiness.com/economy-and-policy/himachal-assembly-passes-state-budget-of-5883030-crore-for-2026-27",
+  "https://www.outlookindia.com/csr/csr-2019/gail",
+  "https://www.outlookindia.com/csr/csr-2024/nhpc",
+  "https://www.outlookindia.com/national/jk-cm-omar-abdullah-presents-first-budget-in-7-years-1-12-lakh-crore-allocated-for-growth",
+  "https://www.powergrid.in/sites/default/files/press_document/Press_Release_Kargil.pdf",
+  "https://www.tatatrusts.org/ebook/tata-trusts-annual-report-2024-25/assest/Tata%20Trusts_inside_26.09.2025_compressed.pdf",
+  "https://www.thegef.org/newsroom/press-releases/protecting-wildlife-himalayas-new-project-launched-india",
+  "https://www.titancompany.in/sites/default/files/2023-08/WASH-Program-Himmotthan-Society.pdf",
+  "https://www.titancompany.in/sites/default/files/2026-04/IVDP_Uttarakhand.pdf",
+  "https://www.tribuneindia.com/news/business/vibrant-border-villages-programme-2-0-approved-with-total-outlay-of-rs-6839-crore",
+  "https://www.tribuneindia.com/news/business/with-infra-focus-uttarakhand-government-presents-budget-of-rs-101175-crore-for-fy26",
+  "https://www.tribuneindia.com/news/j-k/cm-presents-jks-first-budget-in-7-years-proposes-series-of-welfare-measures",
+  "https://www.worldbank.org/en/news/loans-credits/2012/09/27/india-himachal-pradesh-mid-himalayan-watershed-development-project-additional-financing",
+  "https://www.worldbank.org/en/news/press-release/2013/10/25/world-bank-board-250-million-uttarakhand-disaster-recovery-project",
+  "https://www.worldbank.org/en/news/press-release/2014/05/30/agreement-enhance-agriculture-rainfed-areas-uttarakhand",
+  "https://www.worldbank.org/en/news/press-release/2016/05/27/world-bank-approves-us-135-million-for-horticulture-development-in-himachal-pradesh-india",
+  "https://www.worldbank.org/en/news/press-release/2017/03/23/project-signing-government-world-bank-sign-usd100-million-agreement-better-healthcare-uttarakhand",
+  "https://www.worldbank.org/en/news/press-release/2018/01/04/world-bank-approves-usd120-million-improve-access-water-supply-services-hilly-state-uttarakhand-india",
+  "https://www.worldbank.org/en/news/press-release/2018/04/16/government-india-world-bank-sign-new-project-revitalize-natural-resources-meghalaya",
+  "https://www.worldbank.org/en/news/press-release/2019/01/16/world-bank-to-help-himachal-pradesh-end-water-shortages-in-shimla",
+  "https://www.worldbank.org/en/news/press-release/2020/02/18/a-new-world-bank-project-to-benefit-over-400000-farming-households-in-himachal-pradesh-india",
+  "https://www.worldbank.org/en/news/press-release/2021/11/05/world-bank-to-support-shimla-water-supply-and-sewerage-services-with-another-160-million",
+  "https://www.worldbank.org/en/news/press-release/2026/02/11/india-world-bank-approves-support-to-help-himachal-pradesh-manage-extreme-weather-events-benefiting-2-3-million-people",
+  "https://www.z-u-g.org/en/news/federal-environment-minister-steffi-lemke-strengthens-german-indian-cooperation-on-forest-conservation/",
+  "https://www2.jica.go.jp/yen_loan/pdf/en/6009/20100331_01.pdf",
+  "https://www2.jica.go.jp/yen_loan/pdf/en/6424/20140411.pdf",
+  "https://www2.jica.go.jp/yen_loan/pdf/en/6844/20170403_01.pdf",
+  "https://www2.jica.go.jp/yen_loan/pdf/en/6930/20180330_01.pdf",
+  "https://www2.jica.go.jp/yen_loan/pdf/en/6983/20181030_01.pdf"
+ ]
+}

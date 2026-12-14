@@ -1,0 +1,493 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Himalaya Landscape</title>
+<meta name="description" content="Who does what where across the Indian Himalayan Region: actors, Rainmatter partners, CSR, public money and risk, district by district.">
+<style>
+:root{
+  --bg:#f4f6f9; --card:#ffffff; --ink:#0f1b2a; --ink2:#44536a; --muted:#7a879a; --line:#dde3eb; --soft:#eef2f7;
+  --accent:#2a78d6; --accent2:#1c5cab; --rf:#1baf7a; --flag:#6250d6; --warn:#b4233c;
+  --ctx-in:#e3e8ef; --ctx-nb:#eaeef3; --ctx-stroke:#ffffff; --nodata:#d7dce3; --zero:#f1f4f8; --state:#0f1b2a;
+  --s1:#cde2fb; --s2:#9ec5f4; --s3:#6da7ec; --s4:#3987e5; --s5:#256abf; --s6:#184f95; --s7:#0d366b;
+  --v1:#e4e0fa; --v2:#c4bcf3; --v3:#9f93ea; --v4:#7b6be0; --v5:#5b48c9; --v6:#4232a0; --v7:#2c2170;
+  --c1:#2a78d6; --c2:#1baf7a; --c3:#6250d6; --c4:#e87ba4; --c5:#008300; --c6:#eda100; --c7:#e34948; --c8:#8a96a8;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0f141b; --card:#171e27; --ink:#eef2f7; --ink2:#b9c4d3; --muted:#8693a6; --line:#2a3441; --soft:#1e2733;
+    --accent:#3987e5; --accent2:#86b6ef; --rf:#199e70; --flag:#9085e9; --warn:#e66767;
+    --ctx-in:#1c242f; --ctx-nb:#19202a; --ctx-stroke:#0f141b; --nodata:#2b3440; --zero:#202935; --state:#dfe6ef;
+    --s1:#1a2e47; --s2:#184f95; --s3:#1c5cab; --s4:#2a78d6; --s5:#5598e7; --s6:#86b6ef; --s7:#cde2fb;
+    --v1:#2a2550; --v2:#3d338a; --v3:#5b48c9; --v4:#7b6be0; --v5:#9f93ea; --v6:#c4bcf3; --v7:#e4e0fa;
+    --c1:#3987e5; --c2:#199e70; --c3:#9085e9; --c4:#d55181; --c5:#008300; --c6:#c98500; --c7:#e66767; --c8:#6b778a;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0f141b; --card:#171e27; --ink:#eef2f7; --ink2:#b9c4d3; --muted:#8693a6; --line:#2a3441; --soft:#1e2733;
+  --accent:#3987e5; --accent2:#86b6ef; --rf:#199e70; --flag:#9085e9; --warn:#e66767;
+  --ctx-in:#1c242f; --ctx-nb:#19202a; --ctx-stroke:#0f141b; --nodata:#2b3440; --zero:#202935; --state:#dfe6ef;
+  --s1:#1a2e47; --s2:#184f95; --s3:#1c5cab; --s4:#2a78d6; --s5:#5598e7; --s6:#86b6ef; --s7:#cde2fb;
+  --v1:#2a2550; --v2:#3d338a; --v3:#5b48c9; --v4:#7b6be0; --v5:#9f93ea; --v6:#c4bcf3; --v7:#e4e0fa;
+  --c1:#3987e5; --c2:#199e70; --c3:#9085e9; --c4:#d55181; --c5:#008300; --c6:#c98500; --c7:#e66767; --c8:#6b778a;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:1440px;margin:0 auto;padding:0 16px 40px}
+header{padding:20px 0 8px;display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;justify-content:space-between}
+h1{margin:0;font-size:24px;letter-spacing:-.01em}
+h1 small{font-weight:500;color:var(--muted);font-size:15px;margin-left:6px}
+.sub{color:var(--ink2);margin:4px 0 0;max-width:820px}
+.tabs{display:flex;gap:4px;flex-wrap:wrap;margin:10px 0 14px;border-bottom:1px solid var(--line)}
+.tabs button{font:inherit;border:0;background:none;color:var(--ink2);padding:9px 14px;cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px}
+.tabs button.on{color:var(--ink);border-bottom-color:var(--accent);font-weight:600}
+.themebtn{font:inherit;font-size:12px;border:1px solid var(--line);background:var(--card);color:var(--ink2);border-radius:6px;padding:5px 9px;cursor:pointer}
+.panel{display:none}.panel.on{display:block}
+.card{min-width:0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-bottom:14px}
+.card h2{font-size:16px;margin:0 0 2px}
+.card .hint{color:var(--muted);font-size:12px;margin:0 0 10px}
+.strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:14px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.kpi b{display:block;font-size:22px;font-variant-numeric:tabular-nums}
+.kpi span{color:var(--muted);font-size:12px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:14px;margin-bottom:14px}
+@media (max-width:980px){.hero{grid-template-columns:minmax(0,1fr)}}
+.mapcard{padding:0;overflow:hidden;position:relative}
+.ctrl{display:flex;flex-wrap:wrap;gap:6px;padding:12px 14px 6px;align-items:center}
+.lens button{font:inherit;font-size:12px;border:1px solid var(--line);background:var(--card);color:var(--ink2);border-radius:999px;padding:4px 10px;cursor:pointer}
+.lens button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.lens{display:flex;flex-wrap:wrap;gap:6px}
+select,input[type=search]{font:inherit;font-size:12px;padding:5px 8px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink)}
+#map{width:100%;height:auto;display:block;touch-action:manipulation}
+#map path{vector-effect:non-scaling-stroke}
+#map .d{stroke:var(--ctx-stroke);stroke-width:.5;cursor:pointer;transition:fill .25s}
+#map .d:hover{stroke:var(--ink);stroke-width:1.4}
+#map .d.sel{stroke:var(--ink);stroke-width:2}
+#map .st{fill:none;stroke:var(--state);stroke-width:1;opacity:.55;pointer-events:none}
+#map .ctx-in{fill:var(--ctx-in);stroke:none}
+#map .ctx-nb{fill:var(--ctx-nb);stroke:var(--line);stroke-width:.6;cursor:pointer}
+#map .ctx-nb:hover{fill:var(--soft)}
+#map text{font-size:12px;fill:var(--muted);pointer-events:none}
+#map text.stl{font-size:10px;fill:var(--ink2);font-weight:600;letter-spacing:.04em;text-transform:uppercase;opacity:.75}
+.legend{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center;padding:6px 14px 12px;font-size:12px;color:var(--ink2)}
+.legend i{display:inline-block;width:14px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px}
+.lensnote{font-size:12px;color:var(--muted);padding:0 14px 10px}
+#tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--bg);padding:6px 9px;border-radius:6px;font-size:12px;z-index:9;display:none;max-width:280px}
+#detail{max-height:860px;overflow:auto}
+#detail h3{margin:0;font-size:18px}
+.badge{display:inline-block;font-size:11px;padding:1px 7px;border-radius:999px;border:1px solid var(--line);color:var(--ink2);margin:2px 4px 2px 0}
+.badge.flag{border-color:var(--flag);color:var(--flag)}
+.badge.rf{border-color:var(--rf);color:var(--rf)}
+.badge.warn{border-color:var(--warn);color:var(--warn)}
+.mini{display:grid;grid-template-columns:repeat(2,1fr);gap:6px;margin:10px 0}
+.mini div{background:var(--soft);border-radius:8px;padding:6px 8px}
+.mini b{display:block;font-size:15px}
+.mini span{font-size:11px;color:var(--muted)}
+.dsec{margin-top:12px}
+.dsec h4{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin:0 0 6px}
+.org{padding:6px 0;border-top:1px solid var(--line)}
+.org .n{font-weight:600}
+.org .m{font-size:12px;color:var(--ink2)}
+.ids{font-size:11px;color:var(--muted);font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+.q{font-size:12px;color:var(--ink2);border-left:3px solid var(--rf);padding:2px 0 2px 8px;margin:4px 0}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px}
+.dot.high{background:var(--rf)}.dot.med{background:var(--accent)}.dot.low{background:var(--muted)}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+@media (max-width:900px){.grid2{grid-template-columns:minmax(0,1fr)}}
+.bars .row{display:grid;grid-template-columns:150px 1fr 64px;gap:8px;align-items:center;font-size:12px;margin:3px 0}
+.bars .row .lab{color:var(--ink2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bars .row .val{text-align:right;font-variant-numeric:tabular-nums;color:var(--ink)}
+.bars .track{display:flex;gap:2px;height:14px}
+.bars .seg{height:14px;border-radius:0 4px 4px 0;min-width:2px}
+.bars .seg+.seg{border-radius:0 4px 4px 0}
+.bars .seg.a{border-radius:0}
+.cols{display:flex;align-items:flex-end;gap:6px;height:170px;padding-top:8px}
+.cols .c{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;font-size:10px;color:var(--muted);height:100%;justify-content:flex-end}
+.cols .c i{display:block;width:100%;background:var(--accent);border-radius:4px 4px 0 0;min-height:2px}
+.cols .c:hover i{background:var(--accent2)}
+table{border-collapse:collapse;width:100%;font-size:12px}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{position:sticky;top:0;background:var(--card);color:var(--ink2);cursor:pointer;white-space:nowrap;z-index:1}
+td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.capped{max-height:560px;overflow:auto;border:1px solid var(--line);border-radius:8px}
+.matrix td{text-align:center;padding:4px;min-width:28px;font-variant-numeric:tabular-nums}
+.matrix th.v{writing-mode:vertical-rl;transform:rotate(180deg);height:150px;vertical-align:bottom;text-align:left;font-weight:500}
+details>summary{cursor:pointer;font-weight:600;font-size:16px;list-style:none}
+details>summary::before{content:"▸ ";color:var(--muted)}
+details[open]>summary::before{content:"▾ "}
+.filters{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.note{font-size:12px;color:var(--muted)}
+.arc{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.pill{font-size:11px;background:var(--soft);border-radius:999px;padding:1px 7px;margin:0 3px 3px 0;display:inline-block;color:var(--ink2)}
+footer{color:var(--muted);font-size:12px;padding-top:10px}
+@media (max-width:600px){.bars .row{grid-template-columns:100px 1fr 54px}h1{font-size:20px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div>
+    <h1>Himalaya Landscape <small>Who does what where</small></h1>
+    <p class="sub">The Indian Himalayan Region district by district, from Ladakh to Mizoram: who works where, where Rainmatter partners are, where CSR and public money land, and which places carry the most risk with the fewest actors. Nepal, Bhutan, Tibet and northern Pakistan are shown as the wider arc.</p>
+  </div>
+  <button class="themebtn" id="themeBtn" type="button">Theme</button>
+</header>
+<nav class="tabs" id="tabs">
+  <button data-t="land" class="on">Landscape</button>
+  <button data-t="money">Money</button>
+  <button data-t="arc">Himalayan arc</button>
+  <button data-t="src">Sources &amp; method</button>
+</nav>
+
+<section class="panel on" id="p-land">
+  <div class="strip" id="strip"></div>
+  <div class="hero">
+    <div class="card mapcard">
+      <div class="ctrl"><div class="lens" id="lens"></div></div>
+      <div class="ctrl">
+        <select id="stateSel" aria-label="Zoom to state"><option value="">All IHR states</option></select>
+        <select id="themeSel" aria-label="Theme filter"><option value="">All themes</option></select>
+        <span class="note" id="filterNote"></span>
+      </div>
+      <svg id="map" role="img" aria-label="Map of Indian Himalayan Region districts"></svg>
+      <div class="legend" id="legend"></div>
+      <div class="lensnote" id="lensnote"></div>
+    </div>
+    <div class="card" id="detail"></div>
+  </div>
+
+  <div class="grid2">
+    <div class="card"><h2>Actors by state</h2><p class="hint">Researched actors with at least one place in the state. Green = Rainmatter partners.</p><div class="bars" id="byState"></div></div>
+    <div class="card"><h2>Registration IDs reported</h2><p class="hint">Share of actors in each state for whom an NGO Darpan ID or MCA CIN was found in a public source. Grey = not found (NF).</p><div class="bars" id="idState"></div></div>
+  </div>
+
+  <div class="card"><h2>Hazard at state level</h2><p class="hint">Published only as state totals, so not mapped by district. NF = not published.</p><div class="capped" style="max-height:none"><table id="stRisk"></table></div></div>
+
+  <div class="card"><h2>State × theme</h2><p class="hint">Number of actors per theme in each state. Darker = more actors. Empty columns are whitespace.</p><div style="overflow:auto"><table class="matrix" id="matrix"></table></div></div>
+
+  <div class="card"><details id="dirWrap" open><summary>Actor directory <span class="note" id="dirCount"></span></summary>
+    <div class="filters">
+      <input type="search" id="q" placeholder="Search name, place, ID" aria-label="Search actors">
+      <select id="fState"><option value="">Any state</option></select>
+      <select id="fTheme"><option value="">Any theme</option></select>
+      <select id="fKind"><option value="">Any kind</option></select>
+      <select id="fGroup"><option value="">RF + broader</option><option value="rf">Rainmatter partners</option><option value="broader">Broader ecosystem</option></select>
+      <select id="fId"><option value="">Any ID status</option><option value="darpan">Has Darpan ID</option><option value="cin">Has CIN</option><option value="none">No ID found</option></select>
+    </div>
+    <div class="capped"><table id="dir"></table></div>
+  </details></div>
+
+  <div class="card"><details><summary>District table</summary><p class="hint">Click a column to sort. Click a row to open it on the map.</p><div class="capped"><table id="dtab"></table></div></details></div>
+</section>
+
+<section class="panel" id="p-money">
+  <div class="strip" id="mstrip"></div>
+  <div class="grid2">
+    <div class="card"><h2>CSR spend in IHR districts, per year</h2><p class="hint">₹ Cr, MCA data, district-attributed spend only (state-level "not mentioned" spend excluded).</p><div class="cols" id="csrYear"></div></div>
+    <div class="card"><h2>CSR by development sector</h2><p class="hint">₹ Cr, FY2014-15 to FY2024-25, all IHR districts.</p><div class="bars" id="csrSector"></div></div>
+  </div>
+  <div class="grid2">
+    <div class="card"><h2>Top 15 districts by CSR</h2><p class="hint">₹ Cr, FY2014-15 to FY2024-25. Blue = private companies, dark = PSUs.</p><div class="bars" id="csrTop"></div></div>
+    <div class="card"><h2>CSR by state (IHR districts only)</h2><p class="hint">₹ Cr, district-attributed, plus state-level unallocated spend where the state is wholly Himalayan.</p><div class="bars" id="csrState"></div></div>
+  </div>
+  <div class="card"><h2>Public schemes and programmes</h2><p class="hint">Amounts exactly as reported in the cited source. NF = not found.</p><div class="capped"><table id="schemes"></table></div></div>
+  <div class="card"><h2>Funders</h2><p class="hint">Who funds whom in the IHR. Amounts as reported; most are not IHR-specific and are marked so.</p><div class="capped"><table id="funders"></table></div></div>
+</section>
+
+<section class="panel" id="p-arc">
+  <div class="card"><h2>The Himalayan arc beyond India</h2><p class="hint">Country-level context for the rest of the range. Click a neighbour on the map to jump here.</p><div id="hkh"></div></div>
+  <div class="arc" id="arcCards"></div>
+</section>
+
+<section class="panel" id="p-src">
+  <div class="card"><h2>How this was built</h2><div id="method"></div></div>
+  <div class="card"><h2>Caveats and gaps, by dataset</h2><div id="gaps"></div></div>
+  <div class="card"><h2>All sources</h2><p class="hint" id="srcCount"></p><div class="capped" style="max-height:420px"><table id="srcTab"></table></div></div>
+</section>
+<footer>Built from public sources; every figure links to where it was found. Boundaries: LGD 2024 district layer via Bharatlas (Survey of India depiction); neighbours from geoBoundaries (context only). <span id="buildInfo"></span></footer>
+</div>
+<div id="tip"></div>
+<script>
+const M=/*MODEL*/null;
+const G=/*GEO*/null;
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=(n,d=0)=>n==null||isNaN(n)?'NF':Number(n).toLocaleString('en-IN',{maximumFractionDigits:d,minimumFractionDigits:0});
+const css=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const hasId=a=>(a.darpan_id&&a.darpan_id!=='NF')||(a.cin&&a.cin!=='NF');
+const isNF=v=>!v||v==='NF';
+const SEQ=['--s1','--s2','--s3','--s4','--s5','--s6','--s7'], VIO=['--v1','--v2','--v3','--v4','--v5','--v6','--v7'];
+const CAT=['--c1','--c2','--c3','--c4','--c5','--c6','--c7'];
+const KIND={ngo:'NGO',se:'Social enterprise',academic:'Academic',network:'Network',govt:'Government / programme',cbo:'Community body',research:'Research',fpo:'Producer org'};
+const D=M.districts, A=M.actors, DN=Object.keys(G.districts);
+let theme='', curState='', sel=null;
+
+/* ---------- theme toggle ---------- */
+(()=>{const b=$('#themeBtn');let t=null;try{t=localStorage.getItem('hl-theme')}catch(e){}
+ if(t)document.documentElement.dataset.theme=t;
+ b.onclick=()=>{const dark=document.documentElement.dataset.theme?document.documentElement.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;
+  const n=dark?'light':'dark';document.documentElement.dataset.theme=n;try{localStorage.setItem('hl-theme',n)}catch(e){}paint();};})();
+
+/* ---------- tabs ---------- */
+function showTab(t){$$('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.t===t));$$('.panel').forEach(p=>p.classList.toggle('on',p.id==='p-'+t));
+ if(t!=='land')history.replaceState(null,'','#'+t);else history.replaceState(null,'',location.pathname);}
+$$('#tabs button').forEach(b=>b.onclick=()=>showTab(b.dataset.t));
+
+/* ---------- derived per-district ---------- */
+function actorsIn(d){return D[d].actors.map(i=>A[i]).filter(a=>!theme||a.themes.includes(theme));}
+function csrTotal(d){const c=D[d].csr;return c&&c.total!=null?c.total:null;}
+const IND=M.indMeta||{};
+function ind(d,k){return D[d].ind?D[d].ind[k]:undefined;}
+function needFlags(d){const f=[];if(ind(d,'aspirational'))f.push('Aspirational district');
+ const lr=ind(d,'landslide_rank');if(lr!=null&&lr<=50)f.push('Landslide top-50 (#'+lr+')');
+ const g=(ind(d,'glof_highrisk_lakes')||0)+(ind(d,'glof_catA_lakes_sikkim')||0);if(g)f.push(g+' high-risk glacial lake'+(g>1?'s':''));
+ const mpi=ind(d,'mpi_headcount_pct');if(mpi!=null&&mpi>=20)f.push('MPI poor '+fmt(mpi,1)+'%');return f;}
+
+/* ---------- lenses ---------- */
+const lenses={
+ actors:{label:'Actors',note:'Number of researched actors with this district named in a source. Statewide-only actors are not counted here.',
+   val:d=>actorsIn(d).length,ramp:SEQ,unit:'actors'},
+ rf:{label:'Rainmatter partners',note:'Rainmatter partners (rainmatter.org/partners) working here, from researched records plus their own Grove posts.',
+   val:d=>rfIn(d).length,ramp:SEQ,unit:'RF partners',green:true},
+ breadth:{label:'Theme breadth',note:'How many of the 15 themes at least one actor covers here.',val:d=>new Set(actorsIn(d).flatMap(a=>a.themes)).size,ramp:SEQ,unit:'themes'},
+ dominant:{label:'Dominant theme',note:'The theme most actors here work on. Top 6 themes across the region get a colour; the rest show as Other.',cat:true},
+ gap:{label:'Need vs presence',note:'Our analysis, not a source figure. A district is high need if any of: NITI aspirational district, ISRO Landslide Atlas rank 1 to 50, an NDMA high-risk glacial lake (published for Arunachal and Sikkim only), or NITI MPI headcount 20%+. Presence = actors named in a source.',cat:true},
+ csr:{label:'CSR ₹ (FY15-25)',note:'Total CSR spend attributed to the district, FY2014-15 to FY2024-25, ₹ Cr (MCA via India Data Portal). Grey = district not in the source (newer districts, Pakistan-administered).',
+   val:d=>csrTotal(d),ramp:SEQ,unit:'₹ Cr',money:true},
+};
+for(const [k,m] of Object.entries(IND)){
+ if(k==='aspirational'){lenses.asp={label:'Aspirational',note:'NITI Aayog Aspirational Districts ('+m.year+'). Source: '+m.source+'.',cat:true};continue;}
+ if(!m.lens)continue;const rank=/rank/.test(k);
+ lenses['i_'+k]={label:m.short,note:m.label+', '+m.year+'. '+m.n+' of 149 districts have a value. Source: '+m.source+'.'+(m.note?' '+m.note:''),val:d=>ind(d,k),ramp:(m.higher_is==='worse'||rank)?VIO:SEQ,unit:m.unit==='%'?'%':'',rank:rank,ind:true};
+}
+let curLens='actors';
+function rfIn(d){const s=new Set(D[d].actors.map(i=>A[i]).filter(a=>a.group==='rf'&&(!theme||a.themes.includes(theme))).map(a=>a.rfName||a.name));
+ D[d].rf.forEach(j=>{if(M.rfwork[j].registry)s.add(M.rfwork[j].partner);});return [...s];}
+const themeCount={};A.forEach(a=>a.themes.forEach(t=>themeCount[t]=(themeCount[t]||0)+1));
+const TOP6=Object.entries(themeCount).sort((a,b)=>b[1]-a[1]).slice(0,6).map(x=>x[0]);
+function dominant(d){const c={};actorsIn(d).forEach(a=>a.themes.forEach(t=>c[t]=(c[t]||0)+1));const e=Object.entries(c).sort((a,b)=>b[1]-a[1]);return e.length?e[0][0]:null;}
+function gapCat(d){const n=actorsIn(d).length,f=needFlags(d).length;
+ if(n===0&&f)return['High need, no actors','--warn'];if(n===0)return['No actors named','--v2'];if(n<=2&&f)return['High need, thin (1-2)','--v4'];if(n<=2)return['Thin (1-2)','--s2'];return['Covered (3+)','--s5'];}
+function breaks(vals,rank){const v=vals.filter(x=>x!=null&&x>0).sort((a,b)=>a-b);if(!v.length)return[];
+ const q=[];for(let i=1;i<7;i++)q.push(v[Math.min(v.length-1,Math.floor(v.length*i/7))]);return[...new Set(q)];}
+
+/* ---------- map ---------- */
+const svg=$('#map'), NS='http://www.w3.org/2000/svg';svg.setAttribute('viewBox',G.viewBox);
+const base=G.viewBox.split(' ').map(Number);
+function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);(p||svg).appendChild(e);return e;}
+const gCtx=el('g',{}),gD=el('g',{}),gS=el('g',{}),gL=el('g',{});
+G.context.forEach(c=>{const p=el('path',{d:c.d,class:c.cls},gCtx);if(c.label){p.onclick=()=>{showTab('arc');const t=document.getElementById('arc-'+c.code);if(t)t.scrollIntoView({behavior:'smooth'});};
+ p.onmousemove=e=>tip(e,'<b>'+esc(c.label)+'</b><br>Context only. Click for the arc view.');p.onmouseleave=untip;
+ const tx=el('text',{x:c.lx,y:c.ly,'text-anchor':'middle'},gL);tx.textContent=c.label;}});
+const paths={};
+DN.forEach(n=>{const g=G.districts[n];const p=el('path',{d:g.d,class:'d','data-n':n},gD);paths[n]=p;
+ p.onmousemove=e=>tip(e,tipHtml(n));p.onmouseleave=untip;p.onclick=()=>select(n);});
+G.states.forEach(s=>{el('path',{d:s.d,class:'st'},gS);const t=el('text',{x:s.lx,y:s.ly,'text-anchor':'middle',class:'stl'},gL);t.textContent=s.name.replace(' (hills)','');});
+const tipEl=$('#tip');
+function tip(e,h){tipEl.innerHTML=h;tipEl.style.display='block';const x=Math.min(e.clientX+14,innerWidth-290);tipEl.style.left=x+'px';tipEl.style.top=(e.clientY+14)+'px';}
+function untip(){tipEl.style.display='none';}
+function lensValText(n){const L=lenses[curLens];if(G.districts[n].nodata)return'Pakistan-administered: no data';
+ if(curLens==='dominant')return dominant(n)||'No actors';if(curLens==='gap')return gapCat(n)[0];
+ if(curLens==='asp')return ind(n,'aspirational')?'Aspirational district':'Not aspirational';
+ const v=L.val(n);return v==null?'NF':(L.money?'₹'+fmt(v,1)+' Cr':(L.rank?'#'+fmt(v):fmt(v,1)+' '+L.unit));}
+function tipHtml(n){return '<b>'+esc(n)+'</b> · '+esc(G.districts[n].state)+'<br>'+esc(lenses[curLens].label)+': '+esc(lensValText(n));}
+
+function paint(){
+ const L=lenses[curLens];let legend='';
+ if(curLens==='dominant'){const col=t=>t?css(CAT[TOP6.indexOf(t)]||'--c8'):css('--zero');
+   DN.forEach(n=>paths[n].style.fill=G.districts[n].nodata?css('--nodata'):col(dominant(n)));
+   legend=TOP6.map((t,i)=>'<span><i style="background:var('+CAT[i]+')"></i>'+esc(t)+'</span>').join('')+'<span><i style="background:var(--c8)"></i>Other</span><span><i style="background:var(--zero);border:1px solid var(--line)"></i>No actors</span>';}
+ else if(curLens==='gap'){const seen={};DN.forEach(n=>{if(G.districts[n].nodata){paths[n].style.fill=css('--nodata');return;}const[c,v]=gapCat(n);seen[c]=v;paths[n].style.fill=css(v);});
+   legend=['High need, no actors','No actors named','High need, thin (1-2)','Thin (1-2)','Covered (3+)'].filter(c=>seen[c]).map(c=>'<span><i style="background:var('+seen[c]+')"></i>'+c+' ('+DN.filter(n=>!G.districts[n].nodata&&gapCat(n)[0]===c).length+')</span>').join('');}
+ else if(curLens==='asp'){DN.forEach(n=>paths[n].style.fill=G.districts[n].nodata?css('--nodata'):ind(n,'aspirational')?css('--flag'):css('--zero'));
+   legend='<span><i style="background:var(--flag)"></i>Aspirational ('+DN.filter(n=>ind(n,'aspirational')).length+')</span><span><i style="background:var(--zero);border:1px solid var(--line)"></i>Not aspirational</span>';}
+ else{const vals=DN.map(n=>G.districts[n].nodata?null:L.val(n));let br=breaks(vals,L.rank);const ramp=L.ramp;
+   const step=v=>{let i=0;while(i<br.length&&v>br[i])i++;return Math.min(i+(L.rank?0:0),ramp.length-1);};
+   DN.forEach((n,i)=>{const v=vals[i];let f;
+     if(G.districts[n].nodata||v==null)f=css('--nodata');else if(v===0&&!L.rank)f=css('--zero');
+     else{let s=step(v);if(L.rank)s=ramp.length-1-s;f=css(ramp[s]);}
+     if(L.green&&v>0)f=v>=3?css('--rf'):'color-mix(in srgb, var(--rf) '+(35+v*20)+'%, var(--zero))';
+     paths[n].style.fill=f;});
+   const lo=[0,...br];legend=(L.rank?'<span>Higher risk (lower rank) is darker.</span>':'')+
+     (L.green?'<span><i style="background:color-mix(in srgb, var(--rf) 55%, var(--zero))"></i>1</span><span><i style="background:color-mix(in srgb, var(--rf) 75%, var(--zero))"></i>2</span><span><i style="background:var(--rf)"></i>3+</span>':
+     br.map((b,i)=>'<span><i style="background:var('+ramp[L.rank?ramp.length-1-i:i]+')"></i>'+(L.money?'₹':'')+'≤'+fmt(b,1)+'</span>').join('')+(br.length&&br.length<ramp.length?'<span><i style="background:var('+ramp[L.rank?ramp.length-1-br.length:br.length]+')"></i>'+(L.money?'₹':'')+'&gt;'+fmt(br[br.length-1],1)+'</span>':''))+
+     (L.rank?'':'<span><i style="background:var(--zero);border:1px solid var(--line)"></i>0</span>')+'<span><i style="background:var(--nodata)"></i>No data</span>';}
+ $('#legend').innerHTML=legend;$('#lensnote').textContent=L.note+(theme?' Filtered to theme: '+theme+'.':'');
+ $$('#lens button').forEach(b=>b.classList.toggle('on',b.dataset.k===curLens));
+}
+const lensBox=$('#lens');Object.entries(lenses).forEach(([k,L])=>{const b=document.createElement('button');b.textContent=L.label;b.dataset.k=k;b.onclick=()=>{curLens=k;paint();history.replaceState(null,'','#lens='+k);};lensBox.appendChild(b);});
+
+/* zoom to state */
+M.states.forEach(s=>{const o=new Option(s,s);$('#stateSel').add(o);$('#fState').add(new Option(s,s));});
+$('#stateSel').onchange=e=>{curState=e.target.value;zoom();};
+function zoom(){if(!curState){svg.setAttribute('viewBox',G.viewBox);$$('#map text').forEach(t=>t.style.fontSize='');return;}
+ let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9;DN.filter(n=>G.districts[n].state===curState).forEach(n=>{const b=paths[n].getBBox();x0=Math.min(x0,b.x);y0=Math.min(y0,b.y);x1=Math.max(x1,b.x+b.width);y1=Math.max(y1,b.y+b.height);});
+ const pad=Math.max(x1-x0,y1-y0)*.12;let w=x1-x0+2*pad,h=y1-y0+2*pad;const ar=base[2]/base[3];if(w/h<ar)w=h*ar;else h=w/ar;
+ const k=w/base[2];$$('#map text').forEach(t=>{t.style.fontSize=(t.classList.contains('stl')?10:12)*k+'px';});
+ const cx=(x0+x1)/2,cy=(y0+y1)/2;svg.setAttribute('viewBox',[cx-w/2,cy-h/2,w,h].map(v=>v.toFixed(1)).join(' '));}
+M.themes.forEach(t=>{$('#themeSel').add(new Option(t,t));$('#fTheme').add(new Option(t,t));});
+$('#themeSel').onchange=e=>{theme=e.target.value;paint();if(sel)select(sel);};
+
+/* ---------- detail ---------- */
+function idLine(a){const p=[];if(!isNF(a.darpan_id))p.push('Darpan '+esc(a.darpan_id));if(!isNF(a.cin))p.push('CIN '+esc(a.cin));if(!isNF(a.csr1))p.push(esc(a.csr1));
+ return p.length?'<div class="ids">'+p.join(' · ')+'</div>':'<div class="ids">IDs: NF</div>';}
+function orgHtml(a){return '<div class="org"><div class="n"><span class="dot '+esc(a.confidence)+'" title="confidence: '+esc(a.confidence)+'"></span>'+esc(a.name)+
+ (a.group==='rf'?' <span class="badge rf">RF partner</span>':'')+'</div><div class="m">'+esc(KIND[a.kind]||a.kind)+' · '+esc(a.themes.join(', '))+'</div>'+
+ (a.what?'<div class="m">'+esc(a.what)+'</div>':'')+idLine(a)+'<div class="m">'+(a.sources||[]).slice(0,2).map((s,i)=>'<a href="'+esc(s)+'" target="_blank" rel="noopener">source '+(i+1)+'</a>').join(' · ')+'</div></div>';}
+function spark(by,years){if(!by)return'';const v=years.map(y=>by[y]||0),mx=Math.max(...v,1);const w=320,h=56;
+ return '<svg viewBox="0 0 '+w+' '+(h+14)+'" width="100%">'+v.map((x,i)=>{const bw=w/v.length-3,bh=Math.max(1,x/mx*h);return '<rect x="'+(i*(w/v.length))+'" y="'+(h-bh)+'" width="'+bw+'" height="'+bh+'" rx="2" fill="var(--accent)"><title>'+years[i]+': ₹'+fmt(x,2)+' Cr</title></rect>';}).join('')+
+ '<text x="0" y="'+(h+12)+'" style="font-size:10px;fill:var(--muted)">'+years[0]+'</text><text x="'+w+'" y="'+(h+12)+'" text-anchor="end" style="font-size:10px;fill:var(--muted)">'+years[years.length-1]+'</text></svg>';}
+function select(n){sel=n;try{history.replaceState(null,'','#d='+encodeURIComponent(n)+(curLens!=='actors'?'&lens='+curLens:''));}catch(e){}Object.values(paths).forEach(p=>p.classList.remove('sel'));paths[n].classList.add('sel');
+ const g=G.districts[n],d=D[n];let h='<h3>'+esc(n)+'</h3><div class="note">'+esc(g.state)+'</div>';
+ if(g.nodata){$('#detail').innerHTML=h+'<p class="note">Pakistan-administered. Shown as on the official map of India; no data collected.</p>';return;}
+ const fl=needFlags(n);h+='<div>'+fl.map(f=>'<span class="badge flag">'+esc(f)+'</span>').join('')+'</div>';
+ const acts=actorsIn(n),rf=rfIn(n);
+ const tiles=[[acts.length,'actors named'],[rf.length,'RF partners'],[csrTotal(n)!=null?'₹'+fmt(csrTotal(n),1)+' Cr':'NF','CSR FY15-25']];
+ let star=false;for(const[k,m] of Object.entries(IND)){const v=ind(n,k);if(v==null||['aspirational','area_km2'].includes(k))continue;const ps=(m.pre_split_parent_values||[]).includes(n);star=star||ps;
+  tiles.push([(/rank/.test(k)?'#'+fmt(v)+' of 147':fmt(v,1)+(m.unit==='%'?'%':''))+(ps?' *':''),m.short||m.label]);}
+ h+='<div class="mini">'+tiles.map(t=>'<div><b>'+esc(t[0])+'</b><span>'+esc(t[1])+'</span></div>').join('')+'</div>'+(star?'<div class="note">* value is for the older, larger district before it was split.</div>':'');
+ if(d.csr&&d.csr.byYear){const yrs=M.csrMeta.years||Object.keys(d.csr.byYear);h+='<div class="dsec"><h4>CSR by year (₹ Cr)</h4>'+spark(d.csr.byYear,yrs);
+   const sec=Object.entries(d.csr.bySector||{}).sort((a,b)=>b[1]-a[1]).slice(0,4);if(sec.length)h+='<div class="m note">Top sectors: '+sec.map(s=>esc(s[0])+' ₹'+fmt(s[1],1)).join(' · ')+'</div>';
+   if(d.csr.psuShareTotal!=null&&d.csr.total)h+='<div class="note">PSU share: '+fmt(100*d.csr.psuShareTotal/d.csr.total)+'%</div>';h+='</div>';}
+ const posts=d.rf.map(j=>M.rfwork[j]);
+ if(posts.length)h+='<div class="dsec"><h4>In their own words (Rainmatter Grove posts)</h4>'+posts.map(p=>'<div class="org"><div class="n">'+esc(p.partner)+(p.registry?' <span class="badge rf">RF</span>':' <span class="badge">Grove, not on partner list</span>')+'</div><div class="m">'+esc(p.strand)+'</div>'+(p.quote?'<div class="q">“'+esc(p.quote)+'”</div>':'')+'<div class="m"><a href="'+esc(p.url)+'" target="_blank" rel="noopener">Grove post</a> · '+esc(p.date)+'</div></div>').join('')+'</div>';
+ const byK={};acts.forEach(a=>(byK[a.kind]=byK[a.kind]||[]).push(a));
+ h+='<div class="dsec"><h4>Actors named here ('+acts.length+')</h4>'+(acts.length?Object.entries(byK).sort((a,b)=>b[1].length-a[1].length).map(([k,l])=>l.sort((a,b)=>(b.group==='rf')-(a.group==='rf')).map(orgHtml).join('')).join(''):'<p class="note">No actor names this district in a source we found.</p>')+'</div>';
+ const sw=A.filter(a=>a.states.includes(g.state)&&!a.districts.length&&(!theme||a.themes.includes(theme)));
+ if(sw.length)h+='<div class="dsec"><h4>Plus '+sw.length+' working statewide in '+esc(g.state)+'</h4><div>'+sw.map(a=>'<span class="pill">'+esc(a.name)+'</span>').join('')+'</div></div>';
+ const fu=M.funders.filter(f=>(f.districts||[]).includes(n));const fs=M.funders.filter(f=>!(f.districts||[]).length&&(f.states||[]).includes(g.state));
+ if(fu.length||fs.length)h+='<div class="dsec"><h4>Funders</h4>'+fu.map(f=>'<div class="org"><div class="n">'+esc(f.name)+'</div><div class="m">'+esc(f.type)+(f.supports&&f.supports.length?' · supports '+esc(f.supports.join(', ')):'')+'</div></div>').join('')+
+   (fs.length?'<div class="note" style="margin-top:4px">Statewide: '+fs.map(f=>esc(f.name)).join(' · ')+'</div>':'')+'</div>';
+ $('#detail').innerHTML=h;$('#detail').scrollTop=0;
+}
+function intro(){const nd=DN.filter(n=>!G.districts[n].nodata);
+ const worst=nd.filter(n=>gapCat(n)[0]==='High need, no actors');
+ $('#detail').innerHTML='<h3>Click a district</h3><p class="note">Hover for the lens value; click for who works there, Rainmatter partners in their own words, CSR by year and funders. Use the state box to zoom.</p>'+
+ '<div class="dsec"><h4>High need, no actors named ('+worst.length+')</h4>'+(worst.length?worst.sort().map(n=>'<span class="pill" style="cursor:pointer" data-n="'+esc(n)+'">'+esc(n)+'</span>').join(''):'<p class="note">None under current filters.</p>')+'</div>'+
+ '<div class="dsec"><h4>Densest districts</h4>'+nd.sort((a,b)=>actorsIn(b).length-actorsIn(a).length).slice(0,8).map(n=>'<span class="pill" style="cursor:pointer" data-n="'+esc(n)+'">'+esc(n)+' · '+actorsIn(n).length+'</span>').join('')+'</div>';
+ $$('#detail .pill[data-n]').forEach(p=>p.onclick=()=>select(p.dataset.n));}
+
+/* ---------- strip ---------- */
+const nd=DN.filter(n=>!G.districts[n].nodata);
+const covered=nd.filter(n=>D[n].actors.length).length;
+const csrAll=nd.reduce((s,n)=>s+(csrTotal(n)||0),0);
+const rfSet=new Set(A.filter(a=>a.group==='rf').map(a=>a.rfName||a.name));M.rfwork.forEach(r=>{if(r.registry)rfSet.add(r.partner);});
+const withId=A.filter(hasId).length;
+$('#strip').innerHTML=[[A.length,'actors researched'],[covered+' / '+nd.length,'districts with an actor named'],[rfSet.size,'Rainmatter partners in the IHR'],
+ [Math.round(100*withId/A.length)+'%','with Darpan ID or CIN found'],['₹'+fmt(csrAll)+' Cr','CSR in IHR districts, FY15-25'],
+ [nd.filter(n=>gapCat(n)[0]==='High need, no actors').length,'high-need districts, no actors']].map(k=>'<div class="kpi"><b>'+k[0]+'</b><span>'+k[1]+'</span></div>').join('');
+
+/* ---------- bars ---------- */
+function bars(elm,rows,opts={}){const mx=Math.max(...rows.map(r=>r.v.reduce((a,b)=>a+b,0)),1);
+ elm.innerHTML=rows.map(r=>{const tot=r.v.reduce((a,b)=>a+b,0);return '<div class="row" title="'+esc(r.t||'')+'"><div class="lab">'+esc(r.l)+'</div><div class="track">'+
+ r.v.map((x,i)=>x>0?'<div class="seg'+(i<r.v.length-1&&r.v[i+1]>0?' a':'')+'" style="width:'+(x/mx*100)+'%;background:var('+(opts.cols||['--accent'])[i]+')" title="'+esc((opts.names||[])[i]||'')+': '+fmt(x,1)+'"></div>':'').join('')+
+ '</div><div class="val">'+(opts.fmt?opts.fmt(r):fmt(tot,1))+'</div></div>';}).join('');}
+const stRows=M.states.map(s=>{const l=A.filter(a=>a.states.includes(s));return{l:s,v:[l.filter(a=>a.group==='rf').length,l.filter(a=>a.group!=='rf').length]};}).sort((a,b)=>(b.v[0]+b.v[1])-(a.v[0]+a.v[1]));
+bars($('#byState'),stRows,{cols:['--rf','--accent'],names:['RF partners','Broader']});
+const idRows=M.states.map(s=>{const l=A.filter(a=>a.states.includes(s));const y=l.filter(hasId).length;return{l:s,v:[y,l.length-y],p:l.length?Math.round(100*y/l.length):0,t:y+' of '+l.length};}).sort((a,b)=>b.p-a.p);
+bars($('#idState'),idRows,{cols:['--accent','--nodata'],names:['ID found','NF'],fmt:r=>r.p+'%'});
+
+/* ---------- state hazard ---------- */
+(()=>{const ks=['landslide_inventory_state','glacial_lake_inventory_state','glof_highrisk_lakes'].filter(k=>IND[k]&&IND[k].state_values);
+ const up=s=>s.replace(' (hills)','').toUpperCase().replace(' AND ',' & ');
+ $('#stRisk').innerHTML='<thead><tr><th>State</th>'+ks.map(k=>'<th class="num">'+esc(IND[k].short||IND[k].label)+'</th>').join('')+'</tr></thead><tbody>'+
+  M.states.map(s=>'<tr><td>'+esc(s)+'</td>'+ks.map(k=>{const v=IND[k].state_values[up(s)];return '<td class="num">'+(v==null?'NF':fmt(v))+'</td>';}).join('')+'</tr>').join('')+'</tbody>'+
+  '<tfoot><tr><td colspan="'+(ks.length+1)+'" class="note">'+ks.map(k=>esc(IND[k].short||IND[k].label)+': '+esc(IND[k].source)+' ('+esc(IND[k].year)+') <a href="'+esc(IND[k].source_url)+'" target="_blank" rel="noopener">link</a>').join('<br>')+
+  (IND.glof_highrisk_lakes&&IND.glof_highrisk_lakes.national?'<br>National: '+esc(Object.entries(IND.glof_highrisk_lakes.national).map(([a,b])=>a.replace(/_/g,' ')+' '+b).join(', ')):'')+'</td></tr></tfoot>';})();
+
+/* ---------- matrix ---------- */
+(()=>{const cnt={};let mx=1;M.states.forEach(s=>{cnt[s]={};M.themes.forEach(t=>{const c=A.filter(a=>a.states.includes(s)&&a.themes.includes(t)).length;cnt[s][t]=c;mx=Math.max(mx,c);});});
+ let h='<tr><th></th>'+M.themes.map(t=>'<th class="v">'+esc(t)+'</th>').join('')+'</tr>';
+ M.states.forEach(s=>{h+='<tr><th style="cursor:default">'+esc(s)+'</th>'+M.themes.map(t=>{const c=cnt[s][t];const i=c?Math.min(6,Math.floor(c/mx*6.99)):-1;
+  return '<td title="'+esc(s+' · '+t+': '+c)+'" style="background:'+(c?'var('+SEQ[i]+')':'transparent')+';color:'+(i>=3?'#fff':'var(--ink2)')+'">'+(c||'')+'</td>';}).join('')+'</tr>';});
+ $('#matrix').innerHTML=h;})();
+
+/* ---------- directory ---------- */
+[...new Set(A.map(a=>a.kind))].sort().forEach(k=>$('#fKind').add(new Option(KIND[k]||k,k)));
+let dirSort=['name',1];
+function renderDir(){const q=$('#q').value.toLowerCase(),fs=$('#fState').value,ft=$('#fTheme').value,fk=$('#fKind').value,fg=$('#fGroup').value,fi=$('#fId').value;
+ let l=A.filter(a=>(!fs||a.states.includes(fs))&&(!ft||a.themes.includes(ft))&&(!fk||a.kind===fk)&&(!fg||a.group===fg)&&
+  (!fi||(fi==='darpan'?!isNF(a.darpan_id):fi==='cin'?!isNF(a.cin):!hasId(a)))&&
+  (!q||[a.name,a.what,a.hq,a.darpan_id,a.cin,...a.districts,...a.states].join(' ').toLowerCase().includes(q)));
+ const [k,dir]=dirSort;l.sort((a,b)=>{const x=k==='n'?a.districts.length:String(a[k]||'').toLowerCase(),y=k==='n'?b.districts.length:String(b[k]||'').toLowerCase();return(x>y?1:x<y?-1:0)*dir;});
+ $('#dirCount').textContent='('+l.length+' of '+A.length+')';
+ const th=[['name','Actor'],['kind','Kind'],['states','States'],['n','Districts'],['themes','Themes'],['darpan_id','NGO Darpan ID'],['cin','MCA CIN'],['csr1','CSR-1'],['confidence','Conf.'],['src','Source']];
+ $('#dir').innerHTML='<thead><tr>'+th.map(t=>'<th data-k="'+t[0]+'"'+(t[0]==='n'?' class="num"':'')+'>'+t[1]+'</th>').join('')+'</tr></thead><tbody>'+l.map(a=>'<tr><td><b>'+esc(a.name)+'</b>'+(a.group==='rf'?' <span class="badge rf">RF</span>':'')+(a.website?'<br><a href="'+esc(a.website)+'" target="_blank" rel="noopener" class="note">site</a>':'')+'</td><td>'+esc(KIND[a.kind]||a.kind)+'</td><td>'+esc(a.states.join(', '))+'</td><td class="num" title="'+esc(a.districts.join(', '))+'">'+(a.districts.length||'statewide')+'</td><td>'+esc(a.themes.join(', '))+'</td>'+
+  '<td class="ids">'+(isNF(a.darpan_id)?'NF':(a.darpan_src?'<a href="'+esc(a.darpan_src)+'" target="_blank" rel="noopener">'+esc(a.darpan_id)+'</a>':esc(a.darpan_id)))+'</td><td class="ids">'+(isNF(a.cin)?'NF':(a.cin_src?'<a href="'+esc(a.cin_src)+'" target="_blank" rel="noopener">'+esc(a.cin)+'</a>':esc(a.cin)))+'</td><td class="ids">'+esc(isNF(a.csr1)?'NF':a.csr1)+'</td>'+
+  '<td><span class="dot '+esc(a.confidence)+'"></span>'+esc(a.confidence)+'</td><td>'+(a.sources||[]).slice(0,3).map((s,i)=>'<a href="'+esc(s)+'" target="_blank" rel="noopener">'+(i+1)+'</a>').join(' ')+'</td></tr>').join('')+'</tbody>';
+ $$('#dir th').forEach(t=>t.onclick=()=>{dirSort=[t.dataset.k,dirSort[0]===t.dataset.k?-dirSort[1]:1];renderDir();});}
+['#q','#fState','#fTheme','#fKind','#fGroup','#fId'].forEach(s=>$(s).addEventListener('input',renderDir));
+
+/* ---------- district table ---------- */
+let dSort=['actors',-1];
+function renderDtab(){const cols=[['name','District'],['state','State'],['actors','Actors'],['rf','RF'],['csr','CSR ₹ Cr'],['flags','Need flags']];
+ const indK=Object.keys(IND).filter(k=>IND[k].lens);indK.forEach(k=>cols.push(['i_'+k,IND[k].short||IND[k].label]));
+ const rows=nd.map(n=>{const r={name:n,state:G.districts[n].state,actors:D[n].actors.length,rf:rfIn(n).length,csr:csrTotal(n),flags:needFlags(n).join('; ')};indK.forEach(k=>r['i_'+k]=ind(n,k));return r;});
+ const [k,dir]=dSort;rows.sort((a,b)=>{const x=a[k],y=b[k];if(x==null)return 1;if(y==null)return -1;return(x>y?1:x<y?-1:0)*dir;});
+ $('#dtab').innerHTML='<thead><tr>'+cols.map(c=>'<th data-k="'+c[0]+'">'+esc(c[1])+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr data-n="'+esc(r.name)+'" style="cursor:pointer">'+cols.map(c=>{const v=r[c[0]];return typeof v==='number'?'<td class="num">'+fmt(v,1)+'</td>':'<td>'+esc(v??'NF')+'</td>';}).join('')+'</tr>').join('')+'</tbody>';
+ $$('#dtab th').forEach(t=>t.onclick=()=>{dSort=[t.dataset.k,dSort[0]===t.dataset.k?-dSort[1]:-1];renderDtab();});
+ $$('#dtab tr[data-n]').forEach(t=>t.onclick=()=>{select(t.dataset.n);$('#map').scrollIntoView({behavior:'smooth'});});}
+
+/* ---------- money ---------- */
+(()=>{const yrs=M.csrMeta.years||[];const tot=yrs.map(y=>nd.reduce((s,n)=>s+((D[n].csr&&D[n].csr.byYear&&D[n].csr.byYear[y])||0),0));const mx=Math.max(...tot,1);
+ $('#csrYear').innerHTML=tot.map((v,i)=>'<div class="c" title="'+yrs[i]+': ₹'+fmt(v,1)+' Cr"><span style="color:var(--ink)">'+fmt(v)+'</span><i style="height:'+(v/mx*120)+'px"></i><span>'+yrs[i].slice(2)+'</span></div>').join('');
+ const sec={};nd.forEach(n=>Object.entries((D[n].csr||{}).bySector||{}).forEach(([k,v])=>sec[k]=(sec[k]||0)+v));
+ bars($('#csrSector'),Object.entries(sec).sort((a,b)=>b[1]-a[1]).slice(0,12).map(([k,v])=>({l:k,v:[v]})));
+ bars($('#csrTop'),nd.filter(n=>csrTotal(n)).sort((a,b)=>csrTotal(b)-csrTotal(a)).slice(0,15).map(n=>{const c=D[n].csr,p=c.psuShareTotal||0;return{l:n,v:[c.total-p,p],t:G.districts[n].state};}),{cols:['--s3','--s6'],names:['Private','PSU']});
+ const cs={};nd.forEach(n=>{const s=G.districts[n].state;cs[s]=(cs[s]||0)+(csrTotal(n)||0);});
+ const un=(M.csrMeta.states)||{};const unOf=s=>{if(/hills/.test(s))return 0;const k=Object.keys(un).find(x=>x.toLowerCase().replace(' and ',' & ')===s.toLowerCase());return k&&un[k].unallocatedTotal||0;};
+ bars($('#csrState'),Object.entries(cs).map(([s,v])=>({l:s,v:[v,unOf(s)]})).sort((a,b)=>(b.v[0]+b.v[1])-(a.v[0]+a.v[1])),{cols:['--accent','--s2'],names:['District-attributed','State-level, district not mentioned']});
+ const ms=[['₹'+fmt(csrAll)+' Cr','CSR to IHR districts, FY15-25'],[M.schemes.length,'schemes and programmes listed'],[M.funders.length,'funders listed'],
+  [M.schemes.filter(s=>s.amount_inr_cr).length,'schemes with a ₹ figure']];
+ $('#mstrip').innerHTML=ms.map(k=>'<div class="kpi"><b>'+k[0]+'</b><span>'+k[1]+'</span></div>').join('');
+ const lk=s=>(s||[]).slice(0,3).map((u,i)=>'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+(i+1)+'</a>').join(' ');
+ $('#schemes').innerHTML='<thead><tr><th>Scheme / programme</th><th>Level</th><th>States</th><th>Amount (as reported)</th><th>Period</th><th>What</th><th>Src</th></tr></thead><tbody>'+
+  [...M.schemes].sort((a,b)=>(b.amount_inr_cr||0)-(a.amount_inr_cr||0)).map(s=>'<tr><td><b>'+esc(s.name)+'</b></td><td>'+esc(s.level)+'</td><td>'+esc((s.states||[]).join(', '))+'</td><td>'+esc(s.amount)+'</td><td>'+esc(s.year)+'</td><td>'+esc(s.what)+'</td><td>'+lk(s.sources)+'</td></tr>').join('')+'</tbody>';
+ $('#funders').innerHTML='<thead><tr><th>Funder</th><th>Type</th><th>Where</th><th>Supports in the IHR</th><th>Amount (as reported)</th><th>Src</th></tr></thead><tbody>'+
+  [...M.funders].sort((a,b)=>a.type.localeCompare(b.type)).map(f=>'<tr><td><b>'+esc(f.name)+'</b></td><td>'+esc(f.type)+'</td><td>'+esc([...(f.states||[])].join(', '))+(f.districts&&f.districts.length?'<br><span class="note">'+esc(f.districts.join(', '))+'</span>':'')+'</td><td>'+esc((f.supports||[]).join(', '))+'</td><td>'+esc(f.amount)+'</td><td>'+lk(f.sources)+'</td></tr>').join('')+'</tbody>';})();
+
+/* ---------- arc ---------- */
+(()=>{const T=M.transnational||{};const H=T.icimod_hkh_headlines||{};
+ const lk=u=>/^http/.test(u||'')?'<a href="'+esc(u)+'" target="_blank" rel="noopener">source</a>':'';
+ const HT={hiwise_2023:'ICIMOD HI-WISE outlook (2023)',hkh_assessment_2019:'ICIMOD HKH Assessment (2019)'};
+ $('#hkh').innerHTML=Object.entries(H).filter(([k,x])=>x&&x.figures).map(([k,x])=>'<div class="dsec"><h4>'+esc(HT[k]||k.replace(/_/g,' '))+'</h4><ul style="margin:0;padding-left:18px;color:var(--ink2)">'+
+  x.figures.map(f=>'<li>'+esc(f)+'</li>').join('')+'</ul><p class="note">'+esc(x.source)+' '+lk(x.source_url)+'</p></div>').join('');
+ const C=T.countries||{};const code={Nepal:'NPL',Bhutan:'BTN',Pakistan:'PAK',China:'CHN',India:'IND'};
+ const lab={hkh_area_included:'Part of the HKH',hkh_population_million:'People in the HKH (million)',hkh_pop_year:'HKH population year',national_population_2025:'National population (2025)',terrestrial_protected_pct_2025:'Land protected, % (2025)',forest_area_pct_2024:'Forest area, % (2024)'};
+ const rows=Object.entries(C).filter(([k,v])=>typeof v==='object');
+ const mx=Math.max(...rows.map(([k,v])=>v.hkh_population_million||0),1);
+ const ta=T.transboundary_actors||[];
+ $('#arcCards').innerHTML='<div class="card" style="grid-column:1/-1"><h2>People living in the HKH, by country</h2><p class="hint">Million, ICIMOD HKH Assessment (2019) Table 1.1; year differs by country.</p><div class="bars" id="hkhPop"></div></div>'+
+  rows.map(([k,v])=>'<div class="card" id="arc-'+(code[k]||k)+'"><h2>'+esc(k)+'</h2><table>'+Object.entries(v).filter(([f,x])=>x!=null&&!/source|note/.test(f)).map(([f,x])=>'<tr><td>'+esc(lab[f]||f.replace(/_/g,' ').replace(/^./,c=>c.toUpperCase()))+'</td><td>'+esc(typeof x==='number'&&!/year/.test(f)?fmt(x,2):x)+'</td></tr>').join('')+'</table>'+
+  (()=>{const l=ta.filter(a=>(a.country||'').includes(k));return l.length?'<div class="dsec"><h4>Actors</h4>'+l.map(a=>'<div class="org"><div class="n">'+esc(a.name)+'</div><div class="m">'+esc(a.role||'')+'</div><div class="m">'+(a.sources||[]).slice(0,2).map((u,i)=>'<a href="'+esc(u)+'" target="_blank" rel="noopener">source '+(i+1)+'</a>').join(' · ')+'</div></div>').join('')+'</div>':'';})()+'</div>').join('')+
+  (ta.filter(a=>!rows.some(([k])=>(a.country||'').includes(k))).map(a=>'<div class="card"><h2>'+esc(a.name)+'</h2><p class="m">'+esc(a.country||'')+' · '+esc(a.role||'')+'</p></div>').join(''));
+ bars($('#hkhPop'),rows.filter(([k,v])=>v.hkh_population_million).map(([k,v])=>({l:k,v:[v.hkh_population_million],t:v.hkh_area_included})).sort((a,b)=>b.v[0]-a.v[0]),{fmt:r=>fmt(r.v[0],1)+'M'});
+ })();
+/* ---------- sources & method ---------- */
+(()=>{$('#method').innerHTML='<ul class="note" style="color:var(--ink2)">'+
+ '<li><b>Geography.</b> 149 LGD districts of the Indian Himalayan Region: J&amp;K, Ladakh, Himachal Pradesh, Uttarakhand, Sikkim, Arunachal Pradesh, Meghalaya, Nagaland, Manipur, Mizoram, Tripura, plus the hill districts of West Bengal (Darjeeling, Kalimpong) and Assam (Dima Hasao, Karbi Anglong, West Karbi Anglong). Mirpur and Muzaffarabad are shown as on the official map but carry no data.</li>'+
+ '<li><b>Actors.</b> Public web research per region: own websites and annual reports first, then credible third parties (give.do, CSR Universe, government pages). Each actor carries a confidence level: high = its own source names the district, med = a third party does, low = state only. NE hill-state actors carry over from the Northeast landscape and were re-checked for IDs.</li>'+
+ '<li><b>Registration IDs.</b> NGO Darpan unique ID, MCA CIN and CSR-1 numbers are shown exactly as reported in the linked source, or NF. ngodarpan.gov.in sits behind a captcha, so most Darpan IDs come from the NGO\'s self-filed give.do profile; verify on the portal before relying on one.</li>'+
+ '<li><b>Rainmatter partners.</b> Tagged only if listed on rainmatter.org/partners. Their district work comes from their own posts on The Grove (verbatim quotes, linked); town names were mapped to districts by us.</li>'+
+ '<li><b>CSR.</b> MCA National CSR Portal data, district and sector wise, FY2014-15 to FY2024-25, via the India Data Portal open CKAN mirror (csr.gov.in blocks automated access). Spend reported only at state or national level is not attributed to districts, so district figures are a floor.</li>'+
+ '<li><b>Need vs presence</b> is our own analysis and is labelled as such. Everything else is a sourced figure.</li></ul>';
+ $('#gaps').innerHTML=Object.entries(M.notes||{}).filter(([k,v])=>v).map(([k,v])=>'<div class="dsec"><h4>'+esc(k.replace(/_/g,' '))+'</h4><div class="note" style="white-space:pre-wrap">'+esc(typeof v==='string'?v:JSON.stringify(v,null,1))+'</div></div>').join('');
+ const S=new Map();const add=(u,w)=>{if(/^https?:/.test(u||'')){if(!S.has(u))S.set(u,new Set());S.get(u).add(w);}};
+ A.forEach(a=>(a.sources||[]).concat(a.darpan_src||[],a.cin_src||[]).forEach(u=>add(u,a.name)));M.rfwork.forEach(r=>add(r.url,r.partner+' (Grove)'));
+ M.funders.forEach(f=>(f.sources||[]).forEach(u=>add(u,f.name)));M.schemes.forEach(s=>(s.sources||[]).forEach(u=>add(u,s.name)));
+ Object.values(IND).forEach(m=>add(m.source_url,m.label));add(M.csrMeta.source,'CSR district data');
+ $('#srcCount').textContent=S.size+' distinct source URLs.';
+ $('#srcTab').innerHTML='<thead><tr><th>Source</th><th>Used for</th></tr></thead><tbody>'+[...S].map(([u,w])=>{let h;try{h=new URL(u).hostname.replace(/^www\./,'')}catch(e){h=u}return'<tr><td><a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(h)+'</a></td><td>'+esc([...w].slice(0,4).join('; '))+(w.size>4?' …':'')+'</td></tr>';}).join('')+'</tbody>';
+ $('#buildInfo').textContent='Built '+(M.built||'')+'.';})();
+
+/* ---------- boot ---------- */
+renderDir();renderDtab();intro();
+const hs=location.hash;const ml=hs.match(/lens=(\w+)/);if(ml&&lenses[ml[1]])curLens=ml[1];
+paint();if(['#money','#arc','#src'].includes(hs))showTab(hs.slice(1));
+const md=decodeURIComponent(hs).match(/d=([^&]+)/);if(md&&paths[md[1]])select(md[1]);
+const mst=decodeURIComponent(hs).match(/state=([^&]+)/);if(mst&&M.states.includes(mst[1])){curState=mst[1];$('#stateSel').value=curState;zoom();}
+</script>
+</body>
+</html>

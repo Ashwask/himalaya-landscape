@@ -1,0 +1,3723 @@
+{
+ "actors": [
+  {
+   "name": "Central Himalayan Rural Action Group (CHIRAG)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Nainital",
+    "Bageshwar",
+    "Dehradun",
+    "Almora"
+   ],
+   "themes": [
+    "Water & Springs",
+    "Health & Nutrition",
+    "Education",
+    "Livelihoods & Rural Dev",
+    "Forests & Commons"
+   ],
+   "hq": "Village Simayal, P.O. Nathuwakhan, Nainital",
+   "website": "https://chirag.org",
+   "darpan_id": "DL/2017/0164691",
+   "darpan_src": "https://give.do/discover/182R/central-himalayan-rural-action-group-chirag/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "CSR00004689",
+   "fcra": "231650446",
+   "founded": "1986",
+   "confidence": "high",
+   "sources": [
+    "https://give.do/discover/182R/central-himalayan-rural-action-group-chirag/",
+    "https://chirag.org/contact",
+    "https://chirag.org/who-we-are/area",
+    "https://www.chirag.org/about-us/",
+    "https://www.dsgroup.com/front/img/disclosures/Impact-Assessment/Recharging-Springs-for-Water-Security-Nainital-%20Uttarakhand.pdf",
+    "https://www.chirag.org/",
+    "https://chirag.org/what-we-do/natural-resource-management/spring-recharge",
+    "https://himmotthan.org/partners/implementationpartner.aspx",
+    "https://discover.give.do/182R/central-himalayan-rural-action-group-chirag/"
+   ],
+   "what": "Rural development NGO running springshed, health, education and livelihood programmes in Kumaon; field operations in Uttarakhand and Himachal Pradesh."
+  },
+  {
+   "name": "Avani (Avani Society / Avani-Kumaon)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Pithoragarh",
+    "Almora",
+    "Bageshwar",
+    "Champawat",
+    "Nainital",
+    "Udam Singh Nagar"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Skills & Enterprise",
+    "Clean Energy",
+    "Women & Gender",
+    "Education"
+   ],
+   "hq": "PO Tripuradevi, via Berinag, Pithoragarh",
+   "website": "https://avani-kumaon.org",
+   "darpan_id": "UA/2017/0168378",
+   "darpan_src": "https://give.do/discover/STH/avani-kumaon/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "347990018",
+   "founded": "1996",
+   "confidence": "high",
+   "sources": [
+    "https://give.do/discover/STH/avani-kumaon/",
+    "https://avani-kumaon.org/contact-us/",
+    "https://avani-kumaon.org/village-based-centres/",
+    "https://avani-kumaon.org/communities-we-work-with/",
+    "https://www.avani-kumaon.org/",
+    "https://discover.give.do/STH/avani-kumaon/"
+   ],
+   "what": "Conservation-based livelihoods via handloom, natural dyes (Earthcraft cooperative) and pine-needle bio-energy; six village field centres; give.do reg 652/1999-2000."
+  },
+  {
+   "name": "Avani Bio Energy Private Limited",
+   "kind": "se",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Pithoragarh"
+   ],
+   "themes": [
+    "Clean Energy",
+    "Forests & Commons"
+   ],
+   "hq": "Tripuradevi, via Berinag, Uttarakhand 262531",
+   "website": "https://avani-kumaon.org/bio-energy/",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "U40300UR2011PTC033505",
+   "cin_src": "https://www.falconebiz.com/company/AVANI-BIO-ENERGY-PRIVATE-LIMITED-U40300UR2011PTC033505",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2011",
+   "confidence": "med",
+   "sources": [
+    "https://www.falconebiz.com/company/AVANI-BIO-ENERGY-PRIVATE-LIMITED-U40300UR2011PTC033505",
+    "https://avani-kumaon.org/contact-us/"
+   ],
+   "what": "Company incorporated 2011 (RoC Uttarakhand) at Avani's Tripuradevi, Berinag address; Avani runs pine needle gasifiers under its bio-energy programme."
+  },
+  {
+   "name": "Aarohi Society",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Nainital",
+    "Almora"
+   ],
+   "themes": [
+    "Health & Nutrition",
+    "Education",
+    "Livelihoods & Rural Dev",
+    "Tourism & Culture"
+   ],
+   "hq": "Village Satoli, P.O. Peora, Nainital 263138",
+   "website": "https://www.aarohi.org",
+   "darpan_id": "UA/2017/0161425",
+   "darpan_src": "https://give.do/discover/19U1/aarohi-society/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "347920007",
+   "founded": "1992",
+   "confidence": "high",
+   "sources": [
+    "https://give.do/discover/19U1/aarohi-society/",
+    "https://aarohi.org/about/",
+    "https://www.aarohi.org/contact.php",
+    "https://aarohi.org/work/education.php",
+    "https://aarohi.org/work/livelihoods.php",
+    "https://aarohi.org/work/health.php"
+   ],
+   "what": "Runs Aarohi Arogya Kendra hospital and MMU at Satoli, schools outreach in Ramgarh and Okhalkanda blocks, apricot-based livelihoods and homestays; give.do reg 238/1992."
+  },
+  {
+   "name": "Pan Himalayan Grassroots Development Foundation (Grassroots)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Almora"
+   ],
+   "themes": [
+    "Water & Springs",
+    "Clean Energy",
+    "Forests & Commons",
+    "Agriculture & Horticulture",
+    "Skills & Enterprise"
+   ],
+   "hq": "Post Bag 3, Ranikhet 263645, Almora",
+   "website": "http://www.grassrootsindia.com",
+   "darpan_id": "UA/2017/0116612",
+   "darpan_src": "https://give.do/discover/FOH/pan-himalayan-grassroots-development-foundation/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "231650795",
+   "founded": "1992",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/FOH/pan-himalayan-grassroots-development-foundation/",
+    "https://www.grassrootsindia.com/",
+    "https://www.fao.org/mountain-partnership/members/detail/pan-himalayan-grassroots-development-foundation/en"
+   ],
+   "what": "Ranikhet-based NGO on drinking water, sanitation, renewable energy, community forestry and enterprise; give.do says 800+ villages in 12 districts of UK and HP (unnamed); reg S23545."
+  },
+  {
+   "name": "Mahila Umang Producers Company Limited (Umang)",
+   "kind": "fpo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Almora"
+   ],
+   "themes": [
+    "Women & Gender",
+    "Skills & Enterprise",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Village Naini, PO Kalika, Tehsil Ranikhet, Almora 263645",
+   "website": "https://umang-himalaya.com",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "U74900UR2009PTC032756",
+   "cin_src": "https://www.falconebiz.com/company/MAHILA-UMANG-PRODUCERS-COMPANY-LIMITED-U74900UR2009PTC032756",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2009",
+   "confidence": "high",
+   "sources": [
+    "https://umang-himalaya.com/about-us/",
+    "https://www.falconebiz.com/company/MAHILA-UMANG-PRODUCERS-COMPANY-LIMITED-U74900UR2009PTC032756",
+    "https://www.grassrootsindia.com/"
+   ],
+   "what": "Women's producer company of SHG members, registered 9 Jan 2009, based at Naini near Ranikhet; Grassroots website links to it for enterprise and fair trade."
+  },
+  {
+   "name": "Kumaun Grameen Udyog (KGU, brand Kilmora)",
+   "kind": "se",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Nainital"
+   ],
+   "themes": [
+    "Skills & Enterprise",
+    "Livelihoods & Rural Dev",
+    "Agriculture & Horticulture"
+   ],
+   "hq": "Registered office New Delhi; operations in Kumaon",
+   "website": "https://www.kilmora.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "U85320DL1996NPL079750",
+   "cin_src": "https://www.falconebiz.com/company/KUMAUN-GRAMEEN-UDYOG-U85320DL1996NPL079750",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1996",
+   "confidence": "med",
+   "sources": [
+    "https://www.kilmora.in/",
+    "https://www.kilmora.in/pages/about-us",
+    "https://www.falconebiz.com/company/KUMAUN-GRAMEEN-UDYOG-U85320DL1996NPL079750"
+   ],
+   "what": "Not-for-profit company (Delhi RoC, 1996) behind the Kilmora brand of Kumaon products; contributes to CHIRAG's health centre and Simayal school (Nainital)."
+  },
+  {
+   "name": "Panchachuli Women Weavers",
+   "kind": "se",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Almora"
+   ],
+   "themes": [
+    "Women & Gender",
+    "Skills & Enterprise",
+    "Tourism & Culture"
+   ],
+   "hq": "Snow View Estate, Kasardevi Road, Almora",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "U17291UR2005NPL030833",
+   "cin_src": "https://www.falconebiz.com/company/PANCHACHULI-WOMEN-WEAVERS-U17291UR2005NPL030833",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2005",
+   "confidence": "med",
+   "sources": [
+    "https://www.falconebiz.com/company/PANCHACHULI-WOMEN-WEAVERS-U17291UR2005NPL030833",
+    "https://globalinch.org/organisation/jan-jagaran-samity/"
+   ],
+   "what": "Women-run handloom enterprise in Almora (not-for-profit company, RoC Uttarakhand 2005); marketing arm linked to Jan Jagaran Samity."
+  },
+  {
+   "name": "Jan Jagaran Samity",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Almora",
+    "Pithoragarh"
+   ],
+   "themes": [
+    "Skills & Enterprise",
+    "Women & Gender",
+    "Tourism & Culture"
+   ],
+   "hq": "Pataldevi Industrial Area, Almora",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1988",
+   "confidence": "med",
+   "sources": [
+    "https://globalinch.org/organisation/jan-jagaran-samity/"
+   ],
+   "what": "Handloom revival in Almora and Pithoragarh since 1988; Panchachuli Women Weavers is its marketing branch."
+  },
+  {
+   "name": "Central Himalayan Environment Association (CHEA)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Almora",
+    "Nainital"
+   ],
+   "themes": [
+    "Forests & Commons",
+    "Climate Action",
+    "Livelihoods & Rural Dev",
+    "Tourism & Culture"
+   ],
+   "hq": "06 Waldorf Compound, Mallital, Nainital 263001",
+   "website": "https://www.cheaindia.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1981",
+   "confidence": "med",
+   "sources": [
+    "https://www.cheaindia.org/",
+    "https://www.cheaindia.org/about.php",
+    "https://v1.wii.gov.in/node/3477"
+   ],
+   "what": "Environment and rural livelihoods society (founded 1981, FCRA registered, DSIR SIRO); livestock and biomass project in Lamgara (Almora) and Dhari (Nainital) blocks."
+  },
+  {
+   "name": "Uttarakhand Seva Nidhi Paryavaran Shiksha Sansthan (USNPSS)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Almora"
+   ],
+   "themes": [
+    "Education",
+    "Forests & Commons",
+    "Water & Springs",
+    "Women & Gender"
+   ],
+   "hq": "Jakhan Devi, Mall Road, Almora 263601",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1999",
+   "confidence": "med",
+   "sources": [
+    "https://thecsruniverse.com/organisation/uttarakhand-seva-nidhi-paryavaran-shiksha-sansthan-almora",
+    "https://nmhs.org.in/MG_08_2016_17.php",
+    "https://www.wikipedia.org/wiki/Lalit_Pande"
+   ],
+   "what": "Almora society for environmental education in schools and village ecosystem resilience; NMHS grantee working with partners across Kumaon and Garhwal."
+  },
+  {
+   "name": "Institute of Himalayan Environmental Research and Education (INHERE)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Almora",
+    "Pauri Garhwal",
+    "Chamoli"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Agriculture & Horticulture",
+    "Women & Gender",
+    "Forests & Commons"
+   ],
+   "hq": "Village Chinoni, Post Bhagoti, Block Chaukhutia, Almora 263656",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://nmhs.org.in/MG_07_2017_18.php"
+   ],
+   "what": "Grassroots implementer of NMHS project on natural resource livelihoods for women smallholders in Dudhatoli catchment, 57 villages in Pauri, Chamoli and Almora."
+  },
+  {
+   "name": "Shramyog",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [],
+   "themes": [
+    "Governance & Rights",
+    "Education",
+    "Women & Gender",
+    "Biodiversity & Wildlife"
+   ],
+   "hq": "Sult region, Uttarakhand",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2011",
+   "confidence": "low",
+   "sources": [
+    "https://vikalpsangam.org/article/shramyog-how-a-remote-himalayan-region-sult-is-empowering-itself/"
+   ],
+   "what": "People's organisation in Sult (Corbett buffer) building women, youth and children's forums, local newspaper and produce store."
+  },
+  {
+   "name": "Danpur Himalyan Rural and Agriculture Society (DHARA)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Nainital",
+    "Bageshwar"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Women & Gender",
+    "Education",
+    "Health & Nutrition"
+   ],
+   "hq": "Haldwani, Nainital",
+   "website": "http://dhara.org.in",
+   "darpan_id": "UA/2017/0159437",
+   "darpan_src": "https://give.do/discover/1B1H/danpur-himalyan-rural-and-agriculture-society/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "347920037",
+   "founded": "2006",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/1B1H/danpur-himalyan-rural-and-agriculture-society/",
+    "http://dhara.org.in/"
+   ],
+   "what": "Rural development and disability-inclusive livelihood work in hilly Bageshwar; give.do lists Nainital programmes."
+  },
+  {
+   "name": "Central Himalayan Institute for Nature and Applied Research (CHINAR)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Nainital",
+    "Bageshwar"
+   ],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Water & Springs",
+    "Tourism & Culture",
+    "Biodiversity & Wildlife",
+    "Clean Energy"
+   ],
+   "hq": "HN 41, Maldan Compound, Mallital, Nainital 263001",
+   "website": "http://www.chinarindia.com",
+   "darpan_id": "UA/2017/0114761",
+   "darpan_src": "https://give.do/discover/FIU/central-himalayan-institute-for-nature-and-applied-researchchinar/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2016",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/FIU/central-himalayan-institute-for-nature-and-applied-researchchinar/",
+    "https://www.chinarindia.com/contact",
+    "https://www.chinarindia.com/projects",
+    "https://give.do/discover/project-district/Nainital/"
+   ],
+   "what": "Trust for mountain development: climate-smart agriculture, spring recharge, clean stoves and homestays in remote Bageshwar villages."
+  },
+  {
+   "name": "Paryavaran Evam Jan Kalyan Samiti (PEJKS)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Udam Singh Nagar",
+    "Nainital"
+   ],
+   "themes": [
+    "Health & Nutrition",
+    "Climate Action",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Nainital Road, Bandiya, Kichha, Udham Singh Nagar 263148",
+   "website": "http://www.pejks.org",
+   "darpan_id": "UA/2014/0084233",
+   "darpan_src": "https://give.do/discover/FOQ/paryavaran-evam-jan-kalyan-samiti/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "347970005",
+   "founded": "2000",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/FOQ/paryavaran-evam-jan-kalyan-samiti/",
+    "http://www.pejks.org"
+   ],
+   "what": "Kichha-based society on community health and environment; give.do lists programmes in Nainital and Udham Singh Nagar."
+  },
+  {
+   "name": "Institute of Social Development (ISD)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Nainital",
+    "Udam Singh Nagar"
+   ],
+   "themes": [
+    "Health & Nutrition",
+    "Water & Springs",
+    "Livelihoods & Rural Dev",
+    "Women & Gender",
+    "Agriculture & Horticulture"
+   ],
+   "hq": "Kichha, Uttarakhand",
+   "website": "http://www.isduk.in",
+   "darpan_id": "UA/2009/0003791",
+   "darpan_src": "https://give.do/discover/FLA/institute-of-social-developmentisd/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "CSR00006539",
+   "fcra": "347970010",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/FLA/institute-of-social-developmentisd/",
+    "https://give.do/discover/city/Kichha/"
+   ],
+   "what": "Rural health, water, livelihood and gender programmes; give.do lists Nainital and Udham Singh Nagar plus UP districts."
+  },
+  {
+   "name": "Society For The Upliftment Of Villagers And Development Of Himalayan Areas (SUVIDHA)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Almora",
+    "Nainital",
+    "Pithoragarh",
+    "Bageshwar",
+    "Udam Singh Nagar"
+   ],
+   "themes": [
+    "Education",
+    "Health & Nutrition",
+    "Disaster Risk & Glaciers",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Haldwani, Uttarakhand",
+   "website": "http://www.suvidha-india.org",
+   "darpan_id": "UA/2016/0103880",
+   "darpan_src": "https://give.do/discover/FRC/society-for-the-upliftment-of-villagers-and-development-of-himalayan-areas/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "347920038",
+   "founded": "2004",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/FRC/society-for-the-upliftment-of-villagers-and-development-of-himalayan-areas/",
+    "https://give.do/discover/project-district/Almora/",
+    "https://give.do/discover/project-district/Pithoragarh/",
+    "https://give.do/discover/project-district/Bageshwar/"
+   ],
+   "what": "Haldwani-based development society; districts from give.do project-district listings (not its own site)."
+  },
+  {
+   "name": "Sanjeevani Vikas Evam Jan Kalyan Samiti",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Almora",
+    "Bageshwar"
+   ],
+   "themes": [
+    "Education",
+    "Health & Nutrition",
+    "Water & Springs",
+    "Agriculture & Horticulture",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Ranikhet, Uttarakhand",
+   "website": "",
+   "darpan_id": "UA/2013/0064051",
+   "darpan_src": "https://give.do/discover/FPY/sanjeevani-vikas-evam-jan-kalyan-samiti/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "347860028",
+   "founded": "2000",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/FPY/sanjeevani-vikas-evam-jan-kalyan-samiti/",
+    "https://give.do/discover/project-district/Almora/",
+    "https://give.do/discover/project-district/Bageshwar/",
+    "https://himmotthan.org/partners/implementationpartner.aspx"
+   ],
+   "what": "Ranikhet-based society (est. 2000) in education, health, water and agriculture; districts from give.do project-district listings."
+  },
+  {
+   "name": "Prayas Trust",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Nainital"
+   ],
+   "themes": [
+    "Women & Gender"
+   ],
+   "hq": "Bhowali, Uttarakhand",
+   "website": "http://www.prayaas.com",
+   "darpan_id": "UA/2017/0115940",
+   "darpan_src": "https://give.do/discover/FP5/prayas-trust/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "347920017",
+   "founded": "2001",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/FP5/prayas-trust/",
+    "https://give.do/discover/project-district/Nainital/"
+   ],
+   "what": "Bhowali-based trust (est. 2001) working on gender; give.do lists it under Nainital projects."
+  },
+  {
+   "name": "Manav Sewa Samaj",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [],
+   "themes": [
+    "Education",
+    "Health & Nutrition",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Bhimtal, Uttarakhand",
+   "website": "http://manavsewasamaj.org",
+   "darpan_id": "UA/2016/0110542",
+   "darpan_src": "https://give.do/discover/FNE/manav-sewa-samaj/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1991",
+   "confidence": "low",
+   "sources": [
+    "https://give.do/discover/FNE/manav-sewa-samaj/"
+   ],
+   "what": "Bhimtal-based multi-sector society (est. 1991); no district-level programme list verified."
+  },
+  {
+   "name": "Green Hills Trust",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Almora"
+   ],
+   "themes": [
+    "Forests & Commons",
+    "Waste & Circularity",
+    "Climate Action"
+   ],
+   "hq": "Almora, Uttarakhand",
+   "website": "",
+   "darpan_id": "UA/2017/0118828",
+   "darpan_src": "https://give.do/discover/FK4/green-hills-trust/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2014",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/FK4/green-hills-trust/",
+    "https://give.do/discover/city/Almora/"
+   ],
+   "what": "Almora trust engaging local communities in Himalayan environmental conservation."
+  },
+  {
+   "name": "Society For Peoples Action And Rural Development In Himalayan Area (SPARDA)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Almora"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Agriculture & Horticulture",
+    "Biodiversity & Wildlife"
+   ],
+   "hq": "Almora, Uttarakhand",
+   "website": "https://www.spardhaa.org/",
+   "darpan_id": "UA/2017/0117105",
+   "darpan_src": "https://give.do/discover/FRA/society-for-peoples-action-and-rural-development-in-himalayan-area/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1994",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/FRA/society-for-peoples-action-and-rural-development-in-himalayan-area/",
+    "https://give.do/discover/city/Almora/"
+   ],
+   "what": "Almora society promoting beekeeping-based livelihoods for rural Himalayan communities; give.do reg 21/1994-1995."
+  },
+  {
+   "name": "Bhoomi Sanstha",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Almora",
+    "Nainital",
+    "Udam Singh Nagar"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Governance & Rights"
+   ],
+   "hq": "Haldwani, Uttarakhand",
+   "website": "http://www.bhoomi.org.in",
+   "darpan_id": "UA/2016/0099579",
+   "darpan_src": "https://give.do/discover/FIK/bhoomi-sanstha/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2002",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/FIK/bhoomi-sanstha/",
+    "https://give.do/discover/city/Haldwani/"
+   ],
+   "what": "Haldwani-based society on awareness and income generation; give.do lists Almora, Nainital and Udham Singh Nagar programmes."
+  },
+  {
+   "name": "Seemant Sewa Foundation",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Almora",
+    "Bageshwar",
+    "Chamoli",
+    "Champawat",
+    "Dehradun",
+    "Haridwar",
+    "Nainital",
+    "Pauri Garhwal",
+    "Pithoragarh",
+    "Tehri Garhwal",
+    "Udam Singh Nagar"
+   ],
+   "themes": [
+    "Health & Nutrition",
+    "Education"
+   ],
+   "hq": "Uttarakhand",
+   "website": "https://seemantsewafoundation.org",
+   "darpan_id": "UA/2020/0249654",
+   "darpan_src": "https://give.do/discover/1CLH/seemant-sewa-foundation/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "CSR00002287",
+   "fcra": "NF",
+   "founded": "2016",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/1CLH/seemant-sewa-foundation/"
+   ],
+   "what": "Charitable trust (2016) on healthcare (eye OPD), education and community support in Uttarakhand border and Himalayan areas."
+  },
+  {
+   "name": "Appropriate Technology India (AT India)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Rudra Prayag",
+    "Almora",
+    "Bageshwar",
+    "Chamoli",
+    "Dehradun",
+    "Pauri Garhwal",
+    "Pithoragarh",
+    "Tehri Garhwal",
+    "Uttar Kashi"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Climate Action",
+    "Women & Gender",
+    "Agriculture & Horticulture"
+   ],
+   "hq": "Mandir Marg, Guptkashi, Rudraprayag 246439",
+   "website": "http://www.atindia.org",
+   "darpan_id": "UA/2016/0112508",
+   "darpan_src": "https://give.do/discover/FHN/appropriate-technology-india/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "CSR00000392",
+   "fcra": "231650996",
+   "founded": "1994",
+   "confidence": "high",
+   "sources": [
+    "https://give.do/discover/FHN/appropriate-technology-india/",
+    "http://www.atindia.org",
+    "https://www.atindia.org/",
+    "https://www.atindia.org/about",
+    "https://www.atindia.org/blog"
+   ],
+   "what": "Grassroots NGO (1994) on mountain livelihoods, NRM and climate resilience; give.do lists 9 Uttarakhand districts incl. Kumaon ones."
+  },
+  {
+   "name": "Waste Warriors Society",
+   "kind": "ngo",
+   "group": "rf",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Dehradun",
+    "Uttar Kashi",
+    "Nainital"
+   ],
+   "themes": [
+    "Waste & Circularity",
+    "Livelihoods & Rural Dev",
+    "Women & Gender",
+    "Tourism & Culture"
+   ],
+   "hq": "136/2/2 Shivam Vihar, Rajpur Rd, Jakhan, Dehradun 248001",
+   "website": "https://wastewarriors.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "CSR0002589",
+   "fcra": "347900198",
+   "founded": "2012",
+   "confidence": "high",
+   "sources": [
+    "https://wastewarriors.org/wp-content/uploads/2026/11/Final-of-WW-Annual-Report-25-26.pdf",
+    "https://wastewarriors.org/about-us/",
+    "https://wastewarriors.org/our-resources/reports/",
+    "https://grove.rainmatter.org/t/waste-warriors-building-knowledge-growing-an-ecosystem-scaling-solutions-apr-25-to-mar-26/5035/1",
+    "https://rainmatter.org/partners",
+    "https://wastewarriors.org/",
+    "https://give.do/ngos/waste-warriors-society",
+    "https://discover.give.do/T3N/waste-warriors-society/"
+   ],
+   "what": "Registered society running ward and panchayat waste systems: Sahastradhara PWMU, Harrawala MRF, Paryavaran Sakhi model, YUWA youth programme; Uttarkashi work in Govind Wildlife Sanctuary villages"
+  },
+  {
+   "name": "Wildlife Conservation Society - India (WCS-India)",
+   "kind": "ngo",
+   "group": "rf",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Rudra Prayag",
+    "Tehri Garhwal"
+   ],
+   "themes": [
+    "Biodiversity & Wildlife",
+    "Forests & Commons"
+   ],
+   "hq": "551, 7th Main Road, Rajiv Gandhi Nagar 2nd Phase, Bengaluru 560097 (contact address)",
+   "website": "https://wcsindia.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "U74999KA2011NPL058034",
+   "cin_src": "https://wcsindia.org/wp-content/uploads/docs/financial-report/Financial-Statement-2024-25.pdf (scanned audited FY2024-25 statement, read by OCR)",
+   "csr1": "NF",
+   "fcra": "Renewal denied by MHA on 1 May 2025 (per FY2024-25 audited statement)",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://grove.rainmatter.org/t/collaborations-for-conservation/3923/14",
+    "https://wcsindia.org/about-us/",
+    "https://wcsindia.org/wp-content/uploads/docs/financial-report/Financial-Statement-2024-25.pdf",
+    "https://rainmatter.org/partners"
+   ],
+   "what": "Section 25 non-profit company; shared human-leopard and bear interaction field experience in Uttarakhand Forest Dept multi-stakeholder meetings at Maletha (Devprayag) and Rudraprayag, Feb 2026"
+  },
+  {
+   "name": "People's Science Institute (PSI)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Dehradun",
+    "Haridwar",
+    "Nainital",
+    "Almora",
+    "Bageshwar",
+    "Chamoli",
+    "Rudra Prayag",
+    "Uttar Kashi",
+    "Pithoragarh",
+    "Pauri Garhwal"
+   ],
+   "themes": [
+    "Water & Springs",
+    "Agriculture & Horticulture",
+    "Livelihoods & Rural Dev",
+    "Disaster Risk & Glaciers",
+    "Climate Action"
+   ],
+   "hq": "ITBP Road, P.O. Kanwali, Dehradun 248001",
+   "website": "https://www.peoplesscienceinstitute.org",
+   "darpan_id": "UA/2017/0115104",
+   "darpan_src": "https://give.do/discover/FOX/peoples-science-institute/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "347900024",
+   "founded": "1988",
+   "confidence": "high",
+   "sources": [
+    "https://peoplesscienceinstitute.org/aboutUs/Annual%20Report%202023-24%20(PSI)%20(F)%20091224.pdf",
+    "https://peoplesscienceinstitute.org/aboutUs/",
+    "https://www.peoplesscienceinstitute.org/",
+    "https://give.do/discover/FOX/peoples-science-institute/"
+   ],
+   "what": "Society (Societies Act 1860, New Delhi); 2023-24 springshed projects in Almora (Kamyaraula) and Bageshwar (Khirganga, Kapkot), spring revival in Chamoli and Almora, groundwater recharge in Haridwar, livelihoods in Nainital, PMAY urban study in six districts"
+  },
+  {
+   "name": "Himalayan Environmental Studies and Conservation Organization (HESCO)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Dehradun"
+   ],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Livelihoods & Rural Dev",
+    "Water & Springs",
+    "Women & Gender"
+   ],
+   "hq": "Dehradun",
+   "website": "NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1979",
+   "confidence": "med",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Anil_Prakash_Joshi"
+   ],
+   "what": "Dehradun-based voluntary organisation founded by Anil Prakash Joshi promoting local-resource farming and rural technologies in about 40 villages"
+  },
+  {
+   "name": "Navdanya",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Dehradun"
+   ],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Biodiversity & Wildlife",
+    "Education",
+    "Climate Action",
+    "Women & Gender",
+    "Skills & Enterprise"
+   ],
+   "hq": "105, Rajpur Road, Dehradun 248001; Bija Vidyapeeth farm, Village Ramgarh/Shishambara, Old Shimla Road, Dehradun",
+   "website": "https://navdanya.org",
+   "darpan_id": "DL/2018/0190745",
+   "darpan_src": "https://give.do/discover/17O8/navdanya/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "231650760",
+   "founded": "1991",
+   "confidence": "high",
+   "sources": [
+    "https://www.navdanya.org/contact-us/",
+    "https://navdanya.org/",
+    "https://navdanya.org/our-organisation/",
+    "https://en.wikipedia.org/wiki/Vandana_Shiva",
+    "https://www.navdanya.org/",
+    "https://give.do/discover/17O8/navdanya/"
+   ],
+   "what": "Native seed and organic farming movement with a biodiversity conservation farm and Earth University (Bija Vidyapeeth) in Doon Valley"
+  },
+  {
+   "name": "Rural Litigation and Entitlement Kendra (RLEK)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Dehradun"
+   ],
+   "themes": [
+    "Governance & Rights",
+    "Forests & Commons",
+    "Education",
+    "Women & Gender"
+   ],
+   "hq": "68/1, RLEK Building, Suryalok Colony, Rajpur Road, Dehradun 248001",
+   "website": "https://www.rlek.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "347900013",
+   "founded": "1989",
+   "confidence": "high",
+   "sources": [
+    "https://rlek.org/historybackground/",
+    "https://www.rlek.org/",
+    "https://rlek.org/geographic-area-of-work/"
+   ],
+   "what": "Society (Reg. 1044/1988-89) working on legal literacy, forest-dweller rights and education in Jaunsar-Bawar tribal belt and Doon valley"
+  },
+  {
+   "name": "Himalayan Action Research Centre (HARC)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Chamoli"
+   ],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Livelihoods & Rural Dev",
+    "Women & Gender"
+   ],
+   "hq": "NF",
+   "website": "https://www.harcindia.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "CSR00008707",
+   "fcra": "136370062",
+   "founded": "NF",
+   "confidence": "high",
+   "sources": [
+    "https://www.harcindia.org/legal-docs.php",
+    "https://www.harcindia.org/",
+    "https://www.harcindia.org/history.php"
+   ],
+   "what": "Society (Reg. 1133/1988/1989) running temperate fruit programme in Naugaon, Chakrata and Kapkot and a community facility centre at Kaleshwar, Chamoli"
+  },
+  {
+   "name": "Titli Trust",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Dehradun",
+    "Rudra Prayag",
+    "Tehri Garhwal"
+   ],
+   "themes": [
+    "Biodiversity & Wildlife",
+    "Tourism & Culture"
+   ],
+   "hq": "49, Rajpur Road Enclave, Dhoran Khas, near IT Park, Dehradun 248013",
+   "website": "https://titlitrust.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2009",
+   "confidence": "med",
+   "sources": [
+    "https://titlitrust.org/",
+    "https://titlitrust.org/about-titli-trust/",
+    "https://titlitrust.org/contact/",
+    "https://grove.rainmatter.org/t/collaborations-for-conservation/3923/14"
+   ],
+   "what": "Registered non-profit trust on biodiversity and nature festivals (e.g. Gangotri Nature Festival); co-organised 2026 human-wildlife meetings in Maletha and Rudraprayag"
+  },
+  {
+   "name": "Society for Integrated Development of Himalayas (SIDH)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Tehri Garhwal",
+    "Dehradun"
+   ],
+   "themes": [
+    "Education",
+    "Women & Gender"
+   ],
+   "hq": "Hazelwood, Landour Cantt, Mussoorie, Dehradun",
+   "website": "https://sidhsri.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1989",
+   "confidence": "high",
+   "sources": [
+    "https://sidhsri.org/",
+    "https://sidhsri.org/index.php/sidh-yatra.html"
+   ],
+   "what": "Education organisation registered 1989; village schools and balwadis in about 40 villages of Jaunpur area, Tehri district"
+  },
+  {
+   "name": "Himalayan Institute Hospital Trust, Rural Development Institute (HIHT RDI)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Dehradun",
+    "Tehri Garhwal",
+    "Haridwar"
+   ],
+   "themes": [
+    "Health & Nutrition",
+    "Water & Springs",
+    "Education",
+    "Skills & Enterprise",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Jolly Grant area, near Dehradun",
+   "website": "https://hihtindia.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1989",
+   "confidence": "high",
+   "sources": [
+    "https://www.hihtindia.org/",
+    "https://hihtindia.org/about-us/",
+    "https://hihtindia.org/about-rdi/",
+    "https://hihtindia.org/village-development/",
+    "https://himmotthan.org/partners/implementationpartner.aspx"
+   ],
+   "what": "Society (Societies Registration Act 1860) whose RDI runs health, WASH, adolescent and village development work; supports decentralised planning in Tehri district"
+  },
+  {
+   "name": "SDC Foundation",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Dehradun"
+   ],
+   "themes": [
+    "Climate Action",
+    "Waste & Circularity",
+    "Disaster Risk & Glaciers"
+   ],
+   "hq": "Dehradun",
+   "website": "https://sdcuk.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://sdcuk.in/",
+    "https://sdcuk.in/about/"
+   ],
+   "what": "Dehradun-based environmental action and advocacy group on climate resilience, waste management and sustainable urbanisation"
+  },
+  {
+   "name": "Dasholi Gram Swarajya Mandal (Sangh)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Chamoli"
+   ],
+   "themes": [
+    "Forests & Commons",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Gopeshwar, Chamoli",
+   "website": "NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1964",
+   "confidence": "med",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Chandi_Prasad_Bhatt"
+   ],
+   "what": "Set up by Chandi Prasad Bhatt in Gopeshwar for forest-based local livelihoods; mother organisation of the Chipko Movement"
+  },
+  {
+   "name": "Dudhatoli Lok Vikas Sansthan (Pani Rakho Andolan)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Pauri Garhwal"
+   ],
+   "themes": [
+    "Water & Springs",
+    "Forests & Commons"
+   ],
+   "hq": "Ufrainkhal, Dudhatoli, Pauri Garhwal",
+   "website": "NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sachidanand_Bharti"
+   ],
+   "what": "Voluntary organisation of Sachidanand Bharti building chaal ponds against water scarcity and forest fires in Dudhatoli"
+  },
+  {
+   "name": "Himmotthan Society",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Dehradun",
+    "Chamoli",
+    "Tehri Garhwal",
+    "Almora",
+    "Pithoragarh"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Water & Springs",
+    "Agriculture & Horticulture",
+    "Education",
+    "Disaster Risk & Glaciers"
+   ],
+   "hq": "193, Vasant Vihar Phase-2, Dehradun 248006",
+   "website": "https://himmotthan.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "CSR00000081",
+   "fcra": "347900161",
+   "founded": "2007",
+   "confidence": "high",
+   "sources": [
+    "https://himmotthan.org/",
+    "https://give.do/discover/SWC/himmotthan-society/",
+    "https://himmotthan.org/Wash/currentscale.aspx",
+    "https://himmotthan.org/Partnership/ILSP.aspx",
+    "https://himmotthan.org/Livestock/LivestockIntroduction.aspx",
+    "https://himmotthan.org/Partnership/Skill_Development.aspx",
+    "https://discover.give.do/SWC/himmotthan-society/"
+   ],
+   "what": "Manages Tata Trusts Himmothan Pariyojana; working in central Uttarakhand since 2007"
+  },
+  {
+   "name": "Centre for Ecology Development and Research (CEDAR)",
+   "kind": "research",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Dehradun"
+   ],
+   "themes": [
+    "Forests & Commons",
+    "Water & Springs",
+    "Climate Action",
+    "Biodiversity & Wildlife",
+    "Education"
+   ],
+   "hq": "814, Indira Nagar, Dehradun 248006",
+   "website": "https://www.cedarhimalaya.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "high",
+   "sources": [
+    "https://www.cedarhimalaya.org/"
+   ],
+   "what": "Dehradun research organisation on forests and humans, urbanisation and water, and climate adaptation"
+  },
+  {
+   "name": "Wildlife Institute of India (WII)",
+   "kind": "research",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Dehradun"
+   ],
+   "themes": [
+    "Biodiversity & Wildlife"
+   ],
+   "hq": "Post Box 18, Chandrabani, Dehradun 248001",
+   "website": "https://wii.gov.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1982",
+   "confidence": "high",
+   "sources": [
+    "https://wii.gov.in/"
+   ],
+   "what": "Autonomous institute of MoEFCC for wildlife research and training, headquartered in Dehradun"
+  },
+  {
+   "name": "G.B. Pant National Institute of Himalayan Environment (GBPNIHE)",
+   "kind": "research",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Almora"
+   ],
+   "themes": [
+    "Biodiversity & Wildlife",
+    "Water & Springs",
+    "Climate Action",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Kosi-Katarmal, Almora",
+   "website": "https://www.gbpihed.gov.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1988",
+   "confidence": "high",
+   "sources": [
+    "https://www.gbpihed.gov.in/About_Institute.php",
+    "https://www.gbpihed.gov.in/",
+    "https://en.wikipedia.org/wiki/G._B._Pant_National_Institute_of_Himalayan_Environment"
+   ],
+   "what": "MoEF&CC autonomous institute for Himalayan environment R&D; HQ Almora, Garhwal Regional Centre at Srinagar; spring sanctuary and Badri Van restoration work."
+  },
+  {
+   "name": "Wadia Institute of Himalayan Geology (WIHG)",
+   "kind": "research",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Dehradun"
+   ],
+   "themes": [
+    "Disaster Risk & Glaciers"
+   ],
+   "hq": "33 GMS Road, Dehradun",
+   "website": "https://www.wihg.res.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1968",
+   "confidence": "high",
+   "sources": [
+    "https://www.wihg.res.in/",
+    "https://www.wihg.res.in/glaciology"
+   ],
+   "what": "DST autonomous institute researching Himalayan geology, seismogenesis and glacier and high-altitude lake dynamics."
+  },
+  {
+   "name": "ICFRE - Forest Research Institute (FRI)",
+   "kind": "research",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Dehradun"
+   ],
+   "themes": [
+    "Forests & Commons",
+    "Education"
+   ],
+   "hq": "Dehradun",
+   "website": "https://fri.icfre.gov.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "high",
+   "sources": [
+    "https://fri.icfre.gov.in/"
+   ],
+   "what": "Forestry research institute under ICFRE with research divisions, training and FRI Deemed University."
+  },
+  {
+   "name": "Indian Council of Forestry Research and Education (ICFRE)",
+   "kind": "research",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Dehradun"
+   ],
+   "themes": [
+    "Forests & Commons",
+    "Agriculture & Horticulture",
+    "Climate Action"
+   ],
+   "hq": "Dehradun",
+   "website": "https://www.icfre.gov.in",
+   "darpan_id": "UA/2018/0215607",
+   "darpan_src": "https://give.do/discover/1BY2/indian-council-of-forestry-research-and-education/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1986",
+   "confidence": "high",
+   "sources": [
+    "https://www.icfre.gov.in/",
+    "https://give.do/discover/1BY2/indian-council-of-forestry-research-and-education/"
+   ],
+   "what": "National council for forestry research, education and extension, headquartered in Dehradun."
+  },
+  {
+   "name": "Indian Institute of Remote Sensing (IIRS, ISRO)",
+   "kind": "academic",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Dehradun"
+   ],
+   "themes": [
+    "Disaster Risk & Glaciers",
+    "Education"
+   ],
+   "hq": "4 Kalidas Road, Dehradun",
+   "website": "https://www.iirs.gov.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1966",
+   "confidence": "med",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Indian_Institute_of_Remote_Sensing"
+   ],
+   "what": "ISRO training and research centre for remote sensing and GIS covering natural resources and disaster management."
+  },
+  {
+   "name": "G.B. Pant University of Agriculture and Technology (GBPUAT)",
+   "kind": "academic",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Udam Singh Nagar"
+   ],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Education"
+   ],
+   "hq": "Pantnagar, Udham Singh Nagar",
+   "website": "https://www.gbpuat.ac.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1960",
+   "confidence": "high",
+   "sources": [
+    "https://www.gbpuat.ac.in/"
+   ],
+   "what": "India's first agricultural university; runs Krishi Vigyan Kendra network, SAMETI and crop advisory via extension directorate."
+  },
+  {
+   "name": "Uttarakhand Space Application Centre (USAC)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [],
+   "themes": [
+    "Disaster Risk & Glaciers",
+    "Governance & Rights"
+   ],
+   "hq": "NF",
+   "website": "https://usac.uk.gov.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2005",
+   "confidence": "low",
+   "sources": [
+    "https://usac.uk.gov.in/"
+   ],
+   "what": "State nodal agency for space technology applications under DST, Government of Uttarakhand."
+  },
+  {
+   "name": "Uttarakhand State Council for Science and Technology (UCOST)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Dehradun"
+   ],
+   "themes": [
+    "Education",
+    "Climate Action"
+   ],
+   "hq": "Vigyan Dham, Dehradun",
+   "website": "https://ucost.uk.gov.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2002",
+   "confidence": "high",
+   "sources": [
+    "https://ucost.uk.gov.in/"
+   ],
+   "what": "Autonomous state body promoting science and technology and supporting state development programmes."
+  },
+  {
+   "name": "Watershed Management Directorate, Uttarakhand (WMD)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [],
+   "themes": [
+    "Water & Springs",
+    "Agriculture & Horticulture",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "NF",
+   "website": "https://wmduk.gov.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "low",
+   "sources": [
+    "https://wmduk.gov.in/",
+    "https://search.worldbank.org/api/v2/projects?format=json&qterm=uttarakhand&fl=id,project_name,boardapprovaldate,status,impagency&rows=20"
+   ],
+   "what": "State watershed agency implementing UCRRFP (World Bank), PMKSY-WDC 2.0 and Green-Ag (GEF-6); anchors SARRA."
+  },
+  {
+   "name": "Uttarakhand Climate Responsive Rainfed Farming Project (UCRRFP, World Bank P179357)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Climate Action",
+    "Water & Springs"
+   ],
+   "hq": "NF",
+   "website": "https://wmduk.gov.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2024",
+   "confidence": "low",
+   "sources": [
+    "https://search.worldbank.org/api/v2/projects?format=json&qterm=uttarakhand&fl=id,project_name,boardapprovaldate,status,impagency&rows=20",
+    "https://search.worldbank.org/api/v2/projects?format=json&id=P179357,P131235&fl=id,project_name,project_abstract,locations,totalamt,closingdate",
+    "https://wmduk.gov.in/"
+   ],
+   "what": "World Bank-financed rainfed farming project (approved 2024, closes 2030) implemented by WMD."
+  },
+  {
+   "name": "Uttarakhand Decentralized Watershed Development II (Gramya II, World Bank P131235)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [],
+   "themes": [
+    "Water & Springs",
+    "Agriculture & Horticulture",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "NF",
+   "website": "https://wmduk.gov.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2014",
+   "confidence": "low",
+   "sources": [
+    "https://search.worldbank.org/api/v2/projects?format=json&qterm=uttarakhand&fl=id,project_name,boardapprovaldate,status,impagency&rows=20",
+    "https://search.worldbank.org/api/v2/projects?format=json&id=P179357,P131235&fl=id,project_name,project_abstract,locations,totalamt,closingdate"
+   ],
+   "what": "Closed (2022) World Bank watershed project in selected micro watersheds, implemented by WMD."
+  },
+  {
+   "name": "Spring and River Rejuvenation Authority (SARRA)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Almora",
+    "Bageshwar",
+    "Champawat",
+    "Chamoli",
+    "Dehradun",
+    "Haridwar",
+    "Nainital",
+    "Pauri Garhwal",
+    "Pithoragarh",
+    "Rudra Prayag",
+    "Udam Singh Nagar",
+    "Uttar Kashi"
+   ],
+   "themes": [
+    "Water & Springs"
+   ],
+   "hq": "NF",
+   "website": "https://sarra.uk.gov.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2023",
+   "confidence": "high",
+   "sources": [
+    "https://sarra.uk.gov.in/"
+   ],
+   "what": "State authority (Nov 2023, under WMD) for rejuvenating drying springs and rivers; runs Dhara Naula Samvardhan Yojna."
+  },
+  {
+   "name": "Uttarakhand State Rural Livelihood Mission (USRLM)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Women & Gender"
+   ],
+   "hq": "NF",
+   "website": "https://uksrlm.uk.gov.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "low",
+   "sources": [
+    "https://uksrlm.uk.gov.in/"
+   ],
+   "what": "NRLM state mission organising rural women into SHGs; intensive in 13 districts and 95 blocks (districts not listed)."
+  },
+  {
+   "name": "Uttarakhand Forest Department",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Dehradun",
+    "Almora",
+    "Nainital"
+   ],
+   "themes": [
+    "Forests & Commons",
+    "Biodiversity & Wildlife"
+   ],
+   "hq": "85 Rajpur Road, Dehradun",
+   "website": "https://forest.uk.gov.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2000",
+   "confidence": "high",
+   "sources": [
+    "https://forest.uk.gov.in/",
+    "https://en.wikipedia.org/wiki/Uttarakhand_Forest_Department"
+   ],
+   "what": "State forest department managing protected areas incl. Corbett and Rajaji, Van Panchayats, CAMPA and fire protection."
+  },
+  {
+   "name": "Uttarakhand Biodiversity Board",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [],
+   "themes": [
+    "Biodiversity & Wildlife",
+    "Governance & Rights"
+   ],
+   "hq": "NF",
+   "website": "https://sbb.uk.gov.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "low",
+   "sources": [
+    "https://sbb.uk.gov.in/"
+   ],
+   "what": "Statutory board under Biological Diversity Act 2002 supporting BMCs, People's Biodiversity Registers and heritage sites."
+  },
+  {
+   "name": "Uttarakhand State Disaster Management Authority (USDMA)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Dehradun"
+   ],
+   "themes": [
+    "Disaster Risk & Glaciers"
+   ],
+   "hq": "Doon IT Park, Dehradun",
+   "website": "https://usdma.uk.gov.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "high",
+   "sources": [
+    "https://usdma.uk.gov.in/"
+   ],
+   "what": "State nodal disaster management agency; early warning at Vasundhara Tal, hydromet network, community training."
+  },
+  {
+   "name": "Uttarakhand Disaster Preparedness and Resilience Project (U-PREPARE, World Bank P179749)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [],
+   "themes": [
+    "Disaster Risk & Glaciers"
+   ],
+   "hq": "NF",
+   "website": "https://usdma.uk.gov.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2024",
+   "confidence": "low",
+   "sources": [
+    "https://search.worldbank.org/api/v2/projects?format=json&qterm=uttarakhand&fl=id,project_name,boardapprovaldate,status,impagency&rows=20",
+    "https://search.worldbank.org/api/v2/projects?format=json&id=P179749&fl=id,project_name,project_abstract,locations,totalamt,closingdate",
+    "https://usdma.uk.gov.in/"
+   ],
+   "what": "World Bank-financed disaster preparedness project (approved 2024, closes 2029) implemented by USDMA."
+  },
+  {
+   "name": "National Mission on Himalayan Studies (NMHS)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Almora",
+    "Pithoragarh",
+    "Nainital"
+   ],
+   "themes": [
+    "Climate Action",
+    "Clean Energy",
+    "Waste & Circularity"
+   ],
+   "hq": "Kosi-Katarmal, Almora (hub at GBPNIHE)",
+   "website": "https://nmhs.org.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://nmhs.org.in/",
+    "https://www.gbpihed.gov.in/"
+   ],
+   "what": "MoEF&CC grant mission hubbed at GBPNIHE; funded trombe wall demo in Sosa village, Dharchula and Kumaon University work."
+  },
+  {
+   "name": "Uttarakhand Organic Commodity Board (UOCB)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [],
+   "themes": [
+    "Agriculture & Horticulture"
+   ],
+   "hq": "NF",
+   "website": "https://www.uocb.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "low",
+   "sources": [
+    "https://www.uocb.org/"
+   ],
+   "what": "State board promoting organic farming via farmer training, PGS clusters and organic producer groups."
+  },
+  {
+   "name": "Indian Institute of Technology Roorkee",
+   "kind": "academic",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Tehri Garhwal"
+   ],
+   "themes": [
+    "Water & Springs",
+    "Disaster Risk & Glaciers"
+   ],
+   "hq": "Roorkee",
+   "website": "https://www.iitr.ac.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "high",
+   "sources": [
+    "https://www.iitr.ac.in/"
+   ],
+   "what": "Institute reporting a new spring developed in Unchaun village (Tehri Garhwal) and Himalayan hydrology and cloudburst research."
+  },
+  {
+   "name": "Goonj",
+   "kind": "ngo",
+   "group": "rf",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Dehradun",
+    "Rudra Prayag",
+    "Chamoli",
+    "Uttar Kashi"
+   ],
+   "themes": [
+    "Disaster Risk & Glaciers",
+    "Livelihoods & Rural Dev",
+    "Waste & Circularity",
+    "Climate Action",
+    "Women & Gender",
+    "Education"
+   ],
+   "hq": "New Delhi",
+   "website": "https://goonj.org",
+   "darpan_id": "DL/2017/0165667",
+   "darpan_src": "https://give.do/discover/LDS/goonj/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "CSR00000291.",
+   "fcra": "231660618",
+   "founded": "2003",
+   "confidence": "high",
+   "sources": [
+    "https://goonj.org/",
+    "https://goonj.org/our-offices/",
+    "https://give.do/ngos/goonj",
+    "https://give.do/discover/LDS/goonj/"
+   ],
+   "what": "Runs Uttarakhand chapter with offices in Dehradun, Rishikesh and Syampur; disaster relief work in Rudraprayag"
+  },
+  {
+   "name": "The Hans Foundation",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [],
+   "themes": [
+    "Health & Nutrition",
+    "Livelihoods & Rural Dev",
+    "Forests & Commons",
+    "Skills & Enterprise"
+   ],
+   "hq": "Gurugram, Haryana",
+   "website": "https://thehansfoundation.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "low",
+   "sources": [
+    "https://www.thehansfoundation.org/",
+    "https://thehansfoundation.org/2022/03/22/primary-healthcare-mobile-medical-units/",
+    "https://himmotthan.org/partners/fundingagencies.aspx"
+   ],
+   "what": "Runs Uttarakhand 2020 statewide programme with state government, MMUs in Uttarakhand, Himadri Hans Handloom in Kumaon; funder of Himmotthan"
+  },
+  {
+   "name": "Grassroots",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand",
+    "Himachal Pradesh"
+   ],
+   "districts": [],
+   "themes": [
+    "Water & Springs",
+    "Clean Energy",
+    "Forests & Commons",
+    "Agriculture & Horticulture"
+   ],
+   "hq": "NF",
+   "website": "https://www.grassrootsindia.com",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "low",
+   "sources": [
+    "https://www.grassrootsindia.com/"
+   ],
+   "what": "Village-level work on drinking water, biogas, village nurseries and farmer micro-enterprises in Uttarakhand and Himachal Pradesh"
+  },
+  {
+   "name": "Association for People Advancement and Action Research (APAAR)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Pithoragarh"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "NF",
+   "website": "NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://himmotthan.org/partners/implementationpartner.aspx"
+   ],
+   "what": "Himmotthan livelihood and livestock partner in Dharchula block"
+  },
+  {
+   "name": "General Rural Advancement Society (GRAS)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Champawat"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "NF",
+   "website": "NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://himmotthan.org/partners/implementationpartner.aspx"
+   ],
+   "what": "Himmotthan NRLP, microfinance and livestock partner in Barakot block"
+  },
+  {
+   "name": "Himalayan Educational and Resource Development Society (HERDS)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Tehri Garhwal"
+   ],
+   "themes": [
+    "Water & Springs",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Tehri",
+   "website": "NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://himmotthan.org/partners/implementationpartner.aspx"
+   ],
+   "what": "Tehri-based Himmotthan partner for watershed work under Tata Water Mission"
+  },
+  {
+   "name": "Himalayan Society for Alternative Development (HIMAD)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Chamoli"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "NF",
+   "website": "NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://himmotthan.org/partners/implementationpartner.aspx"
+   ],
+   "what": "Himmotthan livestock and microfinance partner in Karanprayag block"
+  },
+  {
+   "name": "Kapkot Sewa Samiti",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Bageshwar"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "NF",
+   "website": "NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://himmotthan.org/partners/implementationpartner.aspx"
+   ],
+   "what": "Himmotthan livestock and microfinance partner in Kapkot block"
+  },
+  {
+   "name": "Mountain Children's Foundation",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Dehradun",
+    "Chamoli"
+   ],
+   "themes": [
+    "Education",
+    "Climate Action",
+    "Disaster Risk & Glaciers",
+    "Waste & Circularity",
+    "Women & Gender"
+   ],
+   "hq": "63 A, Vyom Prasth, G.M.S Road, Dehardun, Uttarakhand, India, Dehradun, Uttarakhand",
+   "website": "NF",
+   "darpan_id": "UA/2016/0099611",
+   "darpan_src": "https://give.do/discover/FNO/mountain-childrens-foundation/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "347900144",
+   "founded": "2003",
+   "confidence": "med",
+   "sources": [
+    "https://himmotthan.org/partners/implementationpartner.aspx",
+    "https://give.do/discover/FNO/mountain-childrens-foundation/"
+   ],
+   "what": "Himmotthan education partner in Garhwal region"
+  },
+  {
+   "name": "Mount Valley Development Association (MVDA)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Tehri Garhwal",
+    "Uttar Kashi",
+    "Haridwar"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Agriculture & Horticulture",
+    "Skills & Enterprise",
+    "Education"
+   ],
+   "hq": "Village - Doni, Post - Ghanshali, Dis - Tehri Garhwal, Ghansali, Uttarakhand",
+   "website": "NF",
+   "darpan_id": "UA/2014/0079525",
+   "darpan_src": "https://give.do/discover/FNN/mount-valley-development-association/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "CSR00001607",
+   "fcra": "347960005",
+   "founded": "1995",
+   "confidence": "med",
+   "sources": [
+    "https://himmotthan.org/partners/implementationpartner.aspx",
+    "https://give.do/discover/FNN/mount-valley-development-association/"
+   ],
+   "what": "Himmotthan livestock and microfinance partner in Ghansali and Pokhal clusters"
+  },
+  {
+   "name": "Rural Initiative for Social Engineering (RISE)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Pithoragarh"
+   ],
+   "themes": [
+    "Skills & Enterprise",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "NF",
+   "website": "NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://himmotthan.org/partners/implementationpartner.aspx"
+   ],
+   "what": "Himmotthan microfinance and enterprise partner in Gangolihaat block"
+  },
+  {
+   "name": "Sankalp Samiti",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Chamoli"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "NF",
+   "website": "NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://himmotthan.org/partners/implementationpartner.aspx"
+   ],
+   "what": "Himmotthan microfinance and livestock partner in Tharali"
+  },
+  {
+   "name": "Shri Bhuvaneshwari Mahila Ashram (SBMA)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Uttar Kashi",
+    "Tehri Garhwal"
+   ],
+   "themes": [
+    "Disaster Risk & Glaciers",
+    "Agriculture & Horticulture",
+    "Livelihoods & Rural Dev",
+    "Education",
+    "Health & Nutrition",
+    "Women & Gender"
+   ],
+   "hq": "Anjanisain, Tehri Garhwal, Uttarakhand 249121",
+   "website": "NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1978",
+   "confidence": "med",
+   "sources": [
+    "https://himmotthan.org/partners/implementationpartner.aspx",
+    "https://discover.give.do/FQT/shri-bhuvneshwari-mahila-ashram",
+    "https://globalinch.org/organisation/bhuvneshwari-mahila-ashram/"
+   ],
+   "what": "Himmotthan partner for post-disaster relief, agriculture and microfinance in Bhatwari block"
+  },
+  {
+   "name": "Society for Integrated Management of all Resources (SIMAR)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Chamoli",
+    "Bageshwar"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "NF",
+   "website": "NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://himmotthan.org/partners/implementationpartner.aspx"
+   ],
+   "what": "Himmotthan livestock, microfinance and NRLP partner in Pinder Valley"
+  },
+  {
+   "name": "The Himalayan Trust",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Uttar Kashi"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "NF",
+   "website": "NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://himmotthan.org/partners/implementationpartner.aspx"
+   ],
+   "what": "Himmotthan microfinance partner in Bhatwari block"
+  },
+  {
+   "name": "Uttarapath Sewa Sanstha",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Pithoragarh"
+   ],
+   "themes": [
+    "Forests & Commons"
+   ],
+   "hq": "Pithoragarh",
+   "website": "NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://himmotthan.org/partners/implementationpartner.aspx"
+   ],
+   "what": "Pithoragarh-based Himmotthan partner on natural resources and NTFP"
+  },
+  {
+   "name": "Tata Trusts",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Water & Springs",
+    "Tourism & Culture"
+   ],
+   "hq": "Mumbai",
+   "website": "https://www.tatatrusts.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "low",
+   "sources": [
+    "https://tatatrusts.org/our-work/livelihood/water-conservation-irrigation-management/springshed-management-uttarakhand",
+    "https://himmotthan.org/Partnership/Skill_Development.aspx"
+   ],
+   "what": "Funds Uttarakhand livelihoods via associate Himmotthan; community-based tourism project in Chopdiyal village"
+  },
+  {
+   "name": "WRI India",
+   "kind": "research",
+   "group": "rf",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [],
+   "themes": [
+    "Climate Action",
+    "Disaster Risk & Glaciers"
+   ],
+   "hq": "NF",
+   "website": "https://wri-india.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "low",
+   "sources": [
+    "https://wri-india.org/media/release-weaving-climate-data-resilience-planning-uttarakhand",
+    "https://wri-india.org/events/2021/1/online-training-greenhouse-gas-inventory-and-inclusive-climate-action-planning-urban"
+   ],
+   "what": "2018 Dehradun workshop with Uttarakhand State Climate Change Centre on PREP climate data; 2021 urban GHG training incl. Uttarakhand ULBs"
+  },
+  {
+   "name": "Swami Vivekanand Health Mission Society",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Dehradun"
+   ],
+   "themes": [
+    "Health & Nutrition"
+   ],
+   "hq": "Dehradun",
+   "website": "NF",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/nonprofits/swami-vivekanand-health-mission-society"
+   ],
+   "what": "Healthcare for pilgrims and local villagers in Uttarakhand (Give.do fundraiser)"
+  },
+  {
+   "name": "Azim Premji Foundation",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Almora",
+    "Udam Singh Nagar",
+    "Uttar Kashi",
+    "Bageshwar",
+    "Chamoli",
+    "Champawat",
+    "Dehradun",
+    "Nainital",
+    "Pauri Garhwal",
+    "Pithoragarh",
+    "Rudra Prayag",
+    "Haridwar",
+    "Tehri Garhwal"
+   ],
+   "themes": [
+    "Education"
+   ],
+   "hq": "Bengaluru, Karnataka",
+   "website": "https://azimpremjifoundation.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://azimpremjifoundation.org/node/377",
+    "https://azimpremjifoundation.org/node/372"
+   ],
+   "what": "Public-school education work since 2005 (Uttarkashi, Udham Singh Nagar first); reports district institutes in all 13 districts and 24 block Teacher Learning Centres"
+  },
+  {
+   "name": "SayTrees Environmental Trust",
+   "kind": "ngo",
+   "group": "rf",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Haridwar",
+    "Dehradun",
+    "Pithoragarh"
+   ],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Livelihoods & Rural Dev",
+    "Water & Springs",
+    "Climate Action"
+   ],
+   "hq": "C-503, Concorde Midway City Apartment, Basapura Road, Near Hosa Road Junction, Hosur Road, Bangalore, Karnataka",
+   "website": "",
+   "darpan_id": "KA/2017/0160468",
+   "darpan_src": "https://give.do/discover/QK2/saytrees-environmental-trust/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "CSR00000702",
+   "fcra": "094421697",
+   "founded": "2007",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/QK2/saytrees-environmental-trust/"
+   ],
+   "what": "Empowers communities to protect nature through tree plantation, urban forest creation, and environmental awareness initiatives. (give.do lists Uttarakhand programme districts)"
+  },
+  {
+   "name": "The Corbett Foundation",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Nainital",
+    "Pauri Garhwal"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Biodiversity & Wildlife",
+    "Climate Action"
+   ],
+   "hq": "81-88, Atlanta Bldg, 8th floor, 209 Nariman Point, Mumabi, Maharashtra",
+   "website": "",
+   "darpan_id": "UA/2017/0179126",
+   "darpan_src": "https://give.do/discover/19TP/the-corbett-foundation/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "CSR00000183",
+   "fcra": "231650853",
+   "founded": "1994",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/19TP/the-corbett-foundation/"
+   ],
+   "what": "The Corbett Foundation is dedicated to the conservation of wildlife with active involvement of local communities to help create a future where wildlife and human beings live in harmony. (give.do lists Uttarakhand programme districts)"
+  },
+  {
+   "name": "Wildlife Protection Society of India",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Udam Singh Nagar",
+    "Nainital",
+    "Haridwar",
+    "Pauri Garhwal",
+    "Dehradun"
+   ],
+   "themes": [
+    "Biodiversity & Wildlife",
+    "Climate Action",
+    "Education",
+    "Health & Nutrition"
+   ],
+   "hq": "S-25, Panchsheel Park, New Delhi, Delhi",
+   "website": "",
+   "darpan_id": "DL/2017/0169090",
+   "darpan_src": "https://give.do/discover/17O4/wildlife-protection-society-of-india/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "CSR00024856",
+   "fcra": "231650945",
+   "founded": "1994",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/17O4/wildlife-protection-society-of-india/"
+   ],
+   "what": "A wildlife conservation charitable organisation that provides focus, energy and knowledge to help protect India's iconic wildlife species and habitats. (give.do lists Uttarakhand programme districts)"
+  },
+  {
+   "name": "Sewa International",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Rudra Prayag",
+    "Tehri Garhwal",
+    "Dehradun",
+    "Chamoli"
+   ],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Livelihoods & Rural Dev",
+    "Climate Action",
+    "Disaster Risk & Glaciers"
+   ],
+   "hq": "35/13, Second Floor, Krishan Lal Bhatia Marg, East Patel Nagar, New Delhi, Delhi",
+   "website": "",
+   "darpan_id": "DL/2016/0110954",
+   "darpan_src": "https://give.do/discover/49P/sewa-international/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "261660106",
+   "founded": "1997",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/49P/sewa-international/"
+   ],
+   "what": "Fosters a culture of volunteerism, empowering communities and drives positive change across various sectors for global prosperity and harmony (give.do lists Uttarakhand programme districts)"
+  },
+  {
+   "name": "SEEDS",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Haridwar",
+    "Dehradun"
+   ],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Livelihoods & Rural Dev",
+    "Water & Springs",
+    "Climate Action"
+   ],
+   "hq": "B-40, Second Floor, Qutub Institutional Area, New Delhi, Delhi",
+   "website": "",
+   "darpan_id": "DL/2016/0099331",
+   "darpan_src": "https://give.do/discover/4EI/seeds/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "CSR00001691",
+   "fcra": "231660080",
+   "founded": "1994",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/4EI/seeds/"
+   ],
+   "what": "Aims to provide critical support for the bottom 1% most vulnerable to disaster relief and emergencies. (give.do lists Uttarakhand programme districts)"
+  },
+  {
+   "name": "Dev Bhoomi Samiti",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Uttar Kashi",
+    "Tehri Garhwal",
+    "Haridwar",
+    "Dehradun",
+    "Chamoli",
+    "Rudra Prayag",
+    "Pauri Garhwal",
+    "Almora",
+    "Nainital",
+    "Bageshwar",
+    "Udam Singh Nagar"
+   ],
+   "themes": [
+    "Water & Springs",
+    "Climate Action",
+    "Disaster Risk & Glaciers",
+    "Education"
+   ],
+   "hq": "20 Main Sahastradhara Road Near Nalapaani Chowk Dehradun, Dehradun, Uttarakhand",
+   "website": "",
+   "darpan_id": "UA/2020/0268127",
+   "darpan_src": "https://give.do/discover/195R/dev-bhoomi-samiti/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "CSR00014364",
+   "fcra": "NF",
+   "founded": "2015",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/195R/dev-bhoomi-samiti/"
+   ],
+   "what": "Dev Bhoomi Samiti is a non-profit non-government organization (NGO) based in Dehradun, India. It was founded in 2015 with the aim of empowering underprivileged children, youth, and women through relev (give.do lists Uttarakhand programme districts)"
+  },
+  {
+   "name": "Samoon Foundation",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Uttar Kashi",
+    "Tehri Garhwal",
+    "Rudra Prayag",
+    "Dehradun",
+    "Chamoli",
+    "Almora",
+    "Pithoragarh",
+    "Haridwar",
+    "Pauri Garhwal",
+    "Bageshwar",
+    "Champawat",
+    "Udam Singh Nagar"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Disaster Risk & Glaciers",
+    "Women & Gender",
+    "Skills & Enterprise"
+   ],
+   "hq": "Khadri Road, Gali No. 1, Shyampur Fatak, Rishikesh, Dehradun, Uttarakhand, India, Dehradun, Uttarakhand",
+   "website": "",
+   "darpan_id": "UA/2018/0205580",
+   "darpan_src": "https://give.do/discover/1AFN/samoon-foundation/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "CSR00019449",
+   "fcra": "347900230",
+   "founded": "2010",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/1AFN/samoon-foundation/"
+   ],
+   "what": "Aims to collaborate in providing deprived individuals with basic life necessities and empowering them to achieve self-sufficiency through education and support (give.do lists Uttarakhand programme districts)"
+  },
+  {
+   "name": "Ganga Action Parivar",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Pauri Garhwal",
+    "Dehradun",
+    "Haridwar"
+   ],
+   "themes": [
+    "Water & Springs",
+    "Climate Action",
+    "Education"
+   ],
+   "hq": "Parmarth Niketan Ashram P.O. Swargashram, Rishikesh, Uttarakhand",
+   "website": "",
+   "darpan_id": "UA/2021/0287164",
+   "darpan_src": "https://give.do/discover/1BA9/ganga-action-parivar/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "347910042",
+   "founded": "2010",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/1BA9/ganga-action-parivar/"
+   ],
+   "what": "Dedicates to preserving and protecting the River Ganga and its dependent communities, working towards holistic solutions and unity (give.do lists Uttarakhand programme districts)"
+  },
+  {
+   "name": "Sumati Foundation",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Nainital",
+    "Pauri Garhwal",
+    "Almora"
+   ],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Livelihoods & Rural Dev",
+    "Water & Springs",
+    "Biodiversity & Wildlife"
+   ],
+   "hq": "B-6, Industrial Area Balbhadrapur, Pauri Garhwal, Kotdwara, Uttarakhand",
+   "website": "",
+   "darpan_id": "UA/2016/0099282",
+   "darpan_src": "https://give.do/discover/FRN/sumati-foundation/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "347940015",
+   "founded": "1995",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/FRN/sumati-foundation/"
+   ],
+   "what": "Empowers underprivileged children with education, healthcare, and improved living conditions through a sponsorship programme, fostering meaningful connections and offering tax benefits for contributor (give.do lists Uttarakhand programme districts)"
+  },
+  {
+   "name": "Anandana",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Nainital",
+    "Pauri Garhwal",
+    "Almora"
+   ],
+   "themes": [
+    "Water & Springs",
+    "Climate Action",
+    "Women & Gender",
+    "Skills & Enterprise"
+   ],
+   "hq": "16th Floor, One Horizon Centre, Golf Course Rd, DLF-Phase V, Sector 43, Gurgaon, Haryana",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2006",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/17NK/anandana/"
+   ],
+   "what": "Safeguards water resources, enhancing green spaces, promoting eco-friendly practices, and fostering community involvement for holistic development (give.do lists Uttarakhand programme districts)"
+  },
+  {
+   "name": "Gene Campaign",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Nainital",
+    "Almora"
+   ],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Water & Springs",
+    "Climate Action",
+    "Women & Gender"
+   ],
+   "hq": "J-235/A, Lane W-15/C Sainik Farms, New Delhi, Delhi",
+   "website": "",
+   "darpan_id": "DL/2017/0115775",
+   "darpan_src": "https://give.do/discover/3PW/gene-campaign/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "231650825",
+   "founded": "1993",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/3PW/gene-campaign/"
+   ],
+   "what": "Empowers rural communities, advocating for farmers' rights, conserving agrobiodiversity, and influence policy for sustainable livelihoods (give.do lists Uttarakhand programme districts)"
+  },
+  {
+   "name": "SRUTI",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Nainital",
+    "Pithoragarh"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Water & Springs",
+    "Climate Action",
+    "Women & Gender"
+   ],
+   "hq": "103/4, Sona Apartments, Kaushalya Park, Hauz Khas, New Delhi, Delhi",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "231650317",
+   "founded": "1983",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/1965/sruti/"
+   ],
+   "what": "Supports people oriented initiatives through fellowship programmes aimed at reduction of poverty and community development among the underprivileged sections of society (give.do lists Uttarakhand programme districts)"
+  },
+  {
+   "name": "The Energy And Resources Institute",
+   "kind": "research",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Nainital"
+   ],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Water & Springs",
+    "Climate Action",
+    "Waste & Circularity"
+   ],
+   "hq": "Darbari Seth Block, IHC Complex, Lodhi Road,New Delhi, Delhi,IN, New Delhi, Delhi",
+   "website": "",
+   "darpan_id": "DL/2009/0015279",
+   "darpan_src": "https://give.do/discover/4FM/the-energy-and-resources-institute/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "231650337",
+   "founded": "1974",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/4FM/the-energy-and-resources-institute/"
+   ],
+   "what": "Aims to promote energy efficiency, sustainable practices, and waste management for inclusive and eco-conscious development. (give.do lists Uttarakhand programme districts)"
+  },
+  {
+   "name": "Grow-Trees",
+   "kind": "se",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Uttar Kashi",
+    "Nainital",
+    "Dehradun"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Biodiversity & Wildlife",
+    "Climate Action"
+   ],
+   "hq": "G3, Scheherazade, Justice Vyas Road, Colaba, Mumbai, Maharashtra",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2010",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/19HS/grow-trees/"
+   ],
+   "what": "Facilitates and encourages people to plant trees to mark occasions in their lives leading to a greener environment and social satisfaction (give.do lists Uttarakhand programme districts)"
+  },
+  {
+   "name": "Healing Himalayas Foundation",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Rudra Prayag"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Water & Springs",
+    "Climate Action",
+    "Waste & Circularity"
+   ],
+   "hq": "B 302, Pioneer Urban Square Golf Course Extension Road, Gurugram (HR), New Delhi, Haryana",
+   "website": "",
+   "darpan_id": "DL/2017/0174447",
+   "darpan_src": "https://give.do/discover/19S4/healing-himalayas-foundation/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "CSR00002419",
+   "fcra": "231661884",
+   "founded": "2016",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/19S4/healing-himalayas-foundation/"
+   ],
+   "what": "Preserving Himalayan foothills' environment and culture through ground action, education, solid waste management, and plastic pollution reduction (give.do lists Uttarakhand programme districts)"
+  },
+  {
+   "name": "Sankalptaru Foundation",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Haridwar",
+    "Dehradun",
+    "Pauri Garhwal",
+    "Tehri Garhwal",
+    "Chamoli"
+   ],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Climate Action"
+   ],
+   "hq": "Plot no. 12, Dohran Khas, Kishanpur, Near ST. Xaviers School, Canal Road, Dehradun, Uttarakhand",
+   "website": "",
+   "darpan_id": "UA/2017/0151841",
+   "darpan_src": "https://give.do/discover/T0Y/sankalptaru-foundation/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "CSR00000590",
+   "fcra": "347900195",
+   "founded": "2012",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/T0Y/sankalptaru-foundation/"
+   ],
+   "what": "Works to increase green cover on the planet by planting trees besides helping rural communities take up extensive agriculture to strengthen the green revolution (give.do lists Uttarakhand programme districts)"
+  },
+  {
+   "name": "The Himadri Foundation",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Tehri Garhwal",
+    "Pauri Garhwal",
+    "Dehradun"
+   ],
+   "themes": [
+    "Climate Action"
+   ],
+   "hq": "First Floor, Shop no-5 Anju Complex , Maniram road, Gali No-9, Rishikesh, Uttarakhand",
+   "website": "",
+   "darpan_id": "UK/2025/0601737",
+   "darpan_src": "https://give.do/discover/1BVJ/the-himadri-foundation/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2022",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/1BVJ/the-himadri-foundation/"
+   ],
+   "what": "Working For Save the Natural, Spiritual & Cultural Treasure of the Himalayas (give.do lists Uttarakhand programme districts)"
+  },
+  {
+   "name": "Rashtriya Janhit Sewa Sansthan",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Almora",
+    "Nainital"
+   ],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Water & Springs",
+    "Climate Action",
+    "Waste & Circularity"
+   ],
+   "hq": "House No. 59K Village Rupikura Diyari Post Dhaulchhina, Almora, Uttarakhand",
+   "website": "",
+   "darpan_id": "UA/2017/0157558",
+   "darpan_src": "https://give.do/discover/T02/rashtriya-janhit-sewa-sansthan/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2008",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/T02/rashtriya-janhit-sewa-sansthan/"
+   ],
+   "what": "Works for the community and the development and expansion of rural and urban areas of Uttarakhand state (give.do lists Uttarakhand programme districts)"
+  },
+  {
+   "name": "Info International Educational And Welfare Society",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Uttar Kashi",
+    "Udam Singh Nagar",
+    "Tehri Garhwal",
+    "Rudra Prayag",
+    "Nainital",
+    "Haridwar",
+    "Pauri Garhwal",
+    "Dehradun",
+    "Chamoli",
+    "Almora",
+    "Bageshwar",
+    "Pithoragarh",
+    "Champawat"
+   ],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Livelihoods & Rural Dev",
+    "Women & Gender",
+    "Skills & Enterprise"
+   ],
+   "hq": "Info Tower, D-89, Nehru Colony, Dehradun- 248001, Uttarakhand, Dehradun, Uttarakhand",
+   "website": "",
+   "darpan_id": "UA/2017/0116295",
+   "darpan_src": "https://give.do/discover/FL7/info-international-educational-and-welfare-society/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "CSR00014789",
+   "fcra": "347900159",
+   "founded": "2001",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/FL7/info-international-educational-and-welfare-society/"
+   ],
+   "what": "IIEWS is an NGO, Working in Uttarakhand since 2001 in Development Sector. (give.do lists Uttarakhand programme districts)"
+  },
+  {
+   "name": "Gram Sewa Sansthan Gss",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Tehri Garhwal",
+    "Rudra Prayag"
+   ],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Livelihoods & Rural Dev",
+    "Water & Springs",
+    "Biodiversity & Wildlife"
+   ],
+   "hq": "Rishikesh, Uttarakhand",
+   "website": "",
+   "darpan_id": "UA/2010/0036066",
+   "darpan_src": "https://give.do/discover/FJT/gram-sewa-sansthan-gss/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "347960023",
+   "founded": "1991",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/FJT/gram-sewa-sansthan-gss/"
+   ],
+   "what": "The organization's objectives include enhancing the capacity and employability of disadvantaged adolescent girls and women, ensuring income generation opportunities through skill training, and cultiva (give.do lists Uttarakhand programme districts)"
+  },
+  {
+   "name": "Creative Attempts in Rural Development (CARD)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Pithoragarh"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Disaster Risk & Glaciers",
+    "Waste & Circularity",
+    "Women & Gender"
+   ],
+   "hq": "Jhulaghat, Cant road Jakhni District Pithoragarh, Pithoragarh, Pudukkottai, Uttarakhand",
+   "website": "",
+   "darpan_id": "UA/2015/0090878",
+   "darpan_src": "https://give.do/discover/1AKQ/creative-attempts-in-rural-development-card/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "347990017",
+   "founded": "1999",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/1AKQ/creative-attempts-in-rural-development-card/"
+   ],
+   "what": "Work for the marginalised people to help them live and attain dignified life (give.do lists Uttarakhand programme districts)"
+  },
+  {
+   "name": "Sustainable Action for Himalayas Society (SAHAS)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Dehradun"
+   ],
+   "themes": [
+    "Climate Action",
+    "Disaster Risk & Glaciers",
+    "Waste & Circularity",
+    "Education"
+   ],
+   "hq": "138/70 Lane-3 B-2 Todaria, Sahastri Nagar, Ajabpur Kalan, Dehradun, Uttarakhand",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "CSR00109072",
+   "fcra": "NF",
+   "founded": "2019",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/1CRC/sustainable-action-for-himalayas-society-sahas/"
+   ],
+   "what": "Empowering Himalayan communities through child education and sustainable environmental protection. (give.do lists Uttarakhand programme districts)"
+  },
+  {
+   "name": "Divine Himalayan Foundation",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Tehri Garhwal",
+    "Uttar Kashi",
+    "Chamoli",
+    "Rudra Prayag",
+    "Pauri Garhwal"
+   ],
+   "themes": [
+    "Water & Springs",
+    "Climate Action",
+    "Education"
+   ],
+   "hq": "Lansdowne, Uttarakhand",
+   "website": "",
+   "darpan_id": "UA/2015/0088598",
+   "darpan_src": "https://give.do/discover/FJ8/divine-himalayan-foundation/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2015",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/FJ8/divine-himalayan-foundation/"
+   ],
+   "what": " (give.do lists Uttarakhand programme districts)"
+  },
+  {
+   "name": "Kalap Trust",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Uttar Kashi"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Women & Gender",
+    "Education",
+    "Health & Nutrition"
+   ],
+   "hq": "444-445,Mastermind 1,Royal Palms Estate Aarey Colony,Goregaon East,,Mumbai,Maharashtra,India, Dehradun, Uttarakhand",
+   "website": "",
+   "darpan_id": "UA/2017/0150068",
+   "darpan_src": "https://give.do/discover/SX5/kalap-trust/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "084020011",
+   "founded": "2009",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/SX5/kalap-trust/"
+   ],
+   "what": "Dedicates to uplifting underprivileged communities in remote Uttarakhand, pioneering sustainable development, providing education, healthcare, and livelihood opportunities while fostering inclusivity  (give.do lists Uttarakhand programme districts)"
+  },
+  {
+   "name": "Ambuja Cement Foundation",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Haridwar"
+   ],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Livelihoods & Rural Dev",
+    "Water & Springs",
+    "Climate Action"
+   ],
+   "hq": "5th Floor, Elegant Business Park, MIDC Cross Road 'B'​, Off Andheri Kurla Road, Andheri East, Mumbai, Maharashtra",
+   "website": "",
+   "darpan_id": "MH/2009/0005239",
+   "darpan_src": "https://give.do/discover/83X/ambuja-cement-foundation/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "42030017",
+   "founded": "1993",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/83X/ambuja-cement-foundation/"
+   ],
+   "what": "Promotes rural development through health, education, water management, women empowerment, and skill-based livelihood initiatives. (give.do lists Uttarakhand programme districts)"
+  },
+  {
+   "name": "Kisan Kalyan Foundation",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Pauri Garhwal",
+    "Almora"
+   ],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Livelihoods & Rural Dev",
+    "Climate Action",
+    "Skills & Enterprise"
+   ],
+   "hq": "WZ-59, Naraina Village, New Delhi-110028, Corpo off.- 2nd Floor, H-54, Sector-9,, Noida, Uttar Pradesh",
+   "website": "",
+   "darpan_id": "DL/2018/0210113",
+   "darpan_src": "https://give.do/discover/1BUD/kisan-kalyan-foundation/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "CSR000333440",
+   "fcra": "NF",
+   "founded": "2010",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/1BUD/kisan-kalyan-foundation/"
+   ],
+   "what": "Kisan Kalyan Foundation (KKF) is a social impact organization empowering farmers, artisans, weavers, and rural entrepreneurs through design, skill development, branding, global market access, preserva (give.do lists Uttarakhand programme districts)"
+  },
+  {
+   "name": "Recity",
+   "kind": "se",
+   "group": "broader",
+   "states": [
+    "Uttarakhand"
+   ],
+   "districts": [
+    "Nainital",
+    "Dehradun"
+   ],
+   "themes": [
+    "Climate Action",
+    "Waste & Circularity"
+   ],
+   "hq": "A-703, Golden Chariot, Old Lokhandwala, Andheri (W), Mumbai, Maharashtra",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2017",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/1BPV/recity/"
+   ],
+   "what": "Promotes sustainable plastic waste management by advancing circular solutions and connecting diverse stakeholders globally (give.do lists Uttarakhand programme districts)"
+  }
+ ],
+ "notes": "LEAD CAVEATS: (1) Darpan IDs (45) come from the 'VO ID / Darpan ID' field in give.do served HTML, which give.do comments out of the visible page; verify on ngodarpan.gov.in before publishing. (2) Themes for give.do-derived records map give.do org-wide sector tags, not Uttarakhand-specific work. (3) WCS-India CIN read by OCR from a scanned audited statement; verify on MCA. Other CINs from falconebiz.com (MCA mirror). (4) Shared web-search quota ran out mid-run; UPASaC/ULIPH/IFAD REAP, SECURE Himalaya, ICAR-VPKAS, NABARD, CSR companies (HDFC, ITC, NTPC, THDC, Tata Motors), Lok Chetna Manch, Beej Bachao Andolan, Maiti Andolan, Lok Jeevan Vikas Bharati, Uttarakhand Mahila Parishad, Mahila Haat not verified and not included. Uttarayan (RF partner) is a West Bengal org, excluded; Himalaya Unnati Mission shows no Uttarakhand site. | BATCH NOTES: Darpan IDs: all from give.do profile pages, where the 'VO ID / Darpan ID' field is present in the served HTML but inside an HTML comment (not visibly rendered); verify before publishing. CHIRAG Darpan is DL (Delhi) series, consistent with its Delhi society reg no 16928. CINs from falconebiz.com company pages (MCA mirror). Uttarayan (Rainmatter partner) is Uttarayan Wildlife working on elephant corridors in southwest Bengal per rainmatter.org/partners: NOT an Uttarakhand org, excluded. Grassroots districts: give.do says 800+ villages in 12 districts of UK and HP but names none; only Almora (HQ) recorded. Districts for SUVIDHA, Sanjeevani, Prayas, CHINAR (Nainital) come from give.do project-district listing pages, which can be looser than profile programme lists (e.g. CHIRAG appears in the Almora listing though its profile lists only Bageshwar, Nainital, Dehradun; Almora not added for CHIRAG). Orgs listed under all six Kumaon districts treated as state-level. Shramyog: Sult region named, district not stated in source, so districts empty. Manav Sewa Samaj: HQ Bhimtal only. Avani founded 1996 per give.do (registered 1999-2000). Kumaon Earthcraft cooperative not separately verifiable (mentioned on Avani site as Earthcraft Cooperative); folded into Avani record. KGU registered office is Delhi. Not found / not verified (web search quota exhausted mid-run): Lok Chetna Manch (only a Darpan listing snippet with Haldwani reg 1548/1983-84, not opened), Uttarakhand Mahila Parishad, Sri Aurobindo Ashram Van Niwas, Pahal, Himalayan Seva Sangh, SEED, Mahila Haat, CHEA and USNPSS Darpan/CSR IDs, Panchachuli/Umang/INHERE districts beyond HQ. | WebSearch budget for the session was exhausted at the start, so give.do / GuideStar / zaubacorp lookups could not be run; IDs come only from org sites and PDFs opened directly. No NGO Darpan ID was printed on any page opened. WCS-India CIN read by OCR from a scanned audited statement (shown as 'U74999KA201 1NPLO58034'); verify on MCA. Districts kept strictly to explicit mentions. Not added though named by sources: Waste Warriors also works at Corbett/Ramnagar and Kempty (district not stated in source); HARC fruit programme blocks Naugaon, Chakrata, Kapkot (district not stated); Himmotthan names an Almora Kumaun regional office; Titli Trust lists Gangotri, Munsiari, Pawalgarh, Devalsari, Jharipani; WCS/Titli Tehri Garhwal is from Grove meeting at Maletha/Devprayag plus Tehri SDFO and Narendranagar division attendance. HESCO: hesco.in now redirects to an unrelated site, so website NF. HARC HQ not printed on pages fetched. Not verified (no reachable source this run): Shri Bhuvneshwari Mahila Ashram, Mountain Children's Foundation, Beej Bachao Andolan, Lok Jeevan Vikas Bharati, Uttarakhand Jan Jagriti Sansthan, Maiti Andolan, JASP, Mahila Samakhya Uttarakhand, CORD (Chinmaya). rainmatter.org/partners confirms Waste Warriors and WCS, India. | Session web-search budget was exhausted after 1 search; all other facts come from direct fetches of official sites, Wikipedia and the World Bank projects API. Not verified (excluded): UPASaC and its CIN, ULIPH, IFAD REAP districts, Uttarakhand Gramya Vikas Samiti (site 500), ICAR-VPKAS Almora (site unreachable), NABARD Uttarakhand RO (TLS error), GIZ Uttarakhand, JICA forest project (not named on JICA or Forest Dept pages), HNBGU/Kumaun field programmes, CEDAR-CHIRAG springs link (not stated on either site). Himalaya Unnati Mission is on rainmatter.org/partners (2022) but its site names no Uttarakhand location, so not recorded. GBPNIHE Garhwal Regional Centre is at Srinagar (Garhwal) and work at Valley of Flowers and Badri Van, but source names no district so only Almora listed. SARRA page lists 12 districts (Tehri not shown). USRLM covers 13 districts but names none. World Bank API gives no district list for UCRRFP, Gramya II, U-PREPARE. SECURE Himalaya dropped: GEF page (thegef.org/projects-operations/projects/9148) confirms UNDP/MoEF&CC project but names no state or district; UNDP pages returned 403. All darpan/cin NF (govt and academic bodies). | Web search budget was exhausted at start, so research relied on direct WebFetch of known/guessable URLs. Himmotthan: reg no 78/2007-2008 (give.do); Darpan not printed. give.do slug /discover/SWC/ resolves to Himmotthan for any slug, so other orgs' give.do IDs not obtained. Tata Trusts springshed page did NOT name Tehri/Rudraprayag/Pithoragarh districts as briefed; Himmotthan districts come from its own office and WASH pages. ILSP blocks (Garur, Tharali, Augustmuni) not mapped to districts to avoid inference. 15 implementation partners from Himmotthan partner page (med confidence, third-party). CHIRAG says 211 springs in 8 districts but only Nainital and Almora named. Goonj Rishikesh/Syampur offices not mapped to districts. Waste Warriors founded year from site footer 'since 2012'. Blocked/unverified: Azim Premji Foundation (403), WWF-India (403), Smile Foundation (403), CEEW (403), zaubacorp (403, no CINs), Corbett Foundation (no Uttarakhand content found), PRADAN, Kalpavriksh, NCF, ATREE, SayTrees, Pragya, Sewa International, SBI Foundation, THDC CSR, Coca-Cola Anandana, HDFC/ITC/NTPC/Nestle/Tata Motors CSR (not verified). Himalaya Unnati Mission (rf partner) site shows no Uttarakhand content. HESCO domain redirects to unrelated site; skipped. No Darpan IDs or CINs found for any record. | Lead-agent patches from give.do profiles. Give.do profiles for CHIRAG, Avani, Waste Warriors and Himmotthan print FCRA/CSR-1 but no NGO Darpan ID. | Give.do pass by lead agent: profile pages and give.do project-district listings (crawled 2026-12-14 for all 13 districts). Darpan IDs read from the 'VO ID / Darpan ID' field present in give.do served HTML (commented out of the visible page); verify on ngodarpan.gov.in before publishing. Districts = give.do programme districts (profile badges plus project-district index).",
+ "sources": [
+  "http://dhara.org.in/",
+  "http://www.atindia.org",
+  "http://www.pejks.org",
+  "https://aarohi.org/about/",
+  "https://aarohi.org/work/education.php",
+  "https://aarohi.org/work/health.php",
+  "https://aarohi.org/work/livelihoods.php",
+  "https://avani-kumaon.org/communities-we-work-with/",
+  "https://avani-kumaon.org/contact-us/",
+  "https://avani-kumaon.org/village-based-centres/",
+  "https://azimpremjifoundation.org/node/372",
+  "https://azimpremjifoundation.org/node/377",
+  "https://chirag.org/contact",
+  "https://chirag.org/what-we-do/natural-resource-management/spring-recharge",
+  "https://chirag.org/who-we-are/area",
+  "https://discover.give.do/182R/central-himalayan-rural-action-group-chirag/",
+  "https://discover.give.do/FQT/shri-bhuvneshwari-mahila-ashram",
+  "https://discover.give.do/STH/avani-kumaon/",
+  "https://discover.give.do/SWC/himmotthan-society/",
+  "https://discover.give.do/T3N/waste-warriors-society/",
+  "https://en.wikipedia.org/wiki/Anil_Prakash_Joshi",
+  "https://en.wikipedia.org/wiki/Chandi_Prasad_Bhatt",
+  "https://en.wikipedia.org/wiki/G._B._Pant_National_Institute_of_Himalayan_Environment",
+  "https://en.wikipedia.org/wiki/Indian_Institute_of_Remote_Sensing",
+  "https://en.wikipedia.org/wiki/Sachidanand_Bharti",
+  "https://en.wikipedia.org/wiki/Uttarakhand_Forest_Department",
+  "https://en.wikipedia.org/wiki/Vandana_Shiva",
+  "https://forest.uk.gov.in/",
+  "https://fri.icfre.gov.in/",
+  "https://give.do/discover/17NK/anandana/",
+  "https://give.do/discover/17O4/wildlife-protection-society-of-india/",
+  "https://give.do/discover/17O8/navdanya/",
+  "https://give.do/discover/182R/central-himalayan-rural-action-group-chirag/",
+  "https://give.do/discover/195R/dev-bhoomi-samiti/",
+  "https://give.do/discover/1965/sruti/",
+  "https://give.do/discover/19HS/grow-trees/",
+  "https://give.do/discover/19S4/healing-himalayas-foundation/",
+  "https://give.do/discover/19TP/the-corbett-foundation/",
+  "https://give.do/discover/19U1/aarohi-society/",
+  "https://give.do/discover/1AFN/samoon-foundation/",
+  "https://give.do/discover/1AKQ/creative-attempts-in-rural-development-card/",
+  "https://give.do/discover/1B1H/danpur-himalyan-rural-and-agriculture-society/",
+  "https://give.do/discover/1BA9/ganga-action-parivar/",
+  "https://give.do/discover/1BPV/recity/",
+  "https://give.do/discover/1BUD/kisan-kalyan-foundation/",
+  "https://give.do/discover/1BVJ/the-himadri-foundation/",
+  "https://give.do/discover/1BY2/indian-council-of-forestry-research-and-education/",
+  "https://give.do/discover/1CLH/seemant-sewa-foundation/",
+  "https://give.do/discover/1CRC/sustainable-action-for-himalayas-society-sahas/",
+  "https://give.do/discover/3PW/gene-campaign/",
+  "https://give.do/discover/49P/sewa-international/",
+  "https://give.do/discover/4EI/seeds/",
+  "https://give.do/discover/4FM/the-energy-and-resources-institute/",
+  "https://give.do/discover/83X/ambuja-cement-foundation/",
+  "https://give.do/discover/FHN/appropriate-technology-india/",
+  "https://give.do/discover/FIK/bhoomi-sanstha/",
+  "https://give.do/discover/FIU/central-himalayan-institute-for-nature-and-applied-researchchinar/",
+  "https://give.do/discover/FJ8/divine-himalayan-foundation/",
+  "https://give.do/discover/FJT/gram-sewa-sansthan-gss/",
+  "https://give.do/discover/FK4/green-hills-trust/",
+  "https://give.do/discover/FL7/info-international-educational-and-welfare-society/",
+  "https://give.do/discover/FLA/institute-of-social-developmentisd/",
+  "https://give.do/discover/FNE/manav-sewa-samaj/",
+  "https://give.do/discover/FNN/mount-valley-development-association/",
+  "https://give.do/discover/FNO/mountain-childrens-foundation/",
+  "https://give.do/discover/FOH/pan-himalayan-grassroots-development-foundation/",
+  "https://give.do/discover/FOQ/paryavaran-evam-jan-kalyan-samiti/",
+  "https://give.do/discover/FOX/peoples-science-institute/",
+  "https://give.do/discover/FP5/prayas-trust/",
+  "https://give.do/discover/FPY/sanjeevani-vikas-evam-jan-kalyan-samiti/",
+  "https://give.do/discover/FRA/society-for-peoples-action-and-rural-development-in-himalayan-area/",
+  "https://give.do/discover/FRC/society-for-the-upliftment-of-villagers-and-development-of-himalayan-areas/",
+  "https://give.do/discover/FRN/sumati-foundation/",
+  "https://give.do/discover/LDS/goonj/",
+  "https://give.do/discover/QK2/saytrees-environmental-trust/",
+  "https://give.do/discover/STH/avani-kumaon/",
+  "https://give.do/discover/SWC/himmotthan-society/",
+  "https://give.do/discover/SX5/kalap-trust/",
+  "https://give.do/discover/T02/rashtriya-janhit-sewa-sansthan/",
+  "https://give.do/discover/T0Y/sankalptaru-foundation/",
+  "https://give.do/discover/city/Almora/",
+  "https://give.do/discover/city/Haldwani/",
+  "https://give.do/discover/city/Kichha/",
+  "https://give.do/discover/project-district/Almora/",
+  "https://give.do/discover/project-district/Bageshwar/",
+  "https://give.do/discover/project-district/Nainital/",
+  "https://give.do/discover/project-district/Pithoragarh/",
+  "https://give.do/ngos/goonj",
+  "https://give.do/ngos/waste-warriors-society",
+  "https://give.do/nonprofits/swami-vivekanand-health-mission-society",
+  "https://globalinch.org/organisation/bhuvneshwari-mahila-ashram/",
+  "https://globalinch.org/organisation/jan-jagaran-samity/",
+  "https://goonj.org/",
+  "https://goonj.org/our-offices/",
+  "https://grove.rainmatter.org/t/collaborations-for-conservation/3923/14",
+  "https://grove.rainmatter.org/t/waste-warriors-building-knowledge-growing-an-ecosystem-scaling-solutions-apr-25-to-mar-26/5035/1",
+  "https://hihtindia.org/about-rdi/",
+  "https://hihtindia.org/about-us/",
+  "https://hihtindia.org/village-development/",
+  "https://himmotthan.org/",
+  "https://himmotthan.org/Livestock/LivestockIntroduction.aspx",
+  "https://himmotthan.org/Partnership/ILSP.aspx",
+  "https://himmotthan.org/Partnership/Skill_Development.aspx",
+  "https://himmotthan.org/Wash/currentscale.aspx",
+  "https://himmotthan.org/partners/fundingagencies.aspx",
+  "https://himmotthan.org/partners/implementationpartner.aspx",
+  "https://navdanya.org/",
+  "https://navdanya.org/our-organisation/",
+  "https://nmhs.org.in/",
+  "https://nmhs.org.in/MG_07_2017_18.php",
+  "https://nmhs.org.in/MG_08_2016_17.php",
+  "https://peoplesscienceinstitute.org/aboutUs/",
+  "https://peoplesscienceinstitute.org/aboutUs/Annual%20Report%202023-24%20(PSI)%20(F)%20091224.pdf",
+  "https://rainmatter.org/partners",
+  "https://rlek.org/geographic-area-of-work/",
+  "https://rlek.org/historybackground/",
+  "https://sarra.uk.gov.in/",
+  "https://sbb.uk.gov.in/",
+  "https://sdcuk.in/",
+  "https://sdcuk.in/about/",
+  "https://search.worldbank.org/api/v2/projects?format=json&id=P179357,P131235&fl=id,project_name,project_abstract,locations,totalamt,closingdate",
+  "https://search.worldbank.org/api/v2/projects?format=json&id=P179749&fl=id,project_name,project_abstract,locations,totalamt,closingdate",
+  "https://search.worldbank.org/api/v2/projects?format=json&qterm=uttarakhand&fl=id,project_name,boardapprovaldate,status,impagency&rows=20",
+  "https://sidhsri.org/",
+  "https://sidhsri.org/index.php/sidh-yatra.html",
+  "https://tatatrusts.org/our-work/livelihood/water-conservation-irrigation-management/springshed-management-uttarakhand",
+  "https://thecsruniverse.com/organisation/uttarakhand-seva-nidhi-paryavaran-shiksha-sansthan-almora",
+  "https://thehansfoundation.org/2022/03/22/primary-healthcare-mobile-medical-units/",
+  "https://titlitrust.org/",
+  "https://titlitrust.org/about-titli-trust/",
+  "https://titlitrust.org/contact/",
+  "https://ucost.uk.gov.in/",
+  "https://uksrlm.uk.gov.in/",
+  "https://umang-himalaya.com/about-us/",
+  "https://usac.uk.gov.in/",
+  "https://usdma.uk.gov.in/",
+  "https://v1.wii.gov.in/node/3477",
+  "https://vikalpsangam.org/article/shramyog-how-a-remote-himalayan-region-sult-is-empowering-itself/",
+  "https://wastewarriors.org/",
+  "https://wastewarriors.org/about-us/",
+  "https://wastewarriors.org/our-resources/reports/",
+  "https://wastewarriors.org/wp-content/uploads/2026/11/Final-of-WW-Annual-Report-25-26.pdf",
+  "https://wcsindia.org/about-us/",
+  "https://wcsindia.org/wp-content/uploads/docs/financial-report/Financial-Statement-2024-25.pdf",
+  "https://wcsindia.org/wp-content/uploads/docs/financial-report/Financial-Statement-2024-25.pdf (scanned audited FY2024-25 statement, read by OCR)",
+  "https://wii.gov.in/",
+  "https://wmduk.gov.in/",
+  "https://wri-india.org/events/2021/1/online-training-greenhouse-gas-inventory-and-inclusive-climate-action-planning-urban",
+  "https://wri-india.org/media/release-weaving-climate-data-resilience-planning-uttarakhand",
+  "https://www.aarohi.org/contact.php",
+  "https://www.atindia.org/",
+  "https://www.atindia.org/about",
+  "https://www.atindia.org/blog",
+  "https://www.avani-kumaon.org/",
+  "https://www.cedarhimalaya.org/",
+  "https://www.cheaindia.org/",
+  "https://www.cheaindia.org/about.php",
+  "https://www.chinarindia.com/contact",
+  "https://www.chinarindia.com/projects",
+  "https://www.chirag.org/",
+  "https://www.chirag.org/about-us/",
+  "https://www.dsgroup.com/front/img/disclosures/Impact-Assessment/Recharging-Springs-for-Water-Security-Nainital-%20Uttarakhand.pdf",
+  "https://www.falconebiz.com/company/AVANI-BIO-ENERGY-PRIVATE-LIMITED-U40300UR2011PTC033505",
+  "https://www.falconebiz.com/company/KUMAUN-GRAMEEN-UDYOG-U85320DL1996NPL079750",
+  "https://www.falconebiz.com/company/MAHILA-UMANG-PRODUCERS-COMPANY-LIMITED-U74900UR2009PTC032756",
+  "https://www.falconebiz.com/company/PANCHACHULI-WOMEN-WEAVERS-U17291UR2005NPL030833",
+  "https://www.fao.org/mountain-partnership/members/detail/pan-himalayan-grassroots-development-foundation/en",
+  "https://www.gbpihed.gov.in/",
+  "https://www.gbpihed.gov.in/About_Institute.php",
+  "https://www.gbpuat.ac.in/",
+  "https://www.grassrootsindia.com/",
+  "https://www.harcindia.org/",
+  "https://www.harcindia.org/history.php",
+  "https://www.harcindia.org/legal-docs.php",
+  "https://www.hihtindia.org/",
+  "https://www.icfre.gov.in/",
+  "https://www.iitr.ac.in/",
+  "https://www.kilmora.in/",
+  "https://www.kilmora.in/pages/about-us",
+  "https://www.navdanya.org/",
+  "https://www.navdanya.org/contact-us/",
+  "https://www.peoplesscienceinstitute.org/",
+  "https://www.rlek.org/",
+  "https://www.thehansfoundation.org/",
+  "https://www.uocb.org/",
+  "https://www.wihg.res.in/",
+  "https://www.wihg.res.in/glaciology",
+  "https://www.wikipedia.org/wiki/Lalit_Pande"
+ ]
+}

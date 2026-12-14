@@ -1,0 +1,34 @@
+# Himalaya Landscape: research spec (shared by all research agents)
+
+Project: "Who Does What Where" district-level ecosystem map of the Indian Himalayan Region (IHR, 149 LGD districts,
+list in data/ihr_districts.json) with Nepal / Bhutan / Pakistan-administered / Tibet as country-level context.
+Audience: Rainmatter Foundation partnership & ecosystem team. Will be PUBLISHED publicly.
+
+## Hard rules
+- ONLY credible, sourced, verified facts. No general knowledge, no inference. Every record carries >=1 source URL
+  you actually opened or saw in a search result. If unknown, write "NF" (not found). Never guess an ID.
+- District names MUST be spelled exactly as in data/ihr_districts.json (e.g. "Lahul And Spiti", "Uttar Kashi",
+  "Rudra Prayag", "Leh Ladakh", "Udam Singh Nagar", "Pauri Garhwal", "Tehri Garhwal", "Gangtok", "Mangan").
+  If a source only names a state, leave districts [] and put the state in states.
+- Registration IDs: look for the org's NGO Darpan Unique ID (format like "UK/2017/0123456", from ngodarpan.gov.in,
+  the org's own website/annual report/CSR-1 page, or GuideStar/GiveIndia/Credibility Alliance listings) and/or
+  MCA CIN (21 chars, e.g. "U85300UR2010NPL012345", from MCA/zaubacorp/tofler/thecompanycheck for Section 8 cos)
+  and CSR-1 registration number ("CSR00012345") where reported. Record exactly as reported + the URL where seen.
+  Mark "NF" if not found. Do NOT fabricate.
+- Confidence: high = org's own site/report names the district; med = credible third party names it; low = state-level only.
+
+## Controlled theme vocabulary (use only these)
+Education; Health & Nutrition; Women & Gender; Livelihoods & Rural Dev; Agriculture & Horticulture;
+Forests & Commons; Water & Springs; Biodiversity & Wildlife; Disaster Risk & Glaciers; Climate Action;
+Clean Energy; Governance & Rights; Skills & Enterprise; Tourism & Culture; Waste & Circularity
+
+## Actor record (JSON)
+{"name":"", "kind":"ngo|se|academic|network|govt|cbo|research|fpo", "group":"rf|broader",
+ "states":["Uttarakhand"], "districts":["Almora"], "themes":["Water & Springs"],
+ "hq":"", "website":"", "darpan_id":"NF", "darpan_src":"", "cin":"NF", "cin_src":"", "csr1":"NF",
+ "fcra":"NF", "founded":"", "confidence":"high|med|low", "sources":["https://..."], "what":"one factual line"}
+group "rf" = listed on rainmatter.org/partners (check that page).
+
+Write your output as a single JSON file: {"actors":[...], "notes":"gaps/caveats", "sources":[...]} at the path given.
+Aim for depth: as many genuinely present actors as you can verify (target 40+ for a big region).
+Keep prose out of the file; keep "what" to one short factual line. No em-dashes in any text.

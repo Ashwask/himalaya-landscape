@@ -1,0 +1,2443 @@
+{
+ "actors": [
+  {
+   "name": "Waste Warriors Society",
+   "kind": "ngo",
+   "group": "rf",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Kangra",
+    "Kullu",
+    "Shimla",
+    "Solan"
+   ],
+   "themes": [
+    "Waste & Circularity",
+    "Tourism & Culture"
+   ],
+   "hq": "Dehradun, Uttarakhand",
+   "website": "https://wastewarriors.org",
+   "darpan_id": "UA/2017/0164296",
+   "darpan_src": "https://give.do/discover/T3N/waste-warriors-society/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "CSR0002589",
+   "fcra": "347900198",
+   "founded": "2012",
+   "confidence": "high",
+   "sources": [
+    "https://grove.rainmatter.org/t/waste-warriors-building-knowledge-growing-an-ecosystem-scaling-solutions-apr-25-to-mar-26/5035/1",
+    "https://grove.rainmatter.org/t/summit-25-the-mountain-cleaners/3905/1",
+    "https://wastewarriors.org/about-us/",
+    "https://give.do/discover/T3N/waste-warriors-society/",
+    "https://www.rainmatter.org/partners"
+   ],
+   "what": "Runs user-fee waste services, a Dharamshala MRF and Eco Daan; MoU with HP Rural Department; works in Dharamshala, Bir, Manali, Shimla, Kasauli."
+  },
+  {
+   "name": "Nature Conservation Foundation (High Altitudes programme)",
+   "kind": "ngo",
+   "group": "rf",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Lahul And Spiti"
+   ],
+   "themes": [
+    "Biodiversity & Wildlife",
+    "Climate Action"
+   ],
+   "hq": "Mysore, Karnataka",
+   "website": "https://www.ncf-india.org/high-altitudes",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1996",
+   "confidence": "high",
+   "sources": [
+    "https://grove.rainmatter.org/t/nature-conservation-foundation-ncf-updates/4549/4",
+    "https://grove.rainmatter.org/t/nature-conservation-foundation-ncf-updates/4549/9",
+    "https://hpforest.gov.in/project-snow-leopard",
+    "https://thecsruniverse.com/organisation/nature-conservation-foundation",
+    "https://www.rainmatter.org/partners"
+   ],
+   "what": "Snow leopard research and community conservation in Spiti (Kibber) with HP Forest Department; climate vulnerability research in Lug Valley."
+  },
+  {
+   "name": "Kalpavriksh",
+   "kind": "ngo",
+   "group": "rf",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Kangra"
+   ],
+   "themes": [
+    "Education",
+    "Governance & Rights"
+   ],
+   "hq": "Pune, Maharashtra",
+   "website": "https://kalpavriksh.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://grove.rainmatter.org/t/alternatives-courses-and-decentres/4361/3",
+    "https://sambhaavnaa.org/contact/",
+    "https://www.rainmatter.org/partners"
+   ],
+   "what": "Co-ran a residential alternatives course at the Sambhaavnaa Institute campus (Kandbari, Palampur) via the Alternatives Learning Collective."
+  },
+  {
+   "name": "CSTEP (Center for Study of Science, Technology and Policy)",
+   "kind": "research",
+   "group": "rf",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Shimla"
+   ],
+   "themes": [
+    "Water & Springs",
+    "Disaster Risk & Glaciers"
+   ],
+   "hq": "Bengaluru, Karnataka",
+   "website": "https://cstep.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "high",
+   "sources": [
+    "https://grove.rainmatter.org/t/cstep-updates-from-august-to-october-2026/5301/1",
+    "https://www.rainmatter.org/partners"
+   ],
+   "what": "With HP Forest Department, mapping springs, assessing hazard risk and building a springshed decision support system."
+  },
+  {
+   "name": "Wild Shaale @ Centre for Wildlife Studies",
+   "kind": "research",
+   "group": "rf",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [],
+   "themes": [
+    "Biodiversity & Wildlife"
+   ],
+   "hq": "Bengaluru, Karnataka",
+   "website": "https://cwsindia.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "low",
+   "sources": [
+    "https://grove.rainmatter.org/t/into-the-wild-with-cws/3334/5",
+    "https://www.rainmatter.org/partners"
+   ],
+   "what": "Published a study on risk pathways of leopard attacks on people in Himachal Pradesh."
+  },
+  {
+   "name": "Himalaya Unnati Mission",
+   "kind": "network",
+   "group": "rf",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [],
+   "themes": [
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "low",
+   "sources": [
+    "https://grove.rainmatter.org/t/hum-soth-update-2024-25/4569/1",
+    "https://www.rainmatter.org/partners"
+   ],
+   "what": "Added new HUM landscapes in Himachal Pradesh under its State of the Himalaya (SoTH) process."
+  },
+  {
+   "name": "Sustainable Futures Collaborative",
+   "kind": "research",
+   "group": "rf",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [],
+   "themes": [
+    "Climate Action",
+    "Governance & Rights"
+   ],
+   "hq": "New Delhi",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "low",
+   "sources": [
+    "https://grove.rainmatter.org/t/sfcs-annual-report-2025-26-the-year-our-questions-converged/5254/1",
+    "https://www.rainmatter.org/partners"
+   ],
+   "what": "Supported a climate-focused Human Development Report for Himachal Pradesh."
+  },
+  {
+   "name": "Goonj",
+   "kind": "ngo",
+   "group": "rf",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Solan"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Waste & Circularity",
+    "Disaster Risk & Glaciers"
+   ],
+   "hq": "New Delhi",
+   "website": "https://goonj.org",
+   "darpan_id": "DL/2017/0165667",
+   "darpan_src": "https://give.do/discover/LDS/goonj/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "CSR00000291",
+   "fcra": "231660618",
+   "founded": "2003",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/LDS/goonj/",
+    "https://www.rainmatter.org/partners"
+   ],
+   "what": "Rural development using discarded urban material; give.do lists a project in Solan."
+  },
+  {
+   "name": "Ecological Restoration Alliance (ERA-India)",
+   "kind": "network",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Shimla"
+   ],
+   "themes": [
+    "Forests & Commons",
+    "Education"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "high",
+   "sources": [
+    "https://grove.rainmatter.org/t/ecological-restoration-alliance-era-india-2026-2027-updates/5183/1"
+   ],
+   "what": "Ran a 3-day Introduction to Restoration course for Green Hub Western Himalayas fellows at Theog, Shimla (July 2026)."
+  },
+  {
+   "name": "Jagori Rural Charitable Trust (Jagori Grameen)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Kangra",
+    "Chamba",
+    "Sirmaur"
+   ],
+   "themes": [
+    "Women & Gender",
+    "Governance & Rights"
+   ],
+   "hq": "Rakkar, Sidhbari, Dharamshala, Kangra",
+   "website": "https://jagorigrameen.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2002",
+   "confidence": "med",
+   "sources": [
+    "https://thecsruniverse.com/organisation/jagori-rural-charitable-trust",
+    "https://www.developmentaid.org/organizations/view/604851/jagori-rural-charitable-trust-jagori-grameen",
+    "https://vikalpsangam.org/article/kankana-trivedi-jagori-hp/"
+   ],
+   "what": "Feminist rural trust; Nari Adalat on domestic violence and girls' fellowships in Chamba, Kangra and Sirmaur."
+  },
+  {
+   "name": "Himdhara Environment Research and Action Collective",
+   "kind": "research",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Kinnaur",
+    "Kullu"
+   ],
+   "themes": [
+    "Governance & Rights",
+    "Disaster Risk & Glaciers",
+    "Forests & Commons"
+   ],
+   "hq": "",
+   "website": "https://www.himdhara.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.himdhara.org/",
+    "https://www.landconflictwatch.org/researchers/himdhara-environment-research-and-action-collective",
+    "https://www.downtoearth.org.in/news/climate-change/himalayas-not-fragile-disasters-there-not-natural-don-t-just-have-to-be-managed-study-92227"
+   ],
+   "what": "Non-registered collective researching hydropower, forest rights and disasters; youth dialogue in Kullu, fieldwork in Kinnaur."
+  },
+  {
+   "name": "Ecosphere (Spiti Ecosphere)",
+   "kind": "se",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Lahul And Spiti"
+   ],
+   "themes": [
+    "Tourism & Culture",
+    "Livelihoods & Rural Dev",
+    "Clean Energy"
+   ],
+   "hq": "Kaza, Spiti",
+   "website": "https://spitiecosphere.com",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2002",
+   "confidence": "high",
+   "sources": [
+    "https://spitiecosphere.com/about-us",
+    "https://en.wikipedia.org/wiki/Ecosphere_(social_enterprise)"
+   ],
+   "what": "Kaza-based responsible travel social enterprise whose tourism income funds community initiatives in Spiti."
+  },
+  {
+   "name": "MUSE",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Lahul And Spiti"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Tourism & Culture",
+    "Women & Gender"
+   ],
+   "hq": "Sanjauli, Shimla",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2002",
+   "confidence": "med",
+   "sources": [
+    "https://thecsruniverse.com/organisation/muse",
+    "https://spitiecosphere.com/about-us"
+   ],
+   "what": "Society behind a women-run seabuckthorn processing enterprise and homestays in Lahaul and Spiti; root NGO of Ecosphere."
+  },
+  {
+   "name": "Healing Himalayas Foundation",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Kinnaur",
+    "Lahul And Spiti",
+    "Kullu",
+    "Shimla",
+    "Chamba"
+   ],
+   "themes": [
+    "Waste & Circularity"
+   ],
+   "hq": "New Delhi",
+   "website": "https://healinghimalayas.org",
+   "darpan_id": "DL/2017/0174447",
+   "darpan_src": "https://give.do/discover/19S4/healing-himalayas-foundation/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "CSR00002419",
+   "fcra": "231661884",
+   "founded": "2016",
+   "confidence": "high",
+   "sources": [
+    "https://healinghimalayas.org/",
+    "https://give.do/discover/19S4/healing-himalayas-foundation/",
+    "https://thecsruniverse.com/organisation/healing-himalayas-foundation"
+   ],
+   "what": "Builds circular waste systems and MRFs (first at Rakcham, Kinnaur); door-to-door collection incl. Koksar, Lahaul."
+  },
+  {
+   "name": "Pragya",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Kinnaur",
+    "Lahul And Spiti",
+    "Chamba"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Biodiversity & Wildlife",
+    "Health & Nutrition"
+   ],
+   "hq": "Gurgaon, Haryana",
+   "website": "https://www.pragya.org",
+   "darpan_id": "HR/2017/0150842",
+   "darpan_src": "https://give.do/discover/KRZ/pragya/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "172270014",
+   "founded": "1995",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/KRZ/pragya/",
+    "https://www.pragya.org/"
+   ],
+   "what": "Himalayan ecosystem conservation and development NGO; give.do lists work in Kinnaur, Chamba and Lahaul and Spiti."
+  },
+  {
+   "name": "Sambhaavnaa Institute of Public Policy and Politics",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Kangra"
+   ],
+   "themes": [
+    "Education",
+    "Governance & Rights"
+   ],
+   "hq": "Kandbari, Palampur, Kangra",
+   "website": "https://www.sambhaavnaa.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "high",
+   "sources": [
+    "https://www.sambhaavnaa.org/about/",
+    "https://sambhaavnaa.org/contact/"
+   ],
+   "what": "Alternative learning space for social and political change at village Kandbari, Palampur."
+  },
+  {
+   "name": "Himalayan Research Group",
+   "kind": "research",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Shimla",
+    "Kinnaur",
+    "Kullu",
+    "Mandi"
+   ],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Livelihoods & Rural Dev",
+    "Clean Energy"
+   ],
+   "hq": "Chotta Shimla, Shimla",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1997",
+   "confidence": "med",
+   "sources": [
+    "https://thecsruniverse.com/organisation/himalayan-research-group",
+    "https://www.indiascienceandtechnology.gov.in/research/technological-interventions-and-networking-basic-community-needs-mountains-himachal-himalayas"
+   ],
+   "what": "Applies science and technology transfer for mountain livelihoods; DST-funded project on community needs in Himachal Himalayas."
+  },
+  {
+   "name": "Society for Social Uplift Through Rural Action (SUTRA)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Solan"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Women & Gender"
+   ],
+   "hq": "Jagjit Nagar, Solan",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1985",
+   "confidence": "med",
+   "sources": [
+    "https://thecsruniverse.com/organisation/society-for-social-uplift-through-rural-action-sutra",
+    "https://www.oneindia.com/ngos-in-solan-211.html"
+   ],
+   "what": "Rural society at Jagjit Nagar registered 1985; CSR Universe lists Solan as operational district."
+  },
+  {
+   "name": "Peoples Action for People in Need (PAPN)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Sirmaur",
+    "Solan",
+    "Shimla"
+   ],
+   "themes": [
+    "Women & Gender",
+    "Forests & Commons",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Shimla",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1983",
+   "confidence": "med",
+   "sources": [
+    "https://thecsruniverse.com/organisation/peoples-action-for-people-in-need"
+   ],
+   "what": "Built 100+ CBOs in Trans-Giri; income loans to 5000+ women; Bal Panchayats, MGNREGA collectives, Forest Rights Committees."
+  },
+  {
+   "name": "Society for Rural Development and Action (SRDA)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Kangra"
+   ],
+   "themes": [
+    "Women & Gender",
+    "Agriculture & Horticulture",
+    "Forests & Commons"
+   ],
+   "hq": "Mandi",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1984",
+   "confidence": "med",
+   "sources": [
+    "https://thecsruniverse.com/organisation/society-for-rural-development-and-action"
+   ],
+   "what": "Formed 120 SHGs and 55 Mahila Mandals active in forest protection; organised 800+ single women; SRI training."
+  },
+  {
+   "name": "Society for Technology and Development (STD)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Mandi"
+   ],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Skills & Enterprise",
+    "Women & Gender"
+   ],
+   "hq": "Village Malori, Balh, Mandi",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1990",
+   "confidence": "med",
+   "sources": [
+    "https://thecsruniverse.com/organisation/society-for-technology-and-development"
+   ],
+   "what": "Adaptive research and dissemination of rural technologies; CSR Universe lists all HP districts except Hamirpur as operational."
+  },
+  {
+   "name": "Nav Chetna",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Shimla"
+   ],
+   "themes": [
+    "Women & Gender",
+    "Skills & Enterprise",
+    "Health & Nutrition"
+   ],
+   "hq": "Khalini, Shimla",
+   "website": "https://navchetna.ngo",
+   "darpan_id": "HP/2013/0067160",
+   "darpan_src": "https://give.do/discover/H3D/nav-chetna/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "CSR00009294",
+   "fcra": "NF",
+   "founded": "2005",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/H3D/nav-chetna/",
+    "https://thecsruniverse.com/organisation/nav-chetna"
+   ],
+   "what": "Society (Reg. 253/2005) on women's and children's education, vocational training and health; lists operations across all 12 HP districts."
+  },
+  {
+   "name": "Himalyan Chetna Society for Education and Social Welfare",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Hamirpur"
+   ],
+   "themes": [
+    "Education"
+   ],
+   "hq": "Hamirpur",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2004",
+   "confidence": "med",
+   "sources": [
+    "https://thecsruniverse.com/organisation/himalyan-chetna-society-for-education-and-social-welfare"
+   ],
+   "what": "Education and social welfare society operating in Hamirpur."
+  },
+  {
+   "name": "Himachal Pradesh Voluntary Health Association (HPVHA)",
+   "kind": "network",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Bilaspur",
+    "Chamba",
+    "Kangra",
+    "Kinnaur",
+    "Kullu",
+    "Lahul And Spiti",
+    "Mandi",
+    "Shimla",
+    "Sirmaur",
+    "Solan",
+    "Una"
+   ],
+   "themes": [
+    "Health & Nutrition"
+   ],
+   "hq": "New Shimla, Shimla",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1987",
+   "confidence": "med",
+   "sources": [
+    "https://thecsruniverse.com/organisation/himachal-pradesh-voluntary-health-association"
+   ],
+   "what": "State voluntary health association running health and development projects across 11 districts."
+  },
+  {
+   "name": "Mahila Kalyan Parishad",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Kinnaur"
+   ],
+   "themes": [
+    "Health & Nutrition",
+    "Women & Gender"
+   ],
+   "hq": "Reckong Peo, Kinnaur",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1988",
+   "confidence": "med",
+   "sources": [
+    "https://thecsruniverse.com/organisation/mahila-kalyan-parishad"
+   ],
+   "what": "Kinnaur-based society working on health and family welfare."
+  },
+  {
+   "name": "Himalayan Nature Society",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Kangra"
+   ],
+   "themes": [
+    "Biodiversity & Wildlife",
+    "Education"
+   ],
+   "hq": "Dharamshala, Kangra",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1999",
+   "confidence": "med",
+   "sources": [
+    "https://thecsruniverse.com/organisation/himalayan-nature-society"
+   ],
+   "what": "Dharamshala society working on tribal ecology, Himalayan biodiversity and animal rescue."
+  },
+  {
+   "name": "Rural Centre for Human Interests (RUCHI)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Solan",
+    "Shimla"
+   ],
+   "themes": [
+    "Water & Springs",
+    "Livelihoods & Rural Dev",
+    "Health & Nutrition"
+   ],
+   "hq": "Bandh, Solan",
+   "website": "https://www.ruchi.org.in",
+   "darpan_id": "HP/2017/0166800",
+   "darpan_src": "https://give.do/discover/111H/rural-centre-for-human-interests/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "CSR00014076",
+   "fcra": "182520005",
+   "founded": "1980",
+   "confidence": "high",
+   "sources": [
+    "https://www.ruchi.org.in/",
+    "https://give.do/discover/111H/rural-centre-for-human-interests/",
+    "https://thecsruniverse.com/organisation/rural-centre-for-human-interests"
+   ],
+   "what": "Began 1980 in Chopal (Shimla); HQ Technology Resource Centre near Bandh, Solan; rural water and development work."
+  },
+  {
+   "name": "The Kalgidhar Society (Baru Sahib)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Sirmaur"
+   ],
+   "themes": [
+    "Education"
+   ],
+   "hq": "Baru Sahib, Sirmaur",
+   "website": "",
+   "darpan_id": "HP/2017/0150784",
+   "darpan_src": "https://give.do/discover/112F/the-kalgidhar-society/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "CSR00004523",
+   "fcra": "182520011",
+   "founded": "1982",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/112F/the-kalgidhar-society/",
+    "https://thecsruniverse.com/organisation/the-kalgidhar-society"
+   ],
+   "what": "Runs educational institutions and low-cost schools from Baru Sahib, Sirmaur."
+  },
+  {
+   "name": "PARAYAS Society",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Sirmaur"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Education",
+    "Health & Nutrition"
+   ],
+   "hq": "Paonta Sahib, Sirmaur",
+   "website": "",
+   "darpan_id": "HP/2009/0018357",
+   "darpan_src": "https://give.do/discover/18TB/parayas-society/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2002",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/18TB/parayas-society/",
+    "https://thecsruniverse.com/organisation/parayas-society"
+   ],
+   "what": "Sirmaur community organisation working on awareness, education, health and livelihoods."
+  },
+  {
+   "name": "Collective Efforts for Voluntary Action (CEVA)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Chamba",
+    "Kinnaur",
+    "Lahul And Spiti"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Agriculture & Horticulture"
+   ],
+   "hq": "Village Phindru, Sach, Pangi",
+   "website": "",
+   "darpan_id": "HP/2018/0188316",
+   "darpan_src": "https://give.do/discover/10YW/collective-efforts-for-voluntary-action/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "182430008",
+   "founded": "2012",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/10YW/collective-efforts-for-voluntary-action/",
+    "https://thecsruniverse.com/organisation/collective-efforts-for-voluntary-action"
+   ],
+   "what": "Works with indigenous communities in high Himalaya; promotes cash crops and apple orchards in tribal areas."
+  },
+  {
+   "name": "Keekli Charitable Trust",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Shimla"
+   ],
+   "themes": [
+    "Education",
+    "Health & Nutrition"
+   ],
+   "hq": "Shimla",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/1BS1/keekli-charitable-trust/"
+   ],
+   "what": "Shimla trust working on education, healthcare and empowerment of marginalised communities."
+  },
+  {
+   "name": "Chinmaya Organisation for Rural Development (CORD)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Kangra"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Women & Gender",
+    "Health & Nutrition"
+   ],
+   "hq": "Sidhbari, Kangra",
+   "website": "",
+   "darpan_id": "HP/2009/0009186",
+   "darpan_src": "https://give.do/discover/H14/chinmaya-organization-for-rural-development-cord/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "231660837",
+   "founded": "1985",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/H14/chinmaya-organization-for-rural-development-cord/"
+   ],
+   "what": "Integrated rural development programmes headquartered in Kangra."
+  },
+  {
+   "name": "Aavishkaar",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Kangra"
+   ],
+   "themes": [
+    "Education"
+   ],
+   "hq": "Palampur, Kangra",
+   "website": "https://www.aavishkaar.org",
+   "darpan_id": "HP/2017/0169176",
+   "darpan_src": "https://give.do/discover/10YI/aavishkaar/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "CSR00008485",
+   "fcra": "NF",
+   "founded": "2014",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/10YI/aavishkaar/",
+    "https://www.aavishkaar.org/"
+   ],
+   "what": "Palampur trust running science and maths education programmes for students and teachers."
+  },
+  {
+   "name": "Global Hands for Rural Development",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Kangra"
+   ],
+   "themes": [
+    "Education",
+    "Women & Gender"
+   ],
+   "hq": "Palampur, Kangra",
+   "website": "",
+   "darpan_id": "HP/2017/0117828",
+   "darpan_src": "https://give.do/discover/H1J/global-hands-for-rural-development/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "182450083",
+   "founded": "2011",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/H1J/global-hands-for-rural-development/",
+    "https://thecsruniverse.com/organisation/global-hands-for-rural-development"
+   ],
+   "what": "Runs Titeli children's home near Palampur; past computer literacy work for rural women."
+  },
+  {
+   "name": "Community Growth Society (Gamru Village School)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Kangra"
+   ],
+   "themes": [
+    "Education"
+   ],
+   "hq": "Gamru, Dharamshala",
+   "website": "",
+   "darpan_id": "HP/2018/0216833",
+   "darpan_src": "https://give.do/discover/1BET/community-growth-society-gamru-school/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "182450068",
+   "founded": "2004",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/1BET/community-growth-society-gamru-school/",
+    "https://thecsruniverse.com/organisation/community-growth-society"
+   ],
+   "what": "Free school for migrant-labour and poor local children in Dharamshala."
+  },
+  {
+   "name": "Uthan Urban Tribal and Hills Advancement Society",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Kangra"
+   ],
+   "themes": [
+    "Education",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Dharamshala, Kangra",
+   "website": "",
+   "darpan_id": "HP/2016/0099707",
+   "darpan_src": "https://give.do/discover/H4U/uthan-urban-tribal-and-hills-advancement-society/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1996",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/H4U/uthan-urban-tribal-and-hills-advancement-society/"
+   ],
+   "what": "Dharamshala society working on education, health, livelihoods and tribal issues."
+  },
+  {
+   "name": "Sarva Shiksha Foundation",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Chamba",
+    "Kangra",
+    "Una",
+    "Bilaspur",
+    "Hamirpur"
+   ],
+   "themes": [
+    "Education",
+    "Skills & Enterprise"
+   ],
+   "hq": "Chamba",
+   "website": "",
+   "darpan_id": "HP/2017/0154219",
+   "darpan_src": "https://give.do/discover/111O/sarva-shiksha-foundation/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2009",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/111O/sarva-shiksha-foundation/",
+    "https://thecsruniverse.com/organisation/sarva-shiksha-foundation"
+   ],
+   "what": "Education, health and vocational programmes; HQ Chamba."
+  },
+  {
+   "name": "Mera Gaon Mera Swabhiman",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Chamba",
+    "Kangra"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Sirdi, Bharmour, Chamba",
+   "website": "",
+   "darpan_id": "HP/2021/0297973",
+   "darpan_src": "https://give.do/discover/1B90/mera-gaon-mera-swabhiman/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2021",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/1B90/mera-gaon-mera-swabhiman/",
+    "https://thecsruniverse.com/organisation/mera-gaon-mera-swabhiman"
+   ],
+   "what": "Bharmour-based society on rural poverty reduction and self-sufficiency."
+  },
+  {
+   "name": "Deenbandhu Seva Mandal Bharnal",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Mandi"
+   ],
+   "themes": [
+    "Education",
+    "Women & Gender"
+   ],
+   "hq": "Bharnal, Sarkaghat, Mandi",
+   "website": "",
+   "darpan_id": "HP/2016/0108414",
+   "darpan_src": "https://give.do/discover/H18/deenbandhu-seva-mandal-bharnal/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "182500005",
+   "founded": "1985",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/H18/deenbandhu-seva-mandal-bharnal/",
+    "https://thecsruniverse.com/organisation/deenbandhu-seva-mandal-bharnal"
+   ],
+   "what": "Care and protection of destitute children since 1987; women's empowerment in Mandi."
+  },
+  {
+   "name": "Manav Sewa Trust",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Mandi"
+   ],
+   "themes": [
+    "Health & Nutrition",
+    "Education"
+   ],
+   "hq": "Sundernagar, Mandi",
+   "website": "",
+   "darpan_id": "HP/2016/0097923",
+   "darpan_src": "https://give.do/discover/1BV0/manav-sewa-trust/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2014",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/1BV0/manav-sewa-trust/"
+   ],
+   "what": "Healthcare, education, legal awareness and child protection in Mandi."
+  },
+  {
+   "name": "Sahaj Foundation",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Kangra",
+    "Mandi"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Tourism & Culture"
+   ],
+   "hq": "Kangra",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2013",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/199U/sahaj-foundation/"
+   ],
+   "what": "Rural growth workshops and cultural heritage work in Kangra and Mandi."
+  },
+  {
+   "name": "K S Kalyan Foundation",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Kangra"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Forests & Commons"
+   ],
+   "hq": "Kangra",
+   "website": "",
+   "darpan_id": "HP/2021/0281538",
+   "darpan_src": "https://give.do/discover/189T/k-s-kalyan-foundation/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "low",
+   "sources": [
+    "https://give.do/discover/189T/k-s-kalyan-foundation/"
+   ],
+   "what": "Tribal and rural upliftment with an eco-friendly focus; HQ Kangra (give.do)."
+  },
+  {
+   "name": "Himalyan Educational and Training Society (HEATS)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Kullu"
+   ],
+   "themes": [
+    "Education",
+    "Skills & Enterprise"
+   ],
+   "hq": "Kullu",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "low",
+   "sources": [
+    "https://give.do/discover/1CNY/himalyan-educational-training-society-heats/"
+   ],
+   "what": "Kullu-based education and training society (Reg. 411/02)."
+  },
+  {
+   "name": "Foundation for Ecological Security (FES)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Kullu",
+    "Mandi",
+    "Kangra",
+    "Chamba"
+   ],
+   "themes": [
+    "Forests & Commons",
+    "Water & Springs"
+   ],
+   "hq": "Anand, Gujarat",
+   "website": "https://fes.org.in",
+   "darpan_id": "GJ/2009/0005757",
+   "darpan_src": "https://give.do/discover/FZZ/foundation-for-ecological-security/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "CSR00000637",
+   "fcra": "231660521",
+   "founded": "2001",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/FZZ/foundation-for-ecological-security/"
+   ],
+   "what": "Commons and ecological security programmes; give.do lists HP districts Kullu, Mandi, Kangra, Chamba."
+  },
+  {
+   "name": "S M Sehgal Foundation",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Solan",
+    "Una"
+   ],
+   "themes": [
+    "Water & Springs",
+    "Agriculture & Horticulture"
+   ],
+   "hq": "Gurgaon, Haryana",
+   "website": "https://www.smsfoundation.org",
+   "darpan_id": "HR/2009/0004009",
+   "darpan_src": "https://give.do/discover/KQ9/s-m-sehgal-foundation/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "CSR00000262",
+   "fcra": "172270076",
+   "founded": "1999",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/KQ9/s-m-sehgal-foundation/",
+    "https://www.smsfoundation.org/"
+   ],
+   "what": "Rural development NGO; give.do lists projects in Solan and Una."
+  },
+  {
+   "name": "Ambuja Cement Foundation",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Solan",
+    "Mandi",
+    "Una"
+   ],
+   "themes": [
+    "Water & Springs",
+    "Livelihoods & Rural Dev",
+    "Skills & Enterprise"
+   ],
+   "hq": "Mumbai, Maharashtra",
+   "website": "https://www.ambujacementfoundation.org",
+   "darpan_id": "MH/2009/0005239",
+   "darpan_src": "https://give.do/discover/83X/ambuja-cement-foundation/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "42030017",
+   "founded": "1993",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/83X/ambuja-cement-foundation/"
+   ],
+   "what": "Corporate foundation (Section 8) on water, livelihoods, health and skills; give.do lists Solan, Mandi, Una."
+  },
+  {
+   "name": "People's Science Institute",
+   "kind": "research",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Sirmaur"
+   ],
+   "themes": [
+    "Water & Springs",
+    "Forests & Commons"
+   ],
+   "hq": "Dehradun, Uttarakhand",
+   "website": "",
+   "darpan_id": "UA/2017/0115104",
+   "darpan_src": "https://give.do/discover/FOX/peoples-science-institute/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "347900024",
+   "founded": "1988",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/FOX/peoples-science-institute/"
+   ],
+   "what": "Natural resource management for the poor; give.do lists a project in Sirmaur."
+  },
+  {
+   "name": "Shakti Sustainable Energy Foundation",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Shimla"
+   ],
+   "themes": [
+    "Clean Energy",
+    "Climate Action"
+   ],
+   "hq": "New Delhi",
+   "website": "",
+   "darpan_id": "DL/2017/0167377",
+   "darpan_src": "https://give.do/discover/17OE/shakti-sustainable-energy-foundation/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "231661549",
+   "founded": "2009",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/17OE/shakti-sustainable-energy-foundation/"
+   ],
+   "what": "Low-carbon policy foundation; give.do lists Shimla as a project district."
+  },
+  {
+   "name": "Equitable Tourism Options (EQUATIONS)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Kullu",
+    "Kangra"
+   ],
+   "themes": [
+    "Tourism & Culture",
+    "Governance & Rights"
+   ],
+   "hq": "Bengaluru, Karnataka",
+   "website": "",
+   "darpan_id": "KA/2018/0220711",
+   "darpan_src": "https://give.do/discover/192U/equitable-tourism-options/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "094420364",
+   "founded": "1985",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/192U/equitable-tourism-options/"
+   ],
+   "what": "Tourism policy research and advocacy; give.do lists Kullu and Kangra."
+  },
+  {
+   "name": "AJSA India",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Kullu",
+    "Mandi",
+    "Chamba"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Bhubaneswar, Odisha",
+   "website": "",
+   "darpan_id": "OR/2011/0040566",
+   "darpan_src": "https://give.do/discover/5KL/ajsa-india/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "CSR00015530",
+   "fcra": "1048400900",
+   "founded": "1989",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/5KL/ajsa-india/"
+   ],
+   "what": "Sustainable development NGO; give.do lists Kullu, Mandi and Chamba."
+  },
+  {
+   "name": "Ek Saath - The Earth Foundation",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Kinnaur"
+   ],
+   "themes": [
+    "Forests & Commons",
+    "Biodiversity & Wildlife"
+   ],
+   "hq": "Mumbai, Maharashtra",
+   "website": "",
+   "darpan_id": "MH/2023/0338215",
+   "darpan_src": "https://give.do/discover/19S6/ek-saath-the-earth-foundation/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "CSR00044494",
+   "fcra": "NF",
+   "founded": "2020",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/19S6/ek-saath-the-earth-foundation/"
+   ],
+   "what": "Environment foundation (Section 8); give.do lists a project in Kinnaur."
+  },
+  {
+   "name": "Doctors For You",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Mandi",
+    "Kangra",
+    "Una",
+    "Chamba"
+   ],
+   "themes": [
+    "Health & Nutrition",
+    "Disaster Risk & Glaciers"
+   ],
+   "hq": "Mumbai, Maharashtra",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "CSR00000608",
+   "fcra": "083781345",
+   "founded": "2007",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/TMB/doctors-for-you/"
+   ],
+   "what": "Healthcare access and disaster response; give.do lists Mandi, Kangra, Una, Chamba."
+  },
+  {
+   "name": "SEEDS (Sustainable Environment and Ecological Development Society)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Mandi"
+   ],
+   "themes": [
+    "Disaster Risk & Glaciers"
+   ],
+   "hq": "New Delhi",
+   "website": "",
+   "darpan_id": "DL/2016/0099331",
+   "darpan_src": "https://give.do/discover/4EI/seeds/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "CSR00001691",
+   "fcra": "231660080",
+   "founded": "1994",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/4EI/seeds/"
+   ],
+   "what": "Disaster relief and resilience; give.do lists Mandi."
+  },
+  {
+   "name": "Gram Disha Trust",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Mandi"
+   ],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "New Delhi",
+   "website": "",
+   "darpan_id": "DL/2019/0244012",
+   "darpan_src": "https://give.do/discover/1A6J/gram-disha-trust/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2019",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/1A6J/gram-disha-trust/"
+   ],
+   "what": "Smallholder value creation in Himalayan ecosystems; give.do lists Mandi."
+  },
+  {
+   "name": "The Goat Trust",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Kangra"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Lucknow, Uttar Pradesh",
+   "website": "",
+   "darpan_id": "UP/2016/0108464",
+   "darpan_src": "https://give.do/discover/CJR/the-goat-trust/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "136550507",
+   "founded": "2008",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/CJR/the-goat-trust/"
+   ],
+   "what": "Small-livestock livelihoods; give.do lists Kangra."
+  },
+  {
+   "name": "Mumkin Hai Development Foundation",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Kangra"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Education"
+   ],
+   "hq": "Dehradun, Uttarakhand",
+   "website": "",
+   "darpan_id": "UA/2023/0342457",
+   "darpan_src": "https://give.do/discover/1BBN/mumkin-hai-development-foundation/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2020",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/1BBN/mumkin-hai-development-foundation/"
+   ],
+   "what": "Section 8 company on Himalayan livelihoods, education and environment; give.do lists Kangra."
+  },
+  {
+   "name": "Institute of Social Studies Trust (ISST)",
+   "kind": "research",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Kangra"
+   ],
+   "themes": [
+    "Women & Gender"
+   ],
+   "hq": "New Delhi",
+   "website": "",
+   "darpan_id": "DL/2017/0152249",
+   "darpan_src": "https://give.do/discover/1BG0/institute-of-social-studies-trust-isst/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "231650070",
+   "founded": "1980",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/1BG0/institute-of-social-studies-trust-isst/"
+   ],
+   "what": "Gender research and programmes; give.do lists Kangra."
+  },
+  {
+   "name": "People's Action for National Integration (PANI)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Kangra"
+   ],
+   "themes": [
+    "Women & Gender",
+    "Agriculture & Horticulture"
+   ],
+   "hq": "Faizabad, Uttar Pradesh",
+   "website": "",
+   "darpan_id": "UP/2017/0152064",
+   "darpan_src": "https://give.do/discover/OFP/peoples-action-for-national-integration-pani/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "CSR00000125",
+   "fcra": "136410010",
+   "founded": "1989",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/OFP/peoples-action-for-national-integration-pani/"
+   ],
+   "what": "Women, girls and farmers programmes; give.do lists Kangra."
+  },
+  {
+   "name": "Unnatii Trust",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Chamba"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Dehradun, Uttarakhand",
+   "website": "",
+   "darpan_id": "UA/2023/0345948",
+   "darpan_src": "https://give.do/discover/1A8G/unnatii-trust/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "CSR00053387",
+   "fcra": "NF",
+   "founded": "2019",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/1A8G/unnatii-trust/"
+   ],
+   "what": "Social development trust; give.do lists Chamba."
+  },
+  {
+   "name": "Recity",
+   "kind": "se",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Chamba"
+   ],
+   "themes": [
+    "Waste & Circularity"
+   ],
+   "hq": "Mumbai, Maharashtra",
+   "website": "https://www.recity.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2017",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/1BPV/recity/",
+    "https://www.recity.in/"
+   ],
+   "what": "Plastic waste circularity (Section 8); give.do lists Chamba."
+  },
+  {
+   "name": "PURE India Trust",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Chamba"
+   ],
+   "themes": [
+    "Education",
+    "Skills & Enterprise"
+   ],
+   "hq": "Jaipur, Rajasthan",
+   "website": "",
+   "darpan_id": "DL/2017/0115061",
+   "darpan_src": "https://give.do/discover/450/pure-india-trust/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "CSR00000461",
+   "fcra": "231661705",
+   "founded": "2013",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/450/pure-india-trust/"
+   ],
+   "what": "Education and employment programmes; give.do lists Chamba."
+  },
+  {
+   "name": "G.B. Pant National Institute of Himalayan Environment, Himachal Regional Centre",
+   "kind": "research",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Kullu"
+   ],
+   "themes": [
+    "Biodiversity & Wildlife",
+    "Climate Action",
+    "Skills & Enterprise"
+   ],
+   "hq": "Mohal, Kullu",
+   "website": "https://gbpihed.gov.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "high",
+   "sources": [
+    "https://gbpihed.gov.in/"
+   ],
+   "what": "MoEFCC institute's Himachal Regional Centre at Mohal, Kullu; runs green skills courses."
+  },
+  {
+   "name": "CSIR-Institute of Himalayan Bioresource Technology (IHBT)",
+   "kind": "research",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Kangra"
+   ],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Biodiversity & Wildlife"
+   ],
+   "hq": "Palampur, Kangra",
+   "website": "https://www.ihbt.res.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "high",
+   "sources": [
+    "https://www.ihbt.res.in/en/"
+   ],
+   "what": "CSIR lab at Palampur on Himalayan bioresources; e.g. validated dragon fruit cultivation in HP mid hills."
+  },
+  {
+   "name": "Dr. Y.S. Parmar University of Horticulture and Forestry",
+   "kind": "academic",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Solan"
+   ],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Forests & Commons"
+   ],
+   "hq": "Nauni, Solan",
+   "website": "https://www.uhf.ac.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "high",
+   "sources": [
+    "https://www.uhf.ac.in/"
+   ],
+   "what": "State university for horticulture and forestry at Solan."
+  },
+  {
+   "name": "CSK Himachal Pradesh Krishi Vishvavidyalaya",
+   "kind": "academic",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Kangra"
+   ],
+   "themes": [
+    "Agriculture & Horticulture"
+   ],
+   "hq": "Palampur, Kangra",
+   "website": "https://www.hillagric.ac.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "high",
+   "sources": [
+    "https://www.hillagric.ac.in/"
+   ],
+   "what": "State agricultural university at Palampur."
+  },
+  {
+   "name": "Indian Institute of Technology Mandi",
+   "kind": "academic",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Mandi"
+   ],
+   "themes": [
+    "Disaster Risk & Glaciers",
+    "Clean Energy"
+   ],
+   "hq": "Kamand, Mandi",
+   "website": "https://www.iitmandi.ac.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "high",
+   "sources": [
+    "https://www.iitmandi.ac.in/"
+   ],
+   "what": "IIT in Mandi district."
+  },
+  {
+   "name": "Himachal Pradesh Forest Department",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Lahul And Spiti",
+    "Shimla"
+   ],
+   "themes": [
+    "Forests & Commons",
+    "Biodiversity & Wildlife",
+    "Water & Springs"
+   ],
+   "hq": "Talland, Shimla",
+   "website": "https://hpforest.gov.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "high",
+   "sources": [
+    "https://hpforest.gov.in/footercat-externally-aided-projects",
+    "https://hpforest.gov.in/project-snow-leopard",
+    "https://grove.rainmatter.org/t/cstep-updates-from-august-to-october-2026/5301/1"
+   ],
+   "what": "State forest department; runs externally aided projects (JICA, KfW, World Bank, GIZ) and snow leopard work in Spiti with NCF."
+  },
+  {
+   "name": "JICA-assisted Project for Improvement of HP Forest Ecosystems Management and Livelihoods",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [],
+   "themes": [
+    "Forests & Commons",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Shimla",
+   "website": "https://hpforest.gov.in/footer-detail-25",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "low",
+   "sources": [
+    "https://hpforest.gov.in/footer-detail-25"
+   ],
+   "what": "JICA loan project of HPFD on forest ecosystem management and livelihoods, implemented through a registered society."
+  },
+  {
+   "name": "KfW HP Forest Ecosystems Climate Proofing Project",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Kangra",
+    "Chamba"
+   ],
+   "themes": [
+    "Forests & Commons",
+    "Climate Action"
+   ],
+   "hq": "Dharamshala, Kangra",
+   "website": "https://hpforest.gov.in/footer-detail-65",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://hpforest.gov.in/footer-detail-65"
+   ],
+   "what": "Indo-German (KfW) project, loan signed 29.12.2015, Rs 308.45 cr; plantations in Palampur, Dharamshala, Nurpur, Dehra, Dalhousie, Churah, Chamba, Bharmour, Pangi divisions."
+  },
+  {
+   "name": "SECURE Himalaya (HP Forest Department)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Lahul And Spiti",
+    "Kinnaur"
+   ],
+   "themes": [
+    "Biodiversity & Wildlife",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Shimla",
+   "website": "https://hpforest.gov.in/secure-himalaya",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://hpforest.gov.in/secure-himalaya"
+   ],
+   "what": "Landscape conservation project in Lahaul-Pangi and Kinnaur landscapes; livelihood, snow leopard monitoring and tourism studies."
+  },
+  {
+   "name": "World Bank Integrated Project for Source Sustainability and Climate Resilient Rain-fed Agriculture (HP IDP)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Kullu",
+    "Mandi",
+    "Solan",
+    "Shimla",
+    "Kangra",
+    "Una",
+    "Sirmaur"
+   ],
+   "themes": [
+    "Water & Springs",
+    "Agriculture & Horticulture",
+    "Climate Action"
+   ],
+   "hq": "Solan",
+   "website": "http://www.hpidp.org/",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://search.worldbank.org/api/v2/projects?format=json&id=P165129",
+    "http://www.hpidp.org/",
+    "https://hpforest.gov.in/footercat-externally-aided-projects"
+   ],
+   "what": "World Bank P165129 (USD 80m, approved 2020), implemented by HP Forest Department; tenders for ponds, check dams in listed districts."
+  },
+  {
+   "name": "World Bank HP Horticulture Development Project",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [],
+   "themes": [
+    "Agriculture & Horticulture"
+   ],
+   "hq": "Shimla",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "low",
+   "sources": [
+    "https://search.worldbank.org/api/v2/projects?format=json&id=P151744"
+   ],
+   "what": "World Bank P151744 (USD 135m, 2016 to 2024), implemented by HP Department of Horticulture."
+  },
+  {
+   "name": "HP Sub-Tropical Horticulture, Irrigation and Value Addition Project (HPSHIVA)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Bilaspur",
+    "Hamirpur",
+    "Kangra",
+    "Mandi",
+    "Solan",
+    "Sirmaur",
+    "Una"
+   ],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Water & Springs",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Shimla",
+   "website": "https://hpshiva.hp.gov.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "high",
+   "sources": [
+    "https://hpshiva.hp.gov.in/cms/en/about-us/",
+    "https://hpshiva.hp.gov.in/CMS/en/Home"
+   ],
+   "what": "ADB-financed (USD 130m of 163m) project, FY2023 to 2028, 400 clusters / 6000 ha of subtropical horticulture in 7 districts."
+  },
+  {
+   "name": "Shimla Water Supply and Sewerage Services Improvement Program (World Bank PforR)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Shimla"
+   ],
+   "themes": [
+    "Water & Springs"
+   ],
+   "hq": "Shimla",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://search.worldbank.org/api/v2/projects?format=json&id=P174732"
+   ],
+   "what": "World Bank P174732 (USD 160m, 2021), with Shimla Jal Prabandhan Nigam Ltd."
+  },
+  {
+   "name": "Himachal Pradesh Council for Science, Technology and Environment (HIMCOSTE)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [],
+   "themes": [
+    "Climate Action",
+    "Biodiversity & Wildlife"
+   ],
+   "hq": "Shimla",
+   "website": "https://himcoste.hp.gov.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "low",
+   "sources": [
+    "https://himcoste.hp.gov.in/",
+    "https://hpbiodiversity.gov.in/"
+   ],
+   "what": "State S&T and environment council; houses the HP State Biodiversity Board."
+  },
+  {
+   "name": "Himachal Pradesh State Biodiversity Board",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [],
+   "themes": [
+    "Biodiversity & Wildlife"
+   ],
+   "hq": "Shimla",
+   "website": "https://hpbiodiversity.gov.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "low",
+   "sources": [
+    "https://hpbiodiversity.gov.in/"
+   ],
+   "what": "State biodiversity board functioning from HIMCOSTE office."
+  },
+  {
+   "name": "Himachal Pradesh State Disaster Management Authority",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [],
+   "themes": [
+    "Disaster Risk & Glaciers"
+   ],
+   "hq": "Shimla",
+   "website": "https://hpsdma.hp.gov.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "low",
+   "sources": [
+    "https://hpsdma.hp.gov.in/"
+   ],
+   "what": "State disaster management authority."
+  }
+ ],
+ "notes": "Search budget was exhausted early; records rely on give.do (Darpan IDs shown in page source under 'VO ID / Darpan ID', CSR-1, FCRA, project districts), The CSR Universe org profiles (operational districts), org websites, HP govt/project sites, World Bank API, and Rainmatter Grove posts. ngodarpan.gov.in is now a captcha-gated SPA and zaubacorp/thecompanycheck/tofler blocked automated access, so no CINs were verified (all NF). Not found / not verified: Navrachna (no HP location confirmed), Him Parivartan, Muskaan (HP), HP Gramin Vikas, Avani (Uttarakhand, not HP), HPSRLM and HPSEDC (official sites unreachable), Prakritik Kheti (PK3Y) site not reachable. For multi-state orgs, give.do district listings for Bilaspur and Hamirpur were dropped because the same names exist in Chhattisgarh and Uttar Pradesh. KfW project districts inferred from forest division names on the HPFD page (Palampur, Dharamshala, Nurpur, Dehra in Kangra; Dalhousie, Churah, Chamba, Bharmour, Pangi in Chamba): treat as med. give.do and CSR Universe data are self-reported by NGOs; confidence set to med. CSR Universe lists Nav Chetna and STD in many districts; only HQ district recorded where claims were very broad.",
+ "sources": [
+  "http://www.hpidp.org/",
+  "https://en.wikipedia.org/wiki/Ecosphere_(social_enterprise)",
+  "https://gbpihed.gov.in/",
+  "https://give.do/discover/10YI/aavishkaar/",
+  "https://give.do/discover/10YW/collective-efforts-for-voluntary-action/",
+  "https://give.do/discover/111H/rural-centre-for-human-interests/",
+  "https://give.do/discover/111O/sarva-shiksha-foundation/",
+  "https://give.do/discover/112F/the-kalgidhar-society/",
+  "https://give.do/discover/17OE/shakti-sustainable-energy-foundation/",
+  "https://give.do/discover/189T/k-s-kalyan-foundation/",
+  "https://give.do/discover/18TB/parayas-society/",
+  "https://give.do/discover/192U/equitable-tourism-options/",
+  "https://give.do/discover/199U/sahaj-foundation/",
+  "https://give.do/discover/19S4/healing-himalayas-foundation/",
+  "https://give.do/discover/19S6/ek-saath-the-earth-foundation/",
+  "https://give.do/discover/1A6J/gram-disha-trust/",
+  "https://give.do/discover/1A8G/unnatii-trust/",
+  "https://give.do/discover/1B90/mera-gaon-mera-swabhiman/",
+  "https://give.do/discover/1BBN/mumkin-hai-development-foundation/",
+  "https://give.do/discover/1BET/community-growth-society-gamru-school/",
+  "https://give.do/discover/1BG0/institute-of-social-studies-trust-isst/",
+  "https://give.do/discover/1BPV/recity/",
+  "https://give.do/discover/1BS1/keekli-charitable-trust/",
+  "https://give.do/discover/1BV0/manav-sewa-trust/",
+  "https://give.do/discover/1CNY/himalyan-educational-training-society-heats/",
+  "https://give.do/discover/450/pure-india-trust/",
+  "https://give.do/discover/4EI/seeds/",
+  "https://give.do/discover/5KL/ajsa-india/",
+  "https://give.do/discover/83X/ambuja-cement-foundation/",
+  "https://give.do/discover/CJR/the-goat-trust/",
+  "https://give.do/discover/FOX/peoples-science-institute/",
+  "https://give.do/discover/FZZ/foundation-for-ecological-security/",
+  "https://give.do/discover/H14/chinmaya-organization-for-rural-development-cord/",
+  "https://give.do/discover/H18/deenbandhu-seva-mandal-bharnal/",
+  "https://give.do/discover/H1J/global-hands-for-rural-development/",
+  "https://give.do/discover/H3D/nav-chetna/",
+  "https://give.do/discover/H4U/uthan-urban-tribal-and-hills-advancement-society/",
+  "https://give.do/discover/KQ9/s-m-sehgal-foundation/",
+  "https://give.do/discover/KRZ/pragya/",
+  "https://give.do/discover/LDS/goonj/",
+  "https://give.do/discover/OFP/peoples-action-for-national-integration-pani/",
+  "https://give.do/discover/T3N/waste-warriors-society/",
+  "https://give.do/discover/TMB/doctors-for-you/",
+  "https://grove.rainmatter.org/t/alternatives-courses-and-decentres/4361/3",
+  "https://grove.rainmatter.org/t/cstep-updates-from-august-to-october-2026/5301/1",
+  "https://grove.rainmatter.org/t/ecological-restoration-alliance-era-india-2026-2027-updates/5183/1",
+  "https://grove.rainmatter.org/t/hum-soth-update-2024-25/4569/1",
+  "https://grove.rainmatter.org/t/into-the-wild-with-cws/3334/5",
+  "https://grove.rainmatter.org/t/nature-conservation-foundation-ncf-updates/4549/4",
+  "https://grove.rainmatter.org/t/nature-conservation-foundation-ncf-updates/4549/9",
+  "https://grove.rainmatter.org/t/sfcs-annual-report-2025-26-the-year-our-questions-converged/5254/1",
+  "https://grove.rainmatter.org/t/summit-25-the-mountain-cleaners/3905/1",
+  "https://grove.rainmatter.org/t/waste-warriors-building-knowledge-growing-an-ecosystem-scaling-solutions-apr-25-to-mar-26/5035/1",
+  "https://healinghimalayas.org/",
+  "https://himcoste.hp.gov.in/",
+  "https://hpbiodiversity.gov.in/",
+  "https://hpforest.gov.in/footer-detail-25",
+  "https://hpforest.gov.in/footer-detail-65",
+  "https://hpforest.gov.in/footercat-externally-aided-projects",
+  "https://hpforest.gov.in/project-snow-leopard",
+  "https://hpforest.gov.in/secure-himalaya",
+  "https://hpsdma.hp.gov.in/",
+  "https://hpshiva.hp.gov.in/CMS/en/Home",
+  "https://hpshiva.hp.gov.in/cms/en/about-us/",
+  "https://sambhaavnaa.org/contact/",
+  "https://search.worldbank.org/api/v2/projects?format=json&id=P151744",
+  "https://search.worldbank.org/api/v2/projects?format=json&id=P165129",
+  "https://search.worldbank.org/api/v2/projects?format=json&id=P174732",
+  "https://spitiecosphere.com/about-us",
+  "https://thecsruniverse.com/organisation/collective-efforts-for-voluntary-action",
+  "https://thecsruniverse.com/organisation/community-growth-society",
+  "https://thecsruniverse.com/organisation/deenbandhu-seva-mandal-bharnal",
+  "https://thecsruniverse.com/organisation/global-hands-for-rural-development",
+  "https://thecsruniverse.com/organisation/healing-himalayas-foundation",
+  "https://thecsruniverse.com/organisation/himachal-pradesh-voluntary-health-association",
+  "https://thecsruniverse.com/organisation/himalayan-nature-society",
+  "https://thecsruniverse.com/organisation/himalayan-research-group",
+  "https://thecsruniverse.com/organisation/himalyan-chetna-society-for-education-and-social-welfare",
+  "https://thecsruniverse.com/organisation/jagori-rural-charitable-trust",
+  "https://thecsruniverse.com/organisation/mahila-kalyan-parishad",
+  "https://thecsruniverse.com/organisation/mera-gaon-mera-swabhiman",
+  "https://thecsruniverse.com/organisation/muse",
+  "https://thecsruniverse.com/organisation/nature-conservation-foundation",
+  "https://thecsruniverse.com/organisation/nav-chetna",
+  "https://thecsruniverse.com/organisation/parayas-society",
+  "https://thecsruniverse.com/organisation/peoples-action-for-people-in-need",
+  "https://thecsruniverse.com/organisation/rural-centre-for-human-interests",
+  "https://thecsruniverse.com/organisation/sarva-shiksha-foundation",
+  "https://thecsruniverse.com/organisation/society-for-rural-development-and-action",
+  "https://thecsruniverse.com/organisation/society-for-social-uplift-through-rural-action-sutra",
+  "https://thecsruniverse.com/organisation/society-for-technology-and-development",
+  "https://thecsruniverse.com/organisation/the-kalgidhar-society",
+  "https://vikalpsangam.org/article/kankana-trivedi-jagori-hp/",
+  "https://wastewarriors.org/about-us/",
+  "https://www.aavishkaar.org/",
+  "https://www.developmentaid.org/organizations/view/604851/jagori-rural-charitable-trust-jagori-grameen",
+  "https://www.downtoearth.org.in/news/climate-change/himalayas-not-fragile-disasters-there-not-natural-don-t-just-have-to-be-managed-study-92227",
+  "https://www.hillagric.ac.in/",
+  "https://www.himdhara.org/",
+  "https://www.ihbt.res.in/en/",
+  "https://www.iitmandi.ac.in/",
+  "https://www.indiascienceandtechnology.gov.in/research/technological-interventions-and-networking-basic-community-needs-mountains-himachal-himalayas",
+  "https://www.landconflictwatch.org/researchers/himdhara-environment-research-and-action-collective",
+  "https://www.oneindia.com/ngos-in-solan-211.html",
+  "https://www.pragya.org/",
+  "https://www.rainmatter.org/partners",
+  "https://www.recity.in/",
+  "https://www.ruchi.org.in/",
+  "https://www.sambhaavnaa.org/about/",
+  "https://www.smsfoundation.org/",
+  "https://www.uhf.ac.in/"
+ ]
+}

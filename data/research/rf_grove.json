@@ -1,0 +1,2688 @@
+{
+ "_note": "RF partner work in Himalayan states, extracted from Grove work.json (partners own posts, verbatim quotes) + registry.json",
+ "states": {
+  "Jammu and Kashmir": {
+   "posts": 17,
+   "read_on": "2026-11-25",
+   "items": [
+    {
+     "partner": "WRI India",
+     "strand": "Srinagar and Jammu metropolitan regional planning support",
+     "asset": "none",
+     "theme": "regional strategic planning",
+     "places": [
+      "Srinagar Metropolitan Region",
+      "Jammu Metropolitan Region",
+      "Kashmir Valley"
+     ],
+     "what": "Knowledge partner to Town Planning Office, Kashmir and SMRDA: held expert consultations, assessed Kashmir Valley economic drivers, submitted regional planning frameworks for the SMR 2047 Regional Strategic Plan RfP (3rd May), and extended support to JMRDA in June 2024.",
+     "numbers": [],
+     "with": [
+      "Srinagar Metropolitan Region Development Authority (SMRDA)",
+      "Town Planning Organisation Kashmir",
+      "Jammu Metropolitan Region Development Authority (JMRDA)",
+      "Housing & Urban Development Department, Government of Jammu and Kashmir"
+     ],
+     "asks": "",
+     "next": "Will provide technical support to further Regional Strategic Plan making for both Srinagar and Jammu Metropolitan Regions.",
+     "date": "2024-07-10",
+     "url": "https://grove.rainmatter.org/t/wri-india-thriving-eco-city-regions/1218/47",
+     "quote": "we will provide technical support to further the Regional Strategic Plan making for both Srinagar and Jammu Metropolitan Regions of J&K"
+    },
+    {
+     "partner": "WRI India",
+     "strand": "Knowledge partner to Srinagar Development Authority",
+     "asset": "none",
+     "theme": "urban planning support",
+     "places": [
+      "Srinagar"
+     ],
+     "what": "Signed an MoU with the Srinagar Development Authority to provide technical inputs for master planning, flagship projects and schemes, frameworks for consultations and public engagement, research insights and capacity-building support.",
+     "numbers": [
+      "MoU signed 20 August 2025"
+     ],
+     "with": [
+      "Srinagar Development Authority"
+     ],
+     "asks": "",
+     "next": "Regular discussions and knowledge-sharing sessions to track progress and identify new opportunities for collaboration.",
+     "date": "2025-09-11",
+     "url": "https://grove.rainmatter.org/t/wri-india-thriving-eco-city-regions/1218/57",
+     "quote": "WRI India signed a Memorandum of Understanding (MoU) with the Srinagar Development Authority (SDA), formalizing its role as SDA"
+    },
+    {
+     "partner": "ComMutiny",
+     "strand": "Changelooms: Climate Friends Fellowship (solar sakhis)",
+     "asset": "energy",
+     "theme": "youth climate leadership",
+     "places": [
+      "Baramulla District",
+      "Kashmir"
+     ],
+     "what": "Changelooms youth leader Zahida started the Climate Friends Fellowship, training young women as 'solar sakhis' in a community-based model owned and run by local women; her story was featured by India Development Review.",
+     "numbers": [
+      "10 young women trained as solar sakhis",
+      "youth groups of 10-15 young people each"
+     ],
+     "with": [
+      "Bindi International",
+      "Indian Development Review"
+     ],
+     "asks": "",
+     "next": "",
+     "date": "2024-03-12",
+     "url": "https://grove.rainmatter.org/t/commutiny-the-youth-collective/2939/3",
+     "quote": "capturing the intersectionality of climate and gender in the Baramulla District, Kashmir"
+    }
+   ],
+   "reading": {
+    "meaning": [
+     "WRI India is knowledge partner for Srinagar and Jammu's regional planning; a ComMutiny youth leader trains women as solar technicians in Baramulla."
+    ],
+    "actions": []
+   }
+  },
+  "Ladakh": {
+   "posts": 13,
+   "read_on": "2026-11-25",
+   "items": [
+    {
+     "partner": "Ecological Restoration Alliance (ERA-India)",
+     "strand": "Ladakh restoration visioning workshop",
+     "asset": "biodiversity",
+     "theme": "restoration visioning",
+     "places": [],
+     "what": "Held a Ladakh restoration visioning workshop from 2nd to 4th June 2025 in collaboration with the NCF high altitude team.",
+     "numbers": [],
+     "with": [
+      "NCF High Altitude Team"
+     ],
+     "asks": "",
+     "next": "",
+     "date": "2026-08-11",
+     "url": "https://grove.rainmatter.org/t/ecological-restoration-alliance-era-india-2025-2026-updates/5144/1",
+     "quote": "Ladakh restoration visioning workshop (in collab with the NCF high altitude team) from 2nd to 4th June 2025"
+    },
+    {
+     "partner": "ComMutiny",
+     "strand": "Berang film on renewables",
+     "asset": "energy",
+     "theme": "climate narrative film",
+     "places": [],
+     "what": "ComMutiny released Berang, a film set in Ladakh on how renewable energy brings hope to communities facing water scarcity, made with filmmaker Nitin Das and co-ideator Arjun Shekhar, with thanks to the HIAL team.",
+     "numbers": [],
+     "with": [
+      "DKA Austria",
+      "HIAL",
+      "Nitin Das"
+     ],
+     "asks": "",
+     "next": "",
+     "date": "2024-12-01",
+     "url": "https://grove.rainmatter.org/t/commutiny-the-youth-collective/2939/26",
+     "quote": "the hope and resilience that renewable energy brings to the communities facing water scarcity"
+    },
+    {
+     "partner": "ComMutiny",
+     "strand": "Berang: film on Ladakh climate solutions",
+     "asset": "energy",
+     "theme": "climate storytelling film",
+     "places": [],
+     "what": "Berang, directed by Nitin Das and produced by ComMutiny, is set in Ladakh and shows how renewable energy brings water and life back to Ladakhi communities.",
+     "numbers": [],
+     "with": [
+      "Nitin Das (director)"
+     ],
+     "asks": "",
+     "next": "",
+     "date": "2025-06-13",
+     "url": "https://grove.rainmatter.org/t/ecoreels-berang-screening-panel-discussion/4028/1",
+     "quote": "By showing how renewable energy brings water and life back to Ladakhi communities, the film moves beyond crisis to celebrate real solutions"
+    },
+    {
+     "partner": "Kalpavriksh",
+     "strand": "Alternatives Decentre with HIAL",
+     "asset": "none",
+     "theme": "alternatives learning hubs",
+     "places": [],
+     "what": "Kalpavriksh visited the Himalayan Institute of Alternatives Learning and shared a draft MoU to make it an Alternatives Decentre; confirmation from HIAL is awaited.",
+     "numbers": [],
+     "with": [
+      "Himalayan Institute of Alternatives Learning (HIAL)",
+      "Vikalp Sangam"
+     ],
+     "asks": "",
+     "next": "",
+     "date": "2026-04-28",
+     "url": "https://grove.rainmatter.org/t/alternatives-courses-and-decentres/4361/3",
+     "quote": "Awaiting confirmation from HIAL"
+    },
+    {
+     "partner": "Nature Conservation Foundation",
+     "strand": "Climate vulnerability and relational resilience research",
+     "asset": "none",
+     "theme": "climate adaptation research",
+     "places": [
+      "Changthang"
+     ],
+     "what": "Conservation Social Sciences Programme works with nomadic pastoralist communities, including participatory mapping in Changthang, to understand how they experience and respond to climate variability and socio-ecological change.",
+     "numbers": [],
+     "with": [
+      "nomadic pastoralists"
+     ],
+     "asks": "",
+     "next": "",
+     "date": "2026-11-16",
+     "url": "https://grove.rainmatter.org/t/nature-conservation-foundation-ncf-updates/4549/9",
+     "quote": "Conducting participatory mapping with nomadic pastoralists in Changthang, Ladakh to understand climate resilient futures."
+    }
+   ],
+   "reading": {
+    "meaning": [
+     "NCF works with nomadic herders in Changthang and co-hosted a restoration visioning workshop.",
+     "Kalpavriksh is making the Himalayan Institute of Alternatives a learning centre; ComMutiny's film Berang was made with the same institute."
+    ],
+    "actions": [
+     {
+      "t": "Berang in the alternatives course",
+      "kind": "intersect",
+      "parties": [
+       {
+        "name": "Kalpavriksh",
+        "brings": "An alternatives learning centre at the institute"
+       },
+       {
+        "name": "ComMutiny",
+        "brings": "A film on Ladakh's renewable energy made with the institute"
+       }
+      ],
+      "artefact": "Screenings and discussion built into the course",
+      "form": "method",
+      "why": "A local film becomes teaching material.",
+      "partners": [
+       "Kalpavriksh",
+       "ComMutiny"
+      ]
+     }
+    ]
+   }
+  },
+  "Himachal Pradesh": {
+   "posts": 25,
+   "read_on": "2026-11-25",
+   "items": [
+    {
+     "partner": "Waste Warriors",
+     "strand": "Summit '25: The Mountain Cleaners",
+     "asset": "materials",
+     "theme": "Himalayan waste management",
+     "places": [
+      "Dharamshala",
+      "Bir"
+     ],
+     "what": "Organised a summit on February 12-14, 2025 in Dharamshala bringing together CSOs, individuals, think tanks and partners working on the waste crisis in the Indian Himalayan Region, showcasing its rural and urban waste management models in Dharamshala and Bir.",
+     "numbers": [
+      "12 years of insights, strategies and best practices shared"
+     ],
+     "with": [],
+     "asks": "",
+     "next": "",
+     "date": "2025-04-11",
+     "url": "https://grove.rainmatter.org/t/summit-25-the-mountain-cleaners/3905/1",
+     "quote": "Showcase rural and urban waste management models deployed by Waste Warriors in Dharamshala and Bir, Himachal Pradesh"
+    },
+    {
+     "partner": "Ecological Restoration Alliance (ERA-India)",
+     "strand": "Introduction to Restoration course, Western Himalayas",
+     "asset": "biodiversity",
+     "theme": "restoration film training",
+     "places": [
+      "Theog",
+      "Shimla"
+     ],
+     "what": "ERA Films desk with the Education desk ran a 3-day Introduction to Restoration course for Green Hub Western Himalayas fellows on 1st to 3rd July 2026 at Theog, Shimla, so fellows can make more informed restoration films.",
+     "numbers": [
+      "3-day course",
+      "6 films on restoration each year, 2 by each hub (all 3 hubs together)"
+     ],
+     "with": [
+      "Green Hub",
+      "Adavi Trust"
+     ],
+     "asks": "",
+     "next": "The course is designed to run annually at each of the 3 hubs.",
+     "date": "2026-08-26",
+     "url": "https://grove.rainmatter.org/t/ecological-restoration-alliance-era-india-2026-2027-updates/5183/1",
+     "quote": "Green Hub Western Himalayas 1st - 3rd July, 2026 | Theog, Shimla, Himachal Pradesh"
+    },
+    {
+     "partner": "Waste Warriors",
+     "strand": "Solid waste management in Himachal Pradesh",
+     "asset": "materials",
+     "theme": "decentralised waste management",
+     "places": [
+      "Dharamshala",
+      "Bir",
+      "Manali",
+      "Shimla",
+      "Kasauli"
+     ],
+     "what": "Runs waste services with user fees and Panchayat by-laws, a Dharamshala MRF, Eco Daan tourist engagement, and holds a three-year MoU with the Himachal Pradesh Rural Department as the state's official partner for solid waste management.",
+     "numbers": [
+      "3-year MoU with Himachal Pradesh Rural Department",
+      "17,000 kg of low-value plastic processed at Dharamshala MRF in Q2",
+      "4 new Panchayat by-laws passed in Shimla",
+      "door-to-door collection across 3 Panchayats in Kasauli",
+      "241 households reactivated in Dharamshala Rural, paying units from 33% to 39%",
+      "Bir Panchayat household fees revised from \u20b950 to \u20b9100"
+     ],
+     "with": [
+      "Himachal Pradesh Rural Department"
+     ],
+     "asks": "Keen to explore collaboration with other RCF grantees and NGOs on joint outreach, co-designed training programs and shared models; core operations underfunded in a few locations.",
+     "next": "",
+     "date": "2026-07-02",
+     "url": "https://grove.rainmatter.org/t/waste-warriors-building-knowledge-growing-an-ecosystem-scaling-solutions-apr-25-to-mar-26/5035/1",
+     "quote": "supporting continuation of some crucial solid waste management projects across Himachal Pradesh and Uttarakhand"
+    },
+    {
+     "partner": "Wild Shaale @ Centre for Wildlife Studies",
+     "strand": "Leopard attack risk pathways study",
+     "asset": "biodiversity",
+     "theme": "human-leopard conflict",
+     "places": [],
+     "what": "Published a study, 'Charting risk pathways of leopard attacks on people: A decision tree approach', in Human Dimensions of Wildlife on the dynamics of human-leopard conflict in Himachal Pradesh, led by Shweta Shivakumar as doctoral research.",
+     "numbers": [
+      "published 7th January 2025"
+     ],
+     "with": [
+      "Manipal Academy of Higher Education",
+      "Wildlife Conservation Society- India",
+      "Tata Institute of Social Sciences",
+      "Inland Norway University of Applied Sciences",
+      "Government of Himachal Pradesh",
+      "Duke University"
+     ],
+     "asks": "",
+     "next": "",
+     "date": "2025-01-14",
+     "url": "https://grove.rainmatter.org/t/into-the-wild-with-cws/3334/5",
+     "quote": "sheds light on the intricate dynamics of human-leopard conflict in Himachal Pradesh"
+    },
+    {
+     "partner": "CSTEP",
+     "strand": "Springshed management decision support system",
+     "asset": "water",
+     "theme": "springs and springsheds",
+     "places": [
+      "Shimla"
+     ],
+     "what": "CSTEP with the Himachal Pradesh Forest Department will map springs and assess hazard risk in selected divisions, develop EbA-based spring revival plans, set up a digital decision support system and train department staff.",
+     "numbers": [
+      "500 springs in the state under discussion for mapping (February 2026 post)"
+     ],
+     "with": [
+      "Himachal Pradesh Forest Department (HPFD)",
+      "Foundation for Ecological Security (FES)"
+     ],
+     "asks": "",
+     "next": "The Chief Minister has shown interest in signing the Springs-DSS MoU with CSTEP by the end of October.",
+     "date": "2026-10-21",
+     "url": "https://grove.rainmatter.org/t/cstep-updates-from-august-to-october-2026/5301/1",
+     "quote": "map and conduct hazard-related risk assessment of springs and springsheds in selected divisions of the state"
+    },
+    {
+     "partner": "Himalaya Unnati Mission",
+     "strand": "SoTH process across HUM Landscapes",
+     "asset": "none",
+     "theme": "landscape network, SoTH",
+     "places": [],
+     "what": "New HUM landscapes added in Himachal Pradesh, engaging HUM Partners, as part of amplifying the SoTH process across HUM Landscapes.",
+     "numbers": [
+      "130+ HUM Partners in HUM Network (all landscapes together)"
+     ],
+     "with": [
+      "Innovation Guild",
+      "HUM Partner organizations"
+     ],
+     "asks": "HUM is looking for support from RMF to amplify the process across 300 landscapes.",
+     "next": "Phase-2 proposal to be submitted by 1st week of Feb 2026; HUM x Innovation Guild to cover 10+ HUM Landscapes by engaging Village Level Entrepreneurs by end of the financial year.",
+     "date": "2026-01-19",
+     "url": "https://grove.rainmatter.org/t/hum-soth-update-2024-25/4569/1",
+     "quote": "In Himachal Pradesh, new landscapes have been added engaging HUM Partners."
+    },
+    {
+     "partner": "Kalpavriksh",
+     "strand": "Residential alternatives course at Sambhaavnaa",
+     "asset": "none",
+     "theme": "ecological design education",
+     "places": [],
+     "what": "5-day residential course, Designing for Life in Urban India, held 3 to 7 April at Sambhaavnaa Institute campus, co-created by a subgroup of The Alternatives Learning Collective. The Decentre collaboration with Sambhaavnaa may not work out.",
+     "numbers": [
+      "28 participants",
+      "5-day residential course"
+     ],
+     "with": [
+      "Sambhaavnaa Institute",
+      "The Alternatives Learning Collective (TALC)",
+      "Vikalp Sangam"
+     ],
+     "asks": "",
+     "next": "A detailed report is in progress and will be shared.",
+     "date": "2026-04-28",
+     "url": "https://grove.rainmatter.org/t/alternatives-courses-and-decentres/4361/3",
+     "quote": "A 5-day residential course on Designing for Life in Urban India"
+    },
+    {
+     "partner": "Nature Conservation Foundation",
+     "strand": "Snow leopard conservation in Spiti",
+     "asset": "biodiversity",
+     "theme": "snow leopard conservation",
+     "places": [
+      "Kibber village",
+      "Spiti"
+     ],
+     "what": "High Altitude Program: women-led camera trapping that started in Kibber and is spreading across Spiti, community-run insurance, predator-proofing of livestock corrals, crop guarding, and nature camps with school children.",
+     "numbers": [],
+     "with": [
+      "local communities"
+     ],
+     "asks": "",
+     "next": "",
+     "date": "2026-09-03",
+     "url": "https://grove.rainmatter.org/t/nature-conservation-foundation-ncf-updates/4549/4",
+     "quote": "women-led camera trapping initiative that started in Kibber village and now is slowly spreading across Spiti"
+    },
+    {
+     "partner": "Nature Conservation Foundation",
+     "strand": "Climate vulnerability and relational resilience research",
+     "asset": "none",
+     "theme": "climate adaptation research",
+     "places": [
+      "Lug Valley"
+     ],
+     "what": "Conservation Social Sciences Programme works with agro-pastoral communities through long-term engagement and ethnographic fieldwork, including focus group discussions on gendered climate vulnerabilities, to understand responses to climate variability.",
+     "numbers": [],
+     "with": [
+      "agro-pastoral communities"
+     ],
+     "asks": "",
+     "next": "",
+     "date": "2026-11-16",
+     "url": "https://grove.rainmatter.org/t/nature-conservation-foundation-ncf-updates/4549/9",
+     "quote": "A Focus Group Discussion with agro-pastoral communities in Lug Valley, Himachal Pradesh to understand gendered climate vulnerabilities."
+    },
+    {
+     "partner": "Sustainable Futures Collective",
+     "strand": "Climate-focused Human Development Report",
+     "asset": "none",
+     "theme": "state climate policy",
+     "places": [],
+     "what": "Sustainable Futures Collaborative partnered with Himachal Pradesh on, and supported, a climate-focused Human Development Report for the state.",
+     "numbers": [],
+     "with": [
+      "Himachal Pradesh (state)"
+     ],
+     "asks": "Invites feedback on its annual report and work.",
+     "next": "",
+     "date": "2026-09-24",
+     "url": "https://grove.rainmatter.org/t/sfcs-annual-report-2025-26-the-year-our-questions-converged/5254/1",
+     "quote": "supported Himachal Pradesh\u2019s climate-focused Human Development Report"
+    }
+   ],
+   "reading": {
+    "meaning": [
+     "Waste Warriors runs waste services in Dharamshala and other hill towns and says it wants joint work with other grantees.",
+     "CSTEP is mapping springs with the Forest Department; NCF works on snow leopards in Spiti and pastoral resilience.",
+     "Himalaya Unnati Mission is adding landscapes in the state."
+    ],
+    "actions": [
+     {
+      "t": "Waste rules in village plans",
+      "kind": "complement",
+      "parties": [
+       {
+        "name": "Waste Warriors",
+        "brings": "Waste services with user fees and panchayat by-laws"
+       },
+       {
+        "name": "Himalaya Unnati Mission",
+        "brings": "A growing network of village landscapes"
+       }
+      ],
+      "artefact": "Model waste by-laws for HUM's villages",
+      "form": "plan",
+      "why": "Waste Warriors gets the collaboration it is asking for.",
+      "partners": [
+       "Waste Warriors",
+       "Himalaya Unnati Mission"
+      ]
+     },
+     {
+      "t": "Community knowledge in the springs tool",
+      "kind": "complement",
+      "parties": [
+       {
+        "name": "CSTEP",
+        "brings": "A decision tool on springs with the Forest Department"
+       },
+       {
+        "name": "Nature Conservation Foundation",
+        "brings": "Long engagement with agro-pastoral communities"
+       }
+      ],
+      "artefact": "Community observations added to the springs tool",
+      "form": "data",
+      "why": "The tool reflects what herders and farmers see.",
+      "partners": [
+       "CSTEP",
+       "Nature Conservation Foundation"
+      ]
+     }
+    ]
+   }
+  },
+  "Uttarakhand": {
+   "posts": 22,
+   "read_on": "2026-11-25",
+   "items": [
+    {
+     "partner": "WCS, India",
+     "strand": "Human-wildlife interaction stakeholder and media meetings",
+     "asset": "biodiversity",
+     "theme": "human-leopard conflict",
+     "places": [
+      "Dehradun",
+      "Pauri Garhwal",
+      "Maletha, Devprayag",
+      "Rudraprayag"
+     ],
+     "what": "Ongoing collaboration with the Uttarakhand Forest Department: a media workshop in Dehradun and stakeholder meeting in Pauri Garhwal (June 2025, Hindi leopard myths booklet launched), then two multi-stakeholder meetings on leopards and bears in February 2026.",
+     "numbers": [
+      "two multi-stakeholder meetings in February 2026",
+      "Over 20 journalists at the Dehradun media workshop on 13th June 2025"
+     ],
+     "with": [
+      "Uttarakhand Forest Department",
+      "Titli Trust",
+      "Asar",
+      "Blackfoot Challenge, USA"
+     ],
+     "asks": "",
+     "next": "MLA Devprayag expressed his intent to strengthen Rapid Response Teams (RRTs) within his jurisdiction.",
+     "date": "2026-03-16",
+     "url": "https://grove.rainmatter.org/t/collaborations-for-conservation/3923/14",
+     "quote": "The meetings were held in Maletha, Devprayag on 25th February 2026 and in Rudraprayag on 26th February 2026."
+    },
+    {
+     "partner": "Waste Warriors",
+     "strand": "Solid waste management in Uttarakhand",
+     "asset": "materials",
+     "theme": "decentralised waste management",
+     "places": [
+      "Dehradun",
+      "Sahastradhara",
+      "Harrawala",
+      "Uttarkashi"
+     ],
+     "what": "Runs waste collection and processing with user fees, Paryavaran Sakhis improving household wet-waste practices, the YUWA youth programme, and a Good Guest Guidebook for visitors; operations were rebuilt after monsoon damage.",
+     "numbers": [
+      "441 MT of waste diverted in Q2 (Uttarakhand and Himachal Pradesh together)",
+      "13.37 lakh INR collected in user fees in Q2 (both states together)",
+      "1,200 kg/day wet waste processing at Harrawala MRF",
+      "~15% reduction in landfill load in Sahastradhara",
+      "1,400+ students across 51 institutions activated by YUWA in Dehradun",
+      "8,492 volunteers collected 18,599 kg of waste on World Environment Day 2025 (both states together)"
+     ],
+     "with": [
+      "Chief Secretary of Uttarakhand (recognition of Paryavaran Sakhi Model)"
+     ],
+     "asks": "Keen to explore collaboration with other RCF grantees and NGOs on joint outreach, co-designed training programs and shared models; core operations underfunded in a few locations.",
+     "next": "",
+     "date": "2026-07-02",
+     "url": "https://grove.rainmatter.org/t/waste-warriors-building-knowledge-growing-an-ecosystem-scaling-solutions-apr-25-to-mar-26/5035/1",
+     "quote": "a practical guide to sustainable travel for visitors to Uttarakhand and beyond"
+    }
+   ],
+   "reading": {
+    "meaning": [
+     "WCS works with the Forest Department on living with wildlife, with Asar on media; Waste Warriors runs waste services in Dehradun and wants joint work."
+    ],
+    "actions": []
+   }
+  },
+  "Sikkim": {
+   "posts": 2,
+   "read_on": "2026-11-25",
+   "items": [
+    {
+     "partner": "Ashoka Trust for Research in Ecology and the Environment (ATREE)",
+     "strand": "GaonSahayog WhatsApp chatbot",
+     "asset": "biodiversity",
+     "theme": "community knowledge chatbot",
+     "places": [
+      "Sikkim\u2013Darjeeling landscape"
+     ],
+     "what": "Developing GaonSahayog, a site-specific AI-enabled WhatsApp chatbot for communities and agricultural stakeholders in the Sikkim\u2013Darjeeling landscape, focused on locally important crops and livelihood concerns; it advanced through its first pilot.",
+     "numbers": [],
+     "with": [
+      "Biodiversity Collaborative"
+     ],
+     "asks": "",
+     "next": "Preparations for a second round of community testing in the Eastern Himalayas.",
+     "date": "2026-09-05",
+     "url": "https://grove.rainmatter.org/t/site-specific-chatbots-for-community-led-biodiversity-conservation-and-agroecosystem-management-in-the-western-ghats-and-the-eastern-himalayas/5207/1",
+     "quote": "GaonSahayog advanced through its first pilot and preparations for a second round of community testing in the Eastern Himalayas."
+    },
+    {
+     "partner": "Himalaya Unnati Mission",
+     "strand": "SoTH process across HUM Landscapes",
+     "asset": "none",
+     "theme": "landscape network, SoTH",
+     "places": [],
+     "what": "HUM has included landscapes from Sikkim in its network, as part of amplifying the SoTH process across HUM Landscapes.",
+     "numbers": [
+      "130+ HUM Partners in HUM Network (all landscapes together)"
+     ],
+     "with": [
+      "Innovation Guild",
+      "HUM Partner organizations"
+     ],
+     "asks": "HUM is looking for support from RMF to amplify the process across 300 landscapes.",
+     "next": "Phase-2 proposal to be submitted by 1st week of Feb 2026; HUM x Innovation Guild to cover 10+ HUM Landscapes by engaging Village Level Entrepreneurs by end of the financial year.",
+     "date": "2026-01-19",
+     "url": "https://grove.rainmatter.org/t/hum-soth-update-2024-25/4569/1",
+     "quote": "HUM has included Landscapes from Sikkim and North Bengal respectively."
+    }
+   ],
+   "reading": {
+    "meaning": [
+     "ATREE's farmers' chatbot covers the Sikkim and Darjeeling hills; Himalaya Unnati Mission has added landscapes."
+    ],
+    "actions": []
+   }
+  },
+  "West Bengal": {
+   "posts": 45,
+   "read_on": "2026-11-25",
+   "items": [
+    {
+     "partner": "Ashoka Trust for Research in Ecology and the Environment (ATREE)",
+     "strand": "GaonSahayog WhatsApp chatbot",
+     "asset": "biodiversity",
+     "theme": "community knowledge chatbot",
+     "places": [
+      "Darjeeling",
+      "Sittong",
+      "Sikkim\u2013Darjeeling landscape"
+     ],
+     "what": "Developing GaonSahayog, a site-specific AI-enabled WhatsApp chatbot for communities and agricultural stakeholders in the Sikkim\u2013Darjeeling landscape, focused on locally important crops and livelihood concerns; first pilot done, with villagers from Sittong, Darjeeling using it on mobile phones.",
+     "numbers": [],
+     "with": [
+      "Biodiversity Collaborative"
+     ],
+     "asks": "",
+     "next": "Preparations for a second round of community testing in the Eastern Himalayas.",
+     "date": "2026-09-05",
+     "url": "https://grove.rainmatter.org/t/site-specific-chatbots-for-community-led-biodiversity-conservation-and-agroecosystem-management-in-the-western-ghats-and-the-eastern-himalayas/5207/1",
+     "quote": "GaonSahayog is being developed to support communities and agricultural stakeholders in the Sikkim\u2013Darjeeling landscape."
+    },
+    {
+     "partner": "Uttarayan",
+     "strand": "Degraded forest and elephant corridor restoration, South Bengal",
+     "asset": "biodiversity",
+     "theme": "participatory landscape restoration",
+     "places": [
+      "Purulia",
+      "Ayodhya",
+      "Jhujka",
+      "Dhadkidi",
+      "Patuyara",
+      "Chatuhansa",
+      "Misirdihi",
+      "Ranibandh, Bankura"
+     ],
+     "what": "Fifth-year participatory restoration of degraded land and elephant corridors: new plantation at Jhujka, replantation of earlier zones, maintenance, rainwater harvesting pits, a local caretaker and community meetings to cut cattle grazing; landowners paid for ecosystem services; nursery at Ranibandh.",
+     "numbers": [
+      "7,850 approx. plants in 2025-2026 across five restoration areas",
+      "2,150 plants at Jhujka new plantation zone",
+      "2,000 plants at Dhadkidi replantation zone",
+      "2,500 plants at Patuyara (Haradhan's land)",
+      "1,000 plants on Amrit's land",
+      "200 plants at Chatuhansa School",
+      "approximately 14 bighas new plantation at Jhujka",
+      "60% overall plantation survival rate (January 2025 inspection)",
+      "5000 saplings planted on 120 bighas (July 2025 post)"
+     ],
+     "with": [
+      "Rainmatter Foundation (RM-UW partnership)",
+      "local landowners under a PES methodology",
+      "local communities",
+      "Chatuhansa primary school"
+     ],
+     "asks": "",
+     "next": "The new Jhujka plantation will require continued protection and maintenance during the initial establishment phase.",
+     "date": "2026-09-10",
+     "url": "https://grove.rainmatter.org/t/uttarayan-wildlife-partner-update-april24-onwards/3180/40",
+     "quote": "A major achievement during this project year was the establishment of a new plantation over approximately 14 bighas at Jhujka."
+    },
+    {
+     "partner": "Uttarayan",
+     "strand": "Bee station setup training, Purulia",
+     "asset": "biodiversity",
+     "theme": "beekeeping livelihoods",
+     "places": [
+      "Gar Panchkot, Purulia",
+      "Ranibundh",
+      "Garshika"
+     ],
+     "what": "Two-day hands-on Bee Station Setup training on 30 and 31 March 2024 for NGO members, local farmers and stakeholders of restoration lands, covering bee station setup, bee management and practical demonstrations.",
+     "numbers": [
+      "10 to 12 members of the NGO attended",
+      "2 days of training"
+     ],
+     "with": [
+      "NatureMates (expert team)",
+      "MD. Ariful Islam, Madhuvan swanirbhar moupalak gosthhi (Barasat)",
+      "Rainmatter Foundation (RM-UW partnership)"
+     ],
+     "asks": "",
+     "next": "Recommends organising similar capacity-building programs in other regions.",
+     "date": "2024-04-12",
+     "url": "https://grove.rainmatter.org/t/uttarayan-wildlife-partner-update-april24-onwards/3180/1",
+     "quote": "The objective of this training was to educate members of our NGO and local stakeholders of lands"
+    },
+    {
+     "partner": "Uttarayan",
+     "strand": "Community compost start-ups",
+     "asset": "soil",
+     "theme": "organic manure livelihoods",
+     "places": [
+      "Purulia",
+      "Bankura"
+     ],
+     "what": "Community start-ups introduced in Purulia and Bankura to yield organic manure through natural composting; the yield is used in the community's own fields and bought by Uttarayan for its restoration project.",
+     "numbers": [
+      "More than 10 kg of primary yield from 5 different compost sites"
+     ],
+     "with": [
+      "Rainmatter Foundation"
+     ],
+     "asks": "",
+     "next": "",
+     "date": "2024-02-12",
+     "url": "https://grove.rainmatter.org/t/rm-uw-reviving-biodiversity-with-bee-stations-training/1540/29",
+     "quote": "More than 10 kg of primary yield from 5 different compost sites!"
+    },
+    {
+     "partner": "Asar",
+     "strand": "National Heatwave Workshop, Kolkata",
+     "asset": "none",
+     "theme": "heat and media",
+     "places": [
+      "Kolkata"
+     ],
+     "what": "Asar held the seventh of its heatwave workshops for media persons in Kolkata on July 3, 2026, covering cardiovascular and renal heat risks, the gendered impact of heat, and simplifying science for reporters.",
+     "numbers": [
+      "65 participants, including approximately 40 reporters and members of civil society"
+     ],
+     "with": [
+      "Press Club, Kolkata",
+      "Environmental Education Media Project (EEMP)",
+      "Regional Meteorological Centre (RMC), IMD Kolkata",
+      "Bose Institute"
+     ],
+     "asks": "",
+     "next": "Press Club President committed to using the club's network to help Asar's media releases reach journalists throughout West Bengal; partnership pipeline with EEMP and senior editors for future journalist training.",
+     "date": "2026-07-09",
+     "url": "https://grove.rainmatter.org/t/regional-communicatons-hub-asar/5050/1",
+     "quote": "Attendance: 65 participants, including approximately 40 reporters and members of civil society"
+    },
+    {
+     "partner": "CSTEP",
+     "strand": "Planned IndiSET expansion in Kolkata",
+     "asset": "air",
+     "theme": "air quality sensors",
+     "places": [
+      "Kolkata"
+     ],
+     "what": "CSTEP made its AQ-DMS source code public on GitHub on 2 February 2026; the setup is being tested for the planned IndiSET expansion in Kolkata and Ajmer.",
+     "numbers": [],
+     "with": [],
+     "asks": "",
+     "next": "Planned IndiSET expansion in Kolkata and Ajmer.",
+     "date": "2026-04-20",
+     "url": "https://grove.rainmatter.org/t/cstep-updates-from-february-to-april-2026/4813/1",
+     "quote": "This setup is currently being tested for the planned IndiSET Expansion in Kolkata and Ajmer"
+    },
+    {
+     "partner": "ComMutiny",
+     "strand": "Muhaan: Living with the Forest Centre",
+     "asset": "biodiversity",
+     "theme": "community-based forest tourism",
+     "places": [
+      "Neora Valley National Park",
+      "Kalimpong District"
+     ],
+     "what": "Changeloomers Arunavh Dam and Vicky run Muhaan, promoting nature-positive, community-based tourism and community-led conservation with local forest communities and traditional knowledge keepers in fringe villages of Neora Valley National Park.",
+     "numbers": [
+      "53 young social entrepreneurs and youth leaders in the Changeloomers community (all India)"
+     ],
+     "with": [
+      "Muhaan"
+     ],
+     "asks": "",
+     "next": "",
+     "date": "2024-08-26",
+     "url": "https://grove.rainmatter.org/t/commutiny-the-youth-collective/2939/16",
+     "quote": "transforming fringe villages of Neora Valley National Park in Kalimpong District, West Bengal"
+    },
+    {
+     "partner": "Himalaya Unnati Mission",
+     "strand": "SoTH process across HUM Landscapes",
+     "asset": "none",
+     "theme": "landscape network, SoTH",
+     "places": [
+      "North Bengal"
+     ],
+     "what": "HUM has included landscapes from North Bengal in its network, as part of amplifying the SoTH process across HUM Landscapes.",
+     "numbers": [
+      "130+ HUM Partners in HUM Network (all landscapes together)"
+     ],
+     "with": [
+      "Innovation Guild",
+      "HUM Partner organizations"
+     ],
+     "asks": "HUM is looking for support from RMF to amplify the process across 300 landscapes.",
+     "next": "Phase-2 proposal to be submitted by 1st week of Feb 2026; HUM x Innovation Guild to cover 10+ HUM Landscapes by engaging Village Level Entrepreneurs by end of the financial year.",
+     "date": "2026-01-19",
+     "url": "https://grove.rainmatter.org/t/hum-soth-update-2024-25/4569/1",
+     "quote": "HUM has included Landscapes from Sikkim and North Bengal respectively."
+    },
+    {
+     "partner": "Nature Conservation Foundation",
+     "strand": "Nature education training near Neora Valley",
+     "asset": "biodiversity",
+     "theme": "nature education",
+     "places": [
+      "Neora Valley National Park",
+      "North Bengal"
+     ],
+     "what": "Region-specific nature education trainings for community youth and schoolteachers in villages near Neora Valley National Park; they are developing activities drawing on local culture and community knowledge.",
+     "numbers": [
+      "28 community youth and schoolteachers trained"
+     ],
+     "with": [
+      "Canopy Collective",
+      "Green Hub",
+      "DTCC",
+      "Whitley Fund for Nature"
+     ],
+     "asks": "",
+     "next": "",
+     "date": "2026-09-28",
+     "url": "https://grove.rainmatter.org/t/nature-conservation-foundation-ncf-updates/4549/6",
+     "quote": "Region-specific trainings were conducted for 28 community youth and schoolteachers in villages near Neora Valley National Park"
+    }
+   ],
+   "reading": {
+    "meaning": [
+     "In the south-west, Uttarayan restores elephant corridors in Purulia with landowners, plus bee stations and compost start-ups.",
+     "In the north, NCF trains nature educators near Neora Valley, where ComMutiny's youth run a community tourism centre; ATREE is building a farmers' chatbot for Darjeeling.",
+     "In Kolkata, Asar held a heat workshop and CSTEP plans air-quality monitoring."
+    ],
+    "actions": [
+     {
+      "t": "Nature guides at Neora Valley",
+      "kind": "intersect",
+      "parties": [
+       {
+        "name": "Nature Conservation Foundation",
+        "brings": "Nature education training for local youth and teachers"
+       },
+       {
+        "name": "ComMutiny",
+        "brings": "A youth-run community tourism centre at Neora Valley"
+       }
+      ],
+      "artefact": "Nature guide training hosted at the centre",
+      "form": "method",
+      "why": "Trained youth have a place to work from.",
+      "partners": [
+       "Nature Conservation Foundation",
+       "ComMutiny"
+      ]
+     },
+     {
+      "t": "A method note on paying for restoration",
+      "kind": "intersect",
+      "parties": [
+       {
+        "name": "Uttarayan",
+        "brings": "Corridor restoration with payments to landowners"
+       },
+       {
+        "name": "Farmers for Forests",
+        "brings": "Payments for ecosystem services and a tech stack to track them"
+       }
+      ],
+      "artefact": "A shared method note on restoration payments",
+      "form": "method",
+      "why": "Two payment models are compared and improved.",
+      "partners": [
+       "Uttarayan",
+       "Farmers for Forests"
+      ]
+     }
+    ]
+   }
+  },
+  "Arunachal Pradesh": {
+   "posts": 10,
+   "read_on": "2026-11-25",
+   "items": [
+    {
+     "partner": "ComMutiny",
+     "strand": "Changelooms: indigenous food crops initiative",
+     "asset": "biodiversity",
+     "theme": "native wild crops",
+     "places": [],
+     "what": "Two Changelooms Agripreneurs from Arunachal Pradesh initiated work on delocalisation of indigenous food crops, its impact on culture and tradition, and conservation of native wild crops.",
+     "numbers": [
+      "two Agripreneurs from Arunachal Pradesh"
+     ],
+     "with": [],
+     "asks": "",
+     "next": "",
+     "date": "2025-09-04",
+     "url": "https://grove.rainmatter.org/t/celebrating-a-milestone-of-our-changelooms-youth-leaders-in-climate-action-project/4244/1",
+     "quote": "conservation of native wild crops was initiated by two Agripreneurs from Arunachal Pradesh"
+    },
+    {
+     "partner": "IndusTree",
+     "strand": "DAY-NRLM Bamboo Subsector Initiative",
+     "asset": "materials",
+     "theme": "bamboo value chain",
+     "places": [],
+     "what": "Industree is already working in Arunachal Pradesh on bamboo-based livelihoods for women under the DAY-NRLM Bamboo Subsector Initiative, as technical and knowledge partner to the Arunachal State Rural Livelihoods Mission.",
+     "numbers": [
+      "a million women farmers targeted (all partner states together)"
+     ],
+     "with": [
+      "Arunachal State Rural Livelihoods Mission",
+      "ICFRE - Rain Forest Research Institute (RFRI), Jorhat"
+     ],
+     "asks": "",
+     "next": "Collaboration with RFRI to further strengthen these efforts.",
+     "date": "2026-02-02",
+     "url": "https://grove.rainmatter.org/t/exploring-bamboo-innovation-in-the-north-east-to-strengthen-value-chain-through-science-and-sustainability/4609/1",
+     "quote": "Industree is already working in two northeastern states, Tripura and Arunachal Pradesh"
+    },
+    {
+     "partner": "Nature Conservation Foundation",
+     "strand": "Hornbill monitoring and Pakke Paga Festival",
+     "asset": "biodiversity",
+     "theme": "hornbill conservation",
+     "places": [
+      "Pakke Tiger Reserve",
+      "Seijosa",
+      "Darlong"
+     ],
+     "what": "At the Pakke Paga Hornbill Festival (from 18 January 2026) NCF co-hosted the dance drama Nyolo Tuki and presented a poster based on long-term monitoring of hornbill nesting in Pakke Tiger Reserve.",
+     "numbers": [
+      "17 women from Darlong performed the dance",
+      "more than 20 years of continuous monitoring of hornbill nesting"
+     ],
+     "with": [
+      "Pakke Tiger Reserve Management",
+      "Forest Department of Arunachal Pradesh",
+      "Nyishi community"
+     ],
+     "asks": "",
+     "next": "",
+     "date": "2026-04-30",
+     "url": "https://grove.rainmatter.org/t/nature-conservation-foundation-ncf-updates/4549/2",
+     "quote": "NCF collaborated with the Pakke Tiger Reserve Management to host a dance drama called Nyolo Tuki"
+    },
+    {
+     "partner": "Nature Conservation Foundation",
+     "strand": "Eastern Himalaya Nature Education Program",
+     "asset": "biodiversity",
+     "theme": "nature education",
+     "places": [
+      "Pakke Tiger Reserve"
+     ],
+     "what": "Nature Education Program begun in 2017 with Pakke Tiger Reserve management: nature camps for students, plus regional workshops building a network of nature educators and a co-developed manual, Where the Forest Teaches.",
+     "numbers": [
+      "over 3000 students from 11 schools and 100 adults engaged, 2017 to 2026",
+      "three regional workshops with 67 nature educators, 57 (85%) still active (Northeast India and North Bengal together)",
+      "15+ organizations in the educator network (Northeast India and North Bengal together)"
+     ],
+     "with": [
+      "Pakke Tiger Reserve management",
+      "Arunachal Pradesh Forest Department",
+      "Canopy Collective",
+      "Green Hub",
+      "DTCC",
+      "Whitley Fund for Nature"
+     ],
+     "asks": "",
+     "next": "",
+     "date": "2026-09-28",
+     "url": "https://grove.rainmatter.org/t/nature-conservation-foundation-ncf-updates/4549/6",
+     "quote": "we have engaged with over 3000 students from 11 schools and 100 adults"
+    }
+   ],
+   "reading": {
+    "meaning": [
+     "NCF works with Pakke Tiger Reserve on hornbill monitoring and nature education; Industree works on bamboo with the state livelihoods mission."
+    ],
+    "actions": []
+   }
+  },
+  "Assam": {
+   "posts": 56,
+   "read_on": "2026-11-25",
+   "items": [
+    {
+     "partner": "Elephant Acoustics Project",
+     "strand": "Acoustic detection for human-elephant conflict",
+     "asset": "biodiversity",
+     "theme": "human-elephant conflict",
+     "places": [
+      "Kaziranga National Park",
+      "Karbi Anglong"
+     ],
+     "what": "Developing acoustic-based detection and deterrent systems for human-elephant conflict; fieldwork in and around Kaziranga National Park collecting elephant vocalisation data and surveying local people on their perception of elephant sounds.",
+     "numbers": [
+      "68 humans and 60 wild elephants lost their lives in Assam (forest department records, 2018)",
+      "a third of annual paddy production lost to elephants in the area between Kaziranga National Park and Karbi Anglong"
+     ],
+     "with": [
+      "Rainmatter Foundation"
+     ],
+     "asks": "",
+     "next": "",
+     "date": "2024-05-29",
+     "url": "https://grove.rainmatter.org/t/elephant-acoustics-project-updates/3085/5",
+     "quote": "During my fieldwork in and around Kaziranga National Park, I observed a surprising discrepancy between scientific understanding and local perception of elephant sounds."
+    },
+    {
+     "partner": "Ecological Restoration Alliance (ERA-India)",
+     "strand": "Introduction to Restoration course, North East",
+     "asset": "biodiversity",
+     "theme": "restoration film training",
+     "places": [
+      "Tezpur"
+     ],
+     "what": "ERA Films desk with the Education desk ran a 3-day Introduction to Restoration course for Green Hub North East fellows from 29th June to 1st July 2026 at Tezpur, so fellows can make more informed restoration films.",
+     "numbers": [
+      "3-day course",
+      "6 films on restoration each year, 2 by each hub (all 3 hubs together)"
+     ],
+     "with": [
+      "Green Hub",
+      "Adavi Trust"
+     ],
+     "asks": "",
+     "next": "The course is designed to run annually at each of the 3 hubs.",
+     "date": "2026-08-26",
+     "url": "https://grove.rainmatter.org/t/ecological-restoration-alliance-era-india-2026-2027-updates/5183/1",
+     "quote": "Green Hub North East 29th June to 1st July, 2026 | Tezpur, Assam"
+    },
+    {
+     "partner": "Ecological Restoration Alliance (ERA-India)",
+     "strand": "Restoring Natural Ecologies conference 2025",
+     "asset": "biodiversity",
+     "theme": "restoration community convening",
+     "places": [
+      "Guwahati"
+     ],
+     "what": "Hosted the fourth edition of the Restoring Natural Ecologies (RNE) conference at Cotton University in Guwahati from 27 to 29 October 2025, with plenaries, panels, community led talks, field visits, workshops, a Network Mela and film screenings.",
+     "numbers": [
+      "over ~300 people from 24 states and UTs",
+      "about 230 people at last year's conference",
+      "60+ organisations",
+      "2 plenary sessions, 2 panel discussions, 4 community led talks, 3 field visits",
+      "31 short talks, 8 listening circles, 8 workshops"
+     ],
+     "with": [
+      "Cotton University"
+     ],
+     "asks": "",
+     "next": "",
+     "date": "2026-08-11",
+     "url": "https://grove.rainmatter.org/t/ecological-restoration-alliance-era-india-2025-2026-updates/5144/1",
+     "quote": "The fourth edition of the Restoring Natural Ecologies (RNE) conference, was hosted at Cotton University in Guwahati, from 27-29th October 2025."
+    },
+    {
+     "partner": "Jana Urban Space Foundation",
+     "strand": "Assam urban transformation and lighthouse projects",
+     "asset": "none",
+     "theme": "urban planning and design",
+     "places": [
+      "Sivasagar",
+      "North Lakhimpur",
+      "Dibrugarh",
+      "Silchar",
+      "Tinsukia",
+      "Nalbari"
+     ],
+     "what": "Anchor partner to DoHUA on the Doh Shaher Ek Rupayan programme: Sivadol Precinct Redevelopment, North Lakhimpur Eco Park and Urban Forest, City Action Plans, lighthouse projects, a proposed state-level Design Management Unit and a Tender S.U.R.E. proposal for urban roads.",
+     "numbers": [
+      "4 years renewed partnership starting April 2025",
+      "Sivadol Phase I (400 m), Phase II (300 m), Phase III (260 m)",
+      "approximately 2 feet of soil fill at the North Lakhimpur site, mounds up to 5 feet",
+      "nine remaining City Action Plans besides Nalbari"
+     ],
+     "with": [
+      "Department of Housing and Urban Affairs (DoHUA), Govt. of Assam",
+      "Rainmatter Foundation",
+      "Assam Power Distribution Company Limited (APDCL)",
+      "Green Yatra",
+      "Externally Aided Projects (EAP) Cell",
+      "PWD"
+     ],
+     "asks": "Support required from APDCL on finalizing proposals for shifting overhead electrical lines underground at Sivadol (stated in the Q3 2025 update).",
+     "next": "The forthcoming DSER review will be a key decision point for advancing the DMU and Tender S.U.R.E. proposals and guiding the next phase of city-level implementation.",
+     "date": "2026-10-31",
+     "url": "https://grove.rainmatter.org/t/advancing-sustainable-urban-development-in-assam-jana-urban-space-foundation-s-partnership-with-rainmatter-foundation/5327/1",
+     "quote": "The North Lakhimpur Eco Park advanced into implementation, with continued focus on soil stabilisation, river-edge protection and phased plantation."
+    },
+    {
+     "partner": "WRI India",
+     "strand": "Bodoland Regional Spatial Strategy",
+     "asset": "none",
+     "theme": "regional spatial planning",
+     "places": [
+      "Bodoland Territorial Region",
+      "Kokrajhar"
+     ],
+     "what": "Submitted on 11th June the Inception Report for co-creation of a Regional Spatial Strategy for the Bodoland Territorial Region to the Chief Executive Member, Principal Secretary and Secretary of the Transformation and Development Department, BTC, for feedback and review.",
+     "numbers": [],
+     "with": [
+      "Bodoland Territorial Council (BTC)",
+      "Transformation and Development Department, BTC"
+     ],
+     "asks": "",
+     "next": "Inception workshop planned on 25th-26th July in Kokrajhar with BTC members; BTC members requested a presentation and discussion.",
+     "date": "2024-07-10",
+     "url": "https://grove.rainmatter.org/t/wri-india-thriving-eco-city-regions/1218/47",
+     "quote": "An Inception workshop has been planned on 25th-26th July in Kokrajhar with the BTC members to initiate the next stage of regional strategy co-creation."
+    },
+    {
+     "partner": "WRI India",
+     "strand": "Bodoland Regional Spatial Strategy",
+     "asset": "none",
+     "theme": "regional spatial planning",
+     "places": [
+      "Bodoland Territorial Region",
+      "Kokrajhar",
+      "Baksa",
+      "Chirang",
+      "Bhairabkunda",
+      "Parbatjhora",
+      "Subhankhata",
+      "Raimona",
+      "Barama",
+      "Mushalpur"
+     ],
+     "what": "Co-creating a Regional Spatial Strategy with the Bodoland Territorial Council: Existing Situation Analysis, GIS Land Suitability Analysis, departmental consultations, a forum event, a scoping visit for pilot locations, a Changemaker film series and blogs on the region's rivers.",
+     "numbers": [
+      "5% urbanization rate of BTR",
+      "3 districts covered by March 2025 consultation (Kokrajhar, Baksa, Chirang)",
+      "6 locations consulted in scoping visit for next phase"
+     ],
+     "with": [
+      "Bodoland Territorial Council",
+      "Manas Maozigendri Ecotourism Society",
+      "TRIF",
+      "Gramya Vikash Mancha",
+      "Bodoland Development Foundation",
+      "Dong-Bundh and Tourism Committees"
+     ],
+     "asks": "",
+     "next": "Next phase of implementation: identify priority pilot locations and strengthen partnerships.",
+     "date": "2026-08-31",
+     "url": "https://grove.rainmatter.org/t/transforming-indias-city-regions/4976/14",
+     "quote": "traditional practices such as the community-managed Dong system, and the risks posed by flooding, erosion and shifting river courses"
+    },
+    {
+     "partner": "Waste Warriors",
+     "strand": "Cross-Pollination Lab support to BIF",
+     "asset": "materials",
+     "theme": "ecosystem partner support",
+     "places": [],
+     "what": "Through its Cross-Pollination Lab, helped Bharat Ingenuity Foundation (BIF) in Assam channel funds for a new baler machine to kickstart operations and opened access to its tech infrastructure.",
+     "numbers": [
+      "INR 9.8 lac channelled for a baler machine",
+      "3 one-on-one sessions per founder with the CEO"
+     ],
+     "with": [
+      "Bharat Ingenuity Foundation"
+     ],
+     "asks": "",
+     "next": "The lab needs to be more intense and run longer than the six-month sprint originally planned.",
+     "date": "2026-07-02",
+     "url": "https://grove.rainmatter.org/t/waste-warriors-building-knowledge-growing-an-ecosystem-scaling-solutions-apr-25-to-mar-26/5035/1",
+     "quote": "We also helped BIF in Assam channel INR 9.8 lac for a new Baler machine to kickstart their operations"
+    },
+    {
+     "partner": "CSTEP",
+     "strand": "Climate risk-informed urban planning, Dibrugarh and Silchar",
+     "asset": "water",
+     "theme": "urban flood and heat",
+     "places": [
+      "Dibrugarh",
+      "Silchar",
+      "Guwahati"
+     ],
+     "what": "CSTEP is doing multi-hazard (heat and flood) risk mapping and co-creating decision-support tools for urban planning in Silchar and Dibrugarh, using low-cost flood sensors, under an MoU signed on 30th March 2026.",
+     "numbers": [
+      "2 towns (Dibrugarh and Silchar)"
+     ],
+     "with": [
+      "Janagraha",
+      "Directorate of Town and Country Planning (T&CP)",
+      "Department of Housing and Urban Affairs (DoHUA), Government of Assam",
+      "District Planning Committees and Municipalities of Silchar and Dibrugarh"
+     ],
+     "asks": "Exploring engagement with a third-party survey agency to collect primary data for the vulnerability indicators.",
+     "next": "Planned pilot demonstration for heat resilience once the climate risk layers are in place; follow-up review meeting scheduled.",
+     "date": "2026-10-21",
+     "url": "https://grove.rainmatter.org/t/cstep-updates-from-august-to-october-2026/5301/1",
+     "quote": "take stock of the progress on the multi-hazard (heat and flood) risk mapping for Silchar and Dibrugarh"
+    },
+    {
+     "partner": "Climate RISE Alliance",
+     "strand": "Doh Shaher Ek Rupayan city action plans",
+     "asset": "none",
+     "theme": "urban resilience",
+     "places": [
+      "Guwahati"
+     ],
+     "what": "Under Doh Shaher Ek Rupayan, anchored by Janaagraha with Alliance partners, City Action Plans for ten Tier-2 and Tier-3 cities were released in Guwahati on 27 November 2025; an Assam sanitation roadmap with DoHUA is a listed engagement.",
+     "numbers": [
+      "ten selected Tier-2 and Tier-3 cities with City Action Plans"
+     ],
+     "with": [
+      "Janaagraha",
+      "DoHUA"
+     ],
+     "asks": "",
+     "next": "",
+     "date": "2026-11-19",
+     "url": "https://grove.rainmatter.org/t/updates-for-climaterise-alliance-april-2026-september-2026/5383/1",
+     "quote": "Assam sanitation roadmap with DoHUA"
+    },
+    {
+     "partner": "IndusTree",
+     "strand": "Bamboo research collaboration talks with RFRI",
+     "asset": "materials",
+     "theme": "bamboo research",
+     "places": [
+      "Jorhat"
+     ],
+     "what": "Industree team visited ICFRE - Rain Forest Research Institute, Jorhat, to explore collaboration on bamboo resource availability, value addition and composites, nursery technology and propagation, and carbon and biomass profiling of commercial bamboo species.",
+     "numbers": [],
+     "with": [
+      "ICFRE - Rain Forest Research Institute (RFRI), Jorhat"
+     ],
+     "asks": "",
+     "next": "Collaboration with RFRI to strengthen efforts in Tripura and Arunachal Pradesh and enable expansion into additional states.",
+     "date": "2026-02-02",
+     "url": "https://grove.rainmatter.org/t/exploring-bamboo-innovation-in-the-north-east-to-strengthen-value-chain-through-science-and-sustainability/4609/1",
+     "quote": "visited the ICFRE - Rain Forest Research Institute (RFRI), Jorhat, to explore collaborative opportunities for expanding bamboo initiatives in the North East"
+    },
+    {
+     "partner": "Janaagraha",
+     "strand": "DSER City Action Plans and Investment Framework",
+     "asset": "none",
+     "theme": "urban planning reform",
+     "places": [
+      "Dibrugarh",
+      "Tinsukia",
+      "North Lakhimpur",
+      "Jorhat",
+      "Sivasagar",
+      "Nagaon",
+      "Tezpur",
+      "Kokrajhar",
+      "Dhubri",
+      "Silchar",
+      "Nalbari"
+     ],
+     "what": "Anchor partner to Assam's Doh Shaher Ek Rupayan programme: city dossiers, City Action Plans, and a City Investment Framework ranking capital projects; prioritised project list presented to DoHUA and the Minister.",
+     "numbers": [
+      "8 City Action Plans released on 27 November 2025",
+      "City Investment Framework exercise completed across 10 cities",
+      "\u20b9100 crore each reportedly announced by Government of Assam for Dibrugarh, Silchar and Jorhat",
+      "10 cities account for nearly 25% of Assam's urban population"
+     ],
+     "with": [
+      "Department of Housing and Urban Affairs (DoHUA), Government of Assam",
+      "Jana Urban Space",
+      "Directorate of Town and Country Planning"
+     ],
+     "asks": "",
+     "next": "Engage with the Government of Assam to mobilise funding for priority projects identified through City Action Plans; Nalbari CAP under review by the ULB pending Council approval.",
+     "date": "2026-10-31",
+     "url": "https://grove.rainmatter.org/t/transforming-how-assam-s-cities-plan-govern-and-grow-janaagraha-s-partnership-with-rainmatter-foundation/5328/1",
+     "quote": "a prioritised list of projects was presented to the Department of Housing and Urban Affairs (DoHUA)"
+    },
+    {
+     "partner": "Janaagraha",
+     "strand": "Councillor Leadership Development Programme",
+     "asset": "none",
+     "theme": "councillor capacity building",
+     "places": [
+      "Nagaon",
+      "Nalbari",
+      "Tinsukia",
+      "Dibrugarh"
+     ],
+     "what": "Councillor Leadership Development Programme: Phase 1 pilot in Nagaon in January 2026, baseline assessment with women councillors of Nalbari, Training of Trainers and councillor training sessions in Tinsukia and Dibrugarh.",
+     "numbers": [
+      "five experienced trainers in the Training of Trainers programme"
+     ],
+     "with": [
+      "Directorate of Municipal Administration (DMA)",
+      "municipalities of Tinsukia and Dibrugarh"
+     ],
+     "asks": "",
+     "next": "Expand the programme to the remaining DSER cities through the newly trained master trainers.",
+     "date": "2026-10-31",
+     "url": "https://grove.rainmatter.org/t/transforming-how-assam-s-cities-plan-govern-and-grow-janaagraha-s-partnership-with-rainmatter-foundation/5328/1",
+     "quote": "a Training of Trainers (ToT) programme for five experienced trainers and councillor training sessions in Tinsukia and Dibrugarh"
+    },
+    {
+     "partner": "Janaagraha",
+     "strand": "Assam Municipal Budget Manual rollout",
+     "asset": "none",
+     "theme": "municipal finance reform",
+     "places": [],
+     "what": "Assam Municipal Budget Manual piloted in six cities (three DSER, three non DSER); Janaagraha then developed a Standard Operating Procedure to support its implementation across the state's urban local governments.",
+     "numbers": [
+      "83 urban local governments to implement the manual for FY 2027-28",
+      "six cities in the pilot"
+     ],
+     "with": [
+      "Department of Housing and Urban Affairs (DoHUA), Government of Assam"
+     ],
+     "asks": "",
+     "next": "The process is expected to commence in Q3 of FY 2026-27.",
+     "date": "2026-10-31",
+     "url": "https://grove.rainmatter.org/t/transforming-how-assam-s-cities-plan-govern-and-grow-janaagraha-s-partnership-with-rainmatter-foundation/5328/1",
+     "quote": "Janaagraha developed a Standard Operating Procedure (SOP) to support the implementation of the Assam Municipal Budget Manual"
+    },
+    {
+     "partner": "Janaagraha",
+     "strand": "Climate-resilient planning with C-STEP",
+     "asset": "none",
+     "theme": "climate resilient planning",
+     "places": [
+      "Dibrugarh",
+      "Silchar"
+     ],
+     "what": "Janaagraha facilitated an MoU between the Directorate of Town and Country Planning and C-STEP to integrate climate resilience into the planning systems of Dibrugarh and Silchar, the first such agreement under DSER.",
+     "numbers": [
+      "two cities covered"
+     ],
+     "with": [
+      "Directorate of Town and Country Planning (T&CP)",
+      "Center for Study of Science, Technology and Policy (C-STEP)"
+     ],
+     "asks": "",
+     "next": "C-STEP partnership consultations in Silchar and Dibrugarh.",
+     "date": "2026-07-31",
+     "url": "https://grove.rainmatter.org/t/building-better-cities-together-janaagrahas-urban-transformation-in-partnership-with-rainmatter-foundation/5115/1",
+     "quote": "conducting C-STEP partnership consultations in Silchar and Dibrugarh"
+    },
+    {
+     "partner": "Janaagraha",
+     "strand": "Sanitation reform pathway with NFSSM Alliance",
+     "asset": "water",
+     "theme": "faecal sludge management",
+     "places": [],
+     "what": "Consultation workshop with the NFSSM Alliance convened at Janaagraha's Bengaluru office to discuss Assam's sanitation reform pathway and the Alliance's role in developing the roadmap.",
+     "numbers": [],
+     "with": [
+      "National Faecal Sludge and Septage Management (NFSSM) Alliance",
+      "Department of Housing and Urban Affairs (DoHUA), Government of Assam"
+     ],
+     "asks": "",
+     "next": "Convene a state-level NFSSM Alliance workshop.",
+     "date": "2026-07-31",
+     "url": "https://grove.rainmatter.org/t/building-better-cities-together-janaagrahas-urban-transformation-in-partnership-with-rainmatter-foundation/5115/1",
+     "quote": "a consultation workshop with the National Faecal Sludge and Septage Management (NFSSM) Alliance was convened"
+    },
+    {
+     "partner": "Janaagraha",
+     "strand": "North Lakhimpur Urban Forest lighthouse project",
+     "asset": "biodiversity",
+     "theme": "urban eco-restoration",
+     "places": [
+      "North Lakhimpur"
+     ],
+     "what": "Lighthouse project under DSER converting a remediated former dumpsite into an urban forest with public zones; inaugurated by the Chief Minister on June 17. Landfill waste treated by organic decomposition.",
+     "numbers": [
+      "40-year-old landfill",
+      "5.5-acre site",
+      "over 15,000 native trees in a Miyawaki forest"
+     ],
+     "with": [
+      "Department of Housing and Urban Affairs (DoHUA)",
+      "Jana Urban Space Foundation"
+     ],
+     "asks": "",
+     "next": "Phase 1 expected to be completed by the end of the year 2025.",
+     "date": "2025-11-20",
+     "url": "https://grove.rainmatter.org/t/dser-shaping-vibrant-cities/4427/1",
+     "quote": "transforming a 40-year-old landfill into a thriving ecological park"
+    },
+    {
+     "partner": "Janaagraha",
+     "strand": "Sivadol lighthouse street project",
+     "asset": "none",
+     "theme": "public space design",
+     "places": [
+      "Sivasagar"
+     ],
+     "what": "Lighthouse project to revitalise the area around Sivadol using Tender S.U.RE principles: utility corridors, context-sensitive drainage, pedestrian access and local heritage. Work on the pilot stretch began in June 2025.",
+     "numbers": [],
+     "with": [
+      "Jana Urban Space",
+      "Department of Housing and Urban Affairs (DoHUA)"
+     ],
+     "asks": "",
+     "next": "",
+     "date": "2025-11-20",
+     "url": "https://grove.rainmatter.org/t/dser-shaping-vibrant-cities/4427/1",
+     "quote": "revitalise the area around Sivadol by applying the principles of Tender S.U.RE"
+    },
+    {
+     "partner": "Praja",
+     "strand": "Councillor capacity-building workshops",
+     "asset": "none",
+     "theme": "urban governance training",
+     "places": [
+      "Dibrugarh",
+      "Guwahati"
+     ],
+     "what": "Conducted capacity-building workshops for councillors of Dibrugarh Municipal Corporation on municipal finance, budgeting and Municipal Acts, and for Guwahati Municipal Corporation councillors on urban planning and solid waste management; advised on the new DMC website and Needs & Wants portal.",
+     "numbers": [
+      "100% attendance from elected representatives at the Dibrugarh workshop",
+      "18 municipal functions that the portal's dropdowns and sub-sections are aligned with"
+     ],
+     "with": [
+      "Dibrugarh Municipal Corporation",
+      "Guwahati Municipal Corporation",
+      "Urban Design Research Institute (UDRI)"
+     ],
+     "asks": "",
+     "next": "",
+     "date": "2026-01-19",
+     "url": "https://grove.rainmatter.org/t/praja-foundation-making-democracy-work/4211/5",
+     "quote": "The Dibrugarh Capacity Building Workshop recorded 100% attendance from elected representatives."
+    },
+    {
+     "partner": "Praja",
+     "strand": "Solid waste management workshop at Dibrugarh",
+     "asset": "materials",
+     "theme": "solid waste training",
+     "places": [
+      "Dibrugarh",
+      "Chabua",
+      "Naharkatia",
+      "Namrup"
+     ],
+     "what": "A workshop on Solid Waste Management was conducted by Siddh Doshi of CEPT University at Dibrugarh Municipal Corporation, with elected representatives and officials of Chabua, Naharkatia and Namrup Municipal Boards.",
+     "numbers": [
+      "105 participants"
+     ],
+     "with": [
+      "CEPT University",
+      "Dibrugarh Municipal Corporation",
+      "Chabua, Naharkatia and Namrup Municipal Boards"
+     ],
+     "asks": "",
+     "next": "",
+     "date": "2026-06-18",
+     "url": "https://grove.rainmatter.org/t/praja-foundation-making-democracy-work/4211/10",
+     "quote": "Another workshop on Solid Waste Management was conducted by Siddh Doshi, CEPT University at Dibrugarh Municipal Corporation"
+    },
+    {
+     "partner": "Sustainable Futures Collective",
+     "strand": "Energy Transition Preparedness Initiative",
+     "asset": "energy",
+     "theme": "energy transition readiness",
+     "places": [],
+     "what": "Sustainable Futures Collaborative expanded its Energy Transition Preparedness Initiative to Assam and Telangana in 2025-26.",
+     "numbers": [],
+     "with": [],
+     "asks": "Invites feedback on its annual report and work.",
+     "next": "",
+     "date": "2026-09-24",
+     "url": "https://grove.rainmatter.org/t/sfcs-annual-report-2025-26-the-year-our-questions-converged/5254/1",
+     "quote": "Expanded the Energy Transition Preparedness Initiative to Assam and Telangana"
+    }
+   ],
+   "reading": {
+    "meaning": [
+     "One programme dominates: Doh Shaher Ek Rupayan with the state urban department.",
+     "Partners already work together inside it: Janaagraha anchors, Jana Urban Space designs, CSTEP maps climate risk, ClimateRISE partners contribute, Praja trains councillors.",
+     "Outside the cities: WRI India's regional strategy with the Bodoland council, elephant acoustics near Kaziranga, Industree's bamboo talks in Jorhat."
+    ],
+    "actions": [
+     {
+      "t": "One councillor curriculum for Assam",
+      "kind": "intersect",
+      "parties": [
+       {
+        "name": "Janaagraha",
+        "brings": "A councillor leadership programme piloted in Nagaon"
+       },
+       {
+        "name": "Praja",
+        "brings": "Councillor workshops in Dibrugarh and Guwahati"
+       }
+      ],
+      "artefact": "A shared training curriculum for councillors",
+      "form": "method",
+      "why": "Councillors in the same towns are not trained twice, differently.",
+      "partners": [
+       "Janaagraha",
+       "Praja"
+      ]
+     },
+     {
+      "t": "A waste playbook for small towns",
+      "kind": "complement",
+      "parties": [
+       {
+        "name": "Praja",
+        "brings": "Waste management workshops for Dibrugarh and nearby boards"
+       },
+       {
+        "name": "Saahas",
+        "brings": "Waste systems in Kaziranga and Guwahati"
+       }
+      ],
+      "artefact": "A waste management playbook for Assam's towns",
+      "form": "method",
+      "why": "Training is backed by a working local example.",
+      "partners": [
+       "Praja",
+       "Saahas"
+      ]
+     }
+    ]
+   }
+  },
+  "Meghalaya": {
+   "posts": 12,
+   "read_on": "2026-11-25",
+   "items": [
+    {
+     "partner": "All Living Things Environmental Film Festival (ALT EFF)",
+     "strand": "Rural travelling Film Club pilot",
+     "asset": "none",
+     "theme": "environmental film screenings",
+     "places": [
+      "Shillong"
+     ],
+     "what": "In Film Club's 2nd season, ALT EFF piloted a rural, travelling Film Club in Shillong with Sauramandala Foundation, alongside its urban screenings.",
+     "numbers": [],
+     "with": [
+      "Sauramandala Foundation"
+     ],
+     "asks": "Invites anyone with an event or gathering to speak to ALT EFF about Curations (programming films in local Indian languages).",
+     "next": "",
+     "date": "2026-04-30",
+     "url": "https://grove.rainmatter.org/t/alt-eff-updates-festival-report/4850/1",
+     "quote": "we piloted a rural, travelling Film Club in Shillong, Meghalaya, with Sauramandala Foundation"
+    },
+    {
+     "partner": "Sauramandala Foundation",
+     "strand": "Chief Minister's Youth Centres (CMYCs)",
+     "asset": "none",
+     "theme": "community learning spaces",
+     "places": [],
+     "what": "Sauramandala runs Chief Minister's Youth Centres in Meghalaya, each shaped by local needs; a photostory describes a farming community and a woman's journey through the NOOK component of CMYCs.",
+     "numbers": [],
+     "with": [],
+     "asks": "",
+     "next": "",
+     "date": "2025-06-24",
+     "url": "https://grove.rainmatter.org/t/sauramandala-foundation-centre-for-accelerated-developement/843/13",
+     "quote": "Each of our Chief Minister\u2019s Youth Centres (CMYCs) is unique\u2014because the communities they serve are unique."
+    },
+    {
+     "partner": "Sauramandala Foundation",
+     "strand": "Meghalaya E-Mobility Initiative",
+     "asset": "energy",
+     "theme": "solar e-mobility tourism",
+     "places": [],
+     "what": "Solar-powered e-bikes and e-scooters at tourist spots in Meghalaya, with an e-cycle circuit and solar-powered charging stations created in collaboration with local entrepreneurs.",
+     "numbers": [
+      "8 key locations in the e-cycle circuit",
+      "5 locations already operational"
+     ],
+     "with": [
+      "Bharatiya Vikas Trust",
+      "Sustain Plus Energy Foundation",
+      "@primemeghalaya",
+      "@meghalayanageltd",
+      "local entrepreneurs"
+     ],
+     "asks": "",
+     "next": "",
+     "date": "2025-06-24",
+     "url": "https://grove.rainmatter.org/t/sauramandala-foundation-centre-for-accelerated-developement/843/16",
+     "quote": "we\u2019ve created an e-cycle circuit across 8 key locations (with 5 already operational)"
+    },
+    {
+     "partner": "Sauramandala Foundation",
+     "strand": "Philanthropy seeding community-rooted models",
+     "asset": "none",
+     "theme": "philanthropy leverage",
+     "places": [],
+     "what": "A newsletter describes how early philanthropic support seeded community-rooted models in Meghalaya, from doorstep incubation for rural entrepreneurs to open learning spaces for youth, and unlocked public investment.",
+     "numbers": [
+      "$0.5 Million in philanthropy",
+      "$20 Million in public investment",
+      "\u20b91 unlocking \u20b920+ in public investment"
+     ],
+     "with": [],
+     "asks": "",
+     "next": "",
+     "date": "2025-06-24",
+     "url": "https://grove.rainmatter.org/t/sauramandala-foundation-centre-for-accelerated-developement/843/12",
+     "quote": "from doorstep incubation for rural entrepreneurs to open learning spaces for youth"
+    }
+   ],
+   "reading": {
+    "meaning": [
+     "Sauramandala runs the Chief Minister's Youth Centres and a solar e-mobility initiative, and hosted ALT EFF's travelling film club."
+    ],
+    "actions": []
+   }
+  },
+  "Nagaland": {
+   "posts": 16,
+   "read_on": "2026-11-25",
+   "items": [
+    {
+     "partner": "IndusTree",
+     "strand": "Women-led bamboo value chains with NSRLM",
+     "asset": "materials",
+     "theme": "bamboo livelihoods",
+     "places": [
+      "Kohima"
+     ],
+     "what": "MoU signed with Nagaland State Rural Livelihoods Mission; Industree is technical and knowledge partner for bamboo value chain work covering plantations, processing, product development, traceability and market access. NSRLM delegation later visited Industree in Bengaluru.",
+     "numbers": [
+      "30,000 smallholder women farmers to be integrated into the bamboo value chain",
+      "one million rural women: aim of the DAY-NRLM Bamboo Sub-Sector Initiative over four to five years (national)"
+     ],
+     "with": [
+      "Nagaland State Rural Livelihoods Mission (NSRLM)",
+      "Deendayal Antyodaya Yojana - National Rural Livelihoods Mission (DAY-NRLM)"
+     ],
+     "asks": "",
+     "next": "Near term: quality planting material, plantations, primary and secondary processing infrastructure, local enterprise capabilities. Longer term: certification, traceability, industry and market links.",
+     "date": "2026-10-06",
+     "url": "https://grove.rainmatter.org/t/building-the-next-phase-of-nagalands-bamboo-economy/5268/1",
+     "quote": "proposed areas of collaboration include quality planting material, plantations, primary and secondary processing infrastructure, and strengthening local enterprise capabilities"
+    }
+   ],
+   "reading": {
+    "meaning": [
+     "Industree is technical partner to the state livelihoods mission on women-led bamboo value chains."
+    ],
+    "actions": []
+   }
+  },
+  "Tripura": {
+   "posts": 6,
+   "read_on": "2026-11-25",
+   "items": [
+    {
+     "partner": "IndusTree",
+     "strand": "DAY-NRLM Bamboo Subsector Initiative",
+     "asset": "materials",
+     "theme": "bamboo value chain",
+     "places": [],
+     "what": "Industree is already working in Tripura on bamboo-based livelihoods for women under the DAY-NRLM Bamboo Subsector Initiative, as technical and knowledge partner to the Tripura Rural Livelihood Mission.",
+     "numbers": [
+      "a million women farmers targeted (all partner states together)"
+     ],
+     "with": [
+      "Tripura Rural Livelihood Mission",
+      "ICFRE - Rain Forest Research Institute (RFRI), Jorhat"
+     ],
+     "asks": "",
+     "next": "Collaboration with RFRI to further strengthen these efforts.",
+     "date": "2026-02-02",
+     "url": "https://grove.rainmatter.org/t/exploring-bamboo-innovation-in-the-north-east-to-strengthen-value-chain-through-science-and-sustainability/4609/1",
+     "quote": "Industree is already working in two northeastern states, Tripura and Arunachal Pradesh"
+    }
+   ],
+   "reading": {
+    "meaning": [
+     "Industree works on bamboo livelihoods with the state livelihoods mission."
+    ],
+    "actions": []
+   }
+  }
+ },
+ "registry": {
+  "_note": "Editorial classification of the organisations listed on rainmatter.org/partners, using the Rainmatter Foundation's own vocabulary where it publishes one. focus = the Foundation's four focus areas (Urban, Rural, Conservation and Restoration, Messaging) plus a cross-cutting bucket. assets = the six natural assets the Foundation names. role = what kind of organisation it is. All three are read from the Foundation's description of the partner. scope is used only when no state is named: national, region or ns (not stated). declared_states and declared_source hold a partner's own correction, with a public link. users and title match Partner Updates threads.",
+  "contributors": [
+   {
+    "name": "Ashwin Kulkarni",
+    "role": "Maintainer, first classification"
+   }
+  ],
+  "focus": [
+   {
+    "id": "rural",
+    "label": "Rural"
+   },
+   {
+    "id": "urban",
+    "label": "Urban"
+   },
+   {
+    "id": "cons",
+    "label": "Conservation and Restoration"
+   },
+   {
+    "id": "msg",
+    "label": "Messaging"
+   },
+   {
+    "id": "cross",
+    "label": "Cross-cutting: policy, funding, data"
+   }
+  ],
+  "assets": [
+   {
+    "id": "biodiversity",
+    "label": "Biodiversity"
+   },
+   {
+    "id": "soil",
+    "label": "Soil"
+   },
+   {
+    "id": "water",
+    "label": "Water"
+   },
+   {
+    "id": "air",
+    "label": "Air"
+   },
+   {
+    "id": "energy",
+    "label": "Energy"
+   },
+   {
+    "id": "materials",
+    "label": "Materials"
+   }
+  ],
+  "groups": [
+   {
+    "id": "place",
+    "label": "Place-based",
+    "note": "Organisations that work with communities or local government in a place",
+    "roles": [
+     "impl",
+     "civic"
+    ]
+   },
+   {
+    "id": "social",
+    "label": "Narrative",
+    "note": "Social capital: media, arts, education and youth work that shifts attention to natural assets",
+    "roles": [
+     "media",
+     "edu"
+    ]
+   },
+   {
+    "id": "network",
+    "label": "Connective",
+    "note": "Network capital: networks, research and open data or tools that let others cooperate",
+    "roles": [
+     "net",
+     "res",
+     "tech"
+    ]
+   },
+   {
+    "id": "financial",
+    "label": "Financial",
+    "note": "Financial capital: funders and intermediaries that move money or build capacity",
+    "roles": [
+     "fund"
+    ]
+   }
+  ],
+  "roles": [
+   {
+    "id": "impl",
+    "label": "Community implementer",
+    "note": "Works directly with communities in a place"
+   },
+   {
+    "id": "res",
+    "label": "Research and policy",
+    "note": "Produces evidence, science or policy analysis"
+   },
+   {
+    "id": "net",
+    "label": "Network and backbone",
+    "note": "Convenes or coordinates other organisations"
+   },
+   {
+    "id": "civic",
+    "label": "Civic and governance practice",
+    "note": "Works with citizens, local government or political actors"
+   },
+   {
+    "id": "edu",
+    "label": "Education and youth",
+    "note": "Trains educators, students or young leaders"
+   },
+   {
+    "id": "media",
+    "label": "Media, arts and narrative",
+    "note": "Reports, films, food and culture as a route to climate understanding"
+   },
+   {
+    "id": "tech",
+    "label": "Data and technology",
+    "note": "Builds open data, platforms or tools"
+   },
+   {
+    "id": "fund",
+    "label": "Funding and capacity intermediary",
+    "note": "Moves money or builds the capacity of other organisations"
+   }
+  ],
+  "partners": {
+   "Asar": {
+    "role": "net",
+    "scope": "national",
+    "users": [
+     "Brikesh",
+     "Nitya"
+    ],
+    "title": "^Asar\\b",
+    "focus": "cross",
+    "assets": [
+     "air",
+     "energy"
+    ]
+   },
+   "Climate Trends": {
+    "role": "media",
+    "scope": "national",
+    "title": "Climate Trends",
+    "focus": "msg",
+    "assets": [
+     "air",
+     "energy"
+    ]
+   },
+   "Indian Institute for Human Settlements (IIHS)": {
+    "role": "res",
+    "scope": "national",
+    "users": [
+     "IIHS"
+    ],
+    "title": "\\bIIHS\\b",
+    "focus": "urban",
+    "assets": []
+   },
+   "Sattva Consulting": {
+    "role": "res",
+    "scope": "ns",
+    "title": "\\bSattva\\b",
+    "focus": "cross",
+    "assets": []
+   },
+   "Youth Conservation Action Network (YouCAN)": {
+    "role": "edu",
+    "scope": "national",
+    "users": [
+     "YouCAN"
+    ],
+    "title": "YouCAN|Earth Educators",
+    "focus": "msg",
+    "assets": [
+     "biodiversity"
+    ]
+   },
+   "Akshayakalpa Foundation": {
+    "role": "impl",
+    "scope": "ns",
+    "title": "Akshayakalpa",
+    "focus": "rural",
+    "assets": [
+     "soil"
+    ]
+   },
+   "B.PAC (Bangalore Political Action Committee)": {
+    "role": "civic",
+    "scope": "ns",
+    "title": "B\\.PAC",
+    "focus": "urban",
+    "assets": []
+   },
+   "Bridgespan India": {
+    "role": "fund",
+    "scope": "ns",
+    "title": "Bridgespan",
+    "focus": "cross",
+    "assets": []
+   },
+   "CoRE Stack (CommonsTech Foundation)": {
+    "role": "tech",
+    "scope": "ns",
+    "users": [
+     "CoREstack"
+    ],
+    "title": "CoRE ?[Ss]tack",
+    "focus": "cross",
+    "assets": [
+     "biodiversity"
+    ]
+   },
+   "Ethos Foundation": {
+    "role": "edu",
+    "scope": "national",
+    "users": [
+     "EthosFoundation"
+    ],
+    "title": "Ethos Foundation",
+    "focus": "urban",
+    "assets": []
+   },
+   "Kalpavriksh": {
+    "role": "net",
+    "scope": "ns",
+    "title": "Kalpavriksh|Vikalp Sangam|Decentres",
+    "focus": "cross",
+    "assets": []
+   },
+   "Malabar Awareness and Rescue Center for Wildlife (MARC)": {
+    "role": "impl",
+    "scope": "ns",
+    "title": "\\bMARC\\b",
+    "focus": "cons",
+    "assets": [
+     "biodiversity"
+    ]
+   },
+   "Paani Foundation": {
+    "role": "impl",
+    "scope": "ns",
+    "users": [
+     "Aditi_paani",
+     "Lipimeh"
+    ],
+    "title": "Paani Foundation",
+    "focus": "rural",
+    "assets": [
+     "water",
+     "soil"
+    ]
+   },
+   "Praja": {
+    "role": "civic",
+    "scope": "ns",
+    "users": [
+     "PrajaFoundation"
+    ],
+    "title": "Praja Foundation",
+    "focus": "urban",
+    "assets": []
+   },
+   "Saath Charitable Trust": {
+    "role": "impl",
+    "scope": "ns",
+    "users": [
+     "ahira"
+    ],
+    "title": "\\bSaath\\b",
+    "focus": "urban",
+    "assets": [
+     "materials"
+    ]
+   },
+   "Shakti Foundation": {
+    "role": "fund",
+    "scope": "national",
+    "users": [
+     "Shakti"
+    ],
+    "title": "Shakti Sustainable",
+    "focus": "cross",
+    "assets": [
+     "energy"
+    ]
+   },
+   "The Climate Narrative Hub": {
+    "role": "media",
+    "scope": "national",
+    "users": [
+     "CNHDasra",
+     "varshaa1400"
+    ],
+    "title": "Climate Narrative Hub",
+    "focus": "msg",
+    "assets": []
+   },
+   "The Local Food Project (Locavore)": {
+    "role": "media",
+    "scope": "national",
+    "title": "Locavore",
+    "focus": "msg",
+    "assets": [
+     "soil"
+    ]
+   },
+   "The Timbaktu Collective": {
+    "role": "impl",
+    "scope": "ns",
+    "users": [
+     "TC_1990"
+    ],
+    "title": "Timbaktu",
+    "focus": "rural",
+    "assets": [
+     "soil",
+     "biodiversity"
+    ]
+   },
+   "Transform Rural India Foundation (TRIF)": {
+    "role": "impl",
+    "scope": "ns",
+    "title": "\\bTRIF?\\b|Transform Rural India",
+    "focus": "rural",
+    "assets": []
+   },
+   "Living Landscapes": {
+    "role": "net",
+    "scope": "ns",
+    "title": "Living Landscapes",
+    "focus": "rural",
+    "assets": []
+   },
+   "Platform for Commons": {
+    "role": "tech",
+    "scope": "ns",
+    "title": "Platform for Commons",
+    "focus": "rural",
+    "assets": [
+     "soil"
+    ]
+   },
+   "Sahjeevan": {
+    "role": "impl",
+    "scope": "ns",
+    "users": [
+     "Sahjeevan"
+    ],
+    "title": "Sahjeevan",
+    "focus": "cons",
+    "assets": [
+     "biodiversity"
+    ]
+   },
+   "Shivganga Samagra Gramvikas Parishad": {
+    "role": "impl",
+    "scope": "ns",
+    "users": [
+     "Shivganga2007"
+    ],
+    "title": "Shivganga",
+    "focus": "rural",
+    "assets": [
+     "water",
+     "biodiversity"
+    ]
+   },
+   "Shola Trust": {
+    "role": "impl",
+    "scope": "ns",
+    "users": [
+     "TheSholaTrust"
+    ],
+    "title": "Shola Trust",
+    "focus": "cons",
+    "assets": [
+     "biodiversity"
+    ]
+   },
+   "Sustainable Futures Collective": {
+    "role": "res",
+    "scope": "national",
+    "users": [
+     "SFC"
+    ],
+    "title": "Sustainable Futures Collaborative",
+    "focus": "cross",
+    "assets": [
+     "energy"
+    ]
+   },
+   "Udyam Foundation": {
+    "role": "impl",
+    "scope": "ns",
+    "title": "Udhyam|Udyam",
+    "focus": "rural",
+    "assets": []
+   },
+   "Vidhi \u2013 Center for Legal Policy": {
+    "role": "res",
+    "scope": "ns",
+    "users": [
+     "environmentvclp",
+     "tarika_vidhi"
+    ],
+    "title": "Vidhi|Green Mandate",
+    "focus": "cross",
+    "assets": [
+     "biodiversity"
+    ]
+   },
+   "WCS, India": {
+    "role": "impl",
+    "scope": "national",
+    "users": [
+     "wcsindia"
+    ],
+    "title": "WCS-India",
+    "focus": "cons",
+    "assets": [
+     "biodiversity"
+    ]
+   },
+   "A Rocha India": {
+    "role": "impl",
+    "scope": "ns",
+    "title": "A Rocha",
+    "focus": "cons",
+    "assets": [
+     "biodiversity"
+    ]
+   },
+   "All Living Things Environmental Film Festival (ALT EFF)": {
+    "role": "media",
+    "scope": "national",
+    "users": [
+     "alt.eff"
+    ],
+    "title": "ALT EFF|All Living Things Environmental Film Festival",
+    "focus": "msg",
+    "assets": []
+   },
+   "Ashoka Trust for Research in Ecology and the Environment (ATREE)": {
+    "role": "res",
+    "scope": "ns",
+    "title": "\\bATREE\\b",
+    "focus": "cons",
+    "assets": [
+     "biodiversity"
+    ]
+   },
+   "Biodiversity Collaborative": {
+    "role": "net",
+    "scope": "ns",
+    "title": "Biodiversity Collaborative",
+    "focus": "cons",
+    "assets": [
+     "biodiversity"
+    ]
+   },
+   "Climate RISE Alliance": {
+    "role": "net",
+    "scope": "national",
+    "users": [
+     "ClimateRISE"
+    ],
+    "title": "ClimateRISE",
+    "focus": "rural",
+    "assets": []
+   },
+   "ComMutiny": {
+    "role": "edu",
+    "scope": "national",
+    "users": [
+     "ComMutiny"
+    ],
+    "title": "ComMutiny",
+    "focus": "msg",
+    "assets": []
+   },
+   "Council on Energy, Environment and Water (CEEW)": {
+    "role": "res",
+    "scope": "national",
+    "title": "\\bCEEW\\b",
+    "focus": "cross",
+    "assets": [
+     "water",
+     "energy",
+     "air"
+    ]
+   },
+   "Goonj": {
+    "role": "impl",
+    "scope": "national",
+    "users": [
+     "Arundhati.goonj"
+    ],
+    "title": "\\bGoonj\\b",
+    "focus": "rural",
+    "assets": [
+     "materials"
+    ]
+   },
+   "Gram Vikas": {
+    "role": "impl",
+    "scope": "ns",
+    "users": [
+     "gram_vikas"
+    ],
+    "title": "Gram Vikas(?! Natyamanch)",
+    "focus": "rural",
+    "assets": []
+   },
+   "Gurukula Botanical Sanctuary": {
+    "role": "impl",
+    "scope": "ns",
+    "users": [
+     "GBS"
+    ],
+    "title": "Gurukula Botanical",
+    "focus": "cons",
+    "assets": [
+     "biodiversity"
+    ]
+   },
+   "India climate collaborative": {
+    "role": "fund",
+    "scope": "national",
+    "users": [
+     "ICC"
+    ],
+    "title": "India Climate Collaborative",
+    "focus": "cross",
+    "assets": []
+   },
+   "India Development Review (IDR)": {
+    "role": "media",
+    "scope": "national",
+    "title": "India Development Review",
+    "focus": "msg",
+    "assets": []
+   },
+   "Jagriti Seva Sansthan": {
+    "role": "impl",
+    "scope": "ns",
+    "users": [
+     "BioregionalCoE-2025",
+     "jagriti2023"
+    ],
+    "title": "Jagriti|\\bJECP\\b",
+    "focus": "rural",
+    "assets": [
+     "materials",
+     "biodiversity"
+    ]
+   },
+   "M.S. Swaminathan Research Foundation": {
+    "role": "res",
+    "scope": "ns",
+    "title": "\\bMSSRF\\b|Swaminathan Research",
+    "focus": "rural",
+    "assets": [
+     "soil",
+     "biodiversity",
+     "water"
+    ]
+   },
+   "Nature Conservation Foundation": {
+    "role": "res",
+    "scope": "national",
+    "users": [
+     "Nature_Conservation"
+    ],
+    "title": "Nature Conservation Foundation",
+    "focus": "cons",
+    "assets": [
+     "biodiversity"
+    ]
+   },
+   "Palluyir Trust": {
+    "role": "edu",
+    "scope": "ns",
+    "users": [
+     "Palluyir_Trust"
+    ],
+    "title": "Palluyir",
+    "focus": "msg",
+    "assets": [
+     "biodiversity"
+    ]
+   },
+   "Rang De": {
+    "role": "fund",
+    "scope": "ns",
+    "title": "Rang De",
+    "focus": "rural",
+    "assets": []
+   },
+   "Socratus": {
+    "role": "civic",
+    "scope": "ns",
+    "title": "Socratus",
+    "focus": "urban",
+    "assets": []
+   },
+   "Swami Vivekananda Youth Movement (SVYM)": {
+    "role": "impl",
+    "scope": "ns",
+    "title": "\\bSVYM\\b",
+    "focus": "rural",
+    "assets": []
+   },
+   "Vaagdhara": {
+    "role": "impl",
+    "scope": "ns",
+    "users": [
+     "vaagdhara"
+    ],
+    "title": "Vaagdhara|VAAGDHARA",
+    "focus": "rural",
+    "assets": [
+     "soil"
+    ]
+   },
+   "WELL Lab": {
+    "role": "res",
+    "scope": "ns",
+    "title": "WELL Labs",
+    "focus": "rural",
+    "assets": [
+     "water",
+     "soil"
+    ]
+   },
+   "Wetlands International South Asia": {
+    "role": "res",
+    "scope": "region",
+    "users": [
+     "RaviPrakashWISA"
+    ],
+    "title": "Wetlands International",
+    "focus": "cons",
+    "assets": [
+     "water",
+     "biodiversity"
+    ]
+   },
+   "WRI India": {
+    "role": "res",
+    "scope": "national",
+    "users": [
+     "WRI_India"
+    ],
+    "title": "WRI India",
+    "focus": "urban",
+    "assets": [
+     "soil",
+     "energy",
+     "water"
+    ]
+   },
+   "ACT Grants": {
+    "role": "fund",
+    "scope": "national",
+    "title": "ACT Grants",
+    "focus": "cross",
+    "assets": []
+   },
+   "Biome Environmental Trust": {
+    "role": "impl",
+    "scope": "ns",
+    "users": [
+     "BiomeTrust"
+    ],
+    "title": "Biome (Environmental )?Trust",
+    "focus": "urban",
+    "assets": [
+     "water"
+    ]
+   },
+   "Buzz Women": {
+    "role": "impl",
+    "scope": "ns",
+    "title": "Buzz Women",
+    "focus": "rural",
+    "assets": []
+   },
+   "Civis": {
+    "role": "civic",
+    "scope": "ns",
+    "title": "\\bCIVIS\\b|\\bCivis\\b",
+    "focus": "cross",
+    "assets": []
+   },
+   "CSTEP": {
+    "role": "res",
+    "scope": "ns",
+    "users": [
+     "CSTEP"
+    ],
+    "title": "\\bCSTEP\\b",
+    "focus": "cross",
+    "assets": []
+   },
+   "Energy Swaraj Foundation": {
+    "role": "edu",
+    "scope": "ns",
+    "title": "Energy Swaraj",
+    "focus": "msg",
+    "assets": [
+     "energy"
+    ]
+   },
+   "Farmers for Forests": {
+    "role": "impl",
+    "scope": "ns",
+    "title": "Farmers for Forests",
+    "focus": "cons",
+    "assets": [
+     "biodiversity",
+     "soil"
+    ]
+   },
+   "Himalaya Unnati Mission": {
+    "role": "net",
+    "scope": "region",
+    "title": "\\bHUM\\b|Himalaya Unnati",
+    "focus": "cons",
+    "assets": [
+     "biodiversity"
+    ]
+   },
+   "Hume Centre for Ecology and Wildlife Biology": {
+    "role": "res",
+    "scope": "ns",
+    "title": "\\bHume\\b",
+    "focus": "cons",
+    "assets": [
+     "biodiversity"
+    ]
+   },
+   "IndusTree": {
+    "role": "impl",
+    "scope": "ns",
+    "users": [
+     "IndustreeFoundation"
+    ],
+    "title": "Industree",
+    "focus": "rural",
+    "assets": [
+     "materials"
+    ]
+   },
+   "Lipok Social Foundation (LSF)": {
+    "role": "impl",
+    "scope": "ns",
+    "users": [
+     "lipok"
+    ],
+    "title": "Lipok",
+    "focus": "rural",
+    "assets": []
+   },
+   "PARI": {
+    "role": "media",
+    "scope": "national",
+    "users": [
+     "PARI"
+    ],
+    "title": "\\bPARI\\b|People's Archive of Rural India",
+    "focus": "msg",
+    "assets": []
+   },
+   "PRADAN": {
+    "role": "impl",
+    "scope": "ns",
+    "users": [
+     "PRADAN"
+    ],
+    "title": "\\bPRADAN\\b",
+    "focus": "rural",
+    "assets": []
+   },
+   "RCRC": {
+    "role": "net",
+    "scope": "national",
+    "title": "\\bRCRC\\b",
+    "focus": "rural",
+    "assets": [
+     "soil"
+    ]
+   },
+   "Saahas": {
+    "role": "impl",
+    "scope": "ns",
+    "users": [
+     "Saahas_Updates"
+    ],
+    "title": "Saahas",
+    "focus": "rural",
+    "assets": [
+     "materials"
+    ]
+   },
+   "SlamOutLoud": {
+    "role": "edu",
+    "scope": "ns",
+    "title": "Slam Out Loud",
+    "focus": "msg",
+    "assets": []
+   },
+   "Solid Waste Management Round Table (SWMRT)": {
+    "role": "net",
+    "scope": "ns",
+    "users": [
+     "SWMRT"
+    ],
+    "title": "\\bSWMRT\\b",
+    "focus": "urban",
+    "assets": [
+     "materials"
+    ]
+   },
+   "Tech4Good Community": {
+    "role": "tech",
+    "scope": "ns",
+    "users": [
+     "Tech4GoodCommunity"
+    ],
+    "title": "Tech4Good|\\bT4G\\b",
+    "focus": "cross",
+    "assets": []
+   },
+   "Veditum": {
+    "role": "res",
+    "scope": "ns",
+    "title": "Veditum",
+    "focus": "cons",
+    "assets": [
+     "water"
+    ]
+   },
+   "Wassan": {
+    "role": "impl",
+    "scope": "ns",
+    "users": [
+     "Gijivisha_WASSAN"
+    ],
+    "title": "\\bWASSAN\\b",
+    "focus": "rural",
+    "assets": [
+     "soil"
+    ]
+   },
+   "Dakshin Foundation": {
+    "role": "impl",
+    "scope": "ns",
+    "title": "Dakshin Foundation",
+    "focus": "cons",
+    "assets": [
+     "water",
+     "biodiversity"
+    ]
+   },
+   "Fields of View": {
+    "role": "res",
+    "scope": "ns",
+    "users": [
+     "fieldsofview.in"
+    ],
+    "title": "Fields of View",
+    "focus": "cross",
+    "assets": []
+   },
+   "GROW+": {
+    "role": "fund",
+    "scope": "ns",
+    "title": "GROW\\+",
+    "focus": "cross",
+    "assets": []
+   },
+   "India Civic Summit (Oorvani Foundation)": {
+    "role": "civic",
+    "scope": "ns",
+    "title": "Oorvani",
+    "focus": "urban",
+    "assets": []
+   },
+   "Janaagraha": {
+    "role": "civic",
+    "scope": "ns",
+    "users": [
+     "Janaagraha"
+    ],
+    "title": "Janaagraha",
+    "focus": "urban",
+    "assets": []
+   },
+   "Nrityagram": {
+    "role": "media",
+    "scope": "ns",
+    "title": "Nrityagram",
+    "focus": "msg",
+    "assets": [
+     "water",
+     "energy"
+    ]
+   },
+   "Punarchith": {
+    "role": "impl",
+    "scope": "ns",
+    "users": [
+     "Punarchith"
+    ],
+    "title": "Punarchith",
+    "focus": "cons",
+    "assets": [
+     "biodiversity",
+     "soil"
+    ]
+   },
+   "ReapBenefit": {
+    "role": "civic",
+    "scope": "ns",
+    "title": "Reap Benefit",
+    "focus": "urban",
+    "assets": []
+   },
+   "Sauramandala Foundation": {
+    "role": "impl",
+    "scope": "ns",
+    "users": [
+     "Sauramandala"
+    ],
+    "title": "Sauramandala",
+    "focus": "rural",
+    "assets": []
+   },
+   "SayTrees": {
+    "role": "impl",
+    "scope": "ns",
+    "title": "SayTrees",
+    "focus": "cons",
+    "assets": [
+     "biodiversity",
+     "soil"
+    ]
+   },
+   "Technology for Wildlife Foundation": {
+    "role": "tech",
+    "scope": "ns",
+    "title": "Technology for Wildlife",
+    "focus": "cons",
+    "assets": [
+     "biodiversity"
+    ]
+   },
+   "Uttarayan": {
+    "role": "impl",
+    "scope": "ns",
+    "users": [
+     "uttarayanwl"
+    ],
+    "title": "UTTARAYAN|Uttarayan",
+    "focus": "cons",
+    "assets": [
+     "biodiversity",
+     "soil"
+    ]
+   },
+   "Waste Warriors": {
+    "role": "impl",
+    "scope": "region",
+    "users": [
+     "WasteWarriors"
+    ],
+    "title": "Waste Warriors",
+    "focus": "cross",
+    "assets": [
+     "materials"
+    ]
+   },
+   "Wild Shaale @ Centre for Wildlife Studies": {
+    "role": "res",
+    "scope": "region",
+    "users": [
+     "cwsindia"
+    ],
+    "title": "\\bCWS\\b|Centre for Wildlife Studies",
+    "focus": "cons",
+    "assets": [
+     "biodiversity"
+    ]
+   }
+  }
+ }
+}

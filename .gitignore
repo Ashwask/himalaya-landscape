@@ -1,0 +1,6 @@
+# raw downloads (large, re-fetchable via scripts)
+geo/
+data/raw/
+data/model.json
+__pycache__/
+.DS_Store

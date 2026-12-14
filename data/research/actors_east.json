@@ -1,0 +1,1625 @@
+{
+ "actors": [
+  {
+   "name": "Ashoka Trust for Research in Ecology and the Environment (ATREE)",
+   "kind": "research",
+   "group": "rf",
+   "states": [
+    "Sikkim",
+    "West Bengal"
+   ],
+   "districts": [
+    "Darjeeling",
+    "Kalimpong",
+    "Gangtok"
+   ],
+   "themes": [
+    "Biodiversity & Wildlife",
+    "Agriculture & Horticulture",
+    "Forests & Commons",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Bengaluru (Eastern Himalaya regional office Tadong, Gangtok; project office Darjeeling)",
+   "website": "https://www.atree.org/",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "94420739",
+   "founded": "1996",
+   "confidence": "high",
+   "sources": [
+    "https://www.atree.org/darjeeling/",
+    "https://atree.org/wp-content/uploads/2025/03/10.3-ATREE-Eastern-Himalaya-Newsletter-July-December-2024-1.pdf",
+    "https://grove.rainmatter.org/t/site-specific-chatbots-for-community-led-biodiversity-conservation-and-agroecosystem-management-in-the-western-ghats-and-the-eastern-himalayas/5207/1",
+    "https://give.do/discover/IBF/ashoka-trust-for-research-in-ecology-and-the-environment-atree/"
+   ],
+   "what": "Eastern Himalaya programme since 1998: Darjeeling tea-landscape restoration, WADI orchards for 252 households, pangolin work, GaonSahayog chatbot for Sikkim-Darjeeling farmers."
+  },
+  {
+   "name": "Himalaya Unnati Mission (HUM)",
+   "kind": "network",
+   "group": "rf",
+   "states": [
+    "Sikkim",
+    "West Bengal"
+   ],
+   "districts": [],
+   "themes": [
+    "Governance & Rights",
+    "Climate Action"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "low",
+   "sources": [
+    "https://grove.rainmatter.org/t/hum-soth-update-2024-25/4569/1"
+   ],
+   "what": "Included landscapes from Sikkim and North Bengal in its network while amplifying the State of the Himalaya (SoTH) process."
+  },
+  {
+   "name": "Nature Conservation Foundation (NCF)",
+   "kind": "research",
+   "group": "rf",
+   "states": [
+    "West Bengal",
+    "Arunachal Pradesh"
+   ],
+   "districts": [
+    "Kalimpong",
+    "Pakke Kessang",
+    "East Kameng",
+    "Dibang Valley"
+   ],
+   "themes": [
+    "Biodiversity & Wildlife",
+    "Education",
+    "Forests & Commons"
+   ],
+   "hq": "Mysuru",
+   "website": "https://www.ncf-india.org/",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1996",
+   "confidence": "high",
+   "sources": [
+    "https://www.ncf-india.org/eastern-himalaya",
+    "https://grove.rainmatter.org/t/nature-conservation-foundation-ncf-updates/4549/2",
+    "https://grove.rainmatter.org/t/nature-conservation-foundation-ncf-updates/4549/6",
+    "https://en.wikipedia.org/wiki/Pakke_Tiger_Reserve",
+    "https://en.wikipedia.org/wiki/Neora_Valley_National_Park"
+   ],
+   "what": "Hornbill nest adoption and nature education with Pakke Tiger Reserve since 2017, Dibang Valley research, nature education trainings near Neora Valley NP."
+  },
+  {
+   "name": "ComMutiny: The Youth Collective",
+   "kind": "network",
+   "group": "rf",
+   "states": [
+    "West Bengal",
+    "Arunachal Pradesh"
+   ],
+   "districts": [
+    "Kalimpong"
+   ],
+   "themes": [
+    "Tourism & Culture",
+    "Biodiversity & Wildlife",
+    "Agriculture & Horticulture"
+   ],
+   "hq": "New Delhi",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://grove.rainmatter.org/t/commutiny-the-youth-collective/2939/16",
+    "https://grove.rainmatter.org/t/celebrating-a-milestone-of-our-changelooms-youth-leaders-in-climate-action-project/4244/1"
+   ],
+   "what": "Changeloom youth run Muhaan community tourism near Neora Valley NP (Kalimpong); two Arunachal agripreneurs work on indigenous food crops."
+  },
+  {
+   "name": "IndusTree",
+   "kind": "se",
+   "group": "rf",
+   "states": [
+    "Arunachal Pradesh"
+   ],
+   "districts": [],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Women & Gender",
+    "Skills & Enterprise"
+   ],
+   "hq": "Bengaluru",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "low",
+   "sources": [
+    "https://grove.rainmatter.org/t/exploring-bamboo-innovation-in-the-north-east-to-strengthen-value-chain-through-science-and-sustainability/4609/1"
+   ],
+   "what": "Technical and knowledge partner to Arunachal State Rural Livelihoods Mission for women's bamboo livelihoods under DAY-NRLM Bamboo Subsector Initiative."
+  },
+  {
+   "name": "Ecotourism and Conservation Society of Sikkim (ECOSS)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Sikkim"
+   ],
+   "districts": [
+    "Gangtok",
+    "Namchi"
+   ],
+   "themes": [
+    "Tourism & Culture",
+    "Biodiversity & Wildlife"
+   ],
+   "hq": "Tadong, Gangtok",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2001",
+   "confidence": "med",
+   "sources": [
+    "https://ngodarpan.gov.in/index.php/home/statewise_ngo/132/11/3",
+    "https://sikkimnow.blogspot.com/2011/08/ecoss-agm-takes-stock-and-plans-ahead.html",
+    "https://goodmenproject.com/?p=482637",
+    "https://ir.nbu.ac.in/handle/123456789/5427"
+   ],
+   "what": "Ecotourism CSO (reg. 1203 Vol 1, 2001); ran NABARD rural tourism clusters at Rey-Mindu and Lingee-Payong; co-convened Sikkim Tourism Policy 2018 drafting with WWF."
+  },
+  {
+   "name": "The Mountain Institute India (TMI-India)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Sikkim",
+    "West Bengal"
+   ],
+   "districts": [
+    "Gangtok",
+    "Kalimpong"
+   ],
+   "themes": [
+    "Water & Springs",
+    "Climate Action",
+    "Tourism & Culture"
+   ],
+   "hq": "Tadong, Gangtok",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "high",
+   "sources": [
+    "https://nmhs.org.in/SG_02_2017_18.php",
+    "https://www.icimod.org/?p=11309",
+    "https://sikkimnow.blogspot.com/2011/05/tmi-leads-research-trek-to-budang-gadi.html?m=0"
+   ],
+   "what": "Implemented NMHS spring rejuvenation (Dhara Vikas) project in Duga and Chumbung blocks (East and West Sikkim) and Possyor-Chibbo, Kalimpong, with ACWADAM and Save The Hills."
+  },
+  {
+   "name": "Khangchendzonga Conservation Committee (KCC)",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Sikkim"
+   ],
+   "districts": [
+    "Gyalshing"
+   ],
+   "themes": [
+    "Tourism & Culture",
+    "Biodiversity & Wildlife",
+    "Waste & Circularity"
+   ],
+   "hq": "Yuksom",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1997",
+   "confidence": "high",
+   "sources": [
+    "https://vikalpsangam.org/article/conserving-sacred-spaces-kanchendzonga-conservation-committee-sikkim/",
+    "https://undp.org/node/507976",
+    "https://en.wikipedia.org/wiki/Yuksom"
+   ],
+   "what": "Yuksom youth body registered 19 Feb 1997; zero-waste trekking monitoring, homestays and conservation education at the Khangchendzonga NP gateway."
+  },
+  {
+   "name": "Ecotourism Service Providers Association of Yuksom (ESPAY)",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Sikkim"
+   ],
+   "districts": [
+    "Gyalshing"
+   ],
+   "themes": [
+    "Tourism & Culture",
+    "Skills & Enterprise"
+   ],
+   "hq": "Yuksom",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2004",
+   "confidence": "med",
+   "sources": [
+    "https://vikalpsangam.org/article/conserving-sacred-spaces-kanchendzonga-conservation-committee-sikkim/"
+   ],
+   "what": "Association initiated by KCC in 2004 with 250 members; capacity building, porter wage advocacy, livestock compensation."
+  },
+  {
+   "name": "WWF-India (Sikkim and Western Arunachal programmes)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Sikkim",
+    "Arunachal Pradesh"
+   ],
+   "districts": [
+    "Tawang",
+    "West Kameng"
+   ],
+   "themes": [
+    "Biodiversity & Wildlife",
+    "Forests & Commons",
+    "Water & Springs",
+    "Tourism & Culture"
+   ],
+   "hq": "New Delhi (state offices Gangtok and Arunachal)",
+   "website": "https://www.wwfindia.org/",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1969",
+   "confidence": "high",
+   "sources": [
+    "https://india.mongabay.com/2020/09/community-conservation-model-in-western-arunachal-pradesh-protects-wildlife-habitats/",
+    "https://www.wwfindia.org/about_wwf/critical_regions/western_arunachal_landscape/about_western_arunachal_landscape",
+    "https://www.indiawaterportal.org/agriculture/farm/reviving-dying-springs-sikkim",
+    "https://goodmenproject.com/?p=482637"
+   ],
+   "what": "Supports 8 to 9 Community Conserved Areas across Tawang and West Kameng since 2004 (Thembang, Chug); in Sikkim a Dhara Vikas technical partner and co-convenor of 2018 tourism policy."
+  },
+  {
+   "name": "Rural Management and Development Department, Sikkim: Dhara Vikas",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Sikkim"
+   ],
+   "districts": [
+    "Namchi"
+   ],
+   "themes": [
+    "Water & Springs",
+    "Climate Action"
+   ],
+   "hq": "Gangtok",
+   "website": "https://sikkim.gov.in/departments/rural-management-development-department",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2008",
+   "confidence": "med",
+   "sources": [
+    "https://www.undp.org/india/publications/dhara-vikas-handbook",
+    "https://hindi.indiawaterportal.org/articles/dhara-vikas-creating-water-security-through-spring-shed-development-sikkim",
+    "https://www.indiawaterportal.org/agriculture/farm/reviving-dying-springs-sikkim"
+   ],
+   "what": "Springshed revival programme launched 2008 for drought-prone South and West Sikkim; 704 springs mapped for rejuvenation."
+  },
+  {
+   "name": "Sikkim Organic Mission / Sikkim Organic Farming Development Agency (SOFDA)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Sikkim"
+   ],
+   "districts": [],
+   "themes": [
+    "Agriculture & Horticulture"
+   ],
+   "hq": "Gangtok",
+   "website": "https://agri.sikkim.gov.in/",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2010",
+   "confidence": "low",
+   "sources": [
+    "https://agri.sikkim.gov.in/Department/AgriMenuDetails?ContID=62",
+    "https://www.sikkim.gov.in/uploads/Gazette/572_20190422.pdf",
+    "https://www.impriindia.com/insights/policy-update/beyond-the-organic-label-assessing-the-performance-and-future-of-sikkims-organic-mission-2010/"
+   ],
+   "what": "State mission launched 15 Aug 2010 that made Sikkim fully organic (Jan 2016); later renamed SOFDA."
+  },
+  {
+   "name": "Sikkim State Rural Livelihoods Mission (SSRLM)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Sikkim"
+   ],
+   "districts": [
+    "Gyalshing"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Women & Gender"
+   ],
+   "hq": "Gangtok",
+   "website": "https://rmdd.sikkim.gov.in/",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://indiatodayne.in/sikkim/story/sikkims-bankers-committee-hold-outreach-camp-on-shg-credit-linkage-at-chongrang-1190910-2025-03-29",
+    "https://ipr.sikkim.gov.in/press_releases/c0dfdfb3-b92d-4fb6-ace9-2f0a675fb611_rrr.pdf",
+    "https://selcofoundation.org/wp-content/uploads/2026/07/Sikkim-Final-Report-IDEANE.pdf"
+   ],
+   "what": "DAY-NRLM state mission; SHG credit linkage camps (Chongrang block, Yuksam-Tashiding) and block reviews (Regu, Rhenock); FPO diversification."
+  },
+  {
+   "name": "Voluntary Health Association of Sikkim (VHAS)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Sikkim"
+   ],
+   "districts": [
+    "Gangtok"
+   ],
+   "themes": [
+    "Health & Nutrition",
+    "Women & Gender"
+   ],
+   "hq": "Tadong, Gangtok",
+   "website": "http://www.vhasikkimind.ngo",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "227430006",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/6T6/voluntary-health-association-of-sikkim/"
+   ],
+   "what": "Community health sensitisation and advocacy; programmes in East Sikkim GPUs (Budang-Kameray, Central Pandam) and Rangpo."
+  },
+  {
+   "name": "Society of Promotion of Art, Culture, Education and Environmental Excellence (SPACE)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Sikkim"
+   ],
+   "districts": [
+    "Namchi"
+   ],
+   "themes": [
+    "Education",
+    "Tourism & Culture"
+   ],
+   "hq": "Tibet Road, Gangtok",
+   "website": "https://www.spacesikkim.org/",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1995",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/1B60/society-of-promotion-of-art-culture-education-environmental-excellence/"
+   ],
+   "what": "Values education, culture and environment society (since 1995); runs Dharma Nilayam programme in South Sikkim."
+  },
+  {
+   "name": "Gorkha Women's Welfare Forum",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "West Bengal",
+    "Sikkim"
+   ],
+   "districts": [
+    "Darjeeling",
+    "Kalimpong",
+    "Mangan"
+   ],
+   "themes": [
+    "Women & Gender",
+    "Governance & Rights"
+   ],
+   "hq": "Kutchery Road, Darjeeling",
+   "website": "https://www.gorkhawomensforum.org/",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "CSR00052736",
+   "fcra": "NF",
+   "founded": "2006",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/1CLR/gorkha-womens-welfare-forum/"
+   ],
+   "what": "Rural women's safety camps in Darjeeling and Kalimpong; crisis rescue, counselling and legal aid for violence survivors incl. North, East, West Sikkim."
+  },
+  {
+   "name": "Sikkim University",
+   "kind": "academic",
+   "group": "broader",
+   "states": [
+    "Sikkim"
+   ],
+   "districts": [
+    "Gangtok"
+   ],
+   "themes": [
+    "Education"
+   ],
+   "hq": "Samdur, Tadong, Gangtok (campus at Yangang)",
+   "website": "https://cus.ac.in/",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2007",
+   "confidence": "med",
+   "sources": [
+    "https://cus.ac.in/",
+    "https://nmhs.org.in/SG_02_2017_18.php"
+   ],
+   "what": "University set up by Act of Parliament in 2007; its Peace and Conflict Studies department partnered TMI's NMHS spring project."
+  },
+  {
+   "name": "G.B. Pant NIHE Sikkim Regional Centre",
+   "kind": "research",
+   "group": "broader",
+   "states": [
+    "Sikkim",
+    "West Bengal"
+   ],
+   "districts": [
+    "Gangtok",
+    "Namchi",
+    "Mangan"
+   ],
+   "themes": [
+    "Biodiversity & Wildlife",
+    "Disaster Risk & Glaciers",
+    "Agriculture & Horticulture",
+    "Water & Springs"
+   ],
+   "hq": "Pangthang, Gangtok",
+   "website": "https://gbpihed.gov.in/",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "high",
+   "sources": [
+    "https://gbpihed.gov.in/Sikkim_Unit_details.php"
+   ],
+   "what": "MoEFCC institute centre for Sikkim and West Bengal hills: Khangchendzonga BR biodiversity, land hazards, watershed project in 30 South Sikkim villages."
+  },
+  {
+   "name": "Integrated Mountain Initiative (IMI)",
+   "kind": "network",
+   "group": "broader",
+   "states": [
+    "Sikkim"
+   ],
+   "districts": [
+    "Gangtok"
+   ],
+   "themes": [
+    "Governance & Rights",
+    "Disaster Risk & Glaciers",
+    "Water & Springs",
+    "Agriculture & Horticulture"
+   ],
+   "hq": "New Delhi / Tadong, Gangtok",
+   "website": "http://www.inmi.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2014",
+   "confidence": "med",
+   "sources": [
+    "https://discover.give.do/3UR/integrated-mountain-initiative/",
+    "https://www.indiawaterportal.org/climate-change/climate/report-indian-mountain-initiative-sustainable-mountain-development-summit-2-held-gangtok"
+   ],
+   "what": "IHR-wide civil society network (reg. no. 1602, since 2014) with a Gangtok office; convenes Sustainable Mountain Development Summits."
+  },
+  {
+   "name": "SELCO Foundation",
+   "kind": "research",
+   "group": "broader",
+   "states": [
+    "Sikkim"
+   ],
+   "districts": [
+    "Gangtok",
+    "Pakyong",
+    "Mangan",
+    "Namchi",
+    "Soreng",
+    "Gyalshing"
+   ],
+   "themes": [
+    "Clean Energy",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Bengaluru",
+   "website": "https://selcofoundation.org/",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "high",
+   "sources": [
+    "https://selcofoundation.org/wp-content/uploads/2026/07/Sikkim-Final-Report-IDEANE.pdf"
+   ],
+   "what": "Commissioned 2025 study (with IDEANE) of 20 FPOs across all six Sikkim districts, incl. solar energy use and machinery needs."
+  },
+  {
+   "name": "Sikkim State Co-operative Supply and Marketing Federation (SIMFED)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Sikkim"
+   ],
+   "districts": [],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Gangtok",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "low",
+   "sources": [
+    "https://selcofoundation.org/wp-content/uploads/2026/07/Sikkim-Final-Report-IDEANE.pdf",
+    "https://give.do/discover/city/Gangtok/"
+   ],
+   "what": "State cooperative federation marketing farm produce; served as CBBO/resource institution for FPO formation in Sikkim."
+  },
+  {
+   "name": "SwitchON Foundation",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Sikkim"
+   ],
+   "districts": [],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Clean Energy"
+   ],
+   "hq": "Kolkata",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "low",
+   "sources": [
+    "https://selcofoundation.org/wp-content/uploads/2026/07/Sikkim-Final-Report-IDEANE.pdf"
+   ],
+   "what": "Named among CBBOs/resource institutions supporting FPOs in Sikkim during early years."
+  },
+  {
+   "name": "Indian Grameen Services",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Sikkim"
+   ],
+   "districts": [],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Agriculture & Horticulture"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "low",
+   "sources": [
+    "https://selcofoundation.org/wp-content/uploads/2026/07/Sikkim-Final-Report-IDEANE.pdf"
+   ],
+   "what": "Named among CBBOs/resource institutions supporting FPOs in Sikkim during early years."
+  },
+  {
+   "name": "Advanced Centre for Water Resources Development and Management (ACWADAM)",
+   "kind": "research",
+   "group": "broader",
+   "states": [
+    "Sikkim",
+    "West Bengal"
+   ],
+   "districts": [
+    "Kalimpong"
+   ],
+   "themes": [
+    "Water & Springs"
+   ],
+   "hq": "Pune",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://nmhs.org.in/SG_02_2017_18.php",
+    "https://www.indiawaterportal.org/agriculture/farm/reviving-dying-springs-sikkim"
+   ],
+   "what": "Hydrogeology partner on TMI's NMHS springshed project in East and West Sikkim and Possyor-Chibbo, Kalimpong; Dhara Vikas technical partner."
+  },
+  {
+   "name": "Pendam Gram Vikash Sangathan",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Sikkim"
+   ],
+   "districts": [],
+   "themes": [
+    "Water & Springs",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Pendam, East Sikkim",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "low",
+   "sources": [
+    "https://nmhs.org.in/SG_02_2017_18.php"
+   ],
+   "what": "Village development body in East Sikkim; partner on TMI spring rejuvenation project."
+  },
+  {
+   "name": "Darjeeling Ladenla Road Prerna (DLR Prerna)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "West Bengal",
+    "Sikkim"
+   ],
+   "districts": [
+    "Darjeeling"
+   ],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Waste & Circularity",
+    "Water & Springs",
+    "Health & Nutrition"
+   ],
+   "hq": "Darjeeling",
+   "website": "http://www.darjeelingprerna.org/",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1993",
+   "confidence": "high",
+   "sources": [
+    "https://www.no-burn.org/?p=93870",
+    "https://www.resilience.org/stories/2011-01-18/challenging-convention-sanjukta-vikas-cooperative-darjeeling-india/"
+   ],
+   "what": "Since 1993: agroecology with small farmers, WASH with tea workers, Zero Waste Himalaya core member; supported Sanjukta Vikas tea cooperative."
+  },
+  {
+   "name": "Zero Waste Himalaya",
+   "kind": "network",
+   "group": "broader",
+   "states": [
+    "West Bengal",
+    "Sikkim"
+   ],
+   "districts": [
+    "Darjeeling"
+   ],
+   "themes": [
+    "Waste & Circularity"
+   ],
+   "hq": "Darjeeling",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "low",
+   "sources": [
+    "https://www.no-burn.org/?p=93870"
+   ],
+   "what": "Regional zero-waste network (DLR Prerna core member) running Himalayan Cleanup brand audits and Plastic Freedom Challenge."
+  },
+  {
+   "name": "Sanjukta Vikas Cooperative (Mineral Springs)",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "West Bengal"
+   ],
+   "districts": [
+    "Darjeeling"
+   ],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Mineral Springs, Darjeeling",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2003",
+   "confidence": "med",
+   "sources": [
+    "https://www.resilience.org/stories/2011-01-18/challenging-convention-sanjukta-vikas-cooperative-darjeeling-india/"
+   ],
+   "what": "Farmer cooperative reviving an abandoned tea estate since 2003 with organic fair-trade tea and agroforestry."
+  },
+  {
+   "name": "Hayden Hall",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "West Bengal"
+   ],
+   "districts": [
+    "Darjeeling"
+   ],
+   "themes": [
+    "Women & Gender",
+    "Livelihoods & Rural Dev",
+    "Health & Nutrition"
+   ],
+   "hq": "42 Laden La Road, Darjeeling",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1969",
+   "confidence": "med",
+   "sources": [
+    "https://www.tribuneindia.com/2008/20080921/spectrum/main3.htm",
+    "https://thebetterindia.com/361/the-weaving-of-hope",
+    "https://jesuits.ca/stories/investing-in-women-transforming-communities/"
+   ],
+   "what": "Since 1969: women's carpet weaving and tailoring livelihoods, SHG micro-credit (from 1997), health and nutrition training."
+  },
+  {
+   "name": "Human Life Development and Research Centre (HLDRC)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "West Bengal"
+   ],
+   "districts": [
+    "Darjeeling"
+   ],
+   "themes": [
+    "Women & Gender",
+    "Livelihoods & Rural Dev",
+    "Governance & Rights"
+   ],
+   "hq": "Darjeeling",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2013",
+   "confidence": "med",
+   "sources": [
+    "https://jesuits.ca/stories/hldrc-empowering-women-in-darjeeling/"
+   ],
+   "what": "Jesuit centre (2013) running about 30 women-led SHGs in tea gardens; skills, rights awareness and anti-trafficking."
+  },
+  {
+   "name": "Save The Hills",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "West Bengal",
+    "Sikkim"
+   ],
+   "districts": [
+    "Kalimpong",
+    "Darjeeling"
+   ],
+   "themes": [
+    "Disaster Risk & Glaciers",
+    "Water & Springs"
+   ],
+   "hq": "Kalimpong",
+   "website": "https://savethehills.blogspot.com/",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2007",
+   "confidence": "high",
+   "sources": [
+    "https://blogs.agu.org/landslideblog/2022/12/12/save-the-hills-pathing-1/",
+    "https://blogs.agu.org/landslideblog/2016/03/04/kalimpong-day-2/",
+    "https://nmhs.org.in/SG_02_2017_18.php"
+   ],
+   "what": "Landslide-awareness citizens' group founded 2007 by Praful Rao; partner on NMHS springshed project in Possyor-Chibbo, Kalimpong."
+  },
+  {
+   "name": "Kalimpong Krishak Kalyan Sangathan (KKKS)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "West Bengal"
+   ],
+   "districts": [
+    "Kalimpong"
+   ],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Livelihoods & Rural Dev",
+    "Women & Gender"
+   ],
+   "hq": "Damber Chowk, Kalimpong",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "U01100WB2019PTC234566 (Kalimpong Krishak Kalyan Sangathan Producer Company Ltd)",
+   "cin_src": "https://www.tofler.in/kalimpong-krishak-kalyan-sangathan-producer-company-limited/company/U01100WB2019PTC234566",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2007",
+   "confidence": "med",
+   "sources": [
+    "https://thecsruniverse.com/organisation/kalimpong-krishak-kalyan-sangathan",
+    "https://discover.give.do/12B1/kalimpong-krishak-kalyan-sangathan",
+    "https://www.tofler.in/kalimpong-krishak-kalyan-sangathan-producer-company-limited/company/U01100WB2019PTC234566"
+   ],
+   "what": "Farmers' society (2007) with indigenous seed conservation (millet, buckwheat, maize); linked producer company incorporated 2019."
+  },
+  {
+   "name": "Kalimpong Himalayan Organic Product Promotion Society",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "West Bengal"
+   ],
+   "districts": [
+    "Kalimpong"
+   ],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Health & Nutrition"
+   ],
+   "hq": "Kalimpong",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2015",
+   "confidence": "med",
+   "sources": [
+    "https://thecsruniverse.com/organisation/kalimpong-himalayan-organic-product-promotion-society"
+   ],
+   "what": "Society (2015) training farmers in organic and sustainable farming, plus medical camps and savings promotion."
+  },
+  {
+   "name": "Siliguri Himalayan Nature and Adventure Foundation (HNAF)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "West Bengal"
+   ],
+   "districts": [
+    "Darjeeling"
+   ],
+   "themes": [
+    "Biodiversity & Wildlife",
+    "Education",
+    "Tourism & Culture",
+    "Water & Springs"
+   ],
+   "hq": "16 Hillcart Road, Siliguri",
+   "website": "http://www.hnaf.in",
+   "darpan_id": "WB/2016/0110102",
+   "darpan_src": "https://discover.give.do/EFR/siliguri-himalayan-nature-and-adventure-foundation",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1990",
+   "confidence": "med",
+   "sources": [
+    "https://discover.give.do/EFR/siliguri-himalayan-nature-and-adventure-foundation",
+    "https://thecsruniverse.com/organisation/siliguri-himalayan-nature-and-adventure-foundation",
+    "https://www.unccd.int/cso/himalayan-nature"
+   ],
+   "what": "Founded 1990 (reg. 1996); clean-up drives, water conservation, nature education and guide training in North Bengal; KLCDI partner."
+  },
+  {
+   "name": "Eastern Himalayan Foundation (EHF)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "West Bengal"
+   ],
+   "districts": [
+    "Darjeeling",
+    "Kalimpong"
+   ],
+   "themes": [
+    "Education",
+    "Skills & Enterprise"
+   ],
+   "hq": "Relling, Darjeeling",
+   "website": "https://www.easternhimalayanfoundation.org/",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "U85300WB2022NPL252076",
+   "cin_src": "https://qorpiq.com/company/eastern-himalayan-foundation/U85300WB2022NPL252076",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2022",
+   "confidence": "high",
+   "sources": [
+    "https://give.do/discover/1A7W/eastern-himalayan-foundation/",
+    "https://qorpiq.com/company/eastern-himalayan-foundation/U85300WB2022NPL252076",
+    "https://svpindia.org/investees/eastern-himalayan-foundation-ehf/"
+   ],
+   "what": "Section 8 company (2022) running EmpowerEd career guidance in Darjeeling and Kalimpong and a Trailblazer youth fellowship."
+  },
+  {
+   "name": "Tieedi Permaculture Foundation",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "West Bengal"
+   ],
+   "districts": [
+    "Darjeeling"
+   ],
+   "themes": [
+    "Waste & Circularity"
+   ],
+   "hq": "Gorabari, Sonada, Darjeeling",
+   "website": "https://wasteinnovation.org/",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "U85300WB2021NPL247187",
+   "cin_src": "https://give.do/discover/1A92/tieedi-permaculture-foundation/",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2021",
+   "confidence": "high",
+   "sources": [
+    "https://give.do/discover/1A92/tieedi-permaculture-foundation/"
+   ],
+   "what": "Decentralised waste management: cigarette butt recycling and 100 Zero Waste Households programme in Darjeeling."
+  },
+  {
+   "name": "DJHimali Agro Farmers Producer Company (Himali Tea Farmers Producer Organisation)",
+   "kind": "fpo",
+   "group": "broader",
+   "states": [
+    "West Bengal"
+   ],
+   "districts": [
+    "Darjeeling"
+   ],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Darjeeling",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "U01111WB2019PTC233653",
+   "cin_src": "https://abif.iitkgp.ac.in/fpo/himali-tea-farmers-producer-organisation-djhimali-agro-farmers-producer-company-limited",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://abif.iitkgp.ac.in/fpo/himali-tea-farmers-producer-organisation-djhimali-agro-farmers-producer-company-limited"
+   ],
+   "what": "Farmer producer company in Darjeeling district doing tea and spices processing."
+  },
+  {
+   "name": "ICLEI South Asia",
+   "kind": "network",
+   "group": "broader",
+   "states": [
+    "West Bengal"
+   ],
+   "districts": [
+    "Darjeeling"
+   ],
+   "themes": [
+    "Water & Springs",
+    "Climate Action"
+   ],
+   "hq": "New Delhi",
+   "website": "https://iclei.org/",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "high",
+   "sources": [
+    "https://iclei.org/activity/community-led-action-plan-clap-for-climate-resilient-water-security-in-four-tea-gardens-of-darjeeling-and-kurseong/"
+   ],
+   "what": "Community-led action plans for climate-resilient water security in four tea estates of Darjeeling and Kurseong (from Sep 2023)."
+  },
+  {
+   "name": "Anugyalaya Darjeeling Diocese Social Service Society",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "West Bengal"
+   ],
+   "districts": [
+    "Darjeeling"
+   ],
+   "themes": [],
+   "hq": "Darjeeling",
+   "website": "",
+   "darpan_id": "WB/2017/0116232",
+   "darpan_src": "https://discover.give.do/CV8/anugyalaya-darjeeling-diocese-social-service-society",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "low",
+   "sources": [
+    "https://discover.give.do/CV8/anugyalaya-darjeeling-diocese-social-service-society"
+   ],
+   "what": "Diocesan social service society with primary office in Darjeeling (programme detail not verified)."
+  },
+  {
+   "name": "Future Generations Arunachal",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh"
+   ],
+   "districts": [
+    "Lower Dibang Valley"
+   ],
+   "themes": [
+    "Women & Gender",
+    "Health & Nutrition",
+    "Governance & Rights",
+    "Forests & Commons"
+   ],
+   "hq": "Itanagar",
+   "website": "https://www.future.org/",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1997",
+   "confidence": "med",
+   "sources": [
+    "https://www.future.org/?p=30",
+    "https://archive.future.edu/wp-content/uploads/2018/06/2010-05-arunachal-country-fact-sheets-report.pdf"
+   ],
+   "what": "Since 1997 (SEED-SCALE): 150+ women's groups in five districts, two co-managed PHCs, Gram Panchayat training, Eko Dhumbing community forest reserve."
+  },
+  {
+   "name": "Research Institute of World's Ancient Traditions, Cultures and Heritage (RIWATCH)",
+   "kind": "research",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh"
+   ],
+   "districts": [
+    "Lower Dibang Valley"
+   ],
+   "themes": [
+    "Tourism & Culture",
+    "Education"
+   ],
+   "hq": "Roing",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2009",
+   "confidence": "high",
+   "sources": [
+    "https://www.incredibleindia.gov.in/en/arunachal-pradesh/roing/riwatch",
+    "https://eastmojo.com/arunachal-pradesh/2024/02/03/arunachal-riwatch-gets-ne-intnl-museum-wings/"
+   ],
+   "what": "Institute (2009) near Roing documenting indigenous knowledge; People's Museum, Centre for Mother Languages, helped secure GI for Idu Mishmi textiles."
+  },
+  {
+   "name": "Wildlife Trust of India (WTI)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh",
+    "Sikkim"
+   ],
+   "districts": [
+    "Pakke Kessang",
+    "East Kameng",
+    "East Siang"
+   ],
+   "themes": [
+    "Biodiversity & Wildlife",
+    "Forests & Commons"
+   ],
+   "hq": "Noida",
+   "website": "https://www.wti.org.in/",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "high",
+   "sources": [
+    "https://www.ifaw.org/journal/rescued-asiatic-black-bear-cubs-second-chance-life-india",
+    "https://www.wti.org.in/wp-content/uploads/2025/11/Annual-Report-24-25.pdf",
+    "https://www.downtoearth.org.in/coverage/hunters-are-invited-2419"
+   ],
+   "what": "Runs Centre for Bear Rehabilitation and Conservation in Pakke TR with IFAW and state forest dept; Seinthuk small-cat project; D'Ering elephant link; Sikkim forest staff training."
+  },
+  {
+   "name": "Ghora Aabhe (Pakke village elders' council)",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh"
+   ],
+   "districts": [
+    "Pakke Kessang",
+    "East Kameng"
+   ],
+   "themes": [
+    "Biodiversity & Wildlife",
+    "Governance & Rights"
+   ],
+   "hq": "Pakke Tiger Reserve fringe",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2007",
+   "confidence": "med",
+   "sources": [
+    "https://www.downtoearth.org.in/coverage/hunters-are-invited-2419"
+   ],
+   "what": "Formed 2007 with Pakke forest division and WTI: 16 Nyishi village elders and 17 women's SHGs curb poaching around Pakke TR."
+  },
+  {
+   "name": "Singchung Bugun Village Community Reserve Management Committee",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh"
+   ],
+   "districts": [
+    "West Kameng"
+   ],
+   "themes": [
+    "Biodiversity & Wildlife",
+    "Tourism & Culture"
+   ],
+   "hq": "Singchung",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2017",
+   "confidence": "high",
+   "sources": [
+    "https://news.mongabay.com/2018/12/from-a-new-bird-to-a-new-community-reserve-indias-tribe-sets-example/",
+    "https://dialogue.earth/en/nature/bugun-liocichla-birders-paradise/"
+   ],
+   "what": "Bugun community reserve (17 sq km, 2017; 32 sq km by 2021) next to Eaglenest WLS protecting Bugun liocichla; India Biodiversity Award 2018."
+  },
+  {
+   "name": "Eaglenest Biodiversity Project (IISER Pune, Ramana Athreya)",
+   "kind": "research",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh"
+   ],
+   "districts": [
+    "West Kameng"
+   ],
+   "themes": [
+    "Biodiversity & Wildlife",
+    "Tourism & Culture"
+   ],
+   "hq": "Pune",
+   "website": "https://sites.iiserpune.ac.in/~rathreya/Eaglenest/abc_sbvcr.html",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://sites.iiserpune.ac.in/~rathreya/Eaglenest/abc_sbvcr.html",
+    "https://news.mongabay.com/2018/12/from-a-new-bird-to-a-new-community-reserve-indias-tribe-sets-example/"
+   ],
+   "what": "Research team behind community bird tourism and creation of Singchung Bugun Village Community Reserve."
+  },
+  {
+   "name": "Aaranyak",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh"
+   ],
+   "districts": [
+    "Namsai",
+    "Changlang",
+    "East Siang"
+   ],
+   "themes": [
+    "Biodiversity & Wildlife",
+    "Education"
+   ],
+   "hq": "Guwahati",
+   "website": "https://aaranyak.org/",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1989",
+   "confidence": "high",
+   "sources": [
+    "https://nenews.in/arunachal-pradesh/aaranyak-conducts-hoolock-gibbon-awareness-programmes-in-arunachal-pradeshs-namsai/38447/",
+    "https://aaranyak.org/wp-content/uploads/2026/01/Annual-Report_2024-25-2.pdf",
+    "https://eastmojo.com/arunachal-pradesh/2023/07/07/arunachal-aaranyak-launches-hoolock-gibbon-conservation-campaign/"
+   ],
+   "what": "Hoolock gibbon education in 18 Namsai schools, frontline staff training at Namdapha TR (Changlang), gear for Pasighat community surveillance teams."
+  },
+  {
+   "name": "Arunachal State Rural Livelihoods Mission (ArSRLM)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh"
+   ],
+   "districts": [
+    "Tawang"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Women & Gender",
+    "Skills & Enterprise"
+   ],
+   "hq": "Itanagar",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://newsonair.gov.in/15-day-micro-enterprise-development-programme-for-women-shgs-concludes-in-arunachal-pradeshs-tawang/",
+    "https://theprint.in/india/arunachal-bihar-partner-to-boost-rural-health-and-nutrition-mou-signed/2988471/",
+    "https://eastmojo.com/news/2021/08/10/promote-arunachals-handloom-handicrafts-deputy-cm-chowna-mein/"
+   ],
+   "what": "State nodal agency for DAY-NRLM; SHG micro-enterprise training (Tawang BMMU, NABARD-funded), WASH and nutrition pact with Bihar's JEEViKA."
+  },
+  {
+   "name": "Rajiv Gandhi University",
+   "kind": "academic",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh"
+   ],
+   "districts": [
+    "Papum Pare"
+   ],
+   "themes": [
+    "Education",
+    "Biodiversity & Wildlife"
+   ],
+   "hq": "Rono Hills, Doimukh",
+   "website": "https://rgu.ac.in/",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1984",
+   "confidence": "med",
+   "sources": [
+    "https://rgu.ac.in/"
+   ],
+   "what": "Central University (1984) with Centre for Excellence in Biodiversity, Arunachal Institute of Tribal Studies and Centre for Development Studies."
+  },
+  {
+   "name": "North Eastern Regional Institute of Science and Technology (NERIST)",
+   "kind": "academic",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh"
+   ],
+   "districts": [],
+   "themes": [
+    "Education",
+    "Forests & Commons"
+   ],
+   "hq": "Nirjuli",
+   "website": "https://nerist.ac.in/",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1984",
+   "confidence": "low",
+   "sources": [
+    "https://nerist.ac.in/"
+   ],
+   "what": "Deemed university (1984) under Ministry of Education with a Forestry department."
+  },
+  {
+   "name": "G.B. Pant NIHE North East Regional Centre",
+   "kind": "research",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh"
+   ],
+   "districts": [
+    "Itanagar capital complex"
+   ],
+   "themes": [
+    "Biodiversity & Wildlife",
+    "Climate Action"
+   ],
+   "hq": "Itanagar",
+   "website": "https://gbpihed.gov.in/",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "low",
+   "sources": [
+    "https://gbpihed.gov.in/"
+   ],
+   "what": "MoEFCC Himalayan environment institute regional centre for the North East, located in Itanagar."
+  }
+ ],
+ "notes": "Scope: Sikkim (6 districts), Darjeeling and Kalimpong (WB), Arunachal Pradesh. District geocoding: sources often use pre-2021 Sikkim districts; mapped North Sikkim to Mangan, South to Namchi, place names to current districts (Yuksom to Gyalshing; Tadong to Gangtok). 'East Sikkim' or 'West Sikkim' without a place name were NOT split into Gangtok/Pakyong or Gyalshing/Soreng unless the source named them; Dhara Vikas West Sikkim mapped to both Gyalshing and Soreng (verify). Pakke Tiger Reserve listed as Pakke Kessang plus East Kameng because sources still cite East Kameng (Pakke Kessang carved out 2018). Pasighat mapped to East Siang. HQ-only presence in Gangtok counted as a Gangtok district entry. IDs: NGO Darpan portal pages could not be fetched (JS shell); Darpan IDs come only from GiveIndia (give.do) listings and are unverified against the portal. Big national NGOs (WWF-India, WTI, NCF, ATREE, Aaranyak) have no Darpan ID or CSR-1 found in their own reports or CSR directories; marked NF. CIN for EHF from qorpiq only; KKKS CIN belongs to its producer company, not the society. Gaps: WWF-India pages returned 403 so Sikkim district detail is missing; Sikkim Development Foundation found only as a directory entry (not included); Samdrup and Nature's Foster not found in these geographies (Nature's Foster is Assam-based); Arunachal district coverage of FGA's five districts not named; Affected Citizens of Teesta, Sikkim SDMA, Sikkim forest/ecotourism wings, ICIMOD KLCDI, West Bengal SRLM, Arunachal forest dept CCAs, Idu Mishmi and Apatani bodies not researched because the shared web-search budget ran out mid-task. Anugyalaya included only for its Darpan ID; themes left empty since programmes were not verified.",
+ "sources": [
+  "https://aaranyak.org/wp-content/uploads/2026/01/Annual-Report_2024-25-2.pdf",
+  "https://abif.iitkgp.ac.in/fpo/himali-tea-farmers-producer-organisation-djhimali-agro-farmers-producer-company-limited",
+  "https://agri.sikkim.gov.in/Department/AgriMenuDetails?ContID=62",
+  "https://archive.future.edu/wp-content/uploads/2018/06/2010-05-arunachal-country-fact-sheets-report.pdf",
+  "https://atree.org/wp-content/uploads/2025/03/10.3-ATREE-Eastern-Himalaya-Newsletter-July-December-2024-1.pdf",
+  "https://blogs.agu.org/landslideblog/2016/03/04/kalimpong-day-2/",
+  "https://blogs.agu.org/landslideblog/2022/12/12/save-the-hills-pathing-1/",
+  "https://cus.ac.in/",
+  "https://dialogue.earth/en/nature/bugun-liocichla-birders-paradise/",
+  "https://discover.give.do/12B1/kalimpong-krishak-kalyan-sangathan",
+  "https://discover.give.do/3UR/integrated-mountain-initiative/",
+  "https://discover.give.do/CV8/anugyalaya-darjeeling-diocese-social-service-society",
+  "https://discover.give.do/EFR/siliguri-himalayan-nature-and-adventure-foundation",
+  "https://eastmojo.com/arunachal-pradesh/2023/07/07/arunachal-aaranyak-launches-hoolock-gibbon-conservation-campaign/",
+  "https://eastmojo.com/arunachal-pradesh/2024/02/03/arunachal-riwatch-gets-ne-intnl-museum-wings/",
+  "https://eastmojo.com/news/2021/08/10/promote-arunachals-handloom-handicrafts-deputy-cm-chowna-mein/",
+  "https://en.wikipedia.org/wiki/Neora_Valley_National_Park",
+  "https://en.wikipedia.org/wiki/Pakke_Tiger_Reserve",
+  "https://en.wikipedia.org/wiki/Yuksom",
+  "https://gbpihed.gov.in/",
+  "https://gbpihed.gov.in/Sikkim_Unit_details.php",
+  "https://give.do/discover/1A7W/eastern-himalayan-foundation/",
+  "https://give.do/discover/1A92/tieedi-permaculture-foundation/",
+  "https://give.do/discover/1B60/society-of-promotion-of-art-culture-education-environmental-excellence/",
+  "https://give.do/discover/1CLR/gorkha-womens-welfare-forum/",
+  "https://give.do/discover/6T6/voluntary-health-association-of-sikkim/",
+  "https://give.do/discover/IBF/ashoka-trust-for-research-in-ecology-and-the-environment-atree/",
+  "https://give.do/discover/city/Gangtok/",
+  "https://goodmenproject.com/?p=482637",
+  "https://grove.rainmatter.org/t/celebrating-a-milestone-of-our-changelooms-youth-leaders-in-climate-action-project/4244/1",
+  "https://grove.rainmatter.org/t/commutiny-the-youth-collective/2939/16",
+  "https://grove.rainmatter.org/t/exploring-bamboo-innovation-in-the-north-east-to-strengthen-value-chain-through-science-and-sustainability/4609/1",
+  "https://grove.rainmatter.org/t/hum-soth-update-2024-25/4569/1",
+  "https://grove.rainmatter.org/t/nature-conservation-foundation-ncf-updates/4549/2",
+  "https://grove.rainmatter.org/t/nature-conservation-foundation-ncf-updates/4549/6",
+  "https://grove.rainmatter.org/t/site-specific-chatbots-for-community-led-biodiversity-conservation-and-agroecosystem-management-in-the-western-ghats-and-the-eastern-himalayas/5207/1",
+  "https://hindi.indiawaterportal.org/articles/dhara-vikas-creating-water-security-through-spring-shed-development-sikkim",
+  "https://iclei.org/activity/community-led-action-plan-clap-for-climate-resilient-water-security-in-four-tea-gardens-of-darjeeling-and-kurseong/",
+  "https://india.mongabay.com/2020/09/community-conservation-model-in-western-arunachal-pradesh-protects-wildlife-habitats/",
+  "https://indiatodayne.in/sikkim/story/sikkims-bankers-committee-hold-outreach-camp-on-shg-credit-linkage-at-chongrang-1190910-2025-03-29",
+  "https://ipr.sikkim.gov.in/press_releases/c0dfdfb3-b92d-4fb6-ace9-2f0a675fb611_rrr.pdf",
+  "https://ir.nbu.ac.in/handle/123456789/5427",
+  "https://jesuits.ca/stories/hldrc-empowering-women-in-darjeeling/",
+  "https://jesuits.ca/stories/investing-in-women-transforming-communities/",
+  "https://nenews.in/arunachal-pradesh/aaranyak-conducts-hoolock-gibbon-awareness-programmes-in-arunachal-pradeshs-namsai/38447/",
+  "https://nerist.ac.in/",
+  "https://news.mongabay.com/2018/12/from-a-new-bird-to-a-new-community-reserve-indias-tribe-sets-example/",
+  "https://newsonair.gov.in/15-day-micro-enterprise-development-programme-for-women-shgs-concludes-in-arunachal-pradeshs-tawang/",
+  "https://ngodarpan.gov.in/index.php/home/statewise_ngo/132/11/3",
+  "https://nmhs.org.in/SG_02_2017_18.php",
+  "https://qorpiq.com/company/eastern-himalayan-foundation/U85300WB2022NPL252076",
+  "https://rgu.ac.in/",
+  "https://selcofoundation.org/wp-content/uploads/2026/07/Sikkim-Final-Report-IDEANE.pdf",
+  "https://sikkimnow.blogspot.com/2011/05/tmi-leads-research-trek-to-budang-gadi.html?m=0",
+  "https://sikkimnow.blogspot.com/2011/08/ecoss-agm-takes-stock-and-plans-ahead.html",
+  "https://sites.iiserpune.ac.in/~rathreya/Eaglenest/abc_sbvcr.html",
+  "https://svpindia.org/investees/eastern-himalayan-foundation-ehf/",
+  "https://thebetterindia.com/361/the-weaving-of-hope",
+  "https://thecsruniverse.com/organisation/kalimpong-himalayan-organic-product-promotion-society",
+  "https://thecsruniverse.com/organisation/kalimpong-krishak-kalyan-sangathan",
+  "https://thecsruniverse.com/organisation/siliguri-himalayan-nature-and-adventure-foundation",
+  "https://theprint.in/india/arunachal-bihar-partner-to-boost-rural-health-and-nutrition-mou-signed/2988471/",
+  "https://undp.org/node/507976",
+  "https://vikalpsangam.org/article/conserving-sacred-spaces-kanchendzonga-conservation-committee-sikkim/",
+  "https://www.atree.org/darjeeling/",
+  "https://www.downtoearth.org.in/coverage/hunters-are-invited-2419",
+  "https://www.future.org/?p=30",
+  "https://www.icimod.org/?p=11309",
+  "https://www.ifaw.org/journal/rescued-asiatic-black-bear-cubs-second-chance-life-india",
+  "https://www.impriindia.com/insights/policy-update/beyond-the-organic-label-assessing-the-performance-and-future-of-sikkims-organic-mission-2010/",
+  "https://www.incredibleindia.gov.in/en/arunachal-pradesh/roing/riwatch",
+  "https://www.indiawaterportal.org/agriculture/farm/reviving-dying-springs-sikkim",
+  "https://www.indiawaterportal.org/climate-change/climate/report-indian-mountain-initiative-sustainable-mountain-development-summit-2-held-gangtok",
+  "https://www.ncf-india.org/eastern-himalaya",
+  "https://www.no-burn.org/?p=93870",
+  "https://www.resilience.org/stories/2011-01-18/challenging-convention-sanjukta-vikas-cooperative-darjeeling-india/",
+  "https://www.sikkim.gov.in/uploads/Gazette/572_20190422.pdf",
+  "https://www.tofler.in/kalimpong-krishak-kalyan-sangathan-producer-company-limited/company/U01100WB2019PTC234566",
+  "https://www.tribuneindia.com/2008/20080921/spectrum/main3.htm",
+  "https://www.unccd.int/cso/himalayan-nature",
+  "https://www.undp.org/india/publications/dhara-vikas-handbook",
+  "https://www.wti.org.in/wp-content/uploads/2025/11/Annual-Report-24-25.pdf",
+  "https://www.wwfindia.org/about_wwf/critical_regions/western_arunachal_landscape/about_western_arunachal_landscape"
+ ]
+}

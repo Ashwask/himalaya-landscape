@@ -1,0 +1,1899 @@
+{
+ "actors": [
+  {
+   "name": "Students' Educational and Cultural Movement of Ladakh (SECMOL)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Ladakh"
+   ],
+   "districts": [
+    "Leh Ladakh"
+   ],
+   "themes": [
+    "Education",
+    "Water & Springs",
+    "Climate Action"
+   ],
+   "hq": "Phey campus, near Leh",
+   "website": "https://secmol.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF (registration reported cancelled by MHA, Sep 2025)",
+   "founded": "1988",
+   "confidence": "high",
+   "sources": [
+    "https://secmol.org/",
+    "https://en.wikipedia.org/wiki/Ice_stupa",
+    "https://indiacsr.in/mha-fcra-license-sonam-wangchuk-ngo-ladakh-protests/"
+   ],
+   "what": "Alternative school and youth courses near Leh; ran the Ice Stupa artificial glacier project from 2013."
+  },
+  {
+   "name": "Himalayan Institute of Alternatives, Ladakh (HIAL)",
+   "kind": "academic",
+   "group": "broader",
+   "states": [
+    "Ladakh"
+   ],
+   "districts": [
+    "Leh Ladakh"
+   ],
+   "themes": [
+    "Education",
+    "Climate Action",
+    "Clean Energy"
+   ],
+   "hq": "Phyang Road, near Phyang Monastery, Leh",
+   "website": "https://hial.edu.in",
+   "darpan_id": "LK/2020/0261927",
+   "darpan_src": "https://give.do/discover/1AP5/himalayan-institute-of-alternatives-ladakh/",
+   "cin": "U80902LH2017NPL009999",
+   "cin_src": "https://www.tofler.in/himalayan-institute-of-alternatives-ladakh/company/U80902JK2017NPL009999 (give.do lists older form U80902JK2017NPL009999)",
+   "csr1": "NF",
+   "fcra": "NF (registration reported revoked by MHA)",
+   "founded": "2017",
+   "confidence": "high",
+   "sources": [
+    "https://give.do/discover/1AP5/himalayan-institute-of-alternatives-ladakh/",
+    "https://hial.edu.in/components/footer.html",
+    "https://www.outlookindia.com/national/parliamentary-panel-urges-ugc-recognition-for-sonam-wangchuks-hial-in-ladakh",
+    "https://grove.rainmatter.org/t/alternatives-courses-and-decentres/4361/3",
+    "https://grove.rainmatter.org/t/commutiny-the-youth-collective/2939/26"
+   ],
+   "what": "Section 8 alternative university in Leh on mountain development; Kalpavriksh proposing it as an Alternatives Decentre."
+  },
+  {
+   "name": "Ladakh Ecological Development Group (LEDeG)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Ladakh"
+   ],
+   "districts": [
+    "Leh Ladakh"
+   ],
+   "themes": [
+    "Clean Energy",
+    "Skills & Enterprise",
+    "Waste & Circularity",
+    "Tourism & Culture"
+   ],
+   "hq": "Karzoo, Leh 194101",
+   "website": "",
+   "darpan_id": "JK/2016/0111593",
+   "darpan_src": "https://give.do/discover/HAB/ladakh-ecological-development-group/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "152710007",
+   "founded": "1983",
+   "confidence": "high",
+   "sources": [
+    "https://give.do/discover/HAB/ladakh-ecological-development-group/",
+    "https://leh.nic.in/public-utility-category/ngos/",
+    "https://nmhs.org.in/MG_08_2024_25.php",
+    "https://www.fao.org/mountain-partnership/members/detail/ladakh-ecological-development-group/en"
+   ],
+   "what": "Society (reg 776-S of 1983) on solar energy and eco-development; partner on NMHS ecotourism, waste and green construction project in Leh."
+  },
+  {
+   "name": "Ladakh Environment and Health Organization (LEHO)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Ladakh"
+   ],
+   "districts": [
+    "Leh Ladakh"
+   ],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Clean Energy"
+   ],
+   "hq": "G H Road, Skara Juk, Leh 194101",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://leh.nic.in/public-utility-category/ngos/",
+    "https://dialogue.earth/en/food/3201-green-growth-in-the-himalayas/",
+    "https://www.geres.eu/en/news/guides-and-studies/passive-solar-greenhouse-in-ladakh-case-study/"
+   ],
+   "what": "Local partner of GERES for passive solar greenhouses in Leh belt, Markha and Sham; listed NGO of Leh district."
+  },
+  {
+   "name": "Leh Nutrition Project (LNP)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Ladakh"
+   ],
+   "districts": [
+    "Leh Ladakh"
+   ],
+   "themes": [
+    "Health & Nutrition",
+    "Water & Springs",
+    "Education"
+   ],
+   "hq": "Leh",
+   "website": "https://lnp.org.in",
+   "darpan_id": "JK/2017/0165533",
+   "darpan_src": "https://lnp.org.in/wp-content/uploads/2020/10/Annual-Report-2018-19.pdf",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "152710011",
+   "founded": "1988",
+   "confidence": "high",
+   "sources": [
+    "https://lnp.org.in/wp-content/uploads/2020/10/Annual-Report-2018-19.pdf",
+    "https://lnp.org.in/wp-content/uploads/2020/10/Annual-Report-2017-2018.pdf"
+   ],
+   "what": "Society (reg 1476-S of 1988) on child protection in Nubra and Khaltse zones and WASH in Changthang villages of Leh."
+  },
+  {
+   "name": "Women's Alliance of Ladakh (Ama Tsogspa)",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Ladakh"
+   ],
+   "districts": [
+    "Leh Ladakh"
+   ],
+   "themes": [
+    "Women & Gender",
+    "Agriculture & Horticulture",
+    "Waste & Circularity"
+   ],
+   "hq": "Leh",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1991",
+   "confidence": "med",
+   "sources": [
+    "https://www.reachladakh.com/news/social-news/wal-and-j-k-culture-academy-leh-celebrates-world-women-s-day",
+    "https://reachladakh.com/news/social-news/women-s-alliance-strives-to-end-dowry-system-in-ladakh",
+    "https://www.eco-business.com/id/news/as-tourists-flock-to-indian-himalayas-women-lead-plastics-clean-up/",
+    "https://www.dailyexcelsior.com/?p=206257"
+   ],
+   "what": "Leh-based women farmers' alliance; campaigns on plastic bag ban, organic farming, crafts and against dowry."
+  },
+  {
+   "name": "Snow Leopard Conservancy India Trust (SLC-IT)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Ladakh"
+   ],
+   "districts": [],
+   "themes": [
+    "Biodiversity & Wildlife",
+    "Tourism & Culture"
+   ],
+   "hq": "Leh",
+   "website": "https://www.snowleopardindia.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2000 (independent 2003)",
+   "confidence": "high",
+   "sources": [
+    "https://www.snowleopardindia.org/",
+    "https://www.snowleopardindia.org/aboutslcit.php",
+    "https://thebetterindia.com/345716/snow-leopard-conservancy-india-trust-tsewang-namgail-himalayan-homestays-ladakh"
+   ],
+   "what": "Snow leopard research, conflict mitigation and Himalayan Homestays in Sham, Rong and Zanskar valleys of Ladakh."
+  },
+  {
+   "name": "Nature Conservation Foundation: High Altitudes Programme",
+   "kind": "research",
+   "group": "rf",
+   "states": [
+    "Ladakh"
+   ],
+   "districts": [],
+   "themes": [
+    "Biodiversity & Wildlife",
+    "Climate Action",
+    "Education"
+   ],
+   "hq": "Mysuru (programme in Ladakh)",
+   "website": "https://www.ncf-india.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.ncf-india.org/high-altitudes/conserving-with-communities",
+    "https://www.ncf-india.org/high-altitudes/living-with-snow-leopards",
+    "https://grove.rainmatter.org/t/nature-conservation-foundation-ncf-updates/4549/9",
+    "https://grove.rainmatter.org/t/ecological-restoration-alliance-era-india-2025-2026-updates/5144/1"
+   ],
+   "what": "Community grazing-free reserves (Hanle, Chushul, Puyul, Tsaba) and pastoralist climate research in Changthang."
+  },
+  {
+   "name": "WWF-India (Ladakh high altitude wetlands)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Ladakh"
+   ],
+   "districts": [],
+   "themes": [
+    "Biodiversity & Wildlife",
+    "Water & Springs"
+   ],
+   "hq": "New Delhi (field office Tso Moriri)",
+   "website": "https://www.wwfindia.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://wwfindia.org/about_wwf/critical_regions/high_altitude_wetlands/solutions/jammu_and_kashmir",
+    "https://www.wwfindia.org/our_work/our_landscapes/western_himalayas/",
+    "https://south-asia.wetlands.org/ladakh-wetlands-expedition-a-field-mission-to-assess-biodiversity-and-carbon-values-of-the-high-altitude-wetlands-in-cold-desert-landscape-of-ladakh/"
+   ],
+   "what": "Wetland conservation at Tso Moriri, Tso Kar and Changthang; wolf and human-wildlife coexistence work with herders."
+  },
+  {
+   "name": "Tsomoriri Conservation Trust",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Ladakh"
+   ],
+   "districts": [],
+   "themes": [
+    "Biodiversity & Wildlife",
+    "Tourism & Culture"
+   ],
+   "hq": "Korzok",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "low",
+   "sources": [
+    "https://wwfindia.org/about_wwf/critical_regions/high_altitude_wetlands/solutions",
+    "https://complete.bioone.org/journals/mountain-research-and-development/volume-25/issue-1/0276-4741(2005)025[0076:WIRATC]2.0.CO;2/WWF-Internationals-Regional-Approach-to-Conserving-High-Altitude-Wetlands-and/10.1659/0276-4741(2005)025[0076:WIRATC]2.0.CO;2.full"
+   ],
+   "what": "Korzok community trust for Tso Moriri stewardship, set up with WWF-India support."
+  },
+  {
+   "name": "Wetlands International South Asia",
+   "kind": "ngo",
+   "group": "rf",
+   "states": [
+    "Ladakh",
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Bandipora"
+   ],
+   "themes": [
+    "Water & Springs",
+    "Biodiversity & Wildlife"
+   ],
+   "hq": "New Delhi",
+   "website": "https://south-asia.wetlands.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://south-asia.wetlands.org/ladakh-wetlands-expedition-a-field-mission-to-assess-biodiversity-and-carbon-values-of-the-high-altitude-wetlands-in-cold-desert-landscape-of-ladakh/",
+    "https://en.wikipedia.org/wiki/Wular_Lake"
+   ],
+   "what": "2023 field mission on Changthang wetlands (Hanle, Tso Moriri, Puga, Tso Kar); authored 2007 Wular Lake management action plan."
+  },
+  {
+   "name": "GERES (Groupe Energies Renouvelables, Environnement et Solidarites)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Ladakh"
+   ],
+   "districts": [
+    "Leh Ladakh",
+    "Kargil"
+   ],
+   "themes": [
+    "Clean Energy",
+    "Agriculture & Horticulture",
+    "Climate Action"
+   ],
+   "hq": "France (Ladakh since 1984)",
+   "website": "https://www.geres.eu",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "high",
+   "sources": [
+    "https://www.geres.eu/wp-content/uploads/2019/10/india-psh-brochure.pdf",
+    "https://www.geres.eu/wp-content/uploads/2019/10/passive-solar-greenhouse-india-2009.pdf",
+    "https://ashden.org/winners/geres-groupe-energies-renouvables-environnement-et-solidarites/"
+   ],
+   "what": "Passive solar greenhouses and housing in Leh and Kargil districts, handed over to LEHO and local NGOs."
+  },
+  {
+   "name": "Zero Waste Ladakh",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Ladakh"
+   ],
+   "districts": [
+    "Leh Ladakh",
+    "Kargil"
+   ],
+   "themes": [
+    "Waste & Circularity"
+   ],
+   "hq": "Near Rizong Labrang Complex, Leh 194101",
+   "website": "",
+   "darpan_id": "LK/2022/0321808",
+   "darpan_src": "https://give.do/discover/19FP/zero-waste-ladakh/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2021",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/19FP/zero-waste-ladakh/",
+    "https://give.do/discover/project-district/Kargil/"
+   ],
+   "what": "Non-profit (reg 425/GR No 88) on waste and mountain protection; profile lists Leh, directory also lists Kargil."
+  },
+  {
+   "name": "17000 ft Foundation",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Ladakh"
+   ],
+   "districts": [
+    "Leh Ladakh",
+    "Kargil"
+   ],
+   "themes": [
+    "Education"
+   ],
+   "hq": "Gurugram, Haryana",
+   "website": "https://17000ft.org",
+   "darpan_id": "HR/2016/0096711",
+   "darpan_src": "https://give.do/discover/GWM/17000-ft-foundation/",
+   "cin": "U93000HR2012NPL068450",
+   "cin_src": "https://www.falconebiz.com/company/17000-FT-FOUNDATION-U93000HR2012NPL068450",
+   "csr1": "CSR00002404",
+   "fcra": "172270093",
+   "founded": "2012",
+   "confidence": "high",
+   "sources": [
+    "https://www.17000ft.org/",
+    "https://give.do/discover/GWM/17000-ft-foundation/"
+   ],
+   "what": "Section 8 company improving remote government schools; names Nubra (Leh) and Karkitchoo (Kargil) schools."
+  },
+  {
+   "name": "Health Inc.",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Ladakh"
+   ],
+   "districts": [
+    "Leh Ladakh"
+   ],
+   "themes": [
+    "Skills & Enterprise",
+    "Education",
+    "Health & Nutrition"
+   ],
+   "hq": "Sankar, Leh",
+   "website": "https://www.healthladakh.org/",
+   "darpan_id": "LK/2022/0328508",
+   "darpan_src": "https://give.do/discover/19TX/health-inc/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2020",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/19TX/health-inc/"
+   ],
+   "what": "Leh society (reg 12-UTL 2020) building youth leadership and skills in Ladakhi villages."
+  },
+  {
+   "name": "Himmotthan Society",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Ladakh"
+   ],
+   "districts": [
+    "Leh Ladakh"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Water & Springs",
+    "Clean Energy"
+   ],
+   "hq": "Dehradun, Uttarakhand",
+   "website": "https://www.himmotthan.org/",
+   "darpan_id": "UA/2017/0171997",
+   "darpan_src": "https://give.do/discover/SWC/himmotthan-society/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "CSR00000081",
+   "fcra": "347900161",
+   "founded": "2007",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/SWC/himmotthan-society/",
+    "https://give.do/discover/project-district/Leh/?page=3"
+   ],
+   "what": "Rural development society (reg 78/2007-2008); give.do profile lists a programme in Leh."
+  },
+  {
+   "name": "Pragya",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Ladakh"
+   ],
+   "districts": [
+    "Leh Ladakh",
+    "Kargil"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Biodiversity & Wildlife",
+    "Health & Nutrition"
+   ],
+   "hq": "Gurugram, Haryana",
+   "website": "http://www.pragya.org/",
+   "darpan_id": "HR/2017/0150842",
+   "darpan_src": "https://give.do/discover/KRZ/pragya/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "172270014",
+   "founded": "1995",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/KRZ/pragya/",
+    "https://give.do/discover/project-district/Kargil/"
+   ],
+   "what": "Trust (reg 2794) on Himalayan ecosystem conservation and remote community development; directory lists Leh and Kargil."
+  },
+  {
+   "name": "Local Futures",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Ladakh"
+   ],
+   "districts": [
+    "Leh Ladakh"
+   ],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Tourism & Culture"
+   ],
+   "hq": "East Hardwick, Vermont, USA",
+   "website": "https://www.localfutures.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/KOB/local-futures/",
+    "https://give.do/discover/project-district/Leh/?page=2"
+   ],
+   "what": "International localisation non-profit with an ecological and community programme in Ladakh (Leh)."
+  },
+  {
+   "name": "Ladakh Arts and Media Organisation (LAMO)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Ladakh"
+   ],
+   "districts": [
+    "Leh Ladakh"
+   ],
+   "themes": [
+    "Tourism & Culture",
+    "Education"
+   ],
+   "hq": "Below Leh Palace, Old Town Leh 194101",
+   "website": "https://lamo.org.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "high",
+   "sources": [
+    "https://lamo.org.in/"
+   ],
+   "what": "Arts centre in Old Town Leh running exhibitions, archives and community projects (e.g. Wanla school, 2026)."
+  },
+  {
+   "name": "Kalpavriksh",
+   "kind": "ngo",
+   "group": "rf",
+   "states": [
+    "Ladakh"
+   ],
+   "districts": [
+    "Kargil"
+   ],
+   "themes": [
+    "Governance & Rights",
+    "Biodiversity & Wildlife",
+    "Education"
+   ],
+   "hq": "Pune, Maharashtra",
+   "website": "https://kalpavriksh.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "CSR00009190",
+   "fcra": "083930431",
+   "founded": "1979",
+   "confidence": "med",
+   "sources": [
+    "https://grove.rainmatter.org/t/alternatives-courses-and-decentres/4361/3",
+    "https://give.do/discover/19W9/kalpavriksh/",
+    "https://give.do/discover/project-district/Kargil/"
+   ],
+   "what": "Shared draft MoU to make HIAL an Alternatives Decentre; give.do lists a Kargil programme."
+  },
+  {
+   "name": "ComMutiny: The Youth Collective",
+   "kind": "network",
+   "group": "rf",
+   "states": [
+    "Ladakh",
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Baramulla"
+   ],
+   "themes": [
+    "Climate Action",
+    "Women & Gender",
+    "Clean Energy"
+   ],
+   "hq": "New Delhi",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://grove.rainmatter.org/t/commutiny-the-youth-collective/2939/3",
+    "https://grove.rainmatter.org/t/commutiny-the-youth-collective/2939/26",
+    "https://grove.rainmatter.org/t/ecoreels-berang-screening-panel-discussion/4028/1"
+   ],
+   "what": "Changelooms leader trained 10 young women as solar sakhis in Baramulla; produced Ladakh renewable energy film Berang with HIAL."
+  },
+  {
+   "name": "Ecological Restoration Alliance (ERA-India)",
+   "kind": "network",
+   "group": "broader",
+   "states": [
+    "Ladakh"
+   ],
+   "districts": [],
+   "themes": [
+    "Forests & Commons",
+    "Biodiversity & Wildlife"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "low",
+   "sources": [
+    "https://grove.rainmatter.org/t/ecological-restoration-alliance-era-india-2025-2026-updates/5144/1"
+   ],
+   "what": "Held a Ladakh restoration visioning workshop with the NCF high altitude team, 2 to 4 June 2025."
+  },
+  {
+   "name": "Development Alternatives",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Ladakh"
+   ],
+   "districts": [
+    "Leh Ladakh"
+   ],
+   "themes": [
+    "Tourism & Culture",
+    "Waste & Circularity",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "New Delhi",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "high",
+   "sources": [
+    "https://nmhs.org.in/MG_08_2024_25.php"
+   ],
+   "what": "Lead proponent of 2024 NMHS project on ecotourism, waste and green construction in Leh district with LAHDC and LEDeG."
+  },
+  {
+   "name": "Ladakh Autonomous Hill Development Council, Leh (LAHDC Leh)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Ladakh"
+   ],
+   "districts": [
+    "Leh Ladakh"
+   ],
+   "themes": [
+    "Governance & Rights",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Leh",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1995",
+   "confidence": "high",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Ladakh_Autonomous_Hill_Development_Council,_Leh",
+    "https://nmhs.org.in/MG_08_2024_25.php"
+   ],
+   "what": "Autonomous district council for Leh deciding on economic development, land use, health and education; NMHS implementing agency."
+  },
+  {
+   "name": "University of Ladakh",
+   "kind": "academic",
+   "group": "broader",
+   "states": [
+    "Ladakh"
+   ],
+   "districts": [
+    "Leh Ladakh",
+    "Kargil"
+   ],
+   "themes": [
+    "Education"
+   ],
+   "hq": "Leh",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2018",
+   "confidence": "med",
+   "sources": [
+    "https://en.wikipedia.org/wiki/University_of_Ladakh"
+   ],
+   "what": "Cluster university of degree colleges in Leh, Kargil, Nubra, Zanskar, Dras and Khalatse."
+  },
+  {
+   "name": "Department of Wildlife Protection and Wetland Authority, UT Ladakh",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Ladakh"
+   ],
+   "districts": [],
+   "themes": [
+    "Biodiversity & Wildlife",
+    "Water & Springs"
+   ],
+   "hq": "Leh",
+   "website": "https://ladakh.gov.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://ladakh.gov.in/?p=22444",
+    "https://south-asia.wetlands.org/ladakh-wetlands-expedition-a-field-mission-to-assess-biodiversity-and-carbon-values-of-the-high-altitude-wetlands-in-cold-desert-landscape-of-ladakh/"
+   ],
+   "what": "UT agency managing Ladakh Ramsar wetlands (Tso Moriri, Tso Kar); co-organised 2023 World Wetlands Day in Leh."
+  },
+  {
+   "name": "GoI-UNDP-GEF SECURE Himalaya Project (Changthang)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Ladakh"
+   ],
+   "districts": [],
+   "themes": [
+    "Biodiversity & Wildlife",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "low",
+   "sources": [
+    "https://ladakh.gov.in/?p=22444"
+   ],
+   "what": "MoEFCC-UNDP-GEF snow leopard landscape project; co-organised wetland education for Changthang students in 2023."
+  },
+  {
+   "name": "SAVE Changthang",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Ladakh"
+   ],
+   "districts": [],
+   "themes": [
+    "Education",
+    "Biodiversity & Wildlife"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "low",
+   "sources": [
+    "https://ladakh.gov.in/?p=22444"
+   ],
+   "what": "Ran a Winter Bridging Programme for Changthang village students at Shey, Leh (2023)."
+  },
+  {
+   "name": "WRI India",
+   "kind": "research",
+   "group": "rf",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Srinagar",
+    "Jammu"
+   ],
+   "themes": [
+    "Governance & Rights",
+    "Climate Action"
+   ],
+   "hq": "New Delhi",
+   "website": "https://wri-india.org",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "U73100DL2015ULT284643",
+   "cin_src": "https://www.falconebiz.com/company/WORLD-RESOURCES-INSTITUTE-INDIA-PRIVATE-UN-LIMITED-U73100DL2015ULT284643",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "high",
+   "sources": [
+    "https://grove.rainmatter.org/t/wri-india-thriving-eco-city-regions/1218/47",
+    "https://grove.rainmatter.org/t/wri-india-thriving-eco-city-regions/1218/57"
+   ],
+   "what": "Knowledge partner to SMRDA, JMRDA and Srinagar Development Authority (MoU Aug 2025) on regional and master planning."
+  },
+  {
+   "name": "Srinagar Development Authority",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Srinagar"
+   ],
+   "themes": [
+    "Governance & Rights"
+   ],
+   "hq": "Srinagar",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://grove.rainmatter.org/t/wri-india-thriving-eco-city-regions/1218/57"
+   ],
+   "what": "Urban development authority; signed MoU with WRI India for master planning support (2025)."
+  },
+  {
+   "name": "Srinagar Metropolitan Region Development Authority (SMRDA)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Srinagar"
+   ],
+   "themes": [
+    "Governance & Rights"
+   ],
+   "hq": "Srinagar",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://grove.rainmatter.org/t/wri-india-thriving-eco-city-regions/1218/47"
+   ],
+   "what": "Preparing SMR 2047 Regional Strategic Plan with Town Planning Organisation Kashmir."
+  },
+  {
+   "name": "Jammu Metropolitan Region Development Authority (JMRDA)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Jammu"
+   ],
+   "themes": [
+    "Governance & Rights"
+   ],
+   "hq": "Jammu",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://grove.rainmatter.org/t/wri-india-thriving-eco-city-regions/1218/47"
+   ],
+   "what": "Metropolitan planning authority for Jammu region; WRI India support from June 2024."
+  },
+  {
+   "name": "Help Foundation",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Srinagar"
+   ],
+   "themes": [
+    "Women & Gender",
+    "Health & Nutrition",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Tulsi Bagh, Srinagar",
+   "website": "http://www.jkhelpfoundation.com",
+   "darpan_id": "JK/2009/0008315",
+   "darpan_src": "https://give.do/discover/H80/help-foundation/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "152750014",
+   "founded": "1997",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/H80/help-foundation/",
+    "https://give.do/discover/project-district/Srinagar/"
+   ],
+   "what": "Srinagar society (reg 2905-S) on women's livelihoods, counselling and clinics; reached 8,000 people in 70 villages in 2018."
+  },
+  {
+   "name": "Jammu and Kashmir Yateem Trust",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Ramban",
+    "Srinagar",
+    "Pulwama",
+    "Kupwara",
+    "Baramulla",
+    "Budgam",
+    "Anantnag"
+   ],
+   "themes": [
+    "Education",
+    "Health & Nutrition",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Haft Chinar, Srinagar 190009",
+   "website": "",
+   "darpan_id": "JK/2017/0163301",
+   "darpan_src": "https://give.do/discover/19EA/jammu-and-kashmir-yateem-trust/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "152750012",
+   "founded": "1972",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/19EA/jammu-and-kashmir-yateem-trust/"
+   ],
+   "what": "Trust (reg 186-S/1973) running orphan care, scholarships, medical aid and interest-free loans across seven districts."
+  },
+  {
+   "name": "Child Nurture and Relief Kashmir (Chinar Kashmir)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Srinagar"
+   ],
+   "themes": [
+    "Education",
+    "Health & Nutrition",
+    "Women & Gender"
+   ],
+   "hq": "Barzulla Baghat, Srinagar",
+   "website": "",
+   "darpan_id": "JK/2017/0166039",
+   "darpan_src": "https://give.do/discover/16OB/child-nurture-and-relief-kashmir-chinar-kashmir/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "CSR00021893",
+   "fcra": "152750028",
+   "founded": "2004",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/16OB/child-nurture-and-relief-kashmir-chinar-kashmir/"
+   ],
+   "what": "Society (reg 4555-S of 2004) on education, relief and health for marginalised children and families."
+  },
+  {
+   "name": "Child Nurture and Relief (Chinar International)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Srinagar",
+    "Kishtwar"
+   ],
+   "themes": [
+    "Education",
+    "Skills & Enterprise"
+   ],
+   "hq": "Baghat, Srinagar",
+   "website": "https://www.chinarinternational.org/",
+   "darpan_id": "JK/2018/0192726",
+   "darpan_src": "https://give.do/discover/16OA/child-nurture-and-relief-chinar/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2012",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/16OA/child-nurture-and-relief-chinar/"
+   ],
+   "what": "Section 8 organisation on education and youth programmes for conflict-affected youth; profile lists Srinagar and Kishtwar."
+  },
+  {
+   "name": "Mooj Kasheer Welfare Trust",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Srinagar"
+   ],
+   "themes": [
+    "Health & Nutrition",
+    "Education"
+   ],
+   "hq": "Tangpora Bypass, Srinagar",
+   "website": "http://www.moojkasheer.org",
+   "darpan_id": "JK/2020/0255194",
+   "darpan_src": "https://give.do/discover/18LG/mooj-kasheer-welfare-trust/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2019",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/18LG/mooj-kasheer-welfare-trust/"
+   ],
+   "what": "Srinagar trust on healthcare access, education and aid to disadvantaged families."
+  },
+  {
+   "name": "Kashmir Athrout",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Srinagar"
+   ],
+   "themes": [
+    "Health & Nutrition",
+    "Education",
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "Nawa Kadal, Srinagar",
+   "website": "https://www.athrout.org",
+   "darpan_id": "JK/2021/0285329",
+   "darpan_src": "https://give.do/discover/1B66/kashmir-athrout/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2010",
+   "confidence": "high",
+   "sources": [
+    "https://www.athrout.org/",
+    "https://give.do/discover/1B66/kashmir-athrout/"
+   ],
+   "what": "Srinagar society (reg 6613/2014) running ambulance, dialysis, family support and small-business aid."
+  },
+  {
+   "name": "Kashmir Humanity Foundation",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Baramulla"
+   ],
+   "themes": [
+    "Health & Nutrition",
+    "Education",
+    "Women & Gender"
+   ],
+   "hq": "Baramulla",
+   "website": "http://www.jkhfindia.org",
+   "darpan_id": "JK/2017/0173486",
+   "darpan_src": "https://give.do/discover/16SD/kashmir-humanity-foundation/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "152630003",
+   "founded": "2008",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/16SD/kashmir-humanity-foundation/"
+   ],
+   "what": "Baramulla society (reg 5965) on health, education, child welfare and women's empowerment."
+  },
+  {
+   "name": "She Hope Society for Women Entrepreneurs (SHSFWE)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Ganderbal",
+    "Anantnag",
+    "Baramulla",
+    "Kupwara",
+    "Poonch",
+    "Rajouri",
+    "Srinagar"
+   ],
+   "themes": [
+    "Women & Gender",
+    "Health & Nutrition"
+   ],
+   "hq": "Wayil, Ganderbal 191201",
+   "website": "",
+   "darpan_id": "JK/2010/0029391",
+   "darpan_src": "https://give.do/discover/HDI/she-hope-society-for-women-entrepreneurs-shsfwe/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "152750026",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/HDI/she-hope-society-for-women-entrepreneurs-shsfwe/",
+    "https://give.do/discover/project-district/Srinagar/"
+   ],
+   "what": "Ganderbal society (reg 3711-S) on disability rehabilitation in remote and border areas; directory lists seven J&K districts."
+  },
+  {
+   "name": "Self Employed Women's Association (SEWA) J&K",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir",
+    "Ladakh"
+   ],
+   "districts": [
+    "Srinagar",
+    "Anantnag",
+    "Baramulla",
+    "Budgam",
+    "Pulwama",
+    "Jammu",
+    "Kargil"
+   ],
+   "themes": [
+    "Women & Gender",
+    "Livelihoods & Rural Dev",
+    "Skills & Enterprise"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "JK/2009/0005788",
+   "darpan_src": "https://give.do/discover/HD9/self-employed-womens-association-sewa/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "041910070",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/HD9/self-employed-womens-association-sewa/",
+    "https://give.do/discover/project-district/Kargil/"
+   ],
+   "what": "Women's union (J&K society reg 2162 S of 1994 per profile) on cooperatives and self-employment; directory lists 7 districts."
+  },
+  {
+   "name": "Emmanuel Hospital Association",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Anantnag"
+   ],
+   "themes": [
+    "Health & Nutrition"
+   ],
+   "hq": "New Delhi",
+   "website": "",
+   "darpan_id": "DL/2009/0003005",
+   "darpan_src": "https://give.do/discover/3OD/emmanuel-hospital-association/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "231650016",
+   "founded": "1970",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/3OD/emmanuel-hospital-association/"
+   ],
+   "what": "Health network; give.do profile lists a programme in Anantnag."
+  },
+  {
+   "name": "SEEDS (Sustainable Environment and Ecological Development Society)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Poonch",
+    "Pulwama"
+   ],
+   "themes": [
+    "Disaster Risk & Glaciers"
+   ],
+   "hq": "New Delhi",
+   "website": "http://www.seedsindia.org",
+   "darpan_id": "DL/2016/0099331",
+   "darpan_src": "https://give.do/discover/4EI/seeds/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "CSR00001691",
+   "fcra": "231660080",
+   "founded": "1994",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/4EI/seeds/"
+   ],
+   "what": "Disaster resilience society; give.do profile names Poonch and Pulwama programmes."
+  },
+  {
+   "name": "Rangsutra Craft India Limited",
+   "kind": "se",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Bandipora",
+    "Srinagar"
+   ],
+   "themes": [
+    "Skills & Enterprise",
+    "Tourism & Culture"
+   ],
+   "hq": "New Delhi",
+   "website": "http://rangsutra.com/",
+   "darpan_id": "DL/2021/0301659",
+   "darpan_src": "https://give.do/discover/KPP/rangsutra-craft-india-limited/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2006",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/KPP/rangsutra-craft-india-limited/"
+   ],
+   "what": "Artisan-owned craft company; profile names Bandipora and Srinagar artisan work."
+  },
+  {
+   "name": "Collective Efforts for Voluntary Action (CEVA)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Kishtwar"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Education"
+   ],
+   "hq": "Pangi, Chamba, Himachal Pradesh",
+   "website": "http://cevahimalayan.org/",
+   "darpan_id": "HP/2018/0188316",
+   "darpan_src": "https://give.do/discover/10YW/collective-efforts-for-voluntary-action/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "182430008",
+   "founded": "2013",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/10YW/collective-efforts-for-voluntary-action/"
+   ],
+   "what": "Himalayan society (reg 538/2012) working with indigenous communities; profile names Kishtwar."
+  },
+  {
+   "name": "Wildlife Conservation Trust",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Ganderbal",
+    "Pulwama",
+    "Shopian",
+    "Srinagar"
+   ],
+   "themes": [
+    "Biodiversity & Wildlife",
+    "Forests & Commons"
+   ],
+   "hq": "Mumbai",
+   "website": "http://www.wildlifeconservationtrust.org",
+   "darpan_id": "MH/2017/0173639",
+   "darpan_src": "https://give.do/discover/VV7/wildlife-conservation-trust/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2002",
+   "confidence": "low",
+   "sources": [
+    "https://give.do/discover/project-district/Srinagar/",
+    "https://give.do/discover/VV7/wildlife-conservation-trust/"
+   ],
+   "what": "Conservation trust; listed by give.do directory for Ganderbal, Pulwama, Shopian and Srinagar."
+  },
+  {
+   "name": "Wildlife SOS",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Srinagar"
+   ],
+   "themes": [
+    "Biodiversity & Wildlife"
+   ],
+   "hq": "New Delhi",
+   "website": "https://wildlifesos.org/",
+   "darpan_id": "DL/2014/0084183",
+   "darpan_src": "https://give.do/discover/4J0/wildlife-sos/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "231660207",
+   "founded": "1998",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/4J0/wildlife-sos/",
+    "https://give.do/discover/project-district/Srinagar/"
+   ],
+   "what": "Wildlife rescue society; profile names work in Srinagar."
+  },
+  {
+   "name": "Centre for Environment Education (CEE)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Bandipora"
+   ],
+   "themes": [
+    "Education",
+    "Biodiversity & Wildlife"
+   ],
+   "hq": "Ahmedabad",
+   "website": "http://www.ceeindia.org",
+   "darpan_id": "GJ/2009/0019919",
+   "darpan_src": "https://give.do/discover/FY2/centre-for-environment-education/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "41910044",
+   "founded": "1984",
+   "confidence": "low",
+   "sources": [
+    "https://give.do/discover/project-district/Bandipora/",
+    "https://give.do/discover/FY2/centre-for-environment-education/"
+   ],
+   "what": "Environment education society; give.do directory lists a Bandipora programme."
+  },
+  {
+   "name": "Digital Empowerment Foundation",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Kupwara",
+    "Srinagar"
+   ],
+   "themes": [
+    "Skills & Enterprise",
+    "Education"
+   ],
+   "hq": "New Delhi",
+   "website": "https://www.defindia.org/",
+   "darpan_id": "DL/2009/0003372",
+   "darpan_src": "https://give.do/discover/1B26/digital-empowerment-foundation/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "231661208",
+   "founded": "2002",
+   "confidence": "low",
+   "sources": [
+    "https://give.do/discover/1B26/digital-empowerment-foundation/",
+    "https://give.do/discover/project-district/Srinagar/"
+   ],
+   "what": "Digital literacy society; give.do directory lists Kupwara and Srinagar."
+  },
+  {
+   "name": "Borderless World Foundation",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Anantnag",
+    "Kupwara",
+    "Srinagar"
+   ],
+   "themes": [
+    "Education",
+    "Health & Nutrition"
+   ],
+   "hq": "Pune",
+   "website": "https://borderlessworldfoundation.org/",
+   "darpan_id": "MH/2018/0210396",
+   "darpan_src": "https://give.do/discover/1BO5/borderless-world-foundation/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2002",
+   "confidence": "low",
+   "sources": [
+    "https://give.do/discover/1BO5/borderless-world-foundation/",
+    "https://give.do/discover/project-district/Srinagar/"
+   ],
+   "what": "Child care and education society; give.do directory lists Anantnag, Kupwara and Srinagar."
+  },
+  {
+   "name": "TYCIA Foundation",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Kupwara",
+    "Srinagar"
+   ],
+   "themes": [
+    "Education",
+    "Skills & Enterprise"
+   ],
+   "hq": "New Delhi",
+   "website": "https://www.tyciafoundation.org/",
+   "darpan_id": "DL/2019/0225573",
+   "darpan_src": "https://give.do/discover/19BC/tycia-foundation/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2011",
+   "confidence": "low",
+   "sources": [
+    "https://give.do/discover/19BC/tycia-foundation/",
+    "https://give.do/discover/project-district/Srinagar/"
+   ],
+   "what": "Youth trust; profile names Srinagar, directory also lists Kupwara."
+  },
+  {
+   "name": "Shakti Sustainable Energy Foundation",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Srinagar"
+   ],
+   "themes": [
+    "Clean Energy",
+    "Climate Action"
+   ],
+   "hq": "New Delhi",
+   "website": "http://shaktifoundation.in/",
+   "darpan_id": "DL/2017/0167377",
+   "darpan_src": "https://give.do/discover/17OE/shakti-sustainable-energy-foundation/",
+   "cin": "U93030DL2009NPL194891",
+   "cin_src": "https://give.do/discover/17OE/shakti-sustainable-energy-foundation/",
+   "csr1": "NF",
+   "fcra": "231661549",
+   "founded": "2009",
+   "confidence": "low",
+   "sources": [
+    "https://give.do/discover/17OE/shakti-sustainable-energy-foundation/",
+    "https://give.do/discover/project-district/Srinagar/"
+   ],
+   "what": "Clean energy policy foundation; give.do directory lists Srinagar."
+  },
+  {
+   "name": "Lupin Human Welfare and Research Foundation (LHWRF)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Samba"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "New Delhi",
+   "website": "http://www.lupinfoundation.in",
+   "darpan_id": "DL/2017/0156077",
+   "darpan_src": "https://give.do/discover/LON/lupin-human-welfare-research-foundation-lhwrf/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "125460010",
+   "founded": "1988",
+   "confidence": "low",
+   "sources": [
+    "https://give.do/discover/LON/lupin-human-welfare-research-foundation-lhwrf/",
+    "https://give.do/discover/project-district/Samba/"
+   ],
+   "what": "CSR arm of Lupin Ltd; give.do directory lists Samba."
+  },
+  {
+   "name": "Bharti Foundation",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir",
+    "Ladakh"
+   ],
+   "districts": [
+    "Jammu",
+    "Samba",
+    "Leh Ladakh",
+    "Kargil"
+   ],
+   "themes": [
+    "Education"
+   ],
+   "hq": "",
+   "website": "http://www.bhartifoundation.org",
+   "darpan_id": "HR/2010/0031409",
+   "darpan_src": "https://give.do/discover/GOF/bharti-foundation/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "231660584",
+   "founded": "2000",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/GOF/bharti-foundation/",
+    "https://give.do/discover/project-district/Leh/"
+   ],
+   "what": "CSR arm of Bharti group running school programmes; profile names Jammu, Samba, Leh and Kargil."
+  },
+  {
+   "name": "Aga Khan Trust for Culture",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Baramulla"
+   ],
+   "themes": [
+    "Tourism & Culture"
+   ],
+   "hq": "New Delhi",
+   "website": "https://the.akdn/en/where-we-work/south-asia/india",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "low",
+   "sources": [
+    "https://give.do/discover/1B8R/aga-khan-trust-for-culture/"
+   ],
+   "what": "Culture and heritage trust; give.do profile names a Baramulla programme."
+  },
+  {
+   "name": "Sher-e-Kashmir University of Agricultural Sciences and Technology of Kashmir (SKUAST-K)",
+   "kind": "academic",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir",
+    "Ladakh"
+   ],
+   "districts": [
+    "Srinagar",
+    "Baramulla",
+    "Ganderbal",
+    "Budgam",
+    "Kargil"
+   ],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Education"
+   ],
+   "hq": "Shalimar, Srinagar",
+   "website": "https://www.skuastkashmir.ac.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1982",
+   "confidence": "high",
+   "sources": [
+    "https://www.skuastkashmir.ac.in/",
+    "https://en.wikipedia.org/wiki/Sher-e-Kashmir_University_of_Agricultural_Sciences_and_Technology_of_Kashmir"
+   ],
+   "what": "Farm university with faculties at Shalimar, Wadura, Shuhama, Benhama and research stations incl. Kargil apricot centre and Nyoma."
+  },
+  {
+   "name": "Sher-e-Kashmir University of Agricultural Sciences and Technology of Jammu (SKUAST-J)",
+   "kind": "academic",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Jammu",
+    "Reasi",
+    "Rajouri",
+    "Samba",
+    "Kathua",
+    "Poonch",
+    "Ramban",
+    "Kishtwar"
+   ],
+   "themes": [
+    "Agriculture & Horticulture",
+    "Education"
+   ],
+   "hq": "Chatha, Jammu",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1999",
+   "confidence": "med",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Sher-e-Kashmir_University_of_Agricultural_Sciences_and_Technology_of_Jammu"
+   ],
+   "what": "Farm university at Chatha with KVKs in Jammu, Reasi, Rajouri, Samba, Kathua, Poonch, Ramban, Kishtwar and Bhaderwah."
+  },
+  {
+   "name": "Wildlife Trust of India",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [],
+   "themes": [
+    "Biodiversity & Wildlife"
+   ],
+   "hq": "Noida",
+   "website": "https://www.wti.org.in",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Wildlife_Trust_of_India"
+   ],
+   "what": "Supported markhor surveys and reserve demarcation in J&K; Pir Panjal listed among project areas."
+  },
+  {
+   "name": "South Asian Voluntary Association of Environmentalists (SAVE)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Jammu & Kashmir"
+   ],
+   "districts": [
+    "Bandipora"
+   ],
+   "themes": [
+    "Water & Springs",
+    "Biodiversity & Wildlife"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "low",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Wular_Lake"
+   ],
+   "what": "Voluntary group named as restoration partner for Wular Lake (Ramsar site, 1990)."
+  }
+ ],
+ "notes": "Web search budget was exhausted early in this run (shared session limit), so discovery relied on give.do district directories (self-reported NGO profiles; Darpan IDs read from the 'VO ID / Darpan ID' field), org websites, NMHS, Grove and Wikipedia. NGO Darpan portal search is captcha-gated; no IDs were taken from it directly. CINs checked on tofler/falconebiz company registries. Not verified and therefore omitted: JKRLM (Umeed), JKEDI, University of Kashmir centres, CSIR-IIIM Aroma Mission, LAHDC Kargil, Athwaas, Global Himalayan Expedition, J&K Forest/Lakes authorities, Kargil-based NGOs, Ladakh Nuns Association. SECMOL and HIAL FCRA registrations reported cancelled in 2025 (news). ledeg.org domain now serves unrelated spam; no website recorded for LEDeG. District lists from give.do directory listings are medium/low confidence; NCF, SLC-IT, WWF Changthang/Sham/Zanskar sites not mapped to districts because sources do not name the district.",
+ "sources": [
+  "https://ashden.org/winners/geres-groupe-energies-renouvables-environnement-et-solidarites/",
+  "https://complete.bioone.org/journals/mountain-research-and-development/volume-25/issue-1/0276-4741(2005)025[0076:WIRATC]2.0.CO;2/WWF-Internationals-Regional-Approach-to-Conserving-High-Altitude-Wetlands-and/10.1659/0276-4741(2005)025[0076:WIRATC]2.0.CO;2.full",
+  "https://dialogue.earth/en/food/3201-green-growth-in-the-himalayas/",
+  "https://en.wikipedia.org/wiki/Ice_stupa",
+  "https://en.wikipedia.org/wiki/Ladakh_Autonomous_Hill_Development_Council,_Leh",
+  "https://en.wikipedia.org/wiki/Sher-e-Kashmir_University_of_Agricultural_Sciences_and_Technology_of_Jammu",
+  "https://en.wikipedia.org/wiki/Sher-e-Kashmir_University_of_Agricultural_Sciences_and_Technology_of_Kashmir",
+  "https://en.wikipedia.org/wiki/University_of_Ladakh",
+  "https://en.wikipedia.org/wiki/Wildlife_Trust_of_India",
+  "https://en.wikipedia.org/wiki/Wular_Lake",
+  "https://give.do/discover/10YW/collective-efforts-for-voluntary-action/",
+  "https://give.do/discover/16OA/child-nurture-and-relief-chinar/",
+  "https://give.do/discover/16OB/child-nurture-and-relief-kashmir-chinar-kashmir/",
+  "https://give.do/discover/16SD/kashmir-humanity-foundation/",
+  "https://give.do/discover/17OE/shakti-sustainable-energy-foundation/",
+  "https://give.do/discover/18LG/mooj-kasheer-welfare-trust/",
+  "https://give.do/discover/19BC/tycia-foundation/",
+  "https://give.do/discover/19EA/jammu-and-kashmir-yateem-trust/",
+  "https://give.do/discover/19FP/zero-waste-ladakh/",
+  "https://give.do/discover/19TX/health-inc/",
+  "https://give.do/discover/19W9/kalpavriksh/",
+  "https://give.do/discover/1AP5/himalayan-institute-of-alternatives-ladakh/",
+  "https://give.do/discover/1B26/digital-empowerment-foundation/",
+  "https://give.do/discover/1B66/kashmir-athrout/",
+  "https://give.do/discover/1B8R/aga-khan-trust-for-culture/",
+  "https://give.do/discover/1BO5/borderless-world-foundation/",
+  "https://give.do/discover/3OD/emmanuel-hospital-association/",
+  "https://give.do/discover/4EI/seeds/",
+  "https://give.do/discover/4J0/wildlife-sos/",
+  "https://give.do/discover/FY2/centre-for-environment-education/",
+  "https://give.do/discover/GOF/bharti-foundation/",
+  "https://give.do/discover/GWM/17000-ft-foundation/",
+  "https://give.do/discover/H80/help-foundation/",
+  "https://give.do/discover/HAB/ladakh-ecological-development-group/",
+  "https://give.do/discover/HD9/self-employed-womens-association-sewa/",
+  "https://give.do/discover/HDI/she-hope-society-for-women-entrepreneurs-shsfwe/",
+  "https://give.do/discover/KOB/local-futures/",
+  "https://give.do/discover/KPP/rangsutra-craft-india-limited/",
+  "https://give.do/discover/KRZ/pragya/",
+  "https://give.do/discover/LON/lupin-human-welfare-research-foundation-lhwrf/",
+  "https://give.do/discover/SWC/himmotthan-society/",
+  "https://give.do/discover/VV7/wildlife-conservation-trust/",
+  "https://give.do/discover/project-district/Bandipora/",
+  "https://give.do/discover/project-district/Kargil/",
+  "https://give.do/discover/project-district/Leh/",
+  "https://give.do/discover/project-district/Leh/?page=2",
+  "https://give.do/discover/project-district/Leh/?page=3",
+  "https://give.do/discover/project-district/Samba/",
+  "https://give.do/discover/project-district/Srinagar/",
+  "https://grove.rainmatter.org/t/alternatives-courses-and-decentres/4361/3",
+  "https://grove.rainmatter.org/t/commutiny-the-youth-collective/2939/26",
+  "https://grove.rainmatter.org/t/commutiny-the-youth-collective/2939/3",
+  "https://grove.rainmatter.org/t/ecological-restoration-alliance-era-india-2025-2026-updates/5144/1",
+  "https://grove.rainmatter.org/t/ecoreels-berang-screening-panel-discussion/4028/1",
+  "https://grove.rainmatter.org/t/nature-conservation-foundation-ncf-updates/4549/9",
+  "https://grove.rainmatter.org/t/wri-india-thriving-eco-city-regions/1218/47",
+  "https://grove.rainmatter.org/t/wri-india-thriving-eco-city-regions/1218/57",
+  "https://hial.edu.in/components/footer.html",
+  "https://indiacsr.in/mha-fcra-license-sonam-wangchuk-ngo-ladakh-protests/",
+  "https://ladakh.gov.in/?p=22444",
+  "https://lamo.org.in/",
+  "https://leh.nic.in/public-utility-category/ngos/",
+  "https://lnp.org.in/wp-content/uploads/2020/10/Annual-Report-2017-2018.pdf",
+  "https://lnp.org.in/wp-content/uploads/2020/10/Annual-Report-2018-19.pdf",
+  "https://nmhs.org.in/MG_08_2024_25.php",
+  "https://reachladakh.com/news/social-news/women-s-alliance-strives-to-end-dowry-system-in-ladakh",
+  "https://secmol.org/",
+  "https://south-asia.wetlands.org/ladakh-wetlands-expedition-a-field-mission-to-assess-biodiversity-and-carbon-values-of-the-high-altitude-wetlands-in-cold-desert-landscape-of-ladakh/",
+  "https://thebetterindia.com/345716/snow-leopard-conservancy-india-trust-tsewang-namgail-himalayan-homestays-ladakh",
+  "https://wwfindia.org/about_wwf/critical_regions/high_altitude_wetlands/solutions",
+  "https://wwfindia.org/about_wwf/critical_regions/high_altitude_wetlands/solutions/jammu_and_kashmir",
+  "https://www.17000ft.org/",
+  "https://www.athrout.org/",
+  "https://www.dailyexcelsior.com/?p=206257",
+  "https://www.eco-business.com/id/news/as-tourists-flock-to-indian-himalayas-women-lead-plastics-clean-up/",
+  "https://www.fao.org/mountain-partnership/members/detail/ladakh-ecological-development-group/en",
+  "https://www.geres.eu/en/news/guides-and-studies/passive-solar-greenhouse-in-ladakh-case-study/",
+  "https://www.geres.eu/wp-content/uploads/2019/10/india-psh-brochure.pdf",
+  "https://www.geres.eu/wp-content/uploads/2019/10/passive-solar-greenhouse-india-2009.pdf",
+  "https://www.ncf-india.org/high-altitudes/conserving-with-communities",
+  "https://www.ncf-india.org/high-altitudes/living-with-snow-leopards",
+  "https://www.outlookindia.com/national/parliamentary-panel-urges-ugc-recognition-for-sonam-wangchuks-hial-in-ladakh",
+  "https://www.reachladakh.com/news/social-news/wal-and-j-k-culture-academy-leh-celebrates-world-women-s-day",
+  "https://www.skuastkashmir.ac.in/",
+  "https://www.snowleopardindia.org/",
+  "https://www.snowleopardindia.org/aboutslcit.php",
+  "https://www.wwfindia.org/our_work/our_landscapes/western_himalayas/"
+ ]
+}
