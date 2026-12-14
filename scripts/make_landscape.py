@@ -11,6 +11,10 @@ Raw inputs (all under geo/landscape/, gitignored; each download in its own direc
       .../Landscape/Kailash/MapServer/0/query?...(same params)
   icimod_tbl/kangchenjunga.geojson   ICIMOD Kangchenjunga Landscape boundary
       .../Landscape/Kangchenjunga/MapServer/1/query?...(same params)
+  osm_everest/pa_everest.json       OSM relations for the four protected areas listed as the Mt Everest
+      ecosystem in ICIMOD/TMI 'Hands Around Everest' (2003), Table 1 (Overpass, maps.mail.ru mirror, 2026-12-15):
+      [out:json][timeout:300];relation(id:10570145,3531450,15046364,1268964);out geom;
+  icimod_docs/*.pdf                 ICIMOD library documents read for landscape definitions (lib.icimod.org)
   osm_<zone>/<zone>-latest-free.gpkg  (fallback only) Geofabrik OSM extracts (ODbL), zones northern, north-eastern, eastern
       https://download.geofabrik.de/asia/india/<zone>/<zone>-latest-free.gpkg.zip  (unzip in place)
   geo/LGD_Districts_full.geojson     same district layer as make_geo.py
@@ -384,8 +388,16 @@ TBL = [
     ('tbl-kangchenjunga', 'Kangchenjunga Landscape', 'icimod_tbl/kangchenjunga.geojson',
      'ICIMOD geoapps ArcGIS, Landscape/Kangchenjunga MapServer layer 1 (Boundary)'),
 ]
-TBL_NF = ['Far Eastern Himalayan Landscape', 'Hindu Kush Karakoram Pamir Landscape',
-          'Everest (Sagarmatha / Qomolangma)']
+# Units built from a published list of constituent areas (no official ICIMOD polygon is downloadable).
+# Hands Around Everest (Sherpa et al. 2003, ICIMOD/TMI, ISBN 92 9115 703 1; lib.icimod.org/records/q7gq4-zh974),
+# Table 1 'Protected areas of the Mt. Everest ecosystem': Qomolangma Nature Preserve (TAR, China),
+# Sagarmatha NP, Makalu-Barun NP and Buffer Zone, Langtang NP (+ buffer zone), 'jointly ... 40,000 sq km'.
+EVEREST_DOC = ('ICIMOD/TMI, Hands Around Everest: Transboundary Cooperation for Conservation and Sustainable '
+               'Livelihoods (Sherpa et al., 2003), Table 1 "Protected areas of the Mt. Everest ecosystem", '
+               'https://lib.icimod.org/records/q7gq4-zh974')
+EVEREST_OSM = {10570145: 'Qomolangma National Nature Preserve', 3531450: 'Sagarmatha National Park',
+               15046364: 'Makalu Barun National Park', 1268964: 'Langtang National Park'}
+TBL_NF = ['Far Eastern Himalayan Landscape', 'Hindu Kush Karakoram Pamir Landscape']
 
 
 def build_tbl(districts, dtree):
@@ -396,7 +408,23 @@ def build_tbl(districts, dtree):
             continue
         d = json.load(open(p))
         g = unary_union([shape(f['geometry']).buffer(0) for f in d['features']]).buffer(0)
-        out.append(unit(id_, nm, 'transboundary', g, districts, dtree, src, BASIN_SIMPLIFY))
+        out.append(unit(id_, nm, 'transboundary', g, districts, dtree, src, BASIN_SIMPLIFY, basis='official'))
+    fp = os.path.join(L, 'osm_everest', 'pa_everest.json')
+    if os.path.exists(fp):
+        parts = {int(r.split('/')[1]): g for r, t, g in read_overpass([fp], WIN)}
+        missing = [n for i, n in EVEREST_OSM.items() if i not in parts]
+        if missing:
+            print('Everest: missing OSM relations', missing, file=sys.stderr)
+        else:
+            g = unary_union(list(parts.values())).buffer(0)
+            listed = ', '.join(EVEREST_OSM.values())
+            out.append(unit('tbl-everest', 'Everest (Mt Everest protected-area complex)', 'transboundary', g,
+                            districts, dtree,
+                            'Constructed: union of OSM boundaries (relations %s; ODbL) of the protected areas listed in %s. '
+                            'Makalu-Barun and Langtang buffer zones are listed there but not mapped in OSM, so they are not included.'
+                            % (', '.join(str(i) for i in EVEREST_OSM), EVEREST_DOC),
+                            BASIN_SIMPLIFY, basis='constructed from listed units: ' + listed,
+                            published_area_km2=40000))
     return out
 
 
@@ -421,6 +449,10 @@ def main():
             {'name': 'ICIMOD transboundary landscape boundaries (Kailash, Kangchenjunga)',
              'url': 'https://geoapps.icimod.org/icimodarcgis/rest/services/Landscape',
              'licence': 'ICIMOD data, attribution required (rds.icimod.org terms)'},
+            {'name': 'Everest unit definition: ' + EVEREST_DOC},
+            {'name': 'Everest unit geometry: OpenStreetMap relations %s (Overpass, maps.mail.ru mirror)' % ', '.join(str(i) for i in EVEREST_OSM),
+             'fetched': '2026-12-15',
+             'licence': 'ODbL 1.0, (c) OpenStreetMap contributors: https://www.openstreetmap.org/copyright'},
             {'name': 'OpenStreetMap protected areas, fetched %s' % pa_via,
              'url': 'https://maps.mail.ru/osm/tools/overpass/api/interpreter (Overpass QL: way/relation with name and boundary=protected_area, leisure=nature_reserve or boundary=national_park, out geom; six regional bboxes, see OVERPASS_BBOXES)',
              'fetched': '2026-12-15',
@@ -435,7 +467,9 @@ def main():
             'Protected areas: OSM ways/relations with a name tagged boundary=protected_area, leisure=nature_reserve or boundary=national_park, intersecting IHR districts; parts with the same name merged; PAs under %g km2 dropped (%d); PAs with under half their area inside IHR districts, or over half inside Pakistan-administered areas (LGD no-data districts Mirpur/Muzaffarabad, geoBoundaries Gilgit-Baltistan/Azad Kashmir), excluded (%d: %s); Reserved Forests excluded (%d). designation is read from protection_title/designation tags when present, else from the OSM name (designation_from says which); protect_class is the raw OSM tag. OSM coverage of Indian PAs is incomplete and boundaries are community-mapped, not gazette boundaries; areas can differ a lot from notified areas (e.g. Changthang WLS, Karakoram Nubra Shyok WLS). No biosphere reserves or community reserves with a name were found in OSM in these bboxes.' % (PA_MIN_KM2, dropped, len(pa_outside), ', '.join(pa_outside), len(pa_rf)),
             'Overpass: overpass-api.de refused this client and the kumi.systems / private.coffee mirrors returned database errors on 2026-12-14/15; the maps.mail.ru mirror worked after retries. Fallback: read_gpkg() reads Geofabrik free GeoPackage extracts (osm_<zone>zone/*.gpkg) if no Overpass files are present (those lack protect_class / protection_title).',
             'District shares: share = area of the district inside the unit divided by district area; of_unit = that same area divided by unit area (sinusoidal equal-area, 2 dp). A district is listed when share >= %g or of_unit >= 0.05.' % MIN_SHARE,
-            'Transboundary landscapes: Kailash and Kangchenjunga from ICIMOD geoapps. NF: %s (no downloadable boundary found on rds.icimod.org or geoapps.icimod.org, 2026-12-14).' % ', '.join(TBL_NF),
+            'Transboundary landscapes: basis says how each boundary was obtained. Kailash and Kangchenjunga: official ICIMOD polygons from geoapps (basis "official"). NF: %s (no downloadable boundary found on rds.icimod.org or geoapps.icimod.org, 2026-12-14/15).' % ', '.join(TBL_NF),
+            'Everest: no official ICIMOD polygon found (geoapps ArcGIS Landscape folder holds only Kailash, Kangchenjunga, Kayerkhola; geoapps GeoServer has no landscape layer; RDS has QNP and Sagarmatha NP boundary records but no public download; geoportal.icimod.org not reachable, TLS certificate does not cover the host). Built as the union of the four protected areas ICIMOD/TMI Hands Around Everest (2003) Table 1 lists as the Mt. Everest ecosystem (Qomolangma Nature Preserve, Sagarmatha NP, Makalu-Barun NP, Langtang NP), using OSM boundaries; the book gives about 40,000 km2 jointly (published_area_km2). The Makalu-Barun and Langtang buffer zones it also lists are not mapped in OSM and are left out, and OSM boundaries are community-mapped, so area_km2 differs from the published figure (mainly Qomolangma: about 27,300 km2 in OSM vs 34,480 km2 in Table 1). ICIMOD\'s current "Everest" landscape may be defined differently; no newer definition with listed units was found.',
+            'Far Eastern Himalayan Landscape (FHL, formerly Brahmaputra-Salween Landscape): left out. ICIMOD documents give its area (71,452 km2; China 22%, India 12%, Myanmar 66%), bounding box and general extent (north-west Yunnan / Nujiang-Gaoligongshan, Changlang district and adjoining areas of Arunachal Pradesh, "seven townships" of northern Kachin State, unnamed), and say the boundary was delineated by the three countries in the 2014 feasibility assessment (ICIMOD 2014; Shrestha et al. 2022, Global Ecology and Conservation 34: e02003). No document found lists the constituent counties, townships or districts, and no polygon is downloadable (RDS FHL datasets are checklists and habitat rasters with no public download), so it is not drawn. Checked: geoapps ArcGIS and GeoServer, RDS GeoNetwork, lib.icimod.org (Hi-LIFE 2015/2022 brochures, BSLCDI 2014 reports, Kabir et al. 2019, Shrestha et al. 2022, HI-LIFE agrobiodiversity assessment 2020 [lists research sites only], Primates of the FEH 2021), ArcGIS Online.',
         ] + bnotes,
         'counts': {'basins': len(basins), 'protected_areas': len(pas), 'transboundary': len(tbl),
                    'pa_features_read': nraw, 'pa_dropped_under_min_area': dropped,

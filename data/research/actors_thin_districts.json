@@ -1,0 +1,1429 @@
+{
+ "actors": [
+  {
+   "name": "Mechuka Eco-Tourism and Conservation Society (MECS)",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh"
+   ],
+   "districts": [
+    "Shi Yomi"
+   ],
+   "themes": [
+    "Tourism & Culture",
+    "Waste & Circularity",
+    "Biodiversity & Wildlife"
+   ],
+   "hq": "Mechuka, Arunachal Pradesh",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.borderlens.com/2023/04/26/tourism-in-mechuka-alternative-approaches-for-sustainable-community-development/"
+   ],
+   "what": "Mechuka community society registered under the state Tourism Department; administers homestays, runs monthly 'Clean Mechuka, Green Mechuka' drives, issues anti-hunting notices.",
+   "as_of": "2023-04",
+   "status": "unclear",
+   "last_evidence_year": 2023,
+   "sector": "community eco-tourism, homestay regulation, cleanliness and anti-hunting",
+   "programmes": [
+    {
+     "name": "Clean Mechuka, Green Mechuka cleanliness drives (Mechuka)",
+     "districts": [
+      "Shi Yomi"
+     ],
+     "themes": [
+      "Waste & Circularity"
+     ],
+     "partners": [
+      "Department of Tourism, Arunachal Pradesh"
+     ],
+     "years": "NF to 2023",
+     "amount": "NF",
+     "source": "https://www.borderlens.com/2023/04/26/tourism-in-mechuka-alternative-approaches-for-sustainable-community-development/"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Department of Tourism, Government of Arunachal Pradesh",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh"
+   ],
+   "districts": [
+    "Shi Yomi"
+   ],
+   "themes": [
+    "Tourism & Culture",
+    "Biodiversity & Wildlife"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "high",
+   "sources": [
+    "https://www.syllad.com/rare-butterfly-discoveries-mark-conclusion-of-mechukhas-first-high-altitude-biodiversity-meet/",
+    "https://www.borderlens.com/2023/04/26/tourism-in-mechuka-alternative-approaches-for-sustainable-community-development/"
+   ],
+   "what": "Organised the first High-Altitude Butterfly and Biodiversity Meet at Mechukha (19-20 July 2025); advised formation of MECS and runs homestay subsidy (CMPVY) in Mechuka.",
+   "as_of": "2025-07",
+   "status": "active",
+   "last_evidence_year": 2025,
+   "sector": "state tourism promotion, eco-tourism, homestay subsidies",
+   "programmes": [
+    {
+     "name": "High-Altitude Butterfly and Biodiversity Meet, Mechukha",
+     "districts": [
+      "Shi Yomi"
+     ],
+     "themes": [
+      "Biodiversity & Wildlife",
+      "Tourism & Culture"
+     ],
+     "partners": [
+      "Nai-Nang / Neh-Nang Cultural Development Society (NCDS)"
+     ],
+     "years": "2025",
+     "amount": "NF",
+     "source": "https://www.syllad.com/rare-butterfly-discoveries-mark-conclusion-of-mechukhas-first-high-altitude-biodiversity-meet/"
+    },
+    {
+     "name": "Chief Minister's Paryatan Vikas Yojana homestay support (Mechuka)",
+     "districts": [
+      "Shi Yomi"
+     ],
+     "themes": [
+      "Tourism & Culture"
+     ],
+     "partners": [
+      "Mechuka Eco-Tourism and Conservation Society (MECS)"
+     ],
+     "years": "2015-2025",
+     "amount": "NF",
+     "source": "https://www.borderlens.com/2023/04/26/tourism-in-mechuka-alternative-approaches-for-sustainable-community-development/"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Neh-Nang Cultural Development Society (NCDS), Mechukha",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh"
+   ],
+   "districts": [
+    "Shi Yomi"
+   ],
+   "themes": [
+    "Tourism & Culture",
+    "Governance & Rights"
+   ],
+   "hq": "Mechukha, Arunachal Pradesh",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://northeasttoday.in/northeast/arunachal-pradesh/arunachal-deputy-cm-chowna-mein-inaugurates-key-cultural-and-development-projects-in-mechukha/",
+    "https://www.northeasttoday.in/northeast/arunachal-pradesh/arunachal-minister-p-d-sona-discusses-healthcare-connectivity-issues-of-mechukha-with-ncds/",
+    "https://www.syllad.com/rare-butterfly-discoveries-mark-conclusion-of-mechukhas-first-high-altitude-biodiversity-meet/"
+   ],
+   "what": "Mechukha community society; its multipurpose building (inaugurated 3 Jan 2025) hosts cultural and tourism events; met the Education Minister on Mechukha healthcare and connectivity (Jul 2026). Also spelt Nai-Nang Community Development Society.",
+   "as_of": "2026-07",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "community cultural body, local development advocacy",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "G.B. Pant National Institute of Himalayan Environment (GBPNIHE)",
+   "kind": "research",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh"
+   ],
+   "districts": [
+    "Shi Yomi"
+   ],
+   "themes": [
+    "Biodiversity & Wildlife"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://nenow.in/north-east-news/arunachal-pradesh/arunachals-shi-yomi-yields-new-plant-species-found-in-just-two-known-populations.html"
+   ],
+   "what": "GBPNIHE-led team described new plant species Didymocarpus nautiyalii from two subpopulations in Shi-Yomi district (reported Sep 2026).",
+   "as_of": "2026-09",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "Himalayan environment research, plant taxonomy",
+   "programmes": [
+    {
+     "name": "Field survey describing Didymocarpus nautiyalii (Shi-Yomi)",
+     "districts": [
+      "Shi Yomi"
+     ],
+     "themes": [
+      "Biodiversity & Wildlife"
+     ],
+     "partners": [
+      "Sikkim University",
+      "Kaliabor College",
+      "Jawaharlal Nehru College, Pasighat"
+     ],
+     "years": "2026",
+     "amount": "NF",
+     "source": "https://nenow.in/north-east-news/arunachal-pradesh/arunachals-shi-yomi-yields-new-plant-species-found-in-just-two-known-populations.html"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Sunbird Trust",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh"
+   ],
+   "districts": [
+    "Shi Yomi"
+   ],
+   "themes": [
+    "Education"
+   ],
+   "hq": "Bengaluru",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.financialexpress.com/jobs-career/education-sunbird-trust-to-run-remote-arunachal-school-in-shi-yomi-district-2584496/"
+   ],
+   "what": "MoU (Jul 2022) with Arunachal government to run Papikrung Residential School in Monigong subdivision, Shi-Yomi.",
+   "as_of": "2022-07",
+   "status": "unclear",
+   "last_evidence_year": 2022,
+   "sector": "school management in remote areas",
+   "programmes": [
+    {
+     "name": "Papikrung Residential School, Monigong subdivision",
+     "districts": [
+      "Shi Yomi"
+     ],
+     "themes": [
+      "Education"
+     ],
+     "partners": [
+      "Department of Education, Arunachal Pradesh"
+     ],
+     "years": "2022",
+     "amount": "NF",
+     "source": "https://www.financialexpress.com/jobs-career/education-sunbird-trust-to-run-remote-arunachal-school-in-shi-yomi-district-2584496/"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Muskaan Foundation",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh"
+   ],
+   "districts": [
+    "Shi Yomi"
+   ],
+   "themes": [
+    "Education"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.thehindubusinessline.com/news/science/isro-and-muskaan-foundation-collaborate-to-launch-space-lab-in-arunachal-pradesh/article69939935.ece"
+   ],
+   "what": "Set up a space laboratory with ISRO at Mechuka Government Higher Secondary School, inaugurated Aug 2025.",
+   "as_of": "2025-08",
+   "status": "active",
+   "last_evidence_year": 2025,
+   "sector": "school science and space-science labs",
+   "programmes": [
+    {
+     "name": "Pasang Wangchuk Sona ISRO Space Laboratory, Mechuka GHSS",
+     "districts": [
+      "Shi Yomi"
+     ],
+     "themes": [
+      "Education"
+     ],
+     "partners": [
+      "ISRO"
+     ],
+     "years": "2025",
+     "amount": "NF",
+     "source": "https://www.thehindubusinessline.com/news/science/isro-and-muskaan-foundation-collaborate-to-launch-space-lab-in-arunachal-pradesh/article69939935.ece"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Vivekananda Kendra Vidyalaya Arunachal Pradesh Trust",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh"
+   ],
+   "districts": [
+    "Shi Yomi"
+   ],
+   "themes": [
+    "Education"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "http://www.uniindia.com/~/arunachal-mou-signed-for-establishment-of-vkv-at-tato-in-shi-yomi-district/States/news/3881336.html"
+   ],
+   "what": "MoU signed (Jun 2026) to establish a Vivekananda Kendra Vidyalaya (VKV) at Tato, Shi Yomi (seen as UNI headline; article body not retrievable).",
+   "as_of": "2026-06",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "school education",
+   "programmes": [
+    {
+     "name": "VKV Tato (MoU for establishment)",
+     "districts": [
+      "Shi Yomi"
+     ],
+     "themes": [
+      "Education"
+     ],
+     "partners": [],
+     "years": "2026",
+     "amount": "NF",
+     "source": "http://www.uniindia.com/~/arunachal-mou-signed-for-establishment-of-vkv-at-tato-in-shi-yomi-district/States/news/3881336.html"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "North Eastern Electric Power Corporation Ltd (NEEPCO)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh"
+   ],
+   "districts": [
+    "Shi Yomi"
+   ],
+   "themes": [
+    "Clean Energy"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "high",
+   "sources": [
+    "https://www.financialexpress.com/india-news/cabinet-nod-to-rs-8146-cr-tato-ii-hydro-project-in-arunachal/3944668/",
+    "https://shiyomi.nic.in/hydro-power/"
+   ],
+   "what": "Union Cabinet (Aug 2025) approved Rs 8,146.21 crore 700 MW Tato-II HEP in Shi Yomi via NEEPCO-Government of Arunachal JV; Rs 20 crore project funds for local hospitals, schools, markets.",
+   "as_of": "2025-08",
+   "status": "active",
+   "last_evidence_year": 2025,
+   "sector": "hydropower generation (central PSU)",
+   "programmes": [
+    {
+     "name": "Tato-II Hydro Electric Project (700 MW), Shi Yomi",
+     "districts": [
+      "Shi Yomi"
+     ],
+     "themes": [
+      "Clean Energy"
+     ],
+     "partners": [
+      "Government of Arunachal Pradesh"
+     ],
+     "years": "2025-",
+     "amount": "Rs 8,146.21 crore project; Rs 20 crore local infrastructure; 1% LADF",
+     "source": "https://www.financialexpress.com/india-news/cabinet-nod-to-rs-8146-cr-tato-ii-hydro-project-in-arunachal/3944668/"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Tibetan Institute of Performing Arts (TIPA)",
+   "kind": "academic",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh"
+   ],
+   "districts": [
+    "Shi Yomi"
+   ],
+   "themes": [
+    "Tourism & Culture",
+    "Education"
+   ],
+   "hq": "Dharamshala",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://tibet.net/tipa-admits-12-students-from-arunachals-menchukha-in-landmark-cultural-initiative/"
+   ],
+   "what": "Performed at Memba Losar in Menchukha (Feb 2025) and admitted 12 Menchukha students with free education (Apr 2026) to preserve Himalayan cultural heritage.",
+   "as_of": "2026-04",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "performing arts and cultural heritage education",
+   "programmes": [
+    {
+     "name": "Menchukha students cultural initiative",
+     "districts": [
+      "Shi Yomi"
+     ],
+     "themes": [
+      "Tourism & Culture",
+      "Education"
+     ],
+     "partners": [
+      "Menchukha cultural association"
+     ],
+     "years": "2025-2026",
+     "amount": "NF",
+     "source": "https://tibet.net/tipa-admits-12-students-from-arunachals-menchukha-in-landmark-cultural-initiative/"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Vibrant Villages Programme (MHA)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh"
+   ],
+   "districts": [
+    "Shi Yomi"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.northeasttoday.in/northeast/arunachal-pradesh/arunachal-shi-yomi-gets-major-connectivity-boost-as-minister-sona-inaugurates-five-border-infrastructure-projects/",
+    "https://www.aninews.in/news/national/general-news/arunachal-pradesh-governor-interacts-with-troops-near-lac-visits-monigong-a-vibrant-border-village20241117193208/",
+    "https://www.borderlens.com/2023/04/26/tourism-in-mechuka-alternative-approaches-for-sustainable-community-development/"
+   ],
+   "what": "Border-village programme: roads to Thargelling and Yorkodom in Shi-Yomi inaugurated Nov 2026; Monigong named a Vibrant Border Village (Nov 2024).",
+   "as_of": "2026-11",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "border village infrastructure",
+   "programmes": [
+    {
+     "name": "VVP roads to Thargelling and Yorkodom (Shi-Yomi)",
+     "districts": [
+      "Shi Yomi"
+     ],
+     "themes": [
+      "Livelihoods & Rural Dev"
+     ],
+     "partners": [],
+     "years": "2026",
+     "amount": "NF",
+     "source": "https://www.northeasttoday.in/northeast/arunachal-pradesh/arunachal-shi-yomi-gets-major-connectivity-boost-as-minister-sona-inaugurates-five-border-infrastructure-projects/"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Labokore village community tourism initiative",
+   "kind": "cbo",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh"
+   ],
+   "districts": [
+    "Shi Yomi"
+   ],
+   "themes": [
+    "Tourism & Culture"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "low",
+   "sources": [
+    "https://indiatodayne.in/arunachal-pradesh/story/arunachal-shergaon-meet-charts-path-for-sustainable-tourism-in-northeast-1195797-2025-04-08"
+   ],
+   "what": "Labokore (Shi-Yomi) shared its village tourism initiative at the Shergaon Responsible Tourism Meet, April 2025.",
+   "as_of": "2025-04",
+   "status": "active",
+   "last_evidence_year": 2025,
+   "sector": "community-led rural tourism",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Elite Defender Social Development & Education Foundation",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Hamirpur"
+   ],
+   "themes": [
+    "Health & Nutrition",
+    "Education",
+    "Skills & Enterprise",
+    "Governance & Rights"
+   ],
+   "hq": "VPO Bajrol, Tehsil Sujanpur, Hamirpur, HP",
+   "website": "https://www.edstrust.org",
+   "darpan_id": "HP/2025/0825707",
+   "darpan_src": "https://give.do/discover/1CJ3/elite-defender-social-development-education-foundation/",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "CSR00098672",
+   "fcra": "NF",
+   "founded": "2025",
+   "confidence": "high",
+   "sources": [
+    "https://give.do/discover/1CJ3/elite-defender-social-development-education-foundation/",
+    "https://www.edstrust.org"
+   ],
+   "what": "Trust at Bajrol, Sujanpur tehsil; 2025-26 activity report covers Arogya Rasoi patient-meal support at Dr Radhakrishnan Govt Medical College, Hamirpur; road-safety documentation across Hamirpur.",
+   "as_of": "2026",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "rural welfare, patient support, disaster relief, skills",
+   "programmes": [
+    {
+     "name": "Arogya Rasoi Support Program, Dr Radhakrishnan GMC Hamirpur",
+     "districts": [
+      "Hamirpur"
+     ],
+     "themes": [
+      "Health & Nutrition"
+     ],
+     "partners": [],
+     "years": "2025-26",
+     "amount": "NF",
+     "source": "https://www.edstrust.org"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Paint It Red",
+   "kind": "se",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Hamirpur"
+   ],
+   "themes": [
+    "Women & Gender",
+    "Health & Nutrition",
+    "Skills & Enterprise"
+   ],
+   "hq": "Kolkata, West Bengal",
+   "website": "https://paintitred.in/",
+   "darpan_id": "WB/2022/0321384",
+   "darpan_src": "https://give.do/discover/19HU/paint-it-red/",
+   "cin": "U85300WB2020NPL239995",
+   "cin_src": "https://give.do/discover/19HU/paint-it-red/",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2020",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/19HU/paint-it-red/"
+   ],
+   "what": "Laal Dhaga programme trained 40 women in Hamirpur district SHGs to make cloth menstrual pads (date not given).",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": "NF",
+   "sector": "menstrual health, women SHG cloth-pad enterprise",
+   "programmes": [
+    {
+     "name": "Laal Dhaga Programme (Hamirpur, HP)",
+     "districts": [
+      "Hamirpur"
+     ],
+     "themes": [
+      "Women & Gender",
+      "Health & Nutrition"
+     ],
+     "partners": [],
+     "years": "NF",
+     "amount": "NF",
+     "source": "https://give.do/discover/19HU/paint-it-red/"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Swaniti Initiative",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Hamirpur"
+   ],
+   "themes": [
+    "Clean Energy",
+    "Climate Action"
+   ],
+   "hq": "New Delhi",
+   "website": "http://www.swaniti.com",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "2012",
+   "confidence": "med",
+   "sources": [
+    "https://give.do/discover/18OQ/swaniti-initiative/"
+   ],
+   "what": "Climate and Sustainability programme lists Hamirpur; in Himachal the focus is making Hamirpur a 'Green District' via non-polluting energy strategies (undated give.do profile).",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": "NF",
+   "sector": "energy transition policy support to governments",
+   "programmes": [
+    {
+     "name": "Hamirpur Green District (Climate & Sustainability Programme)",
+     "districts": [
+      "Hamirpur"
+     ],
+     "themes": [
+      "Clean Energy",
+      "Climate Action"
+     ],
+     "partners": [],
+     "years": "NF",
+     "amount": "NF",
+     "source": "https://give.do/discover/18OQ/swaniti-initiative/"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "DRDA Hamirpur / Himachal Pradesh State Rural Livelihood Mission (DAY-NRLM)",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Hamirpur"
+   ],
+   "themes": [
+    "Livelihoods & Rural Dev",
+    "Women & Gender",
+    "Skills & Enterprise"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "high",
+   "sources": [
+    "https://www.outlookindia.com/national/shg-women-to-get-dedicated-space-to-sell-products-at-fairs-in-himachal-s-hamirpur",
+    "https://www.theweek.in/wire-updates/national/2025/10/03/nrg14-hp-village-festival.html",
+    "https://www.msn.com/en-in/news/other/hamirpur-to-create-online-database-of-women-associated-with-2738-self-help-groups/ar-AA2i1aDg"
+   ],
+   "what": "DRDA Hamirpur runs NRLM women's SHGs: Hamir Village Festival and Swaad Mahotsav (Oct 2025), dedicated SHG stalls at fairs (Oct 2026), online database of women in 2,738 SHGs (Nov 2026).",
+   "as_of": "2026-11",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "women SHG livelihoods and market access",
+   "programmes": [
+    {
+     "name": "Hamir Village Festival and Swaad Mahotsav",
+     "districts": [
+      "Hamirpur"
+     ],
+     "themes": [
+      "Livelihoods & Rural Dev",
+      "Women & Gender"
+     ],
+     "partners": [],
+     "years": "2025",
+     "amount": "NF",
+     "source": "https://www.theweek.in/wire-updates/national/2025/10/03/nrg14-hp-village-festival.html"
+    },
+    {
+     "name": "Dedicated SHG stalls at fairs (Hamirpur district)",
+     "districts": [
+      "Hamirpur"
+     ],
+     "themes": [
+      "Livelihoods & Rural Dev"
+     ],
+     "partners": [],
+     "years": "2026",
+     "amount": "NF",
+     "source": "https://www.outlookindia.com/national/shg-women-to-get-dedicated-space-to-sell-products-at-fairs-in-himachal-s-hamirpur"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "District Red Cross Society Hamirpur",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Hamirpur"
+   ],
+   "themes": [
+    "Health & Nutrition"
+   ],
+   "hq": "Hamirpur, HP",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "high",
+   "sources": [
+    "https://www.tribuneindia.com/news/himachal/red-cross-day-marked-with-blood-donation-drive-in-hamirpur/"
+   ],
+   "what": "Chaired by the Deputy Commissioner; organised a World Red Cross Day blood donation camp at Bachat Bhawan, Hamirpur (66 donors, May 2026).",
+   "as_of": "2026-05",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "blood donation, relief to the needy",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Radha Soami Satsang Beas (RSSB)",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Hamirpur"
+   ],
+   "themes": [
+    "Health & Nutrition"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.tribuneindia.com/news/himachal/service-restored-at-radha-soami-hospital-bhota",
+    "https://medicaldialogues.in/news/health/hospital-diagnostics/charitable-hospital-resumes-operations-after-hp-govt-agrees-to-land-transfer-law-amendment-139147"
+   ],
+   "what": "Runs the charitable Radha Soami Hospital at Bhota (free care since 2000); services resumed Dec 2024 after a land-transfer dispute with sister body Maharaj Jagat Singh Medical Relief Society.",
+   "as_of": "2024-12",
+   "status": "unclear",
+   "last_evidence_year": 2024,
+   "sector": "charitable hospital, free medical care",
+   "programmes": [
+    {
+     "name": "Radha Soami Hospital, Bhota",
+     "districts": [
+      "Hamirpur"
+     ],
+     "themes": [
+      "Health & Nutrition"
+     ],
+     "partners": [
+      "Maharaj Jagat Singh Medical Relief Society"
+     ],
+     "years": "2000-2024",
+     "amount": "NF",
+     "source": "https://medicaldialogues.in/news/health/hospital-diagnostics/charitable-hospital-resumes-operations-after-hp-govt-agrees-to-land-transfer-law-amendment-139147"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Dr. Y.S. Parmar University of Horticulture and Forestry",
+   "kind": "academic",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Hamirpur"
+   ],
+   "themes": [
+    "Climate Action",
+    "Forests & Commons",
+    "Agriculture & Horticulture"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "high",
+   "sources": [
+    "https://www.tribuneindia.com/news/himachal/biochar-plant-to-be-set-up-in-neri-soon-cm",
+    "https://agrospectrumindia.com/news/8/35292/himachal-pradesh-to-set-up-indias-first-indigenous-biochar-plant-targets-28800-carbon-credits.html"
+   ],
+   "what": "Party to Aug 2025 tripartite MoA to set up biochar plants at Neri and Jahu in Hamirpur district from pine needles, lantana and other biomass.",
+   "as_of": "2026",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "horticulture and forestry university; biochar and carbon",
+   "programmes": [
+    {
+     "name": "Biochar plants at Neri and Jahu, Hamirpur (HIM Evergreen programme)",
+     "districts": [
+      "Hamirpur"
+     ],
+     "themes": [
+      "Climate Action",
+      "Forests & Commons",
+      "Agriculture & Horticulture"
+     ],
+     "partners": [
+      "Dr. Y.S. Parmar University of Horticulture and Forestry",
+      "Himachal Pradesh Forest Department",
+      "ProClime Services Private Limited"
+     ],
+     "years": "2025-2026",
+     "amount": "approx 28,800 carbon credits projected over 10 years",
+     "source": "https://agrospectrumindia.com/news/8/35292/himachal-pradesh-to-set-up-indias-first-indigenous-biochar-plant-targets-28800-carbon-credits.html"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Himachal Pradesh Forest Department",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Hamirpur"
+   ],
+   "themes": [
+    "Forests & Commons",
+    "Climate Action"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "high",
+   "sources": [
+    "https://www.tribuneindia.com/news/himachal/biochar-plant-to-be-set-up-in-neri-soon-cm",
+    "https://agrospectrumindia.com/news/8/35292/himachal-pradesh-to-set-up-indias-first-indigenous-biochar-plant-targets-28800-carbon-credits.html"
+   ],
+   "what": "Party to Aug 2025 biochar MoA for Neri and Jahu plants (Hamirpur); engages communities in biomass collection at Rs 2.50 per kg via ProClime.",
+   "as_of": "2026",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "state forest administration; forest-fire biomass, carbon",
+   "programmes": [
+    {
+     "name": "Biochar plants at Neri and Jahu, Hamirpur (HIM Evergreen programme)",
+     "districts": [
+      "Hamirpur"
+     ],
+     "themes": [
+      "Climate Action",
+      "Forests & Commons",
+      "Agriculture & Horticulture"
+     ],
+     "partners": [
+      "Dr. Y.S. Parmar University of Horticulture and Forestry",
+      "Himachal Pradesh Forest Department",
+      "ProClime Services Private Limited"
+     ],
+     "years": "2025-2026",
+     "amount": "approx 28,800 carbon credits projected over 10 years",
+     "source": "https://agrospectrumindia.com/news/8/35292/himachal-pradesh-to-set-up-indias-first-indigenous-biochar-plant-targets-28800-carbon-credits.html"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "ProClime Services Private Limited",
+   "kind": "se",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Hamirpur"
+   ],
+   "themes": [
+    "Climate Action",
+    "Forests & Commons"
+   ],
+   "hq": "Chennai",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.tribuneindia.com/news/himachal/biochar-plant-to-be-set-up-in-neri-soon-cm",
+    "https://agrospectrumindia.com/news/8/35292/himachal-pradesh-to-set-up-indias-first-indigenous-biochar-plant-targets-28800-carbon-credits.html"
+   ],
+   "what": "Chennai carbon-services company in the Aug 2025 MoA for Hamirpur biochar plants at Neri and Jahu; runs community biomass collection with the Forest Department.",
+   "as_of": "2026",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "carbon credit project developer (private company)",
+   "programmes": [
+    {
+     "name": "Biochar plants at Neri and Jahu, Hamirpur (HIM Evergreen programme)",
+     "districts": [
+      "Hamirpur"
+     ],
+     "themes": [
+      "Climate Action",
+      "Forests & Commons",
+      "Agriculture & Horticulture"
+     ],
+     "partners": [
+      "Dr. Y.S. Parmar University of Horticulture and Forestry",
+      "Himachal Pradesh Forest Department",
+      "ProClime Services Private Limited"
+     ],
+     "years": "2025-2026",
+     "amount": "approx 28,800 carbon credits projected over 10 years",
+     "source": "https://agrospectrumindia.com/news/8/35292/himachal-pradesh-to-set-up-indias-first-indigenous-biochar-plant-targets-28800-carbon-credits.html"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "ATMA, Department of Agriculture, Hamirpur",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Hamirpur"
+   ],
+   "themes": [
+    "Agriculture & Horticulture"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.tribuneindia.com/news/himachal/from-harned-to-laos-natural-farming-pioneers-story-inspires-many/"
+   ],
+   "what": "ATMA project officials supported a Harned village farmer to build an indigenous seed bank for natural farming (reported Dec 2025).",
+   "as_of": "2025-12",
+   "status": "active",
+   "last_evidence_year": 2025,
+   "sector": "agricultural extension, natural farming",
+   "programmes": [
+    {
+     "name": "Natural farming and indigenous seed bank support, Harned village",
+     "districts": [
+      "Hamirpur"
+     ],
+     "themes": [
+      "Agriculture & Horticulture"
+     ],
+     "partners": [],
+     "years": "NF to 2025",
+     "amount": "NF",
+     "source": "https://www.tribuneindia.com/news/himachal/from-harned-to-laos-natural-farming-pioneers-story-inspires-many/"
+    }
+   ],
+   "grantees": []
+  },
+  {
+   "name": "Himrara",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Hamirpur"
+   ],
+   "themes": [
+    "Agriculture & Horticulture"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "low",
+   "sources": [
+    "https://www.tribuneindia.com/news/himachal/from-harned-to-laos-natural-farming-pioneers-story-inspires-many/"
+   ],
+   "what": "Founded by agricultural scientist Dr DK Sadana; presented a natural farming model in three Himachal villages incl. Harned (Hamirpur) at a Laos conference, Dec 2025. Organisation type not stated in source.",
+   "as_of": "2025-12",
+   "status": "active",
+   "last_evidence_year": 2025,
+   "sector": "natural farming promotion",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Rotary Club Hamirpur",
+   "kind": "network",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Hamirpur"
+   ],
+   "themes": [
+    "Health & Nutrition",
+    "Forests & Commons"
+   ],
+   "hq": "",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://www.tribuneindia.com/news/himachal/hamirpur-rotary-club-bags-best-club-award-635999"
+   ],
+   "what": "Won Best Club Award in Rotary District 3070 (Jul 2024) after 56 social projects in a year, including 10 environment and plantation projects.",
+   "as_of": "2024-07",
+   "status": "unclear",
+   "last_evidence_year": 2024,
+   "sector": "service club, community and plantation projects",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Amog Sankalp, Pansai",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Hamirpur"
+   ],
+   "themes": [],
+   "hq": "VPO Pansai, Tehsil Nadaun, Hamirpur, HP",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://hphamirpur.nic.in/public-utility-category/ngos/"
+   ],
+   "what": "Listed in the official Hamirpur district portal NGO directory (VPO Pansai, Tehsil Nadaun); no programme detail given.",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": "NF",
+   "sector": "directory listing only",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Bhartiya Jan-Kalyan Samiti Hamirpur",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Hamirpur"
+   ],
+   "themes": [],
+   "hq": "Hamirpur, Hamirpur, HP",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://hphamirpur.nic.in/public-utility-category/ngos/"
+   ],
+   "what": "Listed in the official Hamirpur district portal NGO directory (Hamirpur); no programme detail given.",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": "NF",
+   "sector": "directory listing only",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "District Health & Family Welfare Society Hamirpur",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Hamirpur"
+   ],
+   "themes": [],
+   "hq": "Hamirpur, Hamirpur, HP",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://hphamirpur.nic.in/public-utility-category/ngos/"
+   ],
+   "what": "Listed in the official Hamirpur district portal NGO directory (Hamirpur); no programme detail given.",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": "NF",
+   "sector": "directory listing only",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Pryaas Society Kughan",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Hamirpur"
+   ],
+   "themes": [],
+   "hq": "Village Kughan, PO Aghar, Tehsil Hamirpur, Hamirpur, HP",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://hphamirpur.nic.in/public-utility-category/ngos/"
+   ],
+   "what": "Listed in the official Hamirpur district portal NGO directory (Village Kughan, PO Aghar, Tehsil Hamirpur); no programme detail given.",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": "NF",
+   "sector": "directory listing only",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Rogi Kalyan Samiti, Regional Hospital Hamirpur",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Hamirpur"
+   ],
+   "themes": [],
+   "hq": "Regional Hospital, Hamirpur, Hamirpur, HP",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://hphamirpur.nic.in/public-utility-category/ngos/"
+   ],
+   "what": "Listed in the official Hamirpur district portal NGO directory (Regional Hospital, Hamirpur); no programme detail given.",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": "NF",
+   "sector": "directory listing only",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Sarvhit Sudhar Sabha Hamirpur",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Hamirpur"
+   ],
+   "themes": [],
+   "hq": "Main Bazar, Hamirpur, Hamirpur, HP",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://hphamirpur.nic.in/public-utility-category/ngos/"
+   ],
+   "what": "Listed in the official Hamirpur district portal NGO directory (Main Bazar, Hamirpur); no programme detail given.",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": "NF",
+   "sector": "directory listing only",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Subh Kiran Social Welfare Organisation, Jamli",
+   "kind": "ngo",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Hamirpur"
+   ],
+   "themes": [],
+   "hq": "Village Jamli, PO Lafran, Tehsil Barsar, Hamirpur, HP",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://hphamirpur.nic.in/public-utility-category/ngos/"
+   ],
+   "what": "Listed in the official Hamirpur district portal NGO directory (Village Jamli, PO Lafran, Tehsil Barsar); no programme detail given.",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": "NF",
+   "sector": "directory listing only",
+   "programmes": [],
+   "grantees": []
+  },
+  {
+   "name": "Zila Ashram Kalyan Samiti Hamirpur",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Himachal Pradesh"
+   ],
+   "districts": [
+    "Hamirpur"
+   ],
+   "themes": [],
+   "hq": "c/o District Programme Officer (ICDS), Hamirpur, Hamirpur, HP",
+   "website": "",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "",
+   "confidence": "med",
+   "sources": [
+    "https://hphamirpur.nic.in/public-utility-category/ngos/"
+   ],
+   "what": "Listed in the official Hamirpur district portal NGO directory (c/o District Programme Officer (ICDS), Hamirpur); no programme detail given.",
+   "as_of": "NF",
+   "status": "unclear",
+   "last_evidence_year": "NF",
+   "sector": "directory listing only",
+   "programmes": [],
+   "grantees": []
+  }
+ ],
+ "notes": "Thin-district pass for Shi Yomi (AP) and Hamirpur (HP). Shi Yomi: pre-2018 or undated sources that say West Siang (Borderlens 2023 names 'District Forest Officer, West Siang') were mapped to Shi Yomi only where the place is Mechuka/Mechukha/Menchukha, Tato or Monigong. give.do has no Shi Yomi district filter; its 'West Siang' active-district list (VKV Trust, Ramakrishna Mission Aalo, Rural Development Society, etc.) names no Shi Yomi place, so those were NOT mapped. give.do 'Hamirpur' filter mixes Hamirpur UP and HP; only profiles whose programme text pairs Hamirpur with Himachal Pradesh were kept (Swaniti, Paint It Red, Elite Defender); Sakshi lists Hamirpur without state and was excluded. Note hamirpur.nic.in is Hamirpur (UP); the HP portal is hphamirpur.nic.in. NCDS appears as 'Neh-Nang Cultural Development Society' (NE Today) and 'Nai-Nang Community Development Society' (Syllad); recorded once. VKV Tato record rests on a UNI headline (body not retrievable); VKV schools are run by the VKV Arunachal Pradesh Trust per give.do, so recorded under that existing name. Muskaan Foundation and Himrara organisation type not stated in sources. Gaps (NF): ArSRLM/SHG data for Mechuka block, KVK for Shi Yomi or Hamirpur, ATREE/WWF/NCF field projects in Shi Yomi (ATREE scholars only attended the 2025 butterfly meet), Army Sadbhavana projects with URLs (13 Grenadiers fitness centre at Menchuka May 2024 seen only as a headline), Oil India/NHPC CSR in Shi Yomi, community conserved areas, NIT Hamirpur outreach, Milkfed dairy cooperatives in Hamirpur, HP Hamirpur entries on thecsruniverse.com (search not retrievable). Monigong kiwifruit joined a Mebo-Sikkim Supreme shipment (Dec 2026) but no Shi Yomi producer body was named. Existing actors already covering Hamirpur (ERA, Ambuja, HDFC Parivartan, IUCN, HPSHIVA, Sarva Shiksha Foundation, Himalyan Chetna Society) and Shi Yomi (HDFC Parivartan) were not duplicated. Directory-only records carry status unclear and last_evidence_year NF.",
+ "sources": [
+  "http://www.uniindia.com/~/arunachal-mou-signed-for-establishment-of-vkv-at-tato-in-shi-yomi-district/States/news/3881336.html",
+  "https://agrospectrumindia.com/news/8/35292/himachal-pradesh-to-set-up-indias-first-indigenous-biochar-plant-targets-28800-carbon-credits.html",
+  "https://give.do/discover/18OQ/swaniti-initiative/",
+  "https://give.do/discover/19HU/paint-it-red/",
+  "https://give.do/discover/1CJ3/elite-defender-social-development-education-foundation/",
+  "https://give.do/discover/city/Hamirpur/",
+  "https://give.do/discover/state/Arunachal%20Pradesh/?Active_district=West%20Siang",
+  "https://give.do/discover/state/Himachal%20Pradesh/?Active_district=Hamirpur",
+  "https://hphamirpur.nic.in/public-utility-category/ngos/",
+  "https://indiatodayne.in/arunachal-pradesh/story/arunachal-shergaon-meet-charts-path-for-sustainable-tourism-in-northeast-1195797-2025-04-08",
+  "https://medicaldialogues.in/news/health/hospital-diagnostics/charitable-hospital-resumes-operations-after-hp-govt-agrees-to-land-transfer-law-amendment-139147",
+  "https://nenow.in/north-east-news/arunachal-pradesh/arunachals-shi-yomi-yields-new-plant-species-found-in-just-two-known-populations.html",
+  "https://northeasttoday.in/northeast/arunachal-pradesh/arunachal-deputy-cm-chowna-mein-inaugurates-key-cultural-and-development-projects-in-mechukha/",
+  "https://shiyomi.nic.in/hydro-power/",
+  "https://tibet.net/tipa-admits-12-students-from-arunachals-menchukha-in-landmark-cultural-initiative/",
+  "https://www.aninews.in/news/national/general-news/arunachal-pradesh-governor-interacts-with-troops-near-lac-visits-monigong-a-vibrant-border-village20241117193208/",
+  "https://www.borderlens.com/2023/04/26/tourism-in-mechuka-alternative-approaches-for-sustainable-community-development/",
+  "https://www.edstrust.org",
+  "https://www.financialexpress.com/india-news/cabinet-nod-to-rs-8146-cr-tato-ii-hydro-project-in-arunachal/3944668/",
+  "https://www.financialexpress.com/jobs-career/education-sunbird-trust-to-run-remote-arunachal-school-in-shi-yomi-district-2584496/",
+  "https://www.msn.com/en-in/news/other/hamirpur-to-create-online-database-of-women-associated-with-2738-self-help-groups/ar-AA2i1aDg",
+  "https://www.northeasttoday.in/northeast/arunachal-pradesh/arunachal-minister-p-d-sona-discusses-healthcare-connectivity-issues-of-mechukha-with-ncds/",
+  "https://www.northeasttoday.in/northeast/arunachal-pradesh/arunachal-shi-yomi-gets-major-connectivity-boost-as-minister-sona-inaugurates-five-border-infrastructure-projects/",
+  "https://www.outlookindia.com/national/shg-women-to-get-dedicated-space-to-sell-products-at-fairs-in-himachal-s-hamirpur",
+  "https://www.syllad.com/rare-butterfly-discoveries-mark-conclusion-of-mechukhas-first-high-altitude-biodiversity-meet/",
+  "https://www.thehindubusinessline.com/news/science/isro-and-muskaan-foundation-collaborate-to-launch-space-lab-in-arunachal-pradesh/article69939935.ece",
+  "https://www.theweek.in/wire-updates/national/2025/10/03/nrg14-hp-village-festival.html",
+  "https://www.tribuneindia.com/news/himachal/biochar-plant-to-be-set-up-in-neri-soon-cm",
+  "https://www.tribuneindia.com/news/himachal/from-harned-to-laos-natural-farming-pioneers-story-inspires-many/",
+  "https://www.tribuneindia.com/news/himachal/hamirpur-rotary-club-bags-best-club-award-635999",
+  "https://www.tribuneindia.com/news/himachal/red-cross-day-marked-with-blood-donation-drive-in-hamirpur/",
+  "https://www.tribuneindia.com/news/himachal/service-restored-at-radha-soami-hospital-bhota"
+ ]
+}

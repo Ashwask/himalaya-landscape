@@ -126,7 +126,7 @@ def main():
     for a in actors.values():
         dirs = ('thecsruniverse.com', 'oneindia.com')
         only_dir = a.get('sources') and all(any(d in u for d in dirs) for u in a['sources'])
-        if (a.get('what') or '').startswith('Listed in NGO directory') or (only_dir and a.get('status') != 'active'):
+        if re.match(r'Listed in (NGO directory|the official .* NGO directory)', a.get('what') or '') or (only_dir and a.get('status') != 'active'):
             a['status'] = 'listed'  # registry listing only: presence, not evidence of current work
         elif a.get('status') not in ('active', 'closed', 'unclear'):
             a['status'] = 'undated'  # first-pass record, not date-checked
