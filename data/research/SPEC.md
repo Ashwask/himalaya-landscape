@@ -63,3 +63,15 @@ if the source gives them or they are an unambiguous named place you geocode from
 (note "geocoded: OSM"). Web search is nearly exhausted: use at most 5 WebSearch calls; prefer WebFetch / curl of
 official dashboards, open data portals (data.gov.in CSV, India-WRIS, state portals) and published PDFs.
 Raw downloads go under data/raw/<topic>/ (gitignored). Never fabricate; NF for gaps.
+
+## Addendum, pass 4 (2026-12-15): human-wildlife conflict and species knowledge
+Two sub-areas under "Biodiversity & Wildlife": `hwc` (human-wildlife conflict: prevention, response, compensation
+support, coexistence, crop/livestock protection, rescue/conflict animals, corridors for conflict reduction) and
+`species` (species documentation and monitoring: surveys, camera traps, inventories, checklists, new-species
+records, PBRs, citizen-science counts, herbaria/taxonomy).
+Tag records: data/research/subtags_*.json = {"records":[{"name": exact existing actor name, "file": its actors_*.json,
+"subtags":["hwc"|"species"], "evidence":"one line quoting/paraphrasing the source", "source":"URL", "as_of":"YYYY-MM",
+"districts":[optional, only districts where the source places THIS sub-area work]}], "new_actors":[full SPEC actor
+records with an extra "subtags" field], "notes":"..."}. Tag only from the org's own pages, reports, or credible
+press naming this work; never from the theme alone. "Conflict" meaning armed conflict does not count.
+District indicators use the pass-3 shape in indicators_wildlife.json.

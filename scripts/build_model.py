@@ -77,6 +77,14 @@ def main():
     streams = [(os.path.basename(f)[7:-5], os.path.basename(f), json.load(open(f)).get('actors', []))
                for f in sorted(glob.glob(os.path.join(R, 'actors_*.json')))]
     streams.append(('status_2026', 'status_2026.json', st26.get('new_projects', [])))
+    subtag = {}  # (name, file) -> {subtags, evidence[]}
+    for f in sorted(glob.glob(os.path.join(R, 'subtags_*.json'))):  # pass-4 sub-area tags
+        x = json.load(open(f))
+        for r in x.get('records', []):
+            e = subtag.setdefault(norm(RF_ALIAS.get(r['name'].strip(), r['name'].strip())), {'subtags': set(), 'ev': []})
+            e['subtags'] |= set(r.get('subtags') or [])
+            e['ev'].append({k: r.get(k) for k in ('subtags', 'evidence', 'source', 'as_of', 'districts')})
+        streams.append(('subtags', os.path.basename(f), x.get('new_actors', [])))
     for region, fname, recs in streams:
         for a in recs:
             r = smap.get((a['name'].strip(), fname))
@@ -104,6 +112,7 @@ def main():
                 b = actors[k]
                 for fld in ('districts', 'states', 'themes', 'sources'):
                     b[fld] = sorted(set(b.get(fld, [])) | set(a.get(fld, [])))
+                b['subtags'] = sorted(set(b.get('subtags') or []) | set(a.get('subtags') or []))
                 for fld in ('programmes', 'grantees'):
                     b[fld] = (b.get(fld) or []) + [x for x in (a.get(fld) or []) if x not in (b.get(fld) or [])]
                 if str(a.get('as_of') or '') > str(b.get('as_of') or ''):
@@ -124,6 +133,12 @@ def main():
                 actors[k] = a
 
     for a in actors.values():
+        t = subtag.get(norm(a['name']))
+        if t:
+            a['subtags'] = sorted(set(a.get('subtags') or []) | t['subtags'])
+            a['subtag_ev'] = t['ev']
+            if 'Biodiversity & Wildlife' not in a['themes']:
+                a['themes'].append('Biodiversity & Wildlife')
         dirs = ('thecsruniverse.com', 'oneindia.com')
         only_dir = a.get('sources') and all(any(d in u for d in dirs) for u in a['sources'])
         if re.match(r'Listed in (NGO directory|the official .* NGO directory)', a.get('what') or '') or (only_dir and a.get('status') != 'active'):
@@ -188,7 +203,7 @@ def main():
     # ---------- indicators / csr / money ----------
     ind = load('indicators.json', {}) or {}
     ind.setdefault('indicators', {})
-    extra = {'events': [], 'points': [], 'institutions': [], 'series': []}
+    extra = {'events': [], 'points': [], 'institutions': [], 'series': [], 'conflict_species': []}
     for f in sorted(glob.glob(os.path.join(R, 'indicators_*.json'))):  # pass-3 topic files
         x = json.load(open(f)); topic = os.path.basename(f)[11:-5]
         for k, v in (x.get('indicators') or {}).items():
@@ -229,7 +244,7 @@ def main():
              'stunting_pct': 'Child stunting %', 'mpi_headcount_pct': 'MPI poor %', 'population': 'Population 2011',
              'glof_highrisk_lakes': 'High-risk glacial lakes', 'glof_catA_lakes_sikkim': 'Cat A glacial lakes (Sikkim)',
              'landslide_inventory_state': 'Landslides mapped (NRSC)', 'glacial_lake_inventory_state': 'Glacial lakes in inventory'}
-    LENS = ['landslide_rank', 'mpi_headcount_pct', 'stunting_pct', 'forest_cover_pct', 'st_pct',
+    LENS = ['hwc_human_deaths', 'hwc_human_injuries', 'landslide_rank', 'mpi_headcount_pct', 'stunting_pct', 'forest_cover_pct', 'st_pct',
             # pass-3 topic lenses (shown only if the indicator exists with values)
             'forest_change_km2_2021_23', 'hydro_mw_operational', 'hydro_mw_pipeline', 'disaster_deaths_2013_26',
             'disaster_events_2013_26', 'uk_ghost_villages', 'uk_migrants_permanent', 'tourist_arrivals_latest',

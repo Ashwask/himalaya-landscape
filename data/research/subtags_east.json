@@ -1,0 +1,426 @@
+{
+ "records": [
+  {
+   "name": "Ashoka Trust for Research in Ecology and the Environment (ATREE)",
+   "file": "actors_east.json",
+   "subtags": [
+    "hwc"
+   ],
+   "evidence": "Implementing (with ICIMOD) 'Piloting holistic human-elephant coexistence solutions in the Kangchenjunga Landscape - India' at Naxalbari and Panighatta Range with Rapid Response Teams, watch-tower committees and HEC awareness drives (Sep to Dec 2024); also consulted Lachen and Lachung yak herders on snow leopard livestock predation and coexistence.",
+   "source": "https://atree.org/wp-content/uploads/2025/03/10.3-ATREE-Eastern-Himalaya-Newsletter-July-December-2024-1.pdf",
+   "as_of": "2024-12",
+   "districts": [
+    "Darjeeling",
+    "Mangan"
+   ]
+  },
+  {
+   "name": "Ashoka Trust for Research in Ecology and the Environment (ATREE)",
+   "file": "actors_east.json",
+   "subtags": [
+    "species"
+   ],
+   "evidence": "Rapid biodiversity assessment of three Darjeeling-Kalimpong corridors (Singalila-Senchal, Senchal-Mahananda, Mahananda-Neora) using bird, butterfly and herpetofauna transects plus camera traps for mammals (195 butterfly and 189 bird species); long-term butterfly monitoring in Gangtok (80 spp.) and Namchi (40 spp.).",
+   "source": "https://atree.org/wp-content/uploads/2025/03/10.3-ATREE-Eastern-Himalaya-Newsletter-July-December-2024-1.pdf",
+   "as_of": "2024-12",
+   "districts": [
+    "Darjeeling",
+    "Kalimpong",
+    "Gangtok",
+    "Namchi"
+   ]
+  },
+  {
+   "name": "Nature Conservation Foundation (NCF)",
+   "file": "actors_east.json",
+   "subtags": [
+    "species"
+   ],
+   "evidence": "Presented a poster at the Pakke Paga Hornbill Festival (Jan 2026) based on more than 20 years of continuous monitoring of hornbill nesting in Pakke Tiger Reserve, with Pakke TR management.",
+   "source": "https://grove.rainmatter.org/t/nature-conservation-foundation-ncf-updates/4549/2",
+   "as_of": "2026-04",
+   "districts": [
+    "Pakke Kessang"
+   ]
+  },
+  {
+   "name": "Wildlife Trust of India (WTI)",
+   "file": "actors_east.json",
+   "subtags": [
+    "hwc"
+   ],
+   "evidence": "Centre for Bear Rehabilitation and Conservation (CBRC, with IFAW and Arunachal forest dept) in Pakke rescues and rehabilitates orphaned Asiatic black bear cubs: 35 animals in distress attended in 2024-25, 77 bear cases since 2002; D'Ering-Dibru Saikhowa Elephant Link corridor with a Primary Response Team recording 240 elephant sightings.",
+   "source": "https://www.wti.org.in/wp-content/uploads/2025/11/Annual-Report-24-25.pdf",
+   "as_of": "2025-11",
+   "districts": [
+    "Pakke Kessang"
+   ]
+  },
+  {
+   "name": "Wildlife Trust of India (WTI)",
+   "file": "actors_east.json",
+   "subtags": [
+    "species"
+   ],
+   "evidence": "'Forgotten Cats of Seinthuk': camera-trap surveys and participatory monitoring with the Sherdukpen community to build a baseline on small cat presence, distribution and habitat use in Seinthuk community forests.",
+   "source": "https://www.wti.org.in/wp-content/uploads/2025/11/Annual-Report-24-25.pdf",
+   "as_of": "2025-11",
+   "districts": [
+    "West Kameng"
+   ]
+  },
+  {
+   "name": "Aaranyak",
+   "file": "actors_east.json",
+   "subtags": [
+    "species"
+   ],
+   "evidence": "Hoolock gibbon survey in Namdapha National Park and Tiger Reserve (3 Nov 2024 to 3 Feb 2025): 14 groups (52 individuals) by direct sighting and 57 groups by call count.",
+   "source": "https://aaranyak.org/wp-content/uploads/2026/01/Annual-Report_2024-25-2.pdf",
+   "as_of": "2025-03",
+   "districts": [
+    "Changlang"
+   ]
+  },
+  {
+   "name": "Aaranyak",
+   "file": "actors_ne_hills.json",
+   "subtags": [
+    "species"
+   ],
+   "evidence": "Camera-trap surveys of terrestrial mammals over ~208 sq km of Dima Hasao (Krungming RF, Barail RF, Ejing Hading, Indinglo, Hejilo, Mahur), 89.3 km sign survey in Dima Hasao and 170.6 km in Dhansiri RF, Karbi Anglong; elephant dung-count density estimate in Balpakram NP.",
+   "source": "https://aaranyak.org/wp-content/uploads/2026/01/Annual-Report_2024-25-2.pdf",
+   "as_of": "2025-03",
+   "districts": [
+    "Dima Hasao",
+    "Karbi Anglong",
+    "South Garo Hills"
+   ]
+  },
+  {
+   "name": "Aaranyak",
+   "file": "actors_ne_hills.json",
+   "subtags": [
+    "hwc"
+   ],
+   "evidence": "In West Garo Hills, Rapid Response Unit members and village champions monitor elephant movement and human-elephant conflict (Darwin Initiative project with British Asian Trust); 13.1 km seasonal solar fences reinstalled incl. Borogobol (West Garo Hills); Meghalaya elephant corridor functional assessment given to the state Forest Department.",
+   "source": "https://aaranyak.org/wp-content/uploads/2026/01/Annual-Report_2024-25-2.pdf",
+   "as_of": "2025-03",
+   "districts": [
+    "West Garo Hills"
+   ]
+  },
+  {
+   "name": "Conservation Mizoram",
+   "file": "actors_ne_hills.json",
+   "subtags": [
+    "species"
+   ],
+   "evidence": "Runs the annual one-week Chapchar Awllen citizen bird census (since 2021) with checklists and field guides; 195 species in 2021 rising to 273 in 2025; covers Aizawl, Kolasib, Lawngtlai, later Lunglei and Champhai.",
+   "source": "https://idronline.org/kn-in/ground-up-stories/a-birdwatching-festival-in-mizoram-challenges-hunting-rituals/",
+   "as_of": "2025-03",
+   "districts": [
+    "Aizawl",
+    "Kolasib",
+    "Lawngtlai",
+    "Lunglei",
+    "Champhai"
+   ]
+  },
+  {
+   "name": "Department of Tourism, Government of Arunachal Pradesh",
+   "file": "actors_thin_districts.json",
+   "subtags": [
+    "species"
+   ],
+   "evidence": "Organised the first High-Altitude Butterfly and Biodiversity Meet at Mechukha (19-20 Jul 2025): 107 butterfly species recorded incl. two first Indian records (Heliophorus gloria, Sebastonyma medoensis).",
+   "source": "https://www.syllad.com/rare-butterfly-discoveries-mark-conclusion-of-mechukhas-first-high-altitude-biodiversity-meet/",
+   "as_of": "2025-07",
+   "districts": [
+    "Shi Yomi"
+   ]
+  },
+  {
+   "name": "G.B. Pant National Institute of Himalayan Environment (GBPNIHE)",
+   "file": "actors_thin_districts.json",
+   "subtags": [
+    "species"
+   ],
+   "evidence": "GBPNIHE-led team described new plant species Didymocarpus nautiyalii (Gesneriaceae) in Taiwania from an April 2025 field survey in Shi-Yomi district.",
+   "source": "https://nenow.in/north-east-news/arunachal-pradesh/arunachals-shi-yomi-yields-new-plant-species-found-in-just-two-known-populations.html",
+   "as_of": "2026-09",
+   "districts": [
+    "Shi Yomi"
+   ]
+  },
+  {
+   "name": "WWF-India (Sikkim and Western Arunachal programmes)",
+   "file": "actors_east.json",
+   "subtags": [
+    "species"
+   ],
+   "evidence": "WWF-India red panda page (search result snippet; page returned 403 on fetch, undated): community management committees equipped with camera traps and GPS for regular biodiversity monitoring surveys; red panda distribution mapped with Sikkim and West Bengal forest departments.",
+   "source": "https://www.wwfindia.org/about_wwf/priority_species/red_panda/wwf_india_initiatives/",
+   "as_of": "NF"
+  },
+  {
+   "name": "Wildlife Institute of India (WII)",
+   "file": "actors_uk.json",
+   "subtags": [
+    "species"
+   ],
+   "evidence": "WII scientists satellite-tagged Amur falcons at Tamenglong stopover sites in Nov 2025; tagged birds Apapang and Alang returned to Tamenglong in Oct 2026 after crossing 23 countries.",
+   "source": "https://newsonair.gov.in/satellite-tagged-amur-falcons-return-to-manipur-after-migrating-across-23-countries/",
+   "as_of": "2026-10",
+   "districts": [
+    "Tamenglong"
+   ]
+  }
+ ],
+ "new_actors": [
+  {
+   "name": "Zoological Survey of India (ZSI), North East and Arunachal regional centres",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Arunachal Pradesh",
+    "Meghalaya",
+    "Sikkim"
+   ],
+   "districts": [
+    "West Siang",
+    "Siang",
+    "East Khasi Hills"
+   ],
+   "themes": [
+    "Biodiversity & Wildlife"
+   ],
+   "hq": "Kolkata (regional centres at Itanagar and Shillong)",
+   "website": "https://zsi.gov.in/",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "1916",
+   "confidence": "med",
+   "sources": [
+    "https://threatenedtaxa.org/index.php/JoTT/article/download/10110/10894/76421?inline=1",
+    "https://zsi.gov.in/uploads/documents/importantLinks/english/ZSI_E-News_for_May_20252.pdf",
+    "https://telanganatoday.com/zsi-scientists-discover-new-soil-dwelling-micro-arthropod-species-in-sikkim"
+   ],
+   "what": "MoEFCC faunal survey body; Itanagar centre camera-trapped first red panda record in Yordi Rabe Supse WLS; Shillong centre described new frog Amolops shillong (2025).",
+   "as_of": "2026-06",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "faunal survey, taxonomy, new-species descriptions",
+   "programmes": [
+    {
+     "name": "Mishmi takin camera-trap study, Yordi Rabe Supse WLS (first red panda photo record)",
+     "districts": [
+      "West Siang",
+      "Siang"
+     ],
+     "themes": [
+      "Biodiversity & Wildlife"
+     ],
+     "partners": [
+      "Wildlife Institute of India"
+     ],
+     "years": "2024-2026",
+     "amount": "NF",
+     "source": "https://threatenedtaxa.org/index.php/JoTT/article/download/10110/10894/76421?inline=1"
+    },
+    {
+     "name": "Amolops shillong described as new to science from Shillong (ZSI E-News May 2025, seen in search result; PDF later 404)",
+     "districts": [
+      "East Khasi Hills"
+     ],
+     "themes": [
+      "Biodiversity & Wildlife"
+     ],
+     "partners": [],
+     "years": "2025",
+     "amount": "NF",
+     "source": "https://zsi.gov.in/uploads/documents/importantLinks/english/ZSI_E-News_for_May_20252.pdf"
+    },
+    {
+     "name": "Neelus sikkimensis springtail described from high-altitude Sikkim (Apterygota Section)",
+     "districts": [],
+     "themes": [
+      "Biodiversity & Wildlife"
+     ],
+     "partners": [],
+     "years": "2025",
+     "amount": "NF",
+     "source": "https://telanganatoday.com/zsi-scientists-discover-new-soil-dwelling-micro-arthropod-species-in-sikkim"
+    }
+   ],
+   "grantees": [],
+   "subtags": [
+    "species"
+   ]
+  },
+  {
+   "name": "British Asian Trust",
+   "kind": "ingo",
+   "group": "broader",
+   "states": [
+    "Meghalaya",
+    "Assam"
+   ],
+   "districts": [
+    "West Garo Hills"
+   ],
+   "themes": [
+    "Biodiversity & Wildlife"
+   ],
+   "hq": "London",
+   "website": "https://www.britishasiantrust.org/",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "high",
+   "sources": [
+    "https://www.darwininitiative.org.uk/documents/DAR29018/27700/29-018%20AR3%20-%20edited.pdf"
+   ],
+   "what": "Lead organisation (with Aaranyak) of Darwin Initiative project on human-elephant coexistence in 20 villages incl. West Garo Hills.",
+   "as_of": "2025-04",
+   "status": "active",
+   "last_evidence_year": 2025,
+   "sector": "international development charity; human-elephant conflict coexistence",
+   "programmes": [
+    {
+     "name": "Promotion of coexistence in human-elephant conflict hotspots in Northeast India (solar fences, RRUs, bio-fences), West Garo Hills",
+     "districts": [
+      "West Garo Hills"
+     ],
+     "themes": [
+      "Biodiversity & Wildlife",
+      "Livelihoods & Rural Dev"
+     ],
+     "partners": [
+      "Aaranyak"
+     ],
+     "years": "2022-2025",
+     "amount": "GBP 585,619",
+     "source": "https://www.darwininitiative.org.uk/documents/DAR29018/27700/29-018%20AR3%20-%20edited.pdf"
+    }
+   ],
+   "grantees": [
+    "Aaranyak"
+   ],
+   "subtags": [
+    "hwc"
+   ]
+  },
+  {
+   "name": "Elephant Acoustics Project",
+   "kind": "research",
+   "group": "broader",
+   "states": [
+    "Assam"
+   ],
+   "districts": [],
+   "themes": [
+    "Biodiversity & Wildlife"
+   ],
+   "hq": "",
+   "website": "https://www.elephantacousticsproject.com",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "low",
+   "sources": [
+    "https://grove.rainmatter.org/t/elephant-acoustics-project-updates/3085",
+    "https://grove.rainmatter.org/t/elephant-acoustics-project-updates/3085/5"
+   ],
+   "what": "Develops acoustic detection and deterrent systems for human-elephant conflict; fieldwork around Kaziranga NP, bordering Karbi Anglong.",
+   "as_of": "2024-05",
+   "status": "unclear",
+   "last_evidence_year": 2024,
+   "sector": "bioacoustics, human-elephant conflict technology",
+   "programmes": [
+    {
+     "name": "Elephant vocalisation recording and local perception surveys, Kaziranga fringe (area between Kaziranga NP and Karbi Anglong)",
+     "districts": [],
+     "themes": [
+      "Biodiversity & Wildlife"
+     ],
+     "partners": [
+      "Rainmatter Foundation"
+     ],
+     "years": "2024",
+     "amount": "NF",
+     "source": "https://grove.rainmatter.org/t/elephant-acoustics-project-updates/3085/5"
+    }
+   ],
+   "grantees": [],
+   "subtags": [
+    "hwc"
+   ]
+  },
+  {
+   "name": "Tripura Forest Department",
+   "kind": "govt",
+   "group": "broader",
+   "states": [
+    "Tripura"
+   ],
+   "districts": [
+    "Khowai"
+   ],
+   "themes": [
+    "Biodiversity & Wildlife"
+   ],
+   "hq": "Agartala",
+   "website": "https://forest.tripura.gov.in/",
+   "darpan_id": "NF",
+   "darpan_src": "",
+   "cin": "NF",
+   "cin_src": "",
+   "csr1": "NF",
+   "fcra": "NF",
+   "founded": "NF",
+   "confidence": "high",
+   "sources": [
+    "https://nenow.in/north-east-news/tripura/tripura-strengthens-measures-to-curb-human-elephant-conflict-in-khowai-district.html",
+    "https://indiatodayne.in/tripura/story/tripura-steps-up-efforts-to-tackle-rising-human-elephant-conflict-1196966-2025-04-10"
+   ],
+   "what": "Five anti-depredation camps, 24-hour helpline and about 9 km of trenches against elephant incursions in Teliamura subdivision, Khowai (Jul 2026).",
+   "as_of": "2026-07",
+   "status": "active",
+   "last_evidence_year": 2026,
+   "sector": "state forest administration; human-elephant conflict mitigation",
+   "programmes": [
+    {
+     "name": "Anti-depredation camps at Maiganga, North Krishnapur, Chakmaghat, Ghilatali, East Laxmipur (Teliamura)",
+     "districts": [
+      "Khowai"
+     ],
+     "themes": [
+      "Biodiversity & Wildlife"
+     ],
+     "partners": [],
+     "years": "2025-2026",
+     "amount": "NF",
+     "source": "https://nenow.in/north-east-news/tripura/tripura-strengthens-measures-to-curb-human-elephant-conflict-in-khowai-district.html"
+    }
+   ],
+   "grantees": [],
+   "subtags": [
+    "hwc"
+   ]
+  }
+ ],
+ "notes": "Scope: 4 eastern actor files. Tagged only with evidence from org reports, Grove posts or press. Not tagged (no hwc/species evidence found): WTI Garo Green Spine record in actors_ne_hills (VRF corridor network, not framed as conflict work in 2024-25 report; project page HTTP 500); WWF India (NE) anti-depredation squads (wwfindia.org 403); Natural Nagas (anti-hunting patrols and awareness, no monitoring in source); NES, Khonoma, TVBCLN, Ghora Aabhe (anti-hunting / CCA only); Singchung Bugun VCR and Eaglenest project (source pages 403 / TLS error); GBPNIHE Sikkim centre (undated biodiversity studies only); RGU, NERIST (no project evidence). WWF-India species tag rests on an undated search-result snippet (as_of NF). WII tag points to actors_uk.json (only file holding WII). District mapping: Seinthuk mapped to West Kameng (Sherdukpen area); Pakke TR / CBRC to Pakke Kessang; Balpakram NP to South Garo Hills; Naxalbari and Panighatta to Darjeeling; Lachen and Lachung to Mangan. New actors not added for lack of verifiable 2024-26 IHR evidence within budget: Balipara Foundation, Samrakshan Trust (earlier flagged inactive since 2015), Nature's Foster (plains), Red Panda Network, BSI eastern centres, Sikkim forest dept HWC, Mizoram Dampa HWC (only a PARI feature on a lone elephant), Dima Hasao elephant-specific actors. Elephant Acoustics Project fieldwork is on the Kaziranga fringe; Karbi Anglong named only as adjacent, so districts left empty, not on rainmatter.org/partners (group broader). British Asian Trust Darwin project ran Jun 2022 to Jun 2025 (extended)."
+}
