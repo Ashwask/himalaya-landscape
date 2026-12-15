@@ -67,6 +67,9 @@ details.more{margin:8px 0}details.more summary{cursor:pointer;font-size:12px;col
 .lb2 .lh{display:flex;justify-content:space-between;align-items:baseline;gap:6px}.lb2 .lh span{font-size:11px;color:var(--warn);font-weight:600}.lb2 .lk{margin:4px 0 2px}
 .lb2 ul{list-style:none;margin:4px 0 0;padding:0;max-height:260px;overflow:auto}.lb2 li{display:grid;grid-template-columns:auto auto 1fr auto;gap:6px;align-items:baseline;font-size:12px;padding:3px 0;border-top:1px solid var(--line)}
 .lb2 li .st{font-size:10px;color:var(--muted)}.lb2 li .rv{color:var(--ink2);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.lb2 li .oc{font-variant-numeric:tabular-nums;color:var(--muted)}
+.secs{display:flex;flex-wrap:wrap;gap:2px;border:1px solid var(--line);border-radius:10px;padding:3px;background:var(--soft);margin:0 0 10px;position:sticky;top:0;z-index:5}
+.secs button{font:inherit;font-size:13px;border:0;border-radius:7px;background:transparent;color:var(--ink2);padding:7px 14px;cursor:pointer}.secs button.on{background:var(--accent);color:#fff;font-weight:600}.secs button:hover:not(.on){color:var(--ink)}
+.sec{display:none}.sec.on{display:block}
 .lensdef{margin:10px 0 2px;padding:8px 12px;border-left:3px solid var(--accent);background:var(--soft);border-radius:0 8px 8px 0;font-size:12.5px;color:var(--ink2);line-height:1.5}
 .lensdef b{color:var(--ink)}.lensdef .lq{color:var(--ink);font-size:13.5px;font-weight:600;display:block}.lensdef .how{color:var(--accent2)}.lensdef details{margin-top:2px}.lensdef summary{cursor:pointer;color:var(--muted);font-size:12px}
 
@@ -180,23 +183,30 @@ footer{color:var(--muted);font-size:12px;padding-top:10px;overflow-wrap:anywhere
     <div class="card" id="detail"></div>
   </div>
 
+  <nav class="secs" id="secs" role="tablist" aria-label="Sections"><button data-s="gaps" role="tab">Gaps and leads</button><button data-s="who" role="tab">Who works where</button><button data-s="risk" role="tab">Risk and pressures</button><button data-s="commons" role="tab">Commons and institutions</button><button data-s="dir" role="tab">Directory and tables</button></nav>
+  <div class="sec" id="sec-gaps" role="tabpanel">
+  <div class="card" id="leadsCard"><h2>Partnership leads: risks nobody here is working on</h2><p class="hint">Our analysis. Each row is a district risk with no actor on the matching area of work (registry-only listings excluded; follows the Active 2025-26 switch). Grouped by the area of work that is missing; within each, districts with more actors to work through come first.</p><div id="leads" class="leads"></div><p class="note" style="margin-top:6px">Number on the right = other actors already present in the district. Click a district to open it.</p></div>
+  </div>
+  <div class="sec" id="sec-who" role="tabpanel">
   <div class="grid2">
     <div class="card"><h2>Actors by state</h2><p class="hint">Researched actors with at least one place in the state. Green = Rainmatter partners.</p><div class="bars" id="byState"></div></div>
     <div class="card"><h2>Registration IDs reported</h2><p class="hint">Share of actors in each state for whom an NGO Darpan ID or MCA CIN was found in a public source. Grey = not found (NF).</p><div class="bars" id="idState"></div></div>
   </div>
-
-  <div class="card"><h2>Hazard at state level</h2><p class="hint">Published only as state totals, so not mapped by district. NF = not published.</p><div class="capped" style="max-height:none"><table id="stRisk"></table></div></div>
-
   <div class="card" id="dtCard"><h2>Districts × areas of work</h2><p class="hint">Pick a state: each row is a district, each column an area of work, each number the actors working on it there. "Statewide" = actors who name the state but no district. Click a number for the actors; click a district to open it on the map.</p><div class="row" style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px"><select id="dtState"></select><select id="dtKind"><option value="">All actor types</option></select></div><div style="overflow:auto"><table class="matrix" id="dtMatrix"></table></div><div id="dtList" style="margin-top:10px"></div></div>
+  <div class="card"><h2>State × theme</h2><p class="hint">Number of actors per theme in each state. Stronger colour = more actors; blank = none.</p><div style="overflow:auto"><table class="matrix" id="matrix"></table></div></div>
   <div class="card" id="basinCard"><h2>Actors by river basin</h2><p class="hint">Actors working in districts that lie mostly (25%+) inside each basin; an actor can count in several basins. Basins from HydroSHEDS, named by cut point, checked against ICIMOD's basin layer. Use the map's landscape overlay to click a basin.</p><div class="bars" id="byBasin"></div></div>
-  <div class="card" id="leadsCard"><h2>Partnership leads: risks nobody here is working on</h2><p class="hint">Our analysis. Each row is a district risk with no actor on the matching area of work (registry-only listings excluded; follows the Active 2025-26 switch). Grouped by the area of work that is missing; within each, districts with more actors to work through come first.</p><div id="leads" class="leads"></div><p class="note" style="margin-top:6px">Number on the right = other actors already present in the district. Click a district to open it.</p></div>
+  </div>
+  <div class="sec" id="sec-risk" role="tabpanel">
+  <div class="card"><h2>Hazard at state level</h2><p class="hint">Published only as state totals, so not mapped by district. NF = not published.</p><div class="capped" style="max-height:none"><table id="stRisk"></table></div></div>
   <div class="card" id="hwcCard"><h2>Human-wildlife conflict</h2><p class="hint">Who is hurt, where, and who works on it. Official figures are published by forest division (Uttarakhand), by division (J&amp;K) or by state, so they are shown as published, not split into districts.</p>
-   <div class="grid2"><div><h4 class="mg">Uttarakhand 2023-24, by forest division: deaths (dark) and injuries</h4><div class="bars" id="hwcUk"></div><p class="note" id="hwcUkNote"></p></div>
+   <div class="grid2"><div><h4 class="mg">Uttarakhand 2023-24, by forest division: deaths (dark) and injuries</h4><div class="bars" id="hwcUk" style="max-height:330px;overflow:auto"></div><p class="note" id="hwcUkNote"></p></div>
    <div><h4 class="mg">Main conflict species, by district</h4><div id="hwcSp"></div><h4 class="mg" style="margin-top:10px">Actors tagged for conflict work, by state</h4><div class="bars" id="hwcAct"></div></div></div>
    <h4 class="mg" style="margin-top:10px">State totals</h4><div style="overflow:auto"><table id="hwcSt"></table></div></div>
+  </div>
+  <div class="sec" id="sec-commons" role="tabpanel">
   <div class="card" id="commonsCard"><h2>Commons and customary institutions</h2><p class="hint">Who governs land and commons, by state: customary and statutory community bodies, with legal basis. District counts exist only where a state publishes them; the rest are state totals.</p><div class="capped" style="max-height:460px"><table id="commons"></table></div><div style="overflow:auto;margin-top:10px"><table id="commonsSt"></table></div></div>
-  <div class="card"><h2>State × theme</h2><p class="hint">Number of actors per theme in each state. Stronger colour = more actors; blank = none.</p><div style="overflow:auto"><table class="matrix" id="matrix"></table></div></div>
-
+  </div>
+  <div class="sec" id="sec-dir" role="tabpanel">
   <div class="card"><details id="dirWrap" open><summary>Actor directory <span class="note" id="dirCount"></span></summary>
     <div class="filters">
       <input type="search" id="q" placeholder="Search name, place, ID" aria-label="Search actors">
@@ -210,8 +220,8 @@ footer{color:var(--muted);font-size:12px;padding-top:10px;overflow-wrap:anywhere
     </div>
     <div class="capped"><table id="dir"></table></div>
   </details></div>
-
   <div class="card"><details id="dtabWrap"><summary>District table</summary><p class="hint">Click a column to sort. Click a row to open it on the map.</p><div class="capped"><table id="dtab"></table></div></details></div>
+  </div>
 </section>
 
 <section class="panel" id="p-money">
@@ -708,6 +718,10 @@ $('#buildInfo').textContent='Built '+(M.built||'')+'.';
 /* ---------- boot ---------- */
 intro();
 const dw=$('#dirWrap');dw.removeAttribute('open');$('#dirCount').textContent='('+A.length+' actors; open to search and filter)';let dirDone=false;dw.addEventListener('toggle',()=>{if(dw.open&&!dirDone){dirDone=true;renderDir();}});
+function showSec(k){if(!$('#sec-'+k))k='gaps';$$('#secs button').forEach(b=>{const on=b.dataset.s===k;b.classList.toggle('on',on);b.setAttribute('aria-selected',on);});$$('.sec').forEach(x=>x.classList.toggle('on',x.id==='sec-'+k));
+ if(k==='dir'&&!dirDone)dw.open=true;try{localStorage.setItem('hl-sec',k)}catch(e){}}
+$$('#secs button').forEach(b=>b.onclick=()=>showSec(b.dataset.s));
+{let k0=null;const ms=decodeURIComponent(location.hash).match(/sec=([a-z]+)/);if(ms)k0=ms[1];else{try{k0=localStorage.getItem('hl-sec')}catch(e){}}showSec(k0||'gaps');}
 const dtw=$('#dtabWrap');let dtDone=false;dtw.addEventListener('toggle',()=>{if(dtw.open&&!dtDone){dtDone=true;renderDtab();}});
 const hs=location.hash;const ml=hs.match(/lens=(\w+)/);if(ml&&lenses[ml[1]])curLens=ml[1];
 paint();if(['#money','#arc','#src'].includes(hs))showTab(hs.slice(1));
