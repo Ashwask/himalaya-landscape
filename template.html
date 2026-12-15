@@ -190,6 +190,10 @@ footer{color:var(--muted);font-size:12px;padding-top:10px;overflow-wrap:anywhere
   <div class="card" id="dtCard"><h2>Districts × areas of work</h2><p class="hint">Pick a state: each row is a district, each column an area of work, each number the actors working on it there. "Statewide" = actors who name the state but no district. Click a number for the actors; click a district to open it on the map.</p><div class="row" style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:8px"><select id="dtState"></select><select id="dtKind"><option value="">All actor types</option></select></div><div style="overflow:auto"><table class="matrix" id="dtMatrix"></table></div><div id="dtList" style="margin-top:10px"></div></div>
   <div class="card" id="basinCard"><h2>Actors by river basin</h2><p class="hint">Actors working in districts that lie mostly (25%+) inside each basin; an actor can count in several basins. Basins from HydroSHEDS, named by cut point, checked against ICIMOD's basin layer. Use the map's landscape overlay to click a basin.</p><div class="bars" id="byBasin"></div></div>
   <div class="card" id="leadsCard"><h2>Partnership leads: risks nobody here is working on</h2><p class="hint">Our analysis. Each row is a district risk with no actor on the matching area of work (registry-only listings excluded; follows the Active 2025-26 switch). Grouped by the area of work that is missing; within each, districts with more actors to work through come first.</p><div id="leads" class="leads"></div><p class="note" style="margin-top:6px">Number on the right = other actors already present in the district. Click a district to open it.</p></div>
+  <div class="card" id="hwcCard"><h2>Human-wildlife conflict</h2><p class="hint">Who is hurt, where, and who works on it. Official figures are published by forest division (Uttarakhand), by division (J&amp;K) or by state, so they are shown as published, not split into districts.</p>
+   <div class="grid2"><div><h4 class="mg">Uttarakhand 2023-24, by forest division: deaths (dark) and injuries</h4><div class="bars" id="hwcUk"></div><p class="note" id="hwcUkNote"></p></div>
+   <div><h4 class="mg">Main conflict species, by district</h4><div id="hwcSp"></div><h4 class="mg" style="margin-top:10px">Actors tagged for conflict work, by state</h4><div class="bars" id="hwcAct"></div></div></div>
+   <h4 class="mg" style="margin-top:10px">State totals</h4><div style="overflow:auto"><table id="hwcSt"></table></div></div>
   <div class="card" id="commonsCard"><h2>Commons and customary institutions</h2><p class="hint">Who governs land and commons, by state: customary and statutory community bodies, with legal basis. District counts exist only where a state publishes them; the rest are state totals.</p><div class="capped" style="max-height:460px"><table id="commons"></table></div><div style="overflow:auto;margin-top:10px"><table id="commonsSt"></table></div></div>
   <div class="card"><h2>State × theme</h2><p class="hint">Number of actors per theme in each state. Stronger colour = more actors; blank = none.</p><div style="overflow:auto"><table class="matrix" id="matrix"></table></div></div>
 
@@ -288,7 +292,7 @@ const RISKS=[
  {k:'glof',label:'High-risk glacial lake',theme:'Disaster Risk & Glaciers',v:d=>{const g=(ind(d,'glof_highrisk_lakes')||0)+(ind(d,'glof_catA_lakes_sikkim')||0)+(ind(d,'glof_catA_lakes_uttarakhand')||0);return g?g+' lake'+(g>1?'s':''):null;}},
  {k:'disaster',label:'Deadly disasters 2013-26 (10+ deaths)',theme:'Disaster Risk & Glaciers',v:d=>{const x=ind(d,'disaster_deaths_2013_26');if(x!=null&&x>=10)return fmt(x)+' deaths (district figures)';
    const e=(M.extra.events||[]).filter(e=>/^pressures/.test(e.topic||'')&&(e.deaths||0)>=10&&((e.districts||[]).includes(d)||e.district===d));return e.length?e.length+' event'+(e.length>1?'s':'')+' with 10+ deaths':null;}},
- {k:'hwc',label:'Wildlife attacks killed people',theme:'Human-wildlife conflict',v:d=>{const x=ind(d,'hwc_human_deaths');return x!=null&&x>=3?fmt(x)+' deaths':null;}},
+ {k:'hwc',label:'Wildlife conflict hotspot (conflict species named)',theme:'Human-wildlife conflict',v:d=>{const c=(M.extra.conflict_species||[]).find(x=>x.district===d);if(c)return c.species.join(', ');const x=ind(d,'hwc_human_deaths');return x!=null&&x>=3?fmt(x)+' deaths':null;}},
  {k:'stunting',label:'Child stunting 35%+',theme:'Health & Nutrition',v:d=>{const x=ind(d,'stunting_pct');return x!=null&&x>=35?fmt(x,1)+'%':null;}},
  {k:'mpi',label:'Multidimensional poverty 20%+',theme:'Livelihoods & Rural Dev',v:d=>{const x=ind(d,'mpi_headcount_pct');return x!=null&&x>=20?fmt(x,1)+'%':null;}},
  {k:'migration',label:'Depopulated villages 50+',theme:'Livelihoods & Rural Dev',v:d=>{const x=ind(d,'uk_ghost_villages');return x!=null&&x>=50?fmt(x)+' villages':null;}},
@@ -310,7 +314,7 @@ const lenses={
  spA:{label:'Species monitoring actors',note:'Actors whose own sources show species documentation or monitoring (surveys, camera traps, inventories, new-species records, biodiversity registers, citizen-science counts).',val:d=>actorsIn(d).filter(a=>(a.subtags||[]).includes('species')).length,ramp:SEQ,unit:'actors'},
  dominant:{label:'Dominant theme',note:'The theme most actors here work on. Top 6 themes across the region get a colour; the rest show as Other.',cat:true},
  gap:{label:'Need vs presence',note:'Our analysis, not a source figure. A district is high need if any of: NITI aspirational district, ISRO Landslide Atlas rank 1 to 50, an NDMA high-risk glacial lake (published for Arunachal and Sikkim only), or NITI MPI headcount 20%+. Presence = actors named in a source.',cat:true},
- rgap:{label:'Risk-matched gaps',note:'Our analysis, not a source figure. Each flagged risk is matched to the area of work that answers it: landslide, glacial-lake and disaster risk to Disaster Risk & Glaciers; wildlife-attack deaths (3+) to actors tagged for human-wildlife conflict; stunting to Health & Nutrition; poverty and depopulation to Livelihoods & Rural Dev; forest loss over 5 km² to Forests & Commons. Matching actors exclude registry-only listings (and non-active ones when the Active switch is on).',cat:true},
+ rgap:{label:'Risk-matched gaps',note:'Our analysis, not a source figure. Each flagged risk is matched to the area of work that answers it: landslide, glacial-lake and disaster risk to Disaster Risk & Glaciers; districts where a source names the main conflict species to actors tagged for human-wildlife conflict; stunting to Health & Nutrition; poverty and depopulation to Livelihoods & Rural Dev; forest loss over 5 km² to Forests & Commons. Matching actors exclude registry-only listings (and non-active ones when the Active switch is on).',cat:true},
  csr:{label:'CSR ₹ (FY15-25)',note:'Total CSR spend attributed to the district, FY2014-15 to FY2024-25, ₹ Cr (MCA via India Data Portal). Grey = district not in the source (newer districts, Pakistan-administered).',
    val:d=>csrTotal(d),ramp:SEQ,unit:'₹ Cr',money:true},
 };
@@ -521,6 +525,19 @@ function drawMatrix(){const cnt={};let mx=1;M.states.forEach(s=>{cnt[s]={};M.the
  $('#matrix').innerHTML=h;}
 drawMatrix();REDRAW.push(drawMatrix);
 
+/* ---------- human-wildlife conflict ---------- */
+(()=>{const up=s=>s.replace(' (hills)','').toUpperCase().replace(' AND ',' & ');const dv=k=>(IND[k]||{}).division_values;
+ const de=dv('uk_hwc_human_deaths_2023_24'),inj=dv('uk_hwc_human_injuries_2023_24'),sp=M.extra.conflict_species||[];
+ if(!de&&!sp.length){$('#hwcCard').style.display='none';return;}
+ if(de){bars($('#hwcUk'),Object.keys(de).map(k=>({l:k.replace(/ FD$/,''),v:[de[k]||0,(inj&&inj[k])||0]})).filter(r=>r.v[0]+r.v[1]>0).sort((a,b)=>(b.v[0]*5+b.v[1])-(a.v[0]*5+a.v[1])),{cols:['--warn','--v3'],names:['Deaths','Injuries'],fmt:r=>r.v[0]+' / '+r.v[1]});
+  const m=IND.uk_hwc_human_deaths_2023_24;$('#hwcUkNote').textContent=(m.source||'')+'. '+(IND.uk_hwc_compensation_2023_24?'Compensation paid: ₹'+fmt(IND.uk_hwc_compensation_2023_24.state_values.UTTARAKHAND,1)+' lakh. ':'');}
+ $('#hwcSp').innerHTML=sp.filter(x=>x.district).sort((a,b)=>a.district.localeCompare(b.district)).map(x=>'<span class="pill" style="cursor:pointer" data-n="'+esc(x.district)+'" title="'+esc(x.basis||'')+'">'+esc(x.district)+': '+esc(x.species.join(', '))+'</span>').join('')||'<p class="note">NF</p>';
+ $$('#hwcSp .pill[data-n]').forEach(p=>p.onclick=()=>{if(D[p.dataset.n]){select(p.dataset.n);document.getElementById('map').scrollIntoView({behavior:'smooth'});}});
+ bars($('#hwcAct'),M.states.map(s=>({l:s,v:[A.filter(a=>(a.subtags||[]).includes('hwc')&&a.states.includes(s)).length]})).filter(r=>r.v[0]>0).sort((a,b)=>b.v[0]-a.v[0]),{fmt:r=>r.v[0]});
+ const ks=['hwc_human_deaths','hwc_human_injuries','elephant_human_deaths_5yr','tiger_human_deaths_2021_25','elephant_electrocution_deaths_2019_22','elephant_train_deaths_2019_22','hwc_compensation_paid','css_dwh_funds_2024_25'].filter(k=>IND[k]&&IND[k].state_values&&Object.keys(IND[k].state_values).length);
+ $('#hwcSt').innerHTML='<thead><tr><th>State</th>'+ks.map(k=>'<th class="num" title="'+esc(IND[k].label+' ('+IND[k].year+')')+'">'+esc(IND[k].short)+'</th>').join('')+'</tr></thead><tbody>'+
+  M.states.map(s=>'<tr><td>'+esc(s)+'</td>'+ks.map(k=>{const v=IND[k].state_values[up(s)];return '<td class="num">'+(v==null?'NF':fmt(v,0))+'</td>';}).join('')+'</tr>').join('')+'</tbody><tfoot><tr><td colspan="'+(ks.length+1)+'" class="note">'+ks.map(k=>esc(IND[k].short)+': '+esc(IND[k].source)+' ('+esc(IND[k].year)+')').join('<br>')+'<br>Assam and West Bengal totals include districts outside the Himalayan region.</td></tr></tfoot>';})();
+
 /* ---------- commons ---------- */
 (()=>{const up=s=>s.replace(' (hills)','').toUpperCase().replace(' AND ',' & ');const l=(M.extra.institutions||[]);if(!l.length){$('#commonsCard').style.display='none';return;}
  $('#commons').style.minWidth='900px';
@@ -556,7 +573,7 @@ $('#unitSel').onchange=e=>{curUnit=e.target.value;drawUnits();};
 
 /* ---------- partnership leads ---------- */
 const SAB={'Jammu & Kashmir':'J&K','Himachal Pradesh':'HP','Uttarakhand':'UK','Ladakh':'LA','Sikkim':'SK','Arunachal Pradesh':'AR','Meghalaya':'ML','Nagaland':'NL','Manipur':'MN','Mizoram':'MZ','Tripura':'TR','West Bengal (hills)':'WB','Assam (hills)':'AS'};
-const RSHORT={hwc:'Wildlife deaths',landslide:'Landslide',glof:'Glacial lake',disaster:'Deadly disaster',stunting:'Stunting',mpi:'Poverty',migration:'Depopulation',forest:'Forest loss'};
+const RSHORT={hwc:'Wildlife conflict',landslide:'Landslide',glof:'Glacial lake',disaster:'Deadly disaster',stunting:'Stunting',mpi:'Poverty',migration:'Depopulation',forest:'Forest loss'};
 function drawLeads(){const rows=[];DN.forEach(n=>{if(G.districts[n].nodata)return;riskList(n).forEach(x=>{if(!matchActors(n,x.r.theme).length)rows.push({n,st:D[n].state,rk:x.r.k,risk:x.r.label,val:x.val,theme:x.r.theme,others:D[n].actors.map(i=>A[i]).filter(a=>a.status!=='listed'&&(!activeOnly||a.status==='active')).length});});});
  const by={};rows.forEach(r=>(by[r.theme]=by[r.theme]||[]).push(r));
  const order=Object.keys(by).sort((a,b)=>by[b].length-by[a].length);

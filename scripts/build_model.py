@@ -203,7 +203,7 @@ def main():
     # ---------- indicators / csr / money ----------
     ind = load('indicators.json', {}) or {}
     ind.setdefault('indicators', {})
-    extra = {'events': [], 'points': [], 'institutions': [], 'series': []}
+    extra = {'events': [], 'points': [], 'institutions': [], 'series': [], 'conflict_species': []}
     for f in sorted(glob.glob(os.path.join(R, 'indicators_*.json'))):  # pass-3 topic files
         x = json.load(open(f)); topic = os.path.basename(f)[11:-5]
         for k, v in (x.get('indicators') or {}).items():
